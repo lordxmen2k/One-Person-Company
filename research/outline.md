@@ -1,0 +1,117 @@
+# Outline — The One-Person Company
+
+Working title: *The One-Person Company: What It Takes to Run a Business Whose
+Workers Are Agents.*
+
+Every chapter is a recipe. Every recipe has the same five parts: the
+situation, what you need, how to execute, how you know it worked, and when
+it goes wrong. The general claims live inside the recipes, marked as the
+reason, and are argued in the front matter where they are needed.
+
+---
+
+## Front matter
+
+- **How to use this book.** The five parts of a recipe, and the three ways
+  through the book: the whole method, one trade, or the failure modes.
+- **The evidence.** What the book rests on, how each source was checked
+  against its primary record, what a held document means, and the list of
+  things the book could not establish. Written for this book.
+- **The situation.** Why a one-person firm with agent workers is a business
+  question and not a technology question.
+- **The recipes.** A menu: every recipe with its situation in one line,
+  ordered as the work is actually done.
+
+---
+
+## Part I — The Kitchen
+
+1. **A business with one employee.** What is actually different when the
+   staff is one person and the tools are agents, and what is not.
+   Rests on: measured productivity effects, the task-level exposure data,
+   and the evidence that augmentation and automation are different things.
+2. **What you are buying.** Tokens, tools and time: the cost of a unit of
+   agent work, how it moves, and what it is cheapest to buy and most
+   expensive to buy.
+   Rests on: published inference prices, cost-per-task estimates, and the
+   cost of long-horizon work with retries.
+3. **The ledger.** One person's attention, spent across the business, and
+   the arithmetic of where it goes.
+   Rests on: the measured capacity of a working day, the evidence on what
+   a person can supervise, and the finding that review is the step that
+   does not scale with the agent.
+4. **What you own that agents cannot hold.** The client, the judgement,
+   the provenance and the liability: the four assets that make a one-person
+   firm defensible when a competitor has the same models.
+   Rests on: the evidence on model convergence, the economics of
+   distribution, and buyer behaviour.
+5. **The three cases where one person is the wrong shape.** Safety-critical
+   work, regulated sign-off, and anything needing an insurance pool.
+   Rests on: the professional rules, the liability cases, and the
+   underwriting evidence.
+6. **The first ninety days.** A working order: the sequence in which the
+   setup, the first sale, and the first delivery are actually done.
+
+---
+
+## Part II — The Work
+
+7. **Finding work you can win alone.**
+8. **Scoping an engagement so the scope is yours.**
+9. **The proposal that prices the judgement rather than the hours.**
+10. **Research: the part that must be read, and the part that may not.**
+11. **Production: the assembly line, and where the line may not bend.**
+12. **Review: the step that cannot be delegated.**
+13. **The standard you publish, and the provenance you keep.**
+14. **Delivery and handover.**
+15. **Getting paid: the cash cycle of a one-person firm.**
+16. **Keeping the client after the agent did the work.**
+17. **The agent workforce: building, versioning and retiring your agents.**
+
+---
+
+## Part III — The Trades
+
+Each chapter takes the recipes of Part II into one trade and reports where
+they hold and where the trade's own rules break them.
+
+18. **Legal services.**
+19. **Accounting and bookkeeping.**
+20. **Software.**
+21. **Creative and marketing work.**
+22. **Education and tutoring.**
+23. **Journalism and publishing.**
+24. **Health and the clinical-adjacent trades.**
+25. **Commerce and retail.**
+26. **Recruitment and human resources.**
+27. **The skilled trades and field services.**
+
+---
+
+## Part IV — The Law
+
+28. **The form: the one-person company and the law that made it.**
+29. **Ownership: who owns what the agents produced.**
+30. **Liability: who answers when it is wrong.**
+31. **The professions: the rules that come before the technique.**
+32. **The paperwork: tax, insurance and the record you must keep.**
+33. **The regulator: what the law asks of a deployer, including you.**
+
+---
+
+## Part V — The Limits
+
+34. **When the recipe fails: the measured capability frontier.**
+35. **The single point of failure.**
+36. **The agent fleet is not a team.**
+37. **What the author would do differently.**
+
+---
+
+## Back matter
+
+- Glossary of the terms the book uses, written fresh.
+- The sources: every source checked against its primary record, with the
+  date and the kind of record it is.
+- A note on what was not established.
+- Colophon.

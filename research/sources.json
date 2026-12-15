@@ -1,0 +1,2231 @@
+[
+  {
+    "key": "agents-measuring-ai-ability-to-complete-long-9d44a2",
+    "title": "Measuring AI Ability to Complete Long Software Tasks",
+    "title_fragment": "Measuring AI Ability to Complete Long Software Tasks",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2503.14499",
+    "alt_urls": [],
+    "line": 11,
+    "file": "agents.md",
+    "verified": "fetched the arXiv PDF and read the abstract; fetched both METR posts and read the trend tables."
+  },
+  {
+    "key": "agents-time-horizon-1-1-df7052",
+    "title": "Time Horizon 1.1",
+    "title_fragment": "Time Horizon 1.1",
+    "domain": "agents",
+    "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+    "alt_urls": [],
+    "line": 11,
+    "file": "agents.md",
+    "verified": "fetched the arXiv PDF and read the abstract; fetched both METR posts and read the trend tables."
+  },
+  {
+    "key": "agents-ai-r-d-relevant-model-capabilities-5fc49c",
+    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure\" (Q4 2026 capability update)",
+    "title_fragment": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure\" (Q4 2026 capability update)",
+    "domain": "agents",
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "alt_urls": [],
+    "line": 11,
+    "file": "agents.md",
+    "verified": "fetched the arXiv PDF and read the abstract; fetched both METR posts and read the trend tables."
+  },
+  {
+    "key": "agents-clarifying-limitations-of-time-horizon-research-44123a",
+    "title": "Clarifying limitations of time horizon\" (research note)",
+    "title_fragment": "Clarifying limitations of time horizon\" (research note)",
+    "domain": "agents",
+    "url": "https://metr.org/notes/2026-01-22-time-horizon-limitations/",
+    "alt_urls": [],
+    "line": 44,
+    "file": "agents.md",
+    "verified": "fetched the note and read it; the numbered caveats below are the note's own list."
+  },
+  {
+    "key": "agents-introducing-swe-bench-verified-8cee13",
+    "title": "Introducing SWE-bench Verified",
+    "title_fragment": "Introducing SWE-bench Verified",
+    "domain": "agents",
+    "url": "https://openai.com/index/introducing-swe-bench-verified/",
+    "alt_urls": [],
+    "line": 66,
+    "file": "agents.md",
+    "verified": "fetched the OpenAI post, the benchmark's own page, and the AI Index PDF (41.9 MB, text extracted);"
+  },
+  {
+    "key": "agents-swe-bench-verified-374353",
+    "title": "SWE-bench Verified",
+    "title_fragment": "SWE-bench Verified",
+    "domain": "agents",
+    "url": "https://www.swebench.com/verified.html",
+    "alt_urls": [],
+    "line": 66,
+    "file": "agents.md",
+    "verified": "fetched the OpenAI post, the benchmark's own page, and the AI Index PDF (41.9 MB, text extracted);"
+  },
+  {
+    "key": "agents-the-2026-ai-index-report-fb8399",
+    "title": "The 2026 AI Index Report",
+    "title_fragment": "The 2026 AI Index Report",
+    "domain": "agents",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+    "alt_urls": [],
+    "line": 66,
+    "file": "agents.md",
+    "verified": "fetched the OpenAI post, the benchmark's own page, and the AI Index PDF (41.9 MB, text extracted);"
+  },
+  {
+    "key": "agents-the-swe-bench-illusion-when-state-13725a",
+    "title": "The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason",
+    "title_fragment": "The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2506.12286",
+    "alt_urls": [],
+    "line": 101,
+    "file": "agents.md",
+    "verified": "downloaded the PDF and read the abstract, the 5-gram overlap analysis and the accuracy breakdown."
+  },
+  {
+    "key": "agents-terminal-bench-benchmarking-agents-on-hard-cddaad",
+    "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+    "title_fragment": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2601.11868",
+    "alt_urls": [
+      "https://www.tbench.ai"
+    ],
+    "line": 123,
+    "file": "agents.md",
+    "verified": "downloaded the PDF and read the abstract and introduction; confirmed the arXiv id and date from the"
+  },
+  {
+    "key": "agents-gaia-a-benchmark-for-general-ai-a1eab5",
+    "title": "GAIA: a benchmark for General AI Assistants",
+    "title_fragment": "GAIA: a benchmark for General AI Assistants",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2311.12983",
+    "alt_urls": [],
+    "line": 147,
+    "file": "agents.md",
+    "verified": "downloaded both PDFs and read the abstracts and result tables; located the AI Index lines in the"
+  },
+  {
+    "key": "agents-webarena-a-realistic-web-environment-for-aeaa3e",
+    "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+    "title_fragment": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2307.13854",
+    "alt_urls": [],
+    "line": 147,
+    "file": "agents.md",
+    "verified": "downloaded both PDFs and read the abstracts and result tables; located the AI Index lines in the"
+  },
+  {
+    "key": "agents-theagentcompany-benchmarking-llm-agents-on-consequential-762d50",
+    "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+    "title_fragment": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2412.14161",
+    "alt_urls": [
+      "https://the-agent-company.com"
+    ],
+    "line": 174,
+    "file": "agents.md",
+    "verified": "downloaded the PDF and read the abstract and task definitions."
+  },
+  {
+    "key": "agents-the-illusion-of-diminishing-returns-measuring-24cc8a",
+    "title": "The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs",
+    "title_fragment": "The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2509.09677",
+    "alt_urls": [],
+    "line": 194,
+    "file": "agents.md",
+    "verified": "downloaded the PDF and read the results section; the horizon formula and the turn-accuracy figures"
+  },
+  {
+    "key": "agents-why-do-multi-agent-llm-systems-9eaf64",
+    "title": "Why Do Multi-Agent LLM Systems Fail?",
+    "title_fragment": "Why Do Multi-Agent LLM Systems Fail?",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2503.13657",
+    "alt_urls": [
+      "https://huggingface.co/datasets/mcemri/MAST-Data"
+    ],
+    "line": 221,
+    "file": "agents.md",
+    "verified": "downloaded the PDF and read the abstract; confirmed the arXiv id/date from the PDF header."
+  },
+  {
+    "key": "agents-lost-in-the-middle-how-language-b5e5a6",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "title_fragment": "Lost in the Middle: How Language Models Use Long Contexts",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2307.03172",
+    "alt_urls": [],
+    "line": 242,
+    "file": "agents.md",
+    "verified": "downloaded both PDFs and read the abstracts and the specific result paragraphs."
+  },
+  {
+    "key": "agents-nolima-long-context-evaluation-beyond-literal-d8682e",
+    "title": "NoLiMa: Long-Context Evaluation Beyond Literal Matching",
+    "title_fragment": "NoLiMa: Long-Context Evaluation Beyond Literal Matching",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2502.05167",
+    "alt_urls": [],
+    "line": 242,
+    "file": "agents.md",
+    "verified": "downloaded both PDFs and read the abstracts and the specific result paragraphs."
+  },
+  {
+    "key": "agents-model-context-protocol-announcement-3a99f5",
+    "title": "Model Context Protocol\" (announcement)",
+    "title_fragment": "Model Context Protocol\" (announcement)",
+    "domain": "agents",
+    "url": "https://www.anthropic.com/news/model-context-protocol",
+    "alt_urls": [],
+    "line": 269,
+    "file": "agents.md",
+    "verified": "fetched all five; read the MCP spec's own scope and JSON-RPC statement, Google's launch post, the"
+  },
+  {
+    "key": "agents-model-context-protocol-specification-version-2025-250908",
+    "title": "Model Context Protocol\" specification, version 2025-11-25",
+    "title_fragment": "Model Context Protocol\" specification, version 2025-11-25",
+    "domain": "agents",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25",
+    "alt_urls": [],
+    "line": 269,
+    "file": "agents.md",
+    "verified": "fetched all five; read the MCP spec's own scope and JSON-RPC statement, Google's launch post, the"
+  },
+  {
+    "key": "agents-introducing-a-new-open-protocol-called-7685a8",
+    "title": "Introducing a new open protocol called Agent2Agent (A2A)",
+    "title_fragment": "Introducing a new open protocol called Agent2Agent (A2A)",
+    "domain": "agents",
+    "url": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/",
+    "alt_urls": [],
+    "line": 269,
+    "file": "agents.md",
+    "verified": "fetched all five; read the MCP spec's own scope and JSON-RPC statement, Google's launch post, the"
+  },
+  {
+    "key": "agents-linux-foundation-launches-the-agent2agent-protocol-4dadc7",
+    "title": "Linux Foundation Launches the Agent2Agent Protocol Project...",
+    "title_fragment": "Linux Foundation Launches the Agent2Agent Protocol Project...",
+    "domain": "agents",
+    "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
+    "alt_urls": [],
+    "line": 269,
+    "file": "agents.md",
+    "verified": "fetched all five; read the MCP spec's own scope and JSON-RPC statement, Google's launch post, the"
+  },
+  {
+    "key": "agents-breaking-the-protocol-security-analysis-of-9c4016",
+    "title": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated",
+    "title_fragment": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2601.17549",
+    "alt_urls": [],
+    "line": 269,
+    "file": "agents.md",
+    "verified": "fetched all five; read the MCP spec's own scope and JSON-RPC statement, Google's launch post, the"
+  },
+  {
+    "key": "agents-how-we-built-our-multi-agent-37ed91",
+    "title": "How we built our multi-agent research system",
+    "title_fragment": "How we built our multi-agent research system",
+    "domain": "agents",
+    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "alt_urls": [],
+    "line": 308,
+    "file": "agents.md",
+    "verified": "fetched all four; read the Anthropic engineering post in full, and the two live pricing pages for"
+  },
+  {
+    "key": "agents-claude-api-pricing-b6f3b9",
+    "title": "Claude API pricing",
+    "title_fragment": "Claude API pricing",
+    "domain": "agents",
+    "url": "https://www.anthropic.com/pricing",
+    "alt_urls": [],
+    "line": 308,
+    "file": "agents.md",
+    "verified": "fetched all four; read the Anthropic engineering post in full, and the two live pricing pages for"
+  },
+  {
+    "key": "agents-pricing-c013d1",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "agents",
+    "url": "https://platform.openai.com/docs/pricing",
+    "alt_urls": [],
+    "line": 308,
+    "file": "agents.md",
+    "verified": "fetched all four; read the Anthropic engineering post in full, and the two live pricing pages for"
+  },
+  {
+    "key": "agents-2025-ai-index-report-d3e365",
+    "title": "2025 AI Index Report",
+    "title_fragment": "2025 AI Index Report",
+    "domain": "agents",
+    "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf",
+    "alt_urls": [],
+    "line": 308,
+    "file": "agents.md",
+    "verified": "fetched all four; read the Anthropic engineering post in full, and the two live pricing pages for"
+  },
+  {
+    "key": "agents-agentic-misalignment-how-llms-could-be-55249b",
+    "title": "Agentic Misalignment: How LLMs Could Be Insider Threats",
+    "title_fragment": "Agentic Misalignment: How LLMs Could Be Insider Threats",
+    "domain": "agents",
+    "url": "https://arxiv.org/abs/2510.05179",
+    "alt_urls": [],
+    "line": 345,
+    "file": "agents.md",
+    "verified": "downloaded the Agentic Misalignment PDF and read the abstract and results; located the incident"
+  },
+  {
+    "key": "agents-building-effective-agents-deb334",
+    "title": "Building effective agents",
+    "title_fragment": "Building effective agents",
+    "domain": "agents",
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "alt_urls": [],
+    "line": 345,
+    "file": "agents.md",
+    "verified": "downloaded the Agentic Misalignment PDF and read the abstract and results; located the incident"
+  },
+  {
+    "key": "agents-klarna-ai-assistant-handles-two-thirds-17a705",
+    "title": "Klarna AI assistant handles two-thirds of customer service chats in its first month",
+    "title_fragment": "Klarna AI assistant handles two-thirds of customer service chats in its first month",
+    "domain": "agents",
+    "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+    "alt_urls": [
+      "https://www.prnewswire.com/news-releases/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month-302072740.html"
+    ],
+    "line": 379,
+    "file": "agents.md",
+    "verified": "retrieved the Klarna press release text via the search index after a direct fetch returned HTTP 202"
+  },
+  {
+    "key": "agents-annual-report-on-form-20-f-aa8d1c",
+    "title": "Annual Report on Form 20-F for the fiscal year ended December 31, 2025",
+    "title_fragment": "Annual Report on Form 20-F for the fiscal year ended December 31, 2025",
+    "domain": "agents",
+    "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm",
+    "alt_urls": [],
+    "line": 379,
+    "file": "agents.md",
+    "verified": "retrieved the Klarna press release text via the search index after a direct fetch returned HTTP 202"
+  },
+  {
+    "key": "agents-salesforce-delivers-record-third-quarter-fiscal-d422e6",
+    "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+    "title_fragment": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+    "domain": "agents",
+    "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+    "alt_urls": [],
+    "line": 379,
+    "file": "agents.md",
+    "verified": "retrieved the Klarna press release text via the search index after a direct fetch returned HTTP 202"
+  },
+  {
+    "key": "agents-agentforce-metrics-real-impact-results-a85a0a",
+    "title": "Agentforce Metrics: Real Impact & Results",
+    "title_fragment": "Agentforce Metrics: Real Impact & Results",
+    "domain": "agents",
+    "url": "https://www.salesforce.com/agentforce/metrics/",
+    "alt_urls": [],
+    "line": 379,
+    "file": "agents.md",
+    "verified": "retrieved the Klarna press release text via the search index after a direct fetch returned HTTP 202"
+  },
+  {
+    "key": "firm-twelfth-council-company-law-directive-89-893b02",
+    "title": "Twelfth Council Company Law Directive 89/667/EEC of 21 December 1989 on single-member private limited-liability companies",
+    "title_fragment": "Twelfth Council Company Law Directive 89/667/EEC of 21 December 1989 on single-member private limited-liability companies",
+    "domain": "firm",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31989L0667",
+    "alt_urls": [],
+    "line": 9,
+    "file": "firm.md",
+    "verified": "Both EUR-Lex texts fetched (HTTP 200) and read. 89/667/EEC title, date and OJ citation confirmed on the page. The EUR-Lex ELI landing page for 31989L0667 shows the status banner 'No longer in force, Date of end of validity: 20/10/2009; Repealed by 32009L0102' (read through the search index because that page renders client-side). Independently confirmed from the fetched 2009/102/EC text: recital 3 "
+  },
+  {
+    "key": "firm-directive-2009-102-ec-of-11-5ef6ec",
+    "title": "Directive 2009/102/EC of 11 September 2009 on corporate law codification",
+    "title_fragment": "Directive 2009/102/EC of 11 September 2009 on corporate law codification",
+    "domain": "firm",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0102",
+    "alt_urls": [],
+    "line": 9,
+    "file": "firm.md",
+    "verified": "Both EUR-Lex texts fetched (HTTP 200) and read. 89/667/EEC title, date and OJ citation confirmed on the page. The EUR-Lex ELI landing page for 31989L0667 shows the status banner 'No longer in force, Date of end of validity: 20/10/2009; Repealed by 32009L0102' (read through the search index because that page renders client-side). Independently confirmed from the fetched 2009/102/EC text: recital 3 "
+  },
+  {
+    "key": "firm-gesetz-betreffend-die-gesellschaften-mit-beschrankter-b91972",
+    "title": "Gesetz betreffend die Gesellschaften mit beschrankter Haftung (GmbHG), consolidated text",
+    "title_fragment": "Gesetz betreffend die Gesellschaften mit beschrankter Haftung (GmbHG), consolidated text",
+    "domain": "firm",
+    "url": "https://www.gesetze-im-internet.de/gmbhg/__1.html",
+    "alt_urls": [
+      "https://www.gesetze-im-internet.de/gmbhg/GmbHG.pdf",
+      "https://www.gesetze-im-internet.de/__2.html",
+      "https://www.gesetze-im-internet.de/__5.html",
+      "https://www.gesetze-im-internet.de/__5a.html",
+      "https://www.gesetze-im-internet.de/__30.html"
+    ],
+    "line": 17,
+    "file": "firm.md",
+    "verified": "All five sections fetched and read (HTTP 200); currency line read out of the official PDF. Note: gesetze-im-internet renders an ASCII-folded text; the German umlauts appear as ae/oe/ue in the fetched pages."
+  },
+  {
+    "key": "firm-code-de-commerce-article-l227-1-ae7707",
+    "title": "Code de commerce, Article L227-1 and Article L223-1",
+    "title_fragment": "Code de commerce, Article L227-1 and Article L223-1",
+    "domain": "firm",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535177",
+    "alt_urls": [
+      "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019291708",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000019283050"
+    ],
+    "line": 25,
+    "file": "firm.md",
+    "verified": "Legifrance is behind a Cloudflare interstitial: direct fetch returned HTTP 403 'Just a moment...' with the JS challenge page. Article texts, headings and in-force dates above were therefore read out of the search engine's extraction of those exact Legifrance URLs, and cross-checked across two Legifrance routes (article_lc and the code-section tree). Not independently re-fetched by script."
+  },
+  {
+    "key": "firm-companies-act-2006-section-7-method-83d3ab",
+    "title": "Companies Act 2006, section 7 (Method of forming company)",
+    "title_fragment": "Companies Act 2006, section 7 (Method of forming company)",
+    "domain": "firm",
+    "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7",
+    "alt_urls": [],
+    "line": 33,
+    "file": "firm.md",
+    "verified": "Both fetched (HTTP 200). Section 7 read from the legislation.gov.uk rendered page; section 7 data.xml endpoint also fetched (HTTP 200) and confirms the same text. Fee table read directly from the GOV.UK page, including the 'Updated 25 September 2026' stamp."
+  },
+  {
+    "key": "firm-companies-house-fees-b4190d",
+    "title": "Companies House fees",
+    "title_fragment": "Companies House fees",
+    "domain": "firm",
+    "url": "https://www.gov.uk/government/publications/companies-house-fees/companies-house-fees",
+    "alt_urls": [],
+    "line": 33,
+    "file": "firm.md",
+    "verified": "Both fetched (HTTP 200). Section 7 read from the legislation.gov.uk rendered page; section 7 data.xml endpoint also fetched (HTTP 200) and confirms the same text. Fee table read directly from the GOV.UK page, including the 'Updated 25 September 2026' stamp."
+  },
+  {
+    "key": "firm-commercial-code-as-sections-135-and-b36255",
+    "title": "Commercial Code (AS), sections 135 and 136 (Part VI, Private Limited Company)",
+    "title_fragment": "Commercial Code (AS), sections 135 and 136 (Part VI, Private Limited Company)",
+    "domain": "firm",
+    "url": "https://www.wipo.int/wipolex/en/legislation/details/16469",
+    "alt_urls": [
+      "https://www.e-resident.gov.ee/dashboard/"
+    ],
+    "line": 41,
+    "file": "firm.md",
+    "verified": "The Riigi Teataja official consolidated page for the Commercial Code (https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/504042014001/consolide) renders client-side: the page and its .pdf variant both returned HTTP 200 with a JavaScript shell and no statutory text, so the official consolidated wording could not be read by script. Sections 135 and 136 were instead read verbatim from WIPO Lex's cop"
+  },
+  {
+    "key": "firm-taxation-of-non-resident-s-estonian-bfb3cc",
+    "title": "Taxation of non-resident's Estonian income",
+    "title_fragment": "Taxation of non-resident's Estonian income",
+    "domain": "firm",
+    "url": "https://www.emta.ee/en/business-client/registration-business/non-residents-e-residents/taxation-non-residents-estonian",
+    "alt_urls": [],
+    "line": 41,
+    "file": "firm.md",
+    "verified": "The Riigi Teataja official consolidated page for the Commercial Code (https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/504042014001/consolide) renders client-side: the page and its .pdf variant both returned HTTP 200 with a JavaScript shell and no statutory text, so the official consolidated wording could not be read by script. Sections 135 and 136 were instead read verbatim from WIPO Lex's cop"
+  },
+  {
+    "key": "firm-wyoming-limited-liability-company-act-w-1b9d91",
+    "title": "Wyoming Limited Liability Company Act, W.S. 17-29-104 (Nature, purpose and duration of limited liability company), 17-29-102 (Definitions), ",
+    "title_fragment": "Wyoming Limited Liability Company Act, W.S. 17-29-104 (Nature, purpose and duration of limited liability company), 17-29-102 (Definitions), ",
+    "domain": "firm",
+    "url": "https://sos.wyo.gov/Forms/WyoBiz/Wyoming_Limited_Liability_Company_Act_and_Close_LLC_Supplement.pdf",
+    "alt_urls": [],
+    "line": 49,
+    "file": "firm.md",
+    "verified": "Both PDFs fetched (HTTP 200) and converted to text with pdftotext -layout; the quoted provisions and the fee lines were located in the extracted text and the page headers ('Updated 07.01.2021', 'Revised: June 2026') read directly."
+  },
+  {
+    "key": "firm-wyoming-secretary-of-state-business-division-747e63",
+    "title": "Wyoming Secretary of State Business Division Filing Fee Schedule, 'Effective July 1st, 2026', 'Revised: June 2026",
+    "title_fragment": "Wyoming Secretary of State Business Division Filing Fee Schedule, 'Effective July 1st, 2026', 'Revised: June 2026",
+    "domain": "firm",
+    "url": "https://sos.wyo.gov/business/docs/businessfees.pdf",
+    "alt_urls": [],
+    "line": 49,
+    "file": "firm.md",
+    "verified": "Both PDFs fetched (HTTP 200) and converted to text with pdftotext -layout; the quoted provisions and the fee lines were located in the extracted text and the page headers ('Updated 07.01.2021', 'Revised: June 2026') read directly."
+  },
+  {
+    "key": "firm-26-cfr-301-7701-3-classification-c92677",
+    "title": "26 CFR 301.7701-3, Classification of certain business entities",
+    "title_fragment": "26 CFR 301.7701-3, Classification of certain business entities",
+    "domain": "firm",
+    "url": "https://www.ecfr.gov/current/title-26/section-301.7701-3",
+    "alt_urls": [],
+    "line": 57,
+    "file": "firm.md",
+    "verified": "eCFR page fetched (HTTP 200) and the operative paragraphs read; the source note records the regulation's amendment history (T.D. 9197, 61 FR 66589, Dec. 18, 1996, as amended). IRS instruction page for Form 5472 fetched (HTTP 200, 178 KB) and the foreign-owned DE passages read. IRC 7701(b)(3) itself could not be read: uscode.house.gov returned HTTP 403 and the govinfo USCODE PDF URL served an HTML "
+  },
+  {
+    "key": "firm-instructions-for-form-5472-information-return-e6c90e",
+    "title": "Instructions for Form 5472, Information Return of a 25% Foreign-Owned U.S. Corporation or a Foreign-Owned U.S. Disregarded Entity",
+    "title_fragment": "Instructions for Form 5472, Information Return of a 25% Foreign-Owned U.S. Corporation or a Foreign-Owned U.S. Disregarded Entity",
+    "domain": "firm",
+    "url": "https://www.irs.gov/instructions/i5472",
+    "alt_urls": [],
+    "line": 57,
+    "file": "firm.md",
+    "verified": "eCFR page fetched (HTTP 200) and the operative paragraphs read; the source note records the regulation's amendment history (T.D. 9197, 61 FR 66589, Dec. 18, 1996, as amended). IRS instruction page for Form 5472 fetched (HTTP 200, 178 KB) and the foreign-owned DE passages read. IRC 7701(b)(3) itself could not be read: uscode.house.gov returned HTTP 403 and the govinfo USCODE PDF URL served an HTML "
+  },
+  {
+    "key": "firm-chapter-117-notaries-public-section-117-ca9e87",
+    "title": "Chapter 117, Notaries Public, section 117.05(4) (Use of notary commission; duties)",
+    "title_fragment": "Chapter 117, Notaries Public, section 117.05(4) (Use of notary commission; duties)",
+    "domain": "firm",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter117/All",
+    "alt_urls": [],
+    "line": 65,
+    "file": "firm.md",
+    "verified": "Fetched (HTTP 200, 183 KB) and the section text read from the official statutes site."
+  },
+  {
+    "key": "firm-2024-nonemployer-statistics-table-ns00nonemp-all-850b2a",
+    "title": "2024 Nonemployer Statistics, table NS00NONEMP (All Sectors: Nonemployer Statistics by Legal Form of Organization and Receipts Size Class for",
+    "title_fragment": "2024 Nonemployer Statistics, table NS00NONEMP (All Sectors: Nonemployer Statistics by Legal Form of Organization and Receipts Size Class for",
+    "domain": "firm",
+    "url": "https://www2.census.gov/programs-surveys/nonemployer-statistics/data/2024/NS00NONEMP.zip",
+    "alt_urls": [
+      "https://data.census.gov/table/NONEMP2024.NS00NONEMP",
+      "https://www2.census.gov/programs-surveys/nonemployer-statistics/data/2024/NS00NONEMP.dat"
+    ],
+    "line": 73,
+    "file": "firm.md",
+    "verified": "The 21 MB official ZIP was downloaded (HTTP 200) and NS00NONEMP.dat (206 MB, 1,161,185 lines) parsed directly: rows filtered to GEO_LABEL = 'United States', NAICS2022 = '00' (all sectors), RCPSZES = '001' (all receipts sizes), reading the NESTAB and NRCPTOT fields for each legal form code. data.census.gov table page returns HTTP 200. census.gov HTML pages return HTTP 403 to scripted clients, so th"
+  },
+  {
+    "key": "firm-business-population-estimates-for-the-uk-b8d97b",
+    "title": "Business population estimates for the UK and regions 2025: statistical release",
+    "title_fragment": "Business population estimates for the UK and regions 2025: statistical release",
+    "domain": "firm",
+    "url": "https://www.gov.uk/government/statistics/business-population-estimates-2025/business-population-estimates-for-the-uk-and-regions-2025-statistical-release",
+    "alt_urls": [
+      "https://assets.publishing.service.gov.uk/media/68dbccc9c487360cc70c9f4e/BPE_2025_detailed_tables.xlsx"
+    ],
+    "line": 81,
+    "file": "firm.md",
+    "verified": "Release page fetched (HTTP 200) and the headline figures, Table C and the definition notes read directly from it. The detailed tables workbook URL was confirmed via the same publication."
+  },
+  {
+    "key": "firm-business-demography-by-size-class-and-8698da",
+    "title": "Business demography by size class and NACE Rev. 2 activity (dataset bd size)",
+    "title_fragment": "Business demography by size class and NACE Rev. 2 activity (dataset bd size)",
+    "domain": "firm",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?geo=EU27_2020&nace_r2=B-S_X_O_S94",
+    "alt_urls": [
+      "https://ec.europa.eu/eurostat/cache/metadata/EN/bd_sims.htm",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Business_demography_statistics"
+    ],
+    "line": 89,
+    "file": "firm.md",
+    "verified": "Pulled live from the Eurostat dissemination API on 15 December 2026 (HTTP 200), filtered to geo=EU27_2020 and nace_r2=B-S_X_O_S94 (industry, construction and market services), indicators ENT_SRVLR_BRTH_PC (survival rate of the birth cohort), ENT_DTHR_PC (death rate), ENT_BRTHR_PC (birth rate), size class 0 employees versus 1-4, 5-9, 10+ and total. The Statistics Explained article and the SIMS meta"
+  },
+  {
+    "key": "firm-enterprise-statistics-by-size-class-and-aac34f",
+    "title": "Enterprise statistics by size class and NACE Rev. 2 activity (from 2021 onwards), dataset sbs sc ovw",
+    "title_fragment": "Enterprise statistics by size class and NACE Rev. 2 activity (from 2021 onwards), dataset sbs sc ovw",
+    "domain": "firm",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=EU27_2020&nace_r2=B-S_X_O_S94&indic_sbs=ENT_NR&time=2022",
+    "alt_urls": [
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Structural_business_statistics_overview"
+    ],
+    "line": 97,
+    "file": "firm.md",
+    "verified": "Live API pull on 15 December 2026 (HTTP 200), dimension structure inspected (size_emp classes: Total, 0 to 1, 0 to 9, 2 to 9, 10 to 19, 20 to 49, 50 to 249, 250+) and values read for the EU27_2020, all-industries aggregate, 2022. The 0-to-1 and 2-to-9 classes were not populated in this response."
+  },
+  {
+    "key": "firm-solo-founding-is-at-an-all-f42225",
+    "title": "Solo founding is at an all-time high: Top performers have these traits in common",
+    "title_fragment": "Solo founding is at an all-time high: Top performers have these traits in common",
+    "domain": "firm",
+    "url": "https://stripe.com/blog/top-solo-founder-traits",
+    "alt_urls": [],
+    "line": 105,
+    "file": "firm.md",
+    "verified": "Fetched (HTTP 200, 407 KB) and the article body, byline and JSON-LD publication date read directly from the page. The stated method was read from the article: 'we analyzed thousands of solo-founded Atlas startups incorporated in 2022 and 2023, each with at least two years of revenue data'."
+  },
+  {
+    "key": "firm-founder-ownership-report-2025-1beeb5",
+    "title": "Founder Ownership Report 2025",
+    "title_fragment": "Founder Ownership Report 2025",
+    "domain": "firm",
+    "url": "https://carta.com/data/founder-ownership/",
+    "alt_urls": [],
+    "line": 113,
+    "file": "firm.md",
+    "verified": "NOT FETCHED BY SCRIPT: carta.com returns HTTP 403 (Cloudflare) to automated clients. The figures, the report title, the publication date and the sample description below were read out of the search engine's extraction of that exact Carta URL, cross-checked against two Carta-language renderings (carta.com/data/founder-ownership/ and the /uk/en/ mirror). Re-check in a browser before printing. A rela"
+  },
+  {
+    "key": "firm-the-gentle-singularity-de09b1",
+    "title": "The Gentle Singularity",
+    "title_fragment": "The Gentle Singularity",
+    "domain": "firm",
+    "url": "https://blog.samaltman.com/the-gentle-singularity/",
+    "alt_urls": [],
+    "line": 121,
+    "file": "firm.md",
+    "verified": "Fetched (HTTP 200, 183 KB) and the body read; the page title is 'The Gentle Singularity - Sam Altman'. The blog index at https://blog.samaltman.com/ lists the post and links to the same slug. No RSS feed is exposed (feed.xml, /rss and /feed all returned HTTP 404), and no date element was found in the page markup, so the 10 June 2025 date could not be confirmed from the source itself in this sessio"
+  },
+  {
+    "key": "law-thaler-v-perlmutter-130-f-4th-f8b089",
+    "title": "Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)",
+    "title_fragment": "Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)",
+    "domain": "law",
+    "url": "https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf",
+    "alt_urls": [],
+    "line": 9,
+    "file": "law.md",
+    "verified": "PDF downloaded from the court's own media server (HTTP 200, 219,756 bytes); caption, docket number, \"Argued September 19, 2024 Decided March 18, 2025\" and the holding paragraphs read in the extracted text; the F.4th citation 130 F.4th 1039 confirmed from the CourtListener headnote page (https://www.courtlistener.com/opinion/10357586/x/)."
+  },
+  {
+    "key": "law-copyright-and-artificial-intelligence-part-2-8201d4",
+    "title": "Copyright and Artificial Intelligence, Part 2: Copyrightability — A Report of the Register of Copyrights",
+    "title_fragment": "Copyright and Artificial Intelligence, Part 2: Copyrightability — A Report of the Register of Copyrights",
+    "domain": "law",
+    "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+    "alt_urls": [],
+    "line": 17,
+    "file": "law.md",
+    "verified": "copyright.gov could NOT be downloaded from this sandbox (Cloudflare challenge: HTTP 403 on curl with browser headers, on the /ai/ PDF and the site root). The report's full text was obtained through the search tool's extraction of that exact PDF URL, which returned the report's own text (title page, section headings and conclusions). Title, issuing body and month are as the extracted document state"
+  },
+  {
+    "key": "law-17-u-s-c-101-201-4ed985",
+    "title": "17 U.S.C. §§ 101, 201(b), 204(a)",
+    "title_fragment": "17 U.S.C. §§ 101, 201(b), 204(a)",
+    "domain": "law",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap1-sec101.htm",
+    "alt_urls": [
+      "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/pdf/USCODE-2023-title17.pdf"
+    ],
+    "line": 25,
+    "file": "law.md",
+    "verified": "§ 101 fetched from govinfo (HTTP 200, 70,497 bytes) and the definition read in the extracted text; the full Title 17 PDF fetched from govinfo (HTTP 200, 1,204,077 bytes) and § 201(b) read in the extracted text. govinfo per-section HTML for §§ 201 and 204 returned its error page; § 204(a) itself was not isolated and is therefore described rather than quoted."
+  },
+  {
+    "key": "law-terms-of-use-8ec6f3",
+    "title": "Terms of Use",
+    "title_fragment": "Terms of Use",
+    "domain": "law",
+    "url": "https://openai.com/policies/terms-of-use/",
+    "alt_urls": [],
+    "line": 33,
+    "file": "law.md",
+    "verified": "page fetched (HTTP 200, 405,353 bytes), \"Effective: January 1, 2026\" read in the extracted text; the ownership, accuracy and prohibited-conduct clauses read verbatim."
+  },
+  {
+    "key": "law-17-u-s-c-106a-rights-38a0f4",
+    "title": "17 U.S.C. § 106A, \"Rights of certain authors to attribution and integrity",
+    "title_fragment": "17 U.S.C. § 106A, \"Rights of certain authors to attribution and integrity",
+    "domain": "law",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap1-sec106A.htm",
+    "alt_urls": [],
+    "line": 41,
+    "file": "law.md",
+    "verified": "§ 106A fetched from govinfo (HTTP 200) and subsection (a) read in the extracted text. legislation.gov.uk pages for ss. 79, 81 and 87 all fetched (HTTP 200) and the section headings confirmed (\"Right to be identified\", \"False attribution\", \"87 Assignment of moral rights\"; the page records \"There are currently no known outstanding effects\" for s. 87). The provision text of ss. 79 and 81 did not rend"
+  },
+  {
+    "key": "law-copyright-designs-and-patents-act-1988-5c85d8",
+    "title": "Copyright, Designs and Patents Act 1988, ss. 79, 81, 87",
+    "title_fragment": "Copyright, Designs and Patents Act 1988, ss. 79, 81, 87",
+    "domain": "law",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/79",
+    "alt_urls": [],
+    "line": 41,
+    "file": "law.md",
+    "verified": "§ 106A fetched from govinfo (HTTP 200) and subsection (a) read in the extracted text. legislation.gov.uk pages for ss. 79, 81 and 87 all fetched (HTTP 200) and the section headings confirmed (\"Right to be identified\", \"False attribution\", \"87 Assignment of moral rights\"; the page records \"There are currently no known outstanding effects\" for s. 87). The provision text of ss. 79 and 81 did not rend"
+  },
+  {
+    "key": "law-copyright-designs-and-patents-act-1988-2ff15b",
+    "title": "Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)",
+    "title_fragment": "Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)",
+    "domain": "law",
+    "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/9",
+    "alt_urls": [],
+    "line": 49,
+    "file": "law.md",
+    "verified": "s. 9 and s. 12 pages fetched from legislation.gov.uk (HTTP 200) and the operative subsections read verbatim in the extracted text; the Government report page fetched (HTTP 200, 1,015,285 bytes) with its masthead \"Published 18 March 2026\", its statutory basis (\"presented to Parliament pursuant to Section 136 of the Data (Use and Access) Act 2025\") and its Section I text read in the extracted text."
+  },
+  {
+    "key": "law-report-on-copyright-and-artificial-intelligence-a493cd",
+    "title": "Report on Copyright and Artificial Intelligence\", presented to Parliament pursuant to s. 136 of the Data (Use and Access) Act 2025",
+    "title_fragment": "Report on Copyright and Artificial Intelligence\", presented to Parliament pursuant to s. 136 of the Data (Use and Access) Act 2025",
+    "domain": "law",
+    "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
+    "alt_urls": [],
+    "line": 49,
+    "file": "law.md",
+    "verified": "s. 9 and s. 12 pages fetched from legislation.gov.uk (HTTP 200) and the operative subsections read verbatim in the extracted text; the Government report page fetched (HTTP 200, 1,015,285 bytes) with its masthead \"Published 18 March 2026\", its statutory basis (\"presented to Parliament pursuant to Section 136 of the Data (Use and Access) Act 2025\") and its Section I text read in the extracted text."
+  },
+  {
+    "key": "law-regulation-eu-2024-1689-artificial-intelligence-e83a7b",
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113, as amended by Regulation (EU) 2026/1744 of 8 July 2",
+    "title_fragment": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113, as amended by Regulation (EU) 2026/1744 of 8 July 2",
+    "domain": "law",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+    "alt_urls": [
+      "https://eur-lex.europa.eu/eli/reg/2026/1744"
+    ],
+    "line": 57,
+    "file": "law.md",
+    "verified": "each article page fetched (HTTP 200) from the Commission's own AI Act Service Desk, which states \"The text displayed here is based on the EUR-Lex consolidated version of the AI Act as at 27 July 2026\" and marks \"AMENDED\"/\"NEW\" passages made by the Digital Omnibus on AI; the consolidated Article 113 and the operative paragraphs of Arts. 4, 26, 50 and 53 read in the extracted text. EUR-Lex itself is"
+  },
+  {
+    "key": "law-colorado-senate-bill-24-205-consumer-65f499",
+    "title": "Colorado Senate Bill 24-205 (\"Consumer Protections for Artificial Intelligence\")",
+    "title_fragment": "Colorado Senate Bill 24-205 (\"Consumer Protections for Artificial Intelligence\")",
+    "domain": "law",
+    "url": "https://leg.colorado.gov/bill_files/47782/download",
+    "alt_urls": [],
+    "line": 65,
+    "file": "law.md",
+    "verified": "all three bill documents fetched (HTTP 200) and read in the extracted text; the two later bills' enactment status read from the General Assembly's own bill pages (\"Governor Signed 08/26/2025\"; \"Governor Signed 05/12/2026\")."
+  },
+  {
+    "key": "law-colorado-sb-25b-004-increase-transparency-e519a5",
+    "title": "Colorado SB 25B-004 (\"Increase Transparency for Algorithmic Systems\")",
+    "title_fragment": "CONCERNING ARTIFICIAL INTELLIGENCE SYSTEMS",
+    "domain": "law",
+    "url": "https://content.leg.colorado.gov/sites/default/files/images/25-0004.pdf",
+    "alt_urls": [],
+    "line": 65,
+    "file": "law.md",
+    "verified": "all three bill documents fetched (HTTP 200) and read in the extracted text; the two later bills' enactment status read from the General Assembly's own bill pages (\"Governor Signed 08/26/2025\"; \"Governor Signed 05/12/2026\").",
+    "note": "address corrected: the researchers named the bill by its long title; the document the address serves is the bill paper, whose own title is the short title of the act"
+  },
+  {
+    "key": "law-colorado-sb-26-189-1c1ab4",
+    "title": "Colorado SB 26-189",
+    "title_fragment": "Colorado SB 26-189",
+    "domain": "law",
+    "url": "https://leg.colorado.gov/bill_files/115880/download",
+    "alt_urls": [],
+    "line": 65,
+    "file": "law.md",
+    "verified": "all three bill documents fetched (HTTP 200) and read in the extracted text; the two later bills' enactment status read from the General Assembly's own bill pages (\"Governor Signed 08/26/2025\"; \"Governor Signed 05/12/2026\")."
+  },
+  {
+    "key": "law-bartz-v-anthropic-pbc-no-3-7d0851",
+    "title": "Bartz v. Anthropic PBC, No. 3:24-cv-05417-WHA, Document 231 (Order on Fair Use)",
+    "title_fragment": "Bartz v. Anthropic PBC, No. 3:24-cv-05417-WHA, Document 231 (Order on Fair Use)",
+    "domain": "law",
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/06/Bartz-v-Anthropic-Order-on-Fair-Use-6-23-25.pdf",
+    "alt_urls": [],
+    "line": 73,
+    "file": "law.md",
+    "verified": "PDF fetched (HTTP 200, 308,689 bytes) and read; the document's own header (\"Case 3:24-cv-05417-WHA Document 231 Filed 06/23/25 Page 1 of 32\", \"ORDER ON FAIR USE\", Judge Alsup) confirmed in the extracted text. Fetched from a publisher's mirror of the court PDF rather than from the court's own docket (no stable public court URL was resolvable); the document's internal case and filing stamps were che"
+  },
+  {
+    "key": "law-kadrey-v-meta-platforms-inc-no-32da0f",
+    "title": "Kadrey v. Meta Platforms, Inc., No. 3:23-cv-03417-VC, Document 598 (Order Denying the Plaintiffs' Motion for Partial Summary Judgment and Gr",
+    "title_fragment": "Kadrey v. Meta Platforms, Inc., No. 3:23-cv-03417-VC, Document 598 (Order Denying the Plaintiffs' Motion for Partial Summary Judgment and Gr",
+    "domain": "law",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-03417/pdf/USCOURTS-cand-3_23-cv-03417-37.pdf",
+    "alt_urls": [],
+    "line": 81,
+    "file": "law.md",
+    "verified": "all three PDFs fetched from govinfo (HTTP 200) and read; each document's own header (case number, document number, filing date, judge) confirmed in the extracted text. The Third Circuit opinion's first page shows \"Case: 25-2153 Document: 214 Page: 3 Date Filed: 09/30/2026\"."
+  },
+  {
+    "key": "law-thomson-reuters-enterprise-centre-gmbh-v-807bb3",
+    "title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc., No. 1:20-cv-00613-SB, Document 770",
+    "title_fragment": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc., No. 1:20-cv-00613-SB, Document 770",
+    "domain": "law",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ded-1_20-cv-00613/pdf/USCOURTS-ded-1_20-cv-00613-5.pdf",
+    "alt_urls": [],
+    "line": 81,
+    "file": "law.md",
+    "verified": "all three PDFs fetched from govinfo (HTTP 200) and read; each document's own header (case number, document number, filing date, judge) confirmed in the extracted text. The Third Circuit opinion's first page shows \"Case: 25-2153 Document: 214 Page: 3 Date Filed: 09/30/2026\"."
+  },
+  {
+    "key": "law-thomson-reuters-enterprise-centre-gmbh-v-50ec46",
+    "title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc., No. 25-2153, Document 214",
+    "title_fragment": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc., No. 25-2153, Document 214",
+    "domain": "law",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca3-25-02153/pdf/USCOURTS-ca3-25-02153-0.pdf",
+    "alt_urls": [],
+    "line": 81,
+    "file": "law.md",
+    "verified": "all three PDFs fetched from govinfo (HTTP 200) and read; each document's own header (case number, document number, filing date, judge) confirmed in the extracted text. The Third Circuit opinion's first page shows \"Case: 25-2153 Document: 214 Page: 3 Date Filed: 09/30/2026\"."
+  },
+  {
+    "key": "law-bartz-v-anthropic-pbc-case-no-512cbe",
+    "title": "Bartz v. Anthropic PBC, Case No. 3:24-cv-05417-AMO, Document 680 (Order Granting Final Approval of Class Action Settlement … and Judgment)",
+    "title_fragment": "Bartz v. Anthropic PBC, Case No. 3:24-cv-05417-AMO, Document 680 (Order Granting Final Approval of Class Action Settlement … and Judgment)",
+    "domain": "law",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_4.pdf",
+    "alt_urls": [],
+    "line": 89,
+    "file": "law.md",
+    "verified": "PDF fetched (HTTP 200, 376,560 bytes) and read; the document header, the hearing date (\"heard … on May 14, 2026\") and the settlement terms confirmed in the extracted text."
+  },
+  {
+    "key": "law-the-new-york-times-company-v-ffc932",
+    "title": "The New York Times Company v. Microsoft Corporation et al, Nos. 23-cv-11195 (SHS), 24-cv-3285 (SHS), 24-cv-4872 (SHS)",
+    "title_fragment": "The New York Times Company v. Microsoft Corporation et al, Nos. 23-cv-11195 (SHS), 24-cv-3285 (SHS), 24-cv-4872 (SHS)",
+    "domain": "law",
+    "url": "https://www.nysd.uscourts.gov/sites/default/files/2025-04/yf%2023cv11195%20OpenAI%20MTD%20opinion%20april%204%202025.pdf",
+    "alt_urls": [],
+    "line": 97,
+    "file": "law.md",
+    "verified": "both PDFs fetched from official court hosts (HTTP 200) and read; the S.D.N.Y. opinion's disposition paragraph and the JPML order's caption and document number confirmed in the extracted text."
+  },
+  {
+    "key": "law-in-re-openai-inc-copyright-infringement-913c30",
+    "title": "In re OpenAI, Inc., Copyright Infringement Litigation, MDL No. 3143, Document 85 (Transfer Order)",
+    "title_fragment": "In re OpenAI, Inc., Copyright Infringement Litigation, MDL No. 3143, Document 85 (Transfer Order)",
+    "domain": "law",
+    "url": "https://www.jpml.uscourts.gov/sites/jpml/files/MDL-3143-Transfer_Order-3-25.pdf",
+    "alt_urls": [],
+    "line": 97,
+    "file": "law.md",
+    "verified": "both PDFs fetched from official court hosts (HTTP 200) and read; the S.D.N.Y. opinion's disposition paragraph and the JPML order's caption and document number confirmed in the extracted text."
+  },
+  {
+    "key": "law-moffatt-v-air-canada-2024-bccrt-72a675",
+    "title": "Moffatt v. Air Canada, 2024 BCCRT 149",
+    "title_fragment": "Moffatt v. Air Canada, 2024 BCCRT 149",
+    "domain": "law",
+    "url": "https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf",
+    "alt_urls": [],
+    "line": 105,
+    "file": "law.md",
+    "verified": "PDF fetched (HTTP 200) and read; the decision's own header (\"Date Issued: February 14, 2024\", \"File: SC-2023-005609\", \"Indexed as: Moffatt v. Air Canada, 2024 BCCRT 149\") confirmed in the extracted text. Fetched from a re-post of the decision PDF because CanLII (https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html) returned HTTP 403 to every scripted request in this sandbox."
+  },
+  {
+    "key": "law-mata-v-avianca-inc-678-f-61e819",
+    "title": "Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023), No. 1:22-cv-01461-PKC, Document 54 (Opinion and Order on Sanctions)",
+    "title_fragment": "Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023), No. 1:22-cv-01461-PKC, Document 54 (Opinion and Order on Sanctions)",
+    "domain": "law",
+    "url": "https://www.docketalarm.com/cases/New_York_Southern_District_Court/1--22-cv-01461/Mata_v._Avianca_Inc/docs/54.pdf",
+    "alt_urls": [],
+    "line": 113,
+    "file": "law.md",
+    "verified": "the docket PDF fetched (HTTP 200) and read: \"Case 1:22-cv-01461-PKC Document 54 Filed 06/22/23\", \"OPINION AND ORDER ON SANCTIONS\", \"CASTEL, U.S.D.J.\" A second copy of the 43-page opinion with Westlaw headnotes was fetched and cross-read (https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/Mata-v-Avianca-Inc.pdf) to confirm the sanction amount and the 678 F. Supp. 3d 443 citation."
+  },
+  {
+    "key": "law-in-the-matter-of-donotpay-inc-db6afb",
+    "title": "In the Matter of DoNotPay, Inc., Decision and Order",
+    "title_fragment": "In the Matter of DoNotPay, Inc., Decision and Order",
+    "domain": "law",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+    "alt_urls": [],
+    "line": 121,
+    "file": "law.md",
+    "verified": "the Decision and Order PDF fetched (HTTP 200, 188,002 bytes) and read — caption, docket number C-4812 and the monetary-relief paragraph confirmed in the extracted text; the press release page fetched (HTTP 200) and its text read. ftc.gov answers scripted requests only when sent a contact-style User-Agent; with a browser User-Agent it returned HTTP 404."
+  },
+  {
+    "key": "law-ftc-press-release-ftc-finalizes-order-e93ca4",
+    "title": "FTC press release, \"FTC Finalizes Order with DoNotPay That Prohibits Deceptive 'AI Lawyer' Claims, Imposes Monetary Relief and Requires Busi",
+    "title_fragment": "FTC press release, \"FTC Finalizes Order with DoNotPay That Prohibits Deceptive 'AI Lawyer' Claims, Imposes Monetary Relief and Requires Busi",
+    "domain": "law",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
+    "alt_urls": [],
+    "line": 121,
+    "file": "law.md",
+    "verified": "the Decision and Order PDF fetched (HTTP 200, 188,002 bytes) and read — caption, docket number C-4812 and the monetary-relief paragraph confirmed in the extracted text; the press release page fetched (HTTP 200) and its text read. ftc.gov answers scripted requests only when sent a contact-style User-Agent; with a browser User-Agent it returned HTTP 404."
+  },
+  {
+    "key": "law-in-the-matter-of-delphia-usa-0b53d3",
+    "title": "In the Matter of Delphia (USA) Inc., Advisers Act Release No. 6573, File No. 3-21894 (Order Instituting Administrative and Cease-and-Desist ",
+    "title_fragment": "In the Matter of Delphia (USA) Inc., Advisers Act Release No. 6573, File No. 3-21894 (Order Instituting Administrative and Cease-and-Desist ",
+    "domain": "law",
+    "url": "https://www.sec.gov/files/litigation/admin/2024/ia-6573.pdf",
+    "alt_urls": [],
+    "line": 129,
+    "file": "law.md",
+    "verified": "the SEC order PDF fetched (HTTP 200, 251,008 bytes) and its caption, release number, file number and date read in the extracted text; the SEC press release 2024-36 (https://www.sec.gov/newsroom/press-releases/2024-36) fetched and read. FINRA's report page fetched (HTTP 200) and the passage below read in the extracted text. FINRA's Regulatory Notice 23-16 page fetched (HTTP 200) but its notice body"
+  },
+  {
+    "key": "law-artificial-intelligence-ai-in-the-securities-88e9da",
+    "title": "Artificial Intelligence (AI) in the Securities Industry — Key Challenges and Regulatory Considerations",
+    "title_fragment": "Artificial Intelligence (AI) in the Securities Industry — Key Challenges and Regulatory Considerations",
+    "domain": "law",
+    "url": "https://www.finra.org/rules-guidance/key-topics/fintech/report/artificial-intelligence-in-the-securities-industry/key-challenges",
+    "alt_urls": [],
+    "line": 129,
+    "file": "law.md",
+    "verified": "the SEC order PDF fetched (HTTP 200, 251,008 bytes) and its caption, release number, file number and date read in the extracted text; the SEC press release 2024-36 (https://www.sec.gov/newsroom/press-releases/2024-36) fetched and read. FINRA's report page fetched (HTTP 200) and the passage below read in the extracted text. FINRA's Regulatory Notice 23-16 page fetched (HTTP 200) but its notice body"
+  },
+  {
+    "key": "law-regulatory-notice-23-16-artificial-intelligence-2b3832",
+    "title": "Regulatory Notice 23-16, \"Artificial Intelligence (AI) in the Securities Industry",
+    "title_fragment": "Regulatory Notice 23-16, \"Artificial Intelligence (AI) in the Securities Industry",
+    "domain": "law",
+    "url": "https://www.finra.org/rules-guidance/notices/23-16",
+    "alt_urls": [],
+    "line": 129,
+    "file": "law.md",
+    "verified": "the SEC order PDF fetched (HTTP 200, 251,008 bytes) and its caption, release number, file number and date read in the extracted text; the SEC press release 2024-36 (https://www.sec.gov/newsroom/press-releases/2024-36) fetched and read. FINRA's report page fetched (HTTP 200) and the passage below read in the extracted text. FINRA's Regulatory Notice 23-16 page fetched (HTTP 200) but its notice body"
+  },
+  {
+    "key": "law-fcc-24-17-declaratory-ruling-wc-92e69f",
+    "title": "FCC 24-17, Declaratory Ruling (WC Docket No. 02-278), \"AI-Generated Voices and the Telephone Consumer Protection Act",
+    "title_fragment": "FCC 24-17, Declaratory Ruling (WC Docket No. 02-278), \"AI-Generated Voices and the Telephone Consumer Protection Act",
+    "domain": "law",
+    "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+    "alt_urls": [
+      "https://docs.fcc.gov/public/attachments/.../FCC-24-17A1.txt"
+    ],
+    "line": 137,
+    "file": "law.md",
+    "verified": "both the PDF (HTTP 200, 116,686 bytes) and the FCC's own .txt rendition of the document (HTTP 200) fetched and read; the paragraph numbering and the quoted holdings confirmed in the extracted text."
+  },
+  {
+    "key": "law-formal-opinion-512-generative-artificial-intelligence-bceb6e",
+    "title": "Formal Opinion 512, \"Generative Artificial Intelligence Tools",
+    "title_fragment": "Formal Opinion 512, \"Generative Artificial Intelligence Tools",
+    "domain": "law",
+    "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+    "alt_urls": [],
+    "line": 145,
+    "file": "law.md",
+    "verified": "the ABA opinion PDF fetched (HTTP 200, 370,904 bytes) from a university law-school mirror of the ABA document (americanbar.org itself returns HTTP 403 to scripted requests) and its heading, date and operative passages read; the AMA resolution PDF fetched (HTTP 200, 812,656 bytes) and read; both AICPA pages fetched (HTTP 200) and read."
+  },
+  {
+    "key": "law-resolution-246-a-24-augmented-intelligence-c4956e",
+    "title": "Resolution 246 (A-24), \"Augmented Intelligence in Health Care",
+    "title_fragment": "Resolution 246 (A-24), \"Augmented Intelligence in Health Care",
+    "domain": "law",
+    "url": "https://www.ama-assn.org/system/files/a24-246.pdf",
+    "alt_urls": [],
+    "line": 145,
+    "file": "law.md",
+    "verified": "the ABA opinion PDF fetched (HTTP 200, 370,904 bytes) from a university law-school mirror of the ABA document (americanbar.org itself returns HTTP 403 to scripted requests) and its heading, date and operative passages read; the AMA resolution PDF fetched (HTTP 200, 812,656 bytes) and read; both AICPA pages fetched (HTTP 200) and read."
+  },
+  {
+    "key": "law-ethics-accountancy-and-ai-powered-tools-d92e42",
+    "title": "Ethics, accountancy, and AI-powered tools",
+    "title_fragment": "Ethics, accountancy, and AI-powered tools",
+    "domain": "law",
+    "url": "https://www.aicpa-cima.com/resources/article/ethics-accountancy-and-ai-powered-tools",
+    "alt_urls": [],
+    "line": 145,
+    "file": "law.md",
+    "verified": "the ABA opinion PDF fetched (HTTP 200, 370,904 bytes) from a university law-school mirror of the ABA document (americanbar.org itself returns HTTP 403 to scripted requests) and its heading, date and operative passages read; the AMA resolution PDF fetched (HTTP 200, 812,656 bytes) and read; both AICPA pages fetched (HTTP 200) and read."
+  },
+  {
+    "key": "law-aicpa-releases-guidance-to-help-auditors-15d7f4",
+    "title": "AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing\" (practice aid \"Artificial Intelligence (",
+    "title_fragment": "AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing\" (practice aid \"Artificial Intelligence (",
+    "domain": "law",
+    "url": "https://www.aicpa-cima.com/news/article/aicpa-releases-guidance-to-help-auditors-address-the-use-of-ai-in-financial-reporting-and-auditing",
+    "alt_urls": [],
+    "line": 145,
+    "file": "law.md",
+    "verified": "the ABA opinion PDF fetched (HTTP 200, 370,904 bytes) from a university law-school mirror of the ABA document (americanbar.org itself returns HTTP 403 to scripted requests) and its heading, date and operative passages read; the AMA resolution PDF fetched (HTTP 200, 812,656 bytes) and read; both AICPA pages fetched (HTTP 200) and read."
+  },
+  {
+    "key": "law-ai-fact-sheet-2026-artificial-intelligence-17a66e",
+    "title": "AI Fact Sheet 2026 — Artificial Intelligence Risk Management",
+    "title_fragment": "AI Fact Sheet 2026 — Artificial Intelligence Risk Management",
+    "domain": "law",
+    "url": "https://www.aon.com/getmedia/f69948c5-08a2-4f82-9b6c-8df0d4ee3e4e/panel-1-artificial-intelligence-risk-management-aon-2026.pdf",
+    "alt_urls": [],
+    "line": 153,
+    "file": "law.md",
+    "verified": "all three documents fetched (HTTP 200) and read; the Aon fact sheet's title and the LMA survey's title, date, sample size and market-share coverage confirmed in the extracted text."
+  },
+  {
+    "key": "law-lma-survey-on-ai-risk-management-0d3100",
+    "title": "LMA Survey on AI Risk Management\", in partnership with Barnett Waddingham",
+    "title_fragment": "LMA Survey on AI Risk Management\", in partnership with Barnett Waddingham",
+    "domain": "law",
+    "url": "https://lmalloyds.com/wp-content/uploads/2026/04/LMA-Survey-on-AI-Risk-Management.pdf",
+    "alt_urls": [],
+    "line": 153,
+    "file": "law.md",
+    "verified": "all three documents fetched (HTTP 200) and read; the Aon fact sheet's title and the LMA survey's title, date, sample size and market-share coverage confirmed in the extracted text."
+  },
+  {
+    "key": "law-lma-press-release-ai-adoption-more-761846",
+    "title": "LMA press release, \"AI adoption more than doubles across the Lloyd's market in 12 months, with 93% of survey respondents building governance",
+    "title_fragment": "LMA press release, \"AI adoption more than doubles across the Lloyd's market in 12 months, with 93% of survey respondents building governance",
+    "domain": "law",
+    "url": "https://lmalloyds.com/ai-adoption-more-than-doubles-across-the-lloyds-market-in-12-months-with-93-of-survey-respondents-building-governance-frameworks/",
+    "alt_urls": [],
+    "line": 153,
+    "file": "law.md",
+    "verified": "all three documents fetched (HTTP 200) and read; the Aon fact sheet's title and the LMA survey's title, date, sample size and market-share coverage confirmed in the extracted text."
+  },
+  {
+    "key": "mechanics-towards-a-science-of-scaling-agent-fd4e0b",
+    "title": "Towards a Science of Scaling Agent Systems",
+    "title_fragment": "Towards a Science of Scaling Agent Systems",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2512.08296",
+    "alt_urls": [],
+    "line": 14,
+    "file": "mechanics.md",
+    "verified": "abs page resolves (HTTP 200); citation_title/citation_date/citation_author parsed from the page;"
+  },
+  {
+    "key": "mechanics-agentless-demystifying-llm-based-software-engineering-5aa2a4",
+    "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+    "title_fragment": "Agentless: Demystifying LLM-based Software Engineering Agents",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2407.01489",
+    "alt_urls": [],
+    "line": 114,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-ai-agents-that-matter-bf6ff9",
+    "title": "AI Agents That Matter",
+    "title_fragment": "AI Agents That Matter",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2407.01502",
+    "alt_urls": [],
+    "line": 116,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-introducing-structured-outputs-in-the-api-9606a2",
+    "title": "Introducing Structured Outputs in the API",
+    "title_fragment": "Introducing Structured Outputs in the API",
+    "domain": "mechanics",
+    "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+    "alt_urls": [
+      "https://platform.openai.com/docs/guides/structured-outputs"
+    ],
+    "line": 143,
+    "file": "mechanics.md",
+    "verified": "both pages resolve (HTTP 200); the date 'August 6, 2024' read from the blog page body; the quoted"
+  },
+  {
+    "key": "mechanics-tool-use-with-claude-232ff8",
+    "title": "Tool use with Claude",
+    "title_fragment": "Tool use with Claude",
+    "domain": "mechanics",
+    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview",
+    "alt_urls": [],
+    "line": 172,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-implementing-tool-use-711e14",
+    "title": "Implementing tool use",
+    "title_fragment": "Implementing tool use",
+    "domain": "mechanics",
+    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/implement-tool-use",
+    "alt_urls": [],
+    "line": 174,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-writing-effective-tools-for-agents-with-4f67b0",
+    "title": "Writing effective tools for agents - with agents",
+    "title_fragment": "Writing effective tools for agents - with agents",
+    "domain": "mechanics",
+    "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+    "alt_urls": [],
+    "line": 194,
+    "file": "mechanics.md",
+    "verified": "page resolves (HTTP 200); 'Published / Sep 11, 2025' read from the page body; the quoted passages"
+  },
+  {
+    "key": "mechanics-when-can-llms-actually-correct-their-f2af0b",
+    "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+    "title_fragment": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2406.01297",
+    "alt_urls": [],
+    "line": 219,
+    "file": "mechanics.md",
+    "verified": "abs page resolves; title/authors/date parsed; PDF downloaded and read; the four numbered findings"
+  },
+  {
+    "key": "mechanics-reflexion-language-agents-with-verbal-reinforcement-53479f",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "title_fragment": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "alt_urls": [
+      "https://arxiv.org/abs/2303.17651"
+    ],
+    "line": 261,
+    "file": "mechanics.md",
+    "verified": "both abs pages resolve; PDFs downloaded and read; the numbers located in the abstracts."
+  },
+  {
+    "key": "mechanics-judging-llm-as-a-judge-with-0016bb",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "title_fragment": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2306.05685",
+    "alt_urls": [],
+    "line": 293,
+    "file": "mechanics.md",
+    "verified": "abs page resolves; PDF downloaded and read; the position-bias and agreement figures located."
+  },
+  {
+    "key": "mechanics-are-more-llm-calls-all-you-5498b5",
+    "title": "Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems",
+    "title_fragment": "Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2403.02419",
+    "alt_urls": [],
+    "line": 318,
+    "file": "mechanics.md",
+    "verified": "both abs pages resolve; titles/authors/dates parsed (NOTE: 2411.17501's title was revised from"
+  },
+  {
+    "key": "mechanics-the-limits-of-inference-scaling-through-f390bd",
+    "title": "The Limits of Inference Scaling Through Resampling",
+    "title_fragment": "The Limits of Inference Scaling Through Resampling",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2411.17501",
+    "alt_urls": [],
+    "line": 321,
+    "file": "mechanics.md",
+    "verified": "both abs pages resolve; titles/authors/dates parsed (NOTE: 2411.17501's title was revised from"
+  },
+  {
+    "key": "mechanics-specbench-measuring-reward-hacking-in-long-aeb73d",
+    "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+    "title_fragment": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2605.21384",
+    "alt_urls": [],
+    "line": 347,
+    "file": "mechanics.md",
+    "verified": "abs page resolves; title/authors/date parsed; PDF downloaded and read; the quoted sentences located"
+  },
+  {
+    "key": "mechanics-swepatchtest-evaluating-software-tests-beyond-reproduction-e0fe6b",
+    "title": "SWEPatchTest: Evaluating Software Tests Beyond Reproduction",
+    "title_fragment": "SWEPatchTest: Evaluating Software Tests Beyond Reproduction",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2610.18004",
+    "alt_urls": [],
+    "line": 373,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-testgeneval-a-real-world-unit-test-7644b5",
+    "title": "TestGenEval: A Real World Unit Test Generation and Test Completion Benchmark",
+    "title_fragment": "TestGenEval: A Real World Unit Test Generation and Test Completion Benchmark",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2410.00752",
+    "alt_urls": [],
+    "line": 376,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-niklas-m-ller-jingxuan-he-martin-73d2aa",
+    "title": "Niklas Müller, Jingxuan He, Martin Vechev",
+    "title_fragment": "Niklas Müller, Jingxuan He, Martin Vechev",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2406.12952",
+    "alt_urls": [],
+    "line": 376,
+    "file": "mechanics.md",
+    "verified": ""
+  },
+  {
+    "key": "mechanics-github-spec-kit-readme-repository-github-4d766e",
+    "title": "GitHub Spec Kit (README, repository github/spec-kit)",
+    "title_fragment": "GitHub Spec Kit (README, repository github/spec-kit)",
+    "domain": "mechanics",
+    "url": "https://github.com/github/spec-kit",
+    "alt_urls": [
+      "https://raw.githubusercontent.com/github/spec-kit/main/README.md"
+    ],
+    "line": 405,
+    "file": "mechanics.md",
+    "verified": "both URLs resolve (HTTP 200); README and docs converted to text and read. NOTE ON SUPERSESSION: the"
+  },
+  {
+    "key": "mechanics-best-practices-for-claude-code-fb8dc5",
+    "title": "Best practices for Claude Code",
+    "title_fragment": "Best practices for Claude Code",
+    "domain": "mechanics",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "alt_urls": [],
+    "line": 408,
+    "file": "mechanics.md",
+    "verified": "both URLs resolve (HTTP 200); README and docs converted to text and read. NOTE ON SUPERSESSION: the"
+  },
+  {
+    "key": "mechanics-ruler-what-s-the-real-context-6e2782",
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "title_fragment": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2404.06654",
+    "alt_urls": [],
+    "line": 445,
+    "file": "mechanics.md",
+    "verified": "all three resolve; arXiv titles/authors/dates parsed; PDFs read; the Anthropic date read from"
+  },
+  {
+    "key": "mechanics-effective-context-engineering-for-ai-agents-42516b",
+    "title": "Effective context engineering for AI agents",
+    "title_fragment": "Effective context engineering for AI agents",
+    "domain": "mechanics",
+    "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "alt_urls": [],
+    "line": 447,
+    "file": "mechanics.md",
+    "verified": "all three resolve; arXiv titles/authors/dates parsed; PDFs read; the Anthropic date read from"
+  },
+  {
+    "key": "mechanics-the-illusion-of-thinking-understanding-the-9af521",
+    "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+    "title_fragment": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2506.06941",
+    "alt_urls": [],
+    "line": 507,
+    "file": "mechanics.md",
+    "verified": "all three resolve; the Anthropic date read from JSON-LD; arXiv metadata parsed; PDFs read; the quoted"
+  },
+  {
+    "key": "mechanics-memgpt-towards-llms-as-operating-systems-a7bf3f",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "title_fragment": "MemGPT: Towards LLMs as Operating Systems",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2310.08560",
+    "alt_urls": [],
+    "line": 538,
+    "file": "mechanics.md",
+    "verified": "all four abs pages resolve; titles/authors/dates parsed; PDFs downloaded and read."
+  },
+  {
+    "key": "mechanics-a-mem-agentic-memory-for-llm-c51a91",
+    "title": "A-MEM: Agentic Memory for LLM Agents",
+    "title_fragment": "A-MEM: Agentic Memory for LLM Agents",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2502.12110",
+    "alt_urls": [],
+    "line": 540,
+    "file": "mechanics.md",
+    "verified": "all four abs pages resolve; titles/authors/dates parsed; PDFs downloaded and read."
+  },
+  {
+    "key": "mechanics-mem0-building-production-ready-ai-agents-442f8d",
+    "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+    "title_fragment": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2504.19413",
+    "alt_urls": [
+      "https://arxiv.org/abs/2402.17753"
+    ],
+    "line": 542,
+    "file": "mechanics.md",
+    "verified": "all four abs pages resolve; titles/authors/dates parsed; PDFs downloaded and read."
+  },
+  {
+    "key": "mechanics-claude-code-sandboxing-bash-sandboxing-overview-e2d301",
+    "title": "Claude Code sandboxing (Bash sandboxing overview)",
+    "title_fragment": "Claude Code sandboxing (Bash sandboxing overview)",
+    "domain": "mechanics",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/sandboxing",
+    "alt_urls": [],
+    "line": 571,
+    "file": "mechanics.md",
+    "verified": "all three resolve; the Anthropic page converted to text; arXiv metadata parsed; PDFs read."
+  },
+  {
+    "key": "mechanics-agentdojo-a-dynamic-environment-to-evaluate-5e81eb",
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "title_fragment": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2406.13352",
+    "alt_urls": [],
+    "line": 573,
+    "file": "mechanics.md",
+    "verified": "all three resolve; the Anthropic page converted to text; arXiv metadata parsed; PDFs read."
+  },
+  {
+    "key": "mechanics-not-what-you-ve-signed-up-f83ccf",
+    "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "title_fragment": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "domain": "mechanics",
+    "url": "https://arxiv.org/abs/2302.12173",
+    "alt_urls": [],
+    "line": 575,
+    "file": "mechanics.md",
+    "verified": "all three resolve; the Anthropic page converted to text; arXiv metadata parsed; PDFs read."
+  },
+  {
+    "key": "mechanics-model-spec-version-2026-10-29-055a4a",
+    "title": "Model Spec (version 2026-10-29)",
+    "title_fragment": "Model Spec (version 2026-10-29)",
+    "domain": "mechanics",
+    "url": "https://model-spec.openai.com/2026-10-29.html",
+    "alt_urls": [
+      "https://model-spec.openai.com/"
+    ],
+    "line": 602,
+    "file": "mechanics.md",
+    "verified": "model-spec index fetched; the redirect target '2026-10-29.html' confirmed by reading the index"
+  },
+  {
+    "key": "mechanics-regulation-eu-2024-1689-artificial-intelligence-8ab58e",
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+    "title_fragment": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+    "domain": "mechanics",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+    "alt_urls": [],
+    "line": 604,
+    "file": "mechanics.md",
+    "verified": "model-spec index fetched; the redirect target '2026-10-29.html' confirmed by reading the index"
+  },
+  {
+    "key": "sectors-lawyering-in-the-age-of-artificial-42b914",
+    "title": "Lawyering in the Age of Artificial Intelligence",
+    "title_fragment": "Lawyering in the Age of Artificial Intelligence",
+    "domain": "sectors",
+    "url": "https://minnesotalawreview.org/wp-content/uploads/2024/11/3-ChoiMonahanSchwarcz.pdf",
+    "alt_urls": [],
+    "line": 12,
+    "file": "sectors.md",
+    "verified": "Article text fetched and read. The source prints its own citation line: Jonathan H. Choi, Amy B. Monahan & Daniel Schwarcz, Lawyering in the Age of Artificial Intelligence, 109 MINN. L. REV. 147 (2024). Direct download of both the journal site and the Minnesota Law Review repository returned HTTP 403 to scripted requests, so the text was read from a search-engine extraction of the publisher PDF."
+  },
+  {
+    "key": "sectors-formal-opinion-512-generative-artificial-intelligence-228e57",
+    "title": "Formal Opinion 512, Generative Artificial Intelligence Tools",
+    "title_fragment": "Formal Opinion 512, Generative Artificial Intelligence Tools",
+    "domain": "sectors",
+    "url": "https://americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+    "alt_urls": [],
+    "line": 18,
+    "file": "sectors.md",
+    "verified": ""
+  },
+  {
+    "key": "sectors-2026-legal-trends-report-b3aadb",
+    "title": "2026 Legal Trends Report",
+    "title_fragment": "2026 Legal Trends Report",
+    "domain": "sectors",
+    "url": "https://www.wyomingbar.org/wp-content/uploads/2026-Clio-Legal-Trends-Report.pdf",
+    "alt_urls": [
+      "https://www.clio.com/about/press/2026-legal-trends-report/"
+    ],
+    "line": 25,
+    "file": "sectors.md",
+    "verified": "Report text read via a search-engine extraction of the PDF; clio.com returns HTTP 403 to scripted requests. The press-release date line (Oct 26, 2026) was read from Clio's own release page. The methodology appendix was read as printed, including the fielding dates of both surveys."
+  },
+  {
+    "key": "sectors-ai-adoption-in-solo-and-small-a6ee29",
+    "title": "AI adoption in solo and small law firms: lawyers' AI attitudes, access and literacy as determinants of the willingness to use, learn, and pa",
+    "title_fragment": "AI adoption in solo and small law firms: lawyers' AI attitudes, access and literacy as determinants of the willingness to use, learn, and pa",
+    "domain": "sectors",
+    "url": "https://doi.org/10.1080/09695958.2026.2710632",
+    "alt_urls": [],
+    "line": 38,
+    "file": "sectors.md",
+    "verified": "Article text fetched and read. Authorship, journal, publication date and DOI confirmed independently against the Crossref API record for that DOI, which gives the three authors, the journal title and published date 2026-9-2."
+  },
+  {
+    "key": "sectors-the-state-of-ai-in-accounting-96601a",
+    "title": "The State of AI in Accounting & Bookkeeping 2026",
+    "title_fragment": "The State of AI in Accounting & Bookkeeping 2026",
+    "domain": "sectors",
+    "url": "https://financial-cents.com/resources/guides/the-state-of-ai-in-bookkeeping-accounting/",
+    "alt_urls": [],
+    "line": 51,
+    "file": "sectors.md",
+    "verified": "Report page read via a search-engine extraction, including the survey methodology block as printed."
+  },
+  {
+    "key": "sectors-as-1000-general-responsibilities-of-the-7ac017",
+    "title": "AS 1000, General Responsibilities of the Auditor in Conducting an Audit",
+    "title_fragment": "AS 1000, General Responsibilities of the Auditor in Conducting an Audit",
+    "domain": "sectors",
+    "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/as-1000--general-responsibilities-of-the-auditor-in-conducting-an-audit",
+    "alt_urls": [],
+    "line": 58,
+    "file": "sectors.md",
+    "verified": ""
+  },
+  {
+    "key": "sectors-measuring-the-impact-of-early-2025-445b5d",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "title_fragment": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "domain": "sectors",
+    "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf",
+    "alt_urls": [],
+    "line": 65,
+    "file": "sectors.md",
+    "verified": "PDF downloaded (5.5 MB) and text-extracted locally; abstract read directly. METR blog version at https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ carries the same date in its URL and content."
+  },
+  {
+    "key": "sectors-tutor-copilot-a-human-ai-approach-62860d",
+    "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise",
+    "title_fragment": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise",
+    "domain": "sectors",
+    "url": "https://arxiv.org/abs/2410.03017",
+    "alt_urls": [],
+    "line": 80,
+    "file": "sectors.md",
+    "verified": "PDF downloaded from arXiv (2.0 MB) and separately from ERIC (files.eric.ed.gov/fulltext/ED661562.pdf, 1.7 MB); both text extractions match; abstract read directly from the PDF."
+  },
+  {
+    "key": "sectors-generative-ai-without-guardrails-can-harm-498cb0",
+    "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "title_fragment": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "domain": "sectors",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+    "alt_urls": [
+      "https://doi.org/10.1073/pnas.2422633122"
+    ],
+    "line": 93,
+    "file": "sectors.md",
+    "verified": "Article text fetched and read via a search-engine extraction of the PNAS page (direct PDF download returns HTTP 403). Author list, journal and publication date confirmed against the Crossref record for the DOI, which gives the six authors and published date 2025-6-25."
+  },
+  {
+    "key": "sectors-navigating-the-jagged-technological-frontier-field-d35087",
+    "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Prod",
+    "title_fragment": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Prod",
+    "domain": "sectors",
+    "url": "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf",
+    "alt_urls": [
+      "https://doi.org/10.1287/orsc.2025.21838"
+    ],
+    "line": 106,
+    "file": "sectors.md",
+    "verified": "PDF downloaded from Harvard Business School (3.2 MB) and text-extracted locally; abstract and results read directly; the venue line Organization Science appears on paper's own first page."
+  },
+  {
+    "key": "sectors-creative-destruction-human-ai-competition-in-7e8bb8",
+    "title": "Creative destruction: Human-AI competition in an experimental market",
+    "title_fragment": "Creative destruction: Human-AI competition in an experimental market",
+    "domain": "sectors",
+    "url": "https://arxiv.org/abs/2610.18921",
+    "alt_urls": [],
+    "line": 120,
+    "file": "sectors.md",
+    "verified": "PDF downloaded from arXiv (1.6 MB) and text-extracted locally; title page, author affiliations and the arXiv stamp read directly; abstract and results passages read."
+  },
+  {
+    "key": "sectors-ai-adoption-by-uk-journalists-and-4c4c14",
+    "title": "AI Adoption by UK Journalists and their Newsrooms: Surveying Applications, Approaches, and Attitudes (report series: AI and the Future of Ne",
+    "title_fragment": "AI Adoption by UK Journalists and their Newsrooms: Surveying Applications, Approaches, and Attitudes (report series: AI and the Future of Ne",
+    "domain": "sectors",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2025-11/AI_Adoption_by_UK_Journalists_0.pdf",
+    "alt_urls": [],
+    "line": 134,
+    "file": "sectors.md",
+    "verified": "PDF downloaded from the Reuters Institute site (4.4 MB) and text-extracted locally; cover page with authors and the date November 2025 read directly; executive summary passages read. The catalogue record at Oxford ORA gives publication date 2025-11-27."
+  },
+  {
+    "key": "sectors-use-of-ambient-ai-scribes-to-52eb3e",
+    "title": "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout",
+    "title_fragment": "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout",
+    "domain": "sectors",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2025.34976",
+    "alt_urls": [],
+    "line": 148,
+    "file": "sectors.md",
+    "verified": "Article text fetched via a search-engine extraction (jamanetwork.com blocks scripted download). Author list, journal, volume, issue and date confirmed against the Crossref record for the DOI (JAMA Network Open, published 2025-10-2)."
+  },
+  {
+    "key": "sectors-artificial-intelligence-enabled-device-software-functions-774575",
+    "title": "Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations, Draft Guidance for",
+    "title_fragment": "Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations, Draft Guidance for",
+    "domain": "sectors",
+    "url": "https://www.federalregister.gov/documents/2025/01/07/2024-31543/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing",
+    "alt_urls": [],
+    "line": 155,
+    "file": "sectors.md",
+    "verified": ""
+  },
+  {
+    "key": "sectors-randomized-trial-of-a-generative-ai-7f4cd5",
+    "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
+    "title_fragment": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
+    "domain": "sectors",
+    "url": "https://doi.org/10.1056/AIoa2400802",
+    "alt_urls": [],
+    "line": 163,
+    "file": "sectors.md",
+    "verified": "Abstract and results read from the PubMed record for the article; authors, journal and date confirmed against the Crossref record for the DOI (NEJM AI, published 2025-03-27)."
+  },
+  {
+    "key": "sectors-ethical-guidance-for-ai-in-the-c4b53d",
+    "title": "Ethical Guidance for AI in the Professional Practice of Health Service Psychologists",
+    "title_fragment": "Ethical Guidance for AI in the Professional Practice of Health Service Psychologists",
+    "domain": "sectors",
+    "url": "https://www.apa.org/topics/artificial-intelligence-machine-learning/ethical-guidance-professional-practice.pdf",
+    "alt_urls": [
+      "https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps"
+    ],
+    "line": 169,
+    "file": "sectors.md",
+    "verified": ""
+  },
+  {
+    "key": "sectors-ftc-surveillance-pricing-study-indicates-wide-9caf6c",
+    "title": "FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices (press release) and FTC Surv",
+    "title_fragment": "FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices (press release) and FTC Surv",
+    "domain": "sectors",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer",
+    "alt_urls": [],
+    "line": 176,
+    "file": "sectors.md",
+    "verified": "Release text read via a search-engine extraction (the staff summaries PDF at ftc.gov returns HTTP 404 for the direct path); the release date line January 17, 2025 read as printed. The studies basis (6(b) orders issued in July) is stated in the release."
+  },
+  {
+    "key": "sectors-algorithmic-writing-assistance-on-jobseekers-resumes-488140",
+    "title": "Algorithmic Writing Assistance on Jobseekers Resumes Increases Hires",
+    "title_fragment": "Algorithmic Writing Assistance on Jobseekers Resumes Increases Hires",
+    "domain": "sectors",
+    "url": "https://arxiv.org/abs/2301.08083",
+    "alt_urls": [
+      "https://doi.org/10.3386/w30886"
+    ],
+    "line": 190,
+    "file": "sectors.md",
+    "verified": "PDF downloaded from arXiv (689 KB) and text-extracted locally; title, author block and arXiv stamp read directly. The corresponding NBER working paper record was confirmed via the Crossref API."
+  },
+  {
+    "key": "sectors-eeoc-select-issues-assessing-adverse-impact-10858e",
+    "title": "EEOC, Select Issues: Assessing Adverse Impact in Software, Algorithms, and Artificial Intelligence Used in Employment Selection Procedures U",
+    "title_fragment": "EEOC, Select Issues: Assessing Adverse Impact in Software, Algorithms, and Artificial Intelligence Used in Employment Selection Procedures U",
+    "domain": "sectors",
+    "url": "https://www.naacpldf.org/wp-content/uploads/EEOC-TA-on-Title-VII-and-Use-of-Algorithms.pdf",
+    "alt_urls": [
+      "https://www.eeoc.gov/laws/guidance/assessing-adverse-impact-software-algorithms-and-artificial-intelligence-used",
+      "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf"
+    ],
+    "line": 197,
+    "file": "sectors.md",
+    "verified": ""
+  },
+  {
+    "key": "sectors-2026-u-s-houzz-state-of-c3c27c",
+    "title": "2026 U.S. Houzz State of AI in Construction & Design",
+    "title_fragment": "2026 U.S. Houzz State of AI in Construction & Design",
+    "domain": "sectors",
+    "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_State_of_AI_Construction_and_Design_Industry.pdf",
+    "alt_urls": [],
+    "line": 204,
+    "file": "sectors.md",
+    "verified": "PDF downloaded (9.7 MB) and text-extracted locally; cover page, contents page and methodology section read directly; findings sentences quoted from the local text layer."
+  },
+  {
+    "key": "sectors-state-contractor-licensing-the-qualifying-party-eff182",
+    "title": "State contractor licensing. The qualifying party in a licensed contracting business is a licensed human who is responsible for the work, and",
+    "title_fragment": "State contractor licensing. The qualifying party in a licensed contracting business is a licensed human who is responsible for the work, and",
+    "domain": "sectors",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter489/All",
+    "alt_urls": [
+      "https://labor.arkansas.gov/wp-content/uploads/Commercial-Contractors-Law-revised-10.2025.pdf"
+    ],
+    "line": 211,
+    "file": "sectors.md",
+    "verified": ""
+  },
+  {
+    "key": "sectors-large-firms-with-at-least-20-63efce",
+    "title": "Large Firms With at Least 20 Employees Biggest AI Users (analysis of the US Census Bureau Business Trends and Outlook Survey, data collected",
+    "title_fragment": "Large Firms With at Least 20 Employees Biggest AI Users (analysis of the US Census Bureau Business Trends and Outlook Survey, data collected",
+    "domain": "sectors",
+    "url": "https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+    "alt_urls": [],
+    "line": 218,
+    "file": "sectors.md",
+    "verified": "Both the story page and the BTOS AI Supplement Table 2026 spreadsheet were read via search-engine extraction (census.gov returns HTTP 403 to scripted downloads). The story text, the firm-size and sector figures, and the supplement rows were quoted as printed."
+  },
+  {
+    "key": "stack-pricing-0b169c",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/pricing.md",
+    "alt_urls": [],
+    "line": 11,
+    "file": "stack.md",
+    "verified": "Both model pages and the pricing page resolved HTTP 200. Prices read directly from the pricing tables (gpt-6-luna short context: input $0.10, output $0.50, cached input $0.01; gpt-6.2-sol: $2.00/$10.00; gpt-6.3-astra: $8.00/$40.00). Both model pages list mcp, code_interpreter, hosted_shell and tool_search under 'Supported tools', and structured_outputs / function_calling under 'Supported features'"
+  },
+  {
+    "key": "stack-gpt-6-3-astra-396a89",
+    "title": "GPT-6.3 Astra",
+    "title_fragment": "GPT-6.3 Astra",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+    "alt_urls": [],
+    "line": 11,
+    "file": "stack.md",
+    "verified": "Both model pages and the pricing page resolved HTTP 200. Prices read directly from the pricing tables (gpt-6-luna short context: input $0.10, output $0.50, cached input $0.01; gpt-6.2-sol: $2.00/$10.00; gpt-6.3-astra: $8.00/$40.00). Both model pages list mcp, code_interpreter, hosted_shell and tool_search under 'Supported tools', and structured_outputs / function_calling under 'Supported features'"
+  },
+  {
+    "key": "stack-gpt-6-luna-57977e",
+    "title": "GPT-6 Luna",
+    "title_fragment": "GPT-6 Luna",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+    "alt_urls": [],
+    "line": 11,
+    "file": "stack.md",
+    "verified": "Both model pages and the pricing page resolved HTTP 200. Prices read directly from the pricing tables (gpt-6-luna short context: input $0.10, output $0.50, cached input $0.01; gpt-6.2-sol: $2.00/$10.00; gpt-6.3-astra: $8.00/$40.00). Both model pages list mcp, code_interpreter, hosted_shell and tool_search under 'Supported tools', and structured_outputs / function_calling under 'Supported features'"
+  },
+  {
+    "key": "stack-rate-limits-da35ea",
+    "title": "Rate limits",
+    "title_fragment": "Rate limits",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/guides/rate-limits.md",
+    "alt_urls": [],
+    "line": 11,
+    "file": "stack.md",
+    "verified": "Both model pages and the pricing page resolved HTTP 200. Prices read directly from the pricing tables (gpt-6-luna short context: input $0.10, output $0.50, cached input $0.01; gpt-6.2-sol: $2.00/$10.00; gpt-6.3-astra: $8.00/$40.00). Both model pages list mcp, code_interpreter, hosted_shell and tool_search under 'Supported tools', and structured_outputs / function_calling under 'Supported features'"
+  },
+  {
+    "key": "stack-api-credits-for-chatgpt-subscribers-26ef9a",
+    "title": "API credits for ChatGPT subscribers",
+    "title_fragment": "API credits for ChatGPT subscribers",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits.md",
+    "alt_urls": [],
+    "line": 22,
+    "file": "stack.md",
+    "verified": "Both pages HTTP 200. The usage-tier table reads 'Free | User must be in an allowed geography | $100 / month', 'Build | $5 in total credit purchases | $500 / month', 'Launch | $100 in total credit purchases | $5,000 / month', 'Grow | $500 in total credit purchases | $200,000 / month'. The credits page tabulates 'Pro ($100 tier) | $100', 'Pro ($200 tier) | $200', 'Pro ($500 tier) | $500', 'Business "
+  },
+  {
+    "key": "stack-models-overview-e9cc02",
+    "title": "Models overview",
+    "title_fragment": "Models overview",
+    "domain": "stack",
+    "url": "https://platform.claude.com/docs/en/models/overview.md",
+    "alt_urls": [],
+    "line": 39,
+    "file": "stack.md",
+    "verified": "Both HTTP 200. The comparison table gives Claude API IDs claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5, each '1M tokens' context and '128K tokens' max output, and retirement 'Not sooner than November 9, 2027' (Fable 5.2) / 'September 22, 2027' (Opus 5.5) / 'September 28, 2027' (Sonnet 5.5) / 'October 7, 2027' (Haiku 5.5). The pricing table lists Claude Sonnet 5.5 at $2 / M"
+  },
+  {
+    "key": "stack-pricing-eb6894",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "stack",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+    "alt_urls": [],
+    "line": 39,
+    "file": "stack.md",
+    "verified": "Both HTTP 200. The comparison table gives Claude API IDs claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5, each '1M tokens' context and '128K tokens' max output, and retirement 'Not sooner than November 9, 2027' (Fable 5.2) / 'September 22, 2027' (Opus 5.5) / 'September 28, 2027' (Sonnet 5.5) / 'October 7, 2027' (Haiku 5.5). The pricing table lists Claude Sonnet 5.5 at $2 / M"
+  },
+  {
+    "key": "stack-rate-limits-f29b6d",
+    "title": "Rate limits",
+    "title_fragment": "Rate limits",
+    "domain": "stack",
+    "url": "https://platform.claude.com/docs/en/api/rate-limits.md",
+    "alt_urls": [],
+    "line": 48,
+    "file": "stack.md",
+    "verified": "Both HTTP 200. The pricing FAQ states the no-free-tier sentence; the rate-limits page tabulates 'Start | $500 USD', 'Build | $1,000 USD', 'Scale | $200,000 USD'. The code-execution section states the free-hours allowance and the overage rate. Standard tier rate limits for Opus 5.5 / Sonnet 5.5 / Haiku 5.5 are 4,000 RPM, 2,000,000 ITPM, 400,000 OTPM (Start); 10,000 / 5,000,000 / 1,000,000 (Build); "
+  },
+  {
+    "key": "stack-gemini-developer-api-pricing-6d35e9",
+    "title": "Gemini Developer API pricing",
+    "title_fragment": "Gemini Developer API pricing",
+    "domain": "stack",
+    "url": "https://aistudio.google.com/docs/pricing.md",
+    "alt_urls": [],
+    "line": 59,
+    "file": "stack.md",
+    "verified": "All three HTTP 200. The pricing page gives the Standard-tier per-1M-token figures and marks Carbon and Neon 'Not available' on the Free tier. The models page lists Context '1M tokens' and Max output '64K / 1M tokens' for gemini-4-carbon, gemini-4-neon and gemini-4-hydrogen. The documentation index entry for Argon reads 'a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon "
+  },
+  {
+    "key": "stack-gemini-models-21938f",
+    "title": "Gemini models",
+    "title_fragment": "Gemini models",
+    "domain": "stack",
+    "url": "https://aistudio.google.com/docs/models.md",
+    "alt_urls": [],
+    "line": 59,
+    "file": "stack.md",
+    "verified": "All three HTTP 200. The pricing page gives the Standard-tier per-1M-token figures and marks Carbon and Neon 'Not available' on the Free tier. The models page lists Context '1M tokens' and Max output '64K / 1M tokens' for gemini-4-carbon, gemini-4-neon and gemini-4-hydrogen. The documentation index entry for Argon reads 'a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon "
+  },
+  {
+    "key": "stack-what-s-new-in-gemini-4-4e3840",
+    "title": "What's new in Gemini 4 Argon",
+    "title_fragment": "What's new in Gemini 4 Argon",
+    "domain": "stack",
+    "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md",
+    "alt_urls": [],
+    "line": 59,
+    "file": "stack.md",
+    "verified": "All three HTTP 200. The pricing page gives the Standard-tier per-1M-token figures and marks Carbon and Neon 'Not available' on the Free tier. The models page lists Context '1M tokens' and Max output '64K / 1M tokens' for gemini-4-carbon, gemini-4-neon and gemini-4-hydrogen. The documentation index entry for Argon reads 'a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon "
+  },
+  {
+    "key": "stack-billing-info-b8e9a8",
+    "title": "Billing info",
+    "title_fragment": "Billing info",
+    "domain": "stack",
+    "url": "https://aistudio.google.com/docs/billing.md",
+    "alt_urls": [],
+    "line": 69,
+    "file": "stack.md",
+    "verified": "All three HTTP 200. The pricing tables show 'Free of charge' input/output for Hydrogen, 3.8 Flash and 3.5 Flash-Lite and 'Not available' for Carbon and Neon; grounding is 'Not available' on the free tier for all three. The billing page tabulates Tier 1 as 'add at least $5 to your Prepay balance', Tier 2 as 'Add $100 total', Tier 3 as 'Add $1,000 total'. The rate-limits page states the grounding ca"
+  },
+  {
+    "key": "stack-rate-limits-84c80b",
+    "title": "Rate limits",
+    "title_fragment": "Rate limits",
+    "domain": "stack",
+    "url": "https://aistudio.google.com/docs/rate-limits.md",
+    "alt_urls": [],
+    "line": 69,
+    "file": "stack.md",
+    "verified": "All three HTTP 200. The pricing tables show 'Free of charge' input/output for Hydrogen, 3.8 Flash and 3.5 Flash-Lite and 'Not available' for Carbon and Neon; grounding is 'Not available' on the free tier for all three. The billing page tabulates Tier 1 as 'add at least $5 to your Prepay balance', Tier 2 as 'Add $100 total', Tier 3 as 'Add $1,000 total'. The rate-limits page states the grounding ca"
+  },
+  {
+    "key": "stack-get-started-7e23da",
+    "title": "Get started",
+    "title_fragment": "Get started",
+    "domain": "stack",
+    "url": "https://platform.claude.com/docs/en/get-started.md",
+    "alt_urls": [],
+    "line": 79,
+    "file": "stack.md",
+    "verified": "All HTTP 200. Anthropic's page prints the exact curl above with header `anthropic-version: 2026-10-21` and model `claude-opus-5-5`. OpenAI's api-keys page tabulates the identity choices: user account + project API key for local development, project service account for a deployed application or scheduled job, service account with workload identity federation where an identity provider is supported,"
+  },
+  {
+    "key": "stack-api-keys-and-service-accounts-c71468",
+    "title": "API keys and service accounts",
+    "title_fragment": "API keys and service accounts",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/guides/api-keys.md",
+    "alt_urls": [],
+    "line": 79,
+    "file": "stack.md",
+    "verified": "All HTTP 200. Anthropic's page prints the exact curl above with header `anthropic-version: 2026-10-21` and model `claude-opus-5-5`. OpenAI's api-keys page tabulates the identity choices: user account + project API key for local development, project service account for a deployed application or scheduled job, service account with workload identity federation where an identity provider is supported,"
+  },
+  {
+    "key": "stack-production-best-practices-d21554",
+    "title": "Production best practices",
+    "title_fragment": "Production best practices",
+    "domain": "stack",
+    "url": "https://developers.openai.com/api/docs/guides/production-best-practices.md",
+    "alt_urls": [],
+    "line": 79,
+    "file": "stack.md",
+    "verified": "All HTTP 200. Anthropic's page prints the exact curl above with header `anthropic-version: 2026-10-21` and model `claude-opus-5-5`. OpenAI's api-keys page tabulates the identity choices: user account + project API key for local development, project service account for a deployed application or scheduled job, service account with workload identity federation where an identity provider is supported,"
+  },
+  {
+    "key": "stack-authorization-3343b0",
+    "title": "Authorization",
+    "title_fragment": "Authorization",
+    "domain": "stack",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index.md",
+    "alt_urls": [],
+    "line": 79,
+    "file": "stack.md",
+    "verified": "All HTTP 200. Anthropic's page prints the exact curl above with header `anthropic-version: 2026-10-21` and model `claude-opus-5-5`. OpenAI's api-keys page tabulates the identity choices: user account + project API key for local development, project service account for a deployed application or scheduled job, service account with workload identity federation where an identity provider is supported,"
+  },
+  {
+    "key": "stack-specification-90c028",
+    "title": "Specification",
+    "title_fragment": "Specification",
+    "domain": "stack",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28.md",
+    "alt_urls": [
+      "https://github.com/modelcontextprotocol/modelcontextprotocol"
+    ],
+    "line": 90,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The GitHub API reports latest release '2026-07-28' and 9,928 stars for the spec repo. The documentation index at modelcontextprotocol.io/llms.txt lists six published revisions — 2026-07-28 (latest), 2025-11-25, 2025-06-18, 2025-03-26, 2024-11-05 and draft. The spec text names the three roles (Hosts, Clients, Servers) and the three server features (Resources, Prompts, Tools)."
+  },
+  {
+    "key": "stack-what-is-the-model-context-protocol-94dcba",
+    "title": "What is the Model Context Protocol (MCP)?",
+    "title_fragment": "What is the Model Context Protocol (MCP)?",
+    "domain": "stack",
+    "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md",
+    "alt_urls": [],
+    "line": 90,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The GitHub API reports latest release '2026-07-28' and 9,928 stars for the spec repo. The documentation index at modelcontextprotocol.io/llms.txt lists six published revisions — 2026-07-28 (latest), 2025-11-25, 2025-06-18, 2025-03-26, 2024-11-05 and draft. The spec text names the three roles (Hosts, Clients, Servers) and the three server features (Resources, Prompts, Tools)."
+  },
+  {
+    "key": "stack-security-best-practices-2365dd",
+    "title": "Security Best Practices",
+    "title_fragment": "Security Best Practices",
+    "domain": "stack",
+    "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md",
+    "alt_urls": [],
+    "line": 100,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The security document's 'Token Passthrough' section and 'Confused Deputy Problem' section were read in full; the spec's own 'Security and Trust & Safety' section lists user consent, data privacy and tool safety as key principles. The authorization spec deprecates Dynamic Client Registration as of protocol version 2026-07-28."
+  },
+  {
+    "key": "stack-the-mcp-registry-fcea33",
+    "title": "The MCP Registry",
+    "title_fragment": "The MCP Registry",
+    "domain": "stack",
+    "url": "https://modelcontextprotocol.io/registry/about.md",
+    "alt_urls": [
+      "https://github.com/modelcontextprotocol/servers"
+    ],
+    "line": 110,
+    "file": "stack.md",
+    "verified": "Both HTTP 200. The registry page states its preview status and lists the four named backers, the `server.json` fields (name, location, execution instructions, discovery data) and the rule that 'The MCP Registry does not support private servers'. The GitHub API reports 92,918 stars and v2.8.0 for the reference-servers repo."
+  },
+  {
+    "key": "stack-pypi-json-api-for-each-package-940b09",
+    "title": "PyPI JSON API for each package",
+    "title_fragment": "crewai",
+    "domain": "stack",
+    "url": "https://pypi.org/pypi/crewai/json",
+    "alt_urls": [],
+    "line": 121,
+    "file": "stack.md",
+    "verified": "Every package version above was read from the PyPI JSON API on 15 Dec 2026 together with its upload timestamp (langgraph 2026-12-12, crewai 2026-12-11, pydantic-ai 2026-12-11, openai-agents 2026-12-09, google-adk 2026-12-10) and its trove license classifier. Install commands were read from each project's own documentation: `pip install -U langgraph` / `uv add langgraph`; `pip install crewai` and `",
+    "corrected_from": "https://pypi.org/pypi/",
+    "note": "address corrected: the source line gives the endpoint as a template, with the package name in angle brackets; the ledger cites one real instance of the endpoint, and the versions of the other four packages were read from the same endpoint on the same day"
+  },
+  {
+    "key": "stack-langgraph-overview-46d288",
+    "title": "LangGraph overview",
+    "title_fragment": "LangGraph overview",
+    "domain": "stack",
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+    "alt_urls": [],
+    "line": 121,
+    "file": "stack.md",
+    "verified": "Every package version above was read from the PyPI JSON API on 15 Dec 2026 together with its upload timestamp (langgraph 2026-12-12, crewai 2026-12-11, pydantic-ai 2026-12-11, openai-agents 2026-12-09, google-adk 2026-12-10) and its trove license classifier. Install commands were read from each project's own documentation: `pip install -U langgraph` / `uv add langgraph`; `pip install crewai` and `"
+  },
+  {
+    "key": "stack-pydantic-ai-overview-75fc17",
+    "title": "Pydantic AI overview",
+    "title_fragment": "Pydantic AI overview",
+    "domain": "stack",
+    "url": "https://pydantic.dev/docs/ai/overview.md",
+    "alt_urls": [],
+    "line": 121,
+    "file": "stack.md",
+    "verified": "Every package version above was read from the PyPI JSON API on 15 Dec 2026 together with its upload timestamp (langgraph 2026-12-12, crewai 2026-12-11, pydantic-ai 2026-12-11, openai-agents 2026-12-09, google-adk 2026-12-10) and its trove license classifier. Install commands were read from each project's own documentation: `pip install -U langgraph` / `uv add langgraph`; `pip install crewai` and `"
+  },
+  {
+    "key": "stack-crewai-installation-v1-15-52-ad38d8",
+    "title": "CrewAI installation (v1.15.52)",
+    "title_fragment": "CrewAI installation",
+    "domain": "stack",
+    "url": "https://docs.crewai.com/en/installation",
+    "alt_urls": [],
+    "line": 121,
+    "file": "stack.md",
+    "verified": "Every package version above was read from the PyPI JSON API on 15 Dec 2026 together with its upload timestamp (langgraph 2026-12-12, crewai 2026-12-11, pydantic-ai 2026-12-11, openai-agents 2026-12-09, google-adk 2026-12-10) and its trove license classifier. Install commands were read from each project's own documentation: `pip install -U langgraph` / `uv add langgraph`; `pip install crewai` and `",
+    "corrected_from": "https://docs.crewai.com/v1.15.52/en/installation.md",
+    "note": "address corrected: the version-prefixed path serves the site's search shell rather than the page; the installation page itself is served at the unversioned path"
+  },
+  {
+    "key": "stack-openai-agents-sdk-8a7174",
+    "title": "OpenAI Agents SDK",
+    "title_fragment": "OpenAI Agents SDK",
+    "domain": "stack",
+    "url": "https://openai.github.io/openai-agents-python/",
+    "alt_urls": [],
+    "line": 121,
+    "file": "stack.md",
+    "verified": "Every package version above was read from the PyPI JSON API on 15 Dec 2026 together with its upload timestamp (langgraph 2026-12-12, crewai 2026-12-11, pydantic-ai 2026-12-11, openai-agents 2026-12-09, google-adk 2026-12-10) and its trove license classifier. Install commands were read from each project's own documentation: `pip install -U langgraph` / `uv add langgraph`; `pip install crewai` and `"
+  },
+  {
+    "key": "stack-agent-development-kit-d17c18",
+    "title": "Agent Development Kit",
+    "title_fragment": "Agent Development Kit",
+    "domain": "stack",
+    "url": "https://adk.dev/",
+    "alt_urls": [],
+    "line": 121,
+    "file": "stack.md",
+    "verified": "Every package version above was read from the PyPI JSON API on 15 Dec 2026 together with its upload timestamp (langgraph 2026-12-12, crewai 2026-12-11, pydantic-ai 2026-12-11, openai-agents 2026-12-09, google-adk 2026-12-10) and its trove license classifier. Install commands were read from each project's own documentation: `pip install -U langgraph` / `uv add langgraph`; `pip install crewai` and `"
+  },
+  {
+    "key": "stack-pricing-e750ff",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "stack",
+    "url": "https://e2b.dev/pricing",
+    "alt_urls": [],
+    "line": 134,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The E2B page lists Hobby 'FREE' with '$100 one-time usage credit', 'pro $150 /month (+usage costs)', Enterprise 'starts at a $2,000/mo commit', and the per-second rate card (1 vCPU $0.000014/s, 0.5 GiB RAM $0.00000225/s, 10 GiB disk free on Hobby, 20 GiB free on Pro) and the install commands. The AWS page renders its per-secret and per-call rates inside its worked examples. The PyPI "
+  },
+  {
+    "key": "stack-pricing-for-aws-secrets-manager-de8c02",
+    "title": "Pricing for AWS Secrets Manager",
+    "title_fragment": "Pricing for AWS Secrets Manager",
+    "domain": "stack",
+    "url": "https://aws.amazon.com/secrets-manager/pricing/",
+    "alt_urls": [],
+    "line": 134,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The E2B page lists Hobby 'FREE' with '$100 one-time usage credit', 'pro $150 /month (+usage costs)', Enterprise 'starts at a $2,000/mo commit', and the per-second rate card (1 vCPU $0.000014/s, 0.5 GiB RAM $0.00000225/s, 10 GiB disk free on Hobby, 20 GiB free on Pro) and the install commands. The AWS page renders its per-secret and per-call rates inside its worked examples. The PyPI "
+  },
+  {
+    "key": "stack-vault-product-documentation-0e01b7",
+    "title": "Vault product documentation",
+    "title_fragment": "Vault product documentation",
+    "domain": "stack",
+    "url": "https://developer.hashicorp.com/vault/docs",
+    "alt_urls": [
+      "https://pypi.org/pypi/e2b-code-interpreter/json"
+    ],
+    "line": 134,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The E2B page lists Hobby 'FREE' with '$100 one-time usage credit', 'pro $150 /month (+usage costs)', Enterprise 'starts at a $2,000/mo commit', and the per-second rate card (1 vCPU $0.000014/s, 0.5 GiB RAM $0.00000225/s, 10 GiB disk free on Hobby, 20 GiB free on Pro) and the install commands. The AWS page renders its per-secret and per-call rates inside its worked examples. The PyPI "
+  },
+  {
+    "key": "stack-pricing-1bdf42",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "stack",
+    "url": "https://langfuse.com/pricing",
+    "alt_urls": [],
+    "line": 145,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The Langfuse page tabulates Free (50k units / month included), Pro at '$29 / month' with '100k units / month included, additional: $8/100k units', and a graduated table ('0-100k units | Free', '100k-1M units | $8/100k'). The promptfoo page lists Community as 'Free Forever' with 'Red teaming (10k probes/month)' and 'Run locally or self-host on your own infrastructure'. The Qdrant page"
+  },
+  {
+    "key": "stack-pricing-37116e",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "stack",
+    "url": "https://www.promptfoo.dev/pricing/",
+    "alt_urls": [],
+    "line": 145,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The Langfuse page tabulates Free (50k units / month included), Pro at '$29 / month' with '100k units / month included, additional: $8/100k units', and a graduated table ('0-100k units | Free', '100k-1M units | $8/100k'). The promptfoo page lists Community as 'Free Forever' with 'Red teaming (10k probes/month)' and 'Run locally or self-host on your own infrastructure'. The Qdrant page"
+  },
+  {
+    "key": "stack-pricing-for-cloud-and-vector-database-bcae3d",
+    "title": "Pricing for Cloud and Vector Database Solutions",
+    "title_fragment": "Pricing for Cloud and Vector Database Solutions",
+    "domain": "stack",
+    "url": "https://qdrant.tech/pricing/",
+    "alt_urls": [
+      "https://pypi.org/pypi/inspect-ai/json"
+    ],
+    "line": 145,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The Langfuse page tabulates Free (50k units / month included), Pro at '$29 / month' with '100k units / month included, additional: $8/100k units', and a graduated table ('0-100k units | Free', '100k-1M units | $8/100k'). The promptfoo page lists Community as 'Free Forever' with 'Red teaming (10k probes/month)' and 'Run locally or self-host on your own infrastructure'. The Qdrant page"
+  },
+  {
+    "key": "stack-openai-gpt-oss-120b-model-card-ded423",
+    "title": "openai/gpt-oss-120b model card",
+    "title_fragment": "openai/gpt-oss-120b model card",
+    "domain": "stack",
+    "url": "https://huggingface.co/openai/gpt-oss-120b/raw/main/README.md",
+    "alt_urls": [
+      "https://ollama.com/library/gpt-oss"
+    ],
+    "line": 156,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
+  },
+  {
+    "key": "stack-download-ollama-b1c357",
+    "title": "Download Ollama",
+    "title_fragment": "Download Ollama",
+    "domain": "stack",
+    "url": "https://ollama.com/download",
+    "alt_urls": [],
+    "line": 156,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
+  },
+  {
+    "key": "stack-gpu-cloud-pricing-6b8032",
+    "title": "GPU Cloud Pricing",
+    "title_fragment": "GPU Cloud Pricing",
+    "domain": "stack",
+    "url": "https://www.runpod.io/pricing",
+    "alt_urls": [],
+    "line": 156,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
+  },
+  {
+    "key": "stack-pricing-4ec0f1",
+    "title": "Pricing",
+    "title_fragment": "Pricing",
+    "domain": "stack",
+    "url": "https://ollama.com/pricing",
+    "alt_urls": [],
+    "line": 156,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
+  },
+  {
+    "key": "stack-nvidia-dgx-spark-product-page-57c523",
+    "title": "NVIDIA DGX Spark product page",
+    "title_fragment": "NVIDIA DGX Spark product page",
+    "domain": "stack",
+    "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+    "alt_urls": [],
+    "line": 156,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
+  },
+  {
+    "key": "stack-apple-mac-studio-product-page-02e8eb",
+    "title": "Apple Mac Studio product page",
+    "title_fragment": "Apple Mac Studio product page",
+    "domain": "stack",
+    "url": "https://www.apple.com/mac-studio/",
+    "alt_urls": [],
+    "line": 156,
+    "file": "stack.md",
+    "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
+  },
+  {
+    "key": "work-generative-ai-at-work-a71467",
+    "title": "Generative AI at Work",
+    "title_fragment": "Generative AI at Work",
+    "domain": "work",
+    "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+    "alt_urls": [
+      "https://doi.org/10.1093/qje/qjae044"
+    ],
+    "line": 7,
+    "file": "work.md",
+    "verified": "Journal landing page fetched (confirms volume, issue, pages, DOI, authors); arXiv PDF downloaded to primary/bryn_arxiv.pdf (200, 3.37 MB) and read in full. The published abstract and the arXiv v2 abstract agree on the 15 percent figure and on 5,172 agents. Note the number changed: the widely repeated \"14 percent\" comes from the 2023 NBER draft, not from the published paper."
+  },
+  {
+    "key": "work-measuring-the-impact-of-early-2025-094c50",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "title_fragment": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "domain": "work",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "alt_urls": [
+      "https://metr.org/blog/2026-02-24-uplift-update/"
+    ],
+    "line": 27,
+    "file": "work.md",
+    "verified": "arXiv PDF downloaded (200, 5.67 MB) and read; the February 2026 METR page fetched (200) and read. Both figures below are quoted from those two documents."
+  },
+  {
+    "key": "work-experimental-evidence-on-the-productivity-effects-951e85",
+    "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "title_fragment": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "domain": "work",
+    "url": "https://www.science.org/doi/full/10.1126/science.adh2586",
+    "alt_urls": [
+      "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf",
+      "https://doi.org/10.1126/science.adh2586"
+    ],
+    "line": 39,
+    "file": "work.md",
+    "verified": "The Science article page was fetched and confirms authors, journal, volume, issue, pages, date and DOI, and states the 453-participant, 40 percent and 18 percent results. The Science PDF returns HTTP 403 to scripted clients, so the full text quoted here is the authors' own MIT working-paper version, downloaded (200, 532 KB) and read; the abstract of that version is quoted verbatim below."
+  },
+  {
+    "key": "work-the-effects-of-generative-ai-on-d41e83",
+    "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+    "title_fragment": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+    "domain": "work",
+    "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+    "alt_urls": [
+      "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf",
+      "https://doi.org/10.1287/mnsc.2025.00535"
+    ],
+    "line": 48,
+    "file": "work.md",
+    "verified": "MIT-hosted working-paper PDF downloaded (200, 2.57 MB) and read; the publisher page fetched and confirms the journal, volume, issue, online date, DOI and the same 26.08 percent (SE 10.3 percent) figure. Contrast for the same finding: Peng et al., \"The Impact of AI on Developer Productivity: Evidence from GitHub Copilot\", arXiv:2302.06590 (13 February 2023), PDF downloaded (200, 1.99 MB) and read."
+  },
+  {
+    "key": "work-canaries-in-the-coal-mine-six-db0d59",
+    "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+    "title_fragment": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+    "domain": "work",
+    "url": "https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf",
+    "alt_urls": [],
+    "line": 57,
+    "file": "work.md",
+    "verified": "The Canaries PDF was downloaded (200, 3.39 MB) and read; it is the August 2026 revision covering data through June 2026. The published Organization Science record for Hui, Reshef and Zhou was confirmed via the publisher and AEA conference listings; the ifo.de copy of the working paper returns HTTP 418 to scripted clients, so its text was read via search-engine extraction of the PDF rather than a d"
+  },
+  {
+    "key": "work-the-short-term-effects-of-generative-9aa011",
+    "title": "The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market",
+    "title_fragment": "The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market",
+    "domain": "work",
+    "url": "https://doi.org/10.1287/orsc.2023.18441",
+    "alt_urls": [
+      "https://www.ifo.de/DocDL/cesifo1_wp10601.pdf"
+    ],
+    "line": 57,
+    "file": "work.md",
+    "verified": "The Canaries PDF was downloaded (200, 3.39 MB) and read; it is the August 2026 revision covering data through June 2026. The published Organization Science record for Hui, Reshef and Zhou was confirmed via the publisher and AEA conference listings; the ifo.de copy of the working paper returns HTTP 418 to scripted clients, so its text was read via search-engine extraction of the PDF rather than a d"
+  },
+  {
+    "key": "work-the-cybernetic-teammate-a-field-experiment-5abc7c",
+    "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+    "title_fragment": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+    "domain": "work",
+    "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.20702",
+    "alt_urls": [
+      "https://doi.org/10.1287/orsc.2025.20702"
+    ],
+    "line": 68,
+    "file": "work.md",
+    "verified": "Publisher page and abstract fetched via the publisher's page (the PDF itself returns 403 to scripted clients). Volume, issue, pages, DOI and the 791-professional sample were confirmed from the publisher record and the abstract text; quality-score table values were read from the publisher's full-text HTML as returned by search extraction. Note: the HBS working paper 25-043 (March 2025) reports 776 "
+  },
+  {
+    "key": "work-the-anthropic-economic-index-b5c67c",
+    "title": "The Anthropic Economic Index",
+    "title_fragment": "The Anthropic Economic Index",
+    "domain": "work",
+    "url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+    "alt_urls": [],
+    "line": 79,
+    "file": "work.md",
+    "verified": "All three pages fetched (200) and read as text. The December 2026 release is dated 15 December 2026, the day of this compilation, and states data through October 2026."
+  },
+  {
+    "key": "work-anthropic-economic-index-september-2025-report-edfe31",
+    "title": "Anthropic Economic Index: September 2025 report",
+    "title_fragment": "Anthropic Economic Index: September 2025 report",
+    "domain": "work",
+    "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+    "alt_urls": [],
+    "line": 79,
+    "file": "work.md",
+    "verified": "All three pages fetched (200) and read as text. The December 2026 release is dated 15 December 2026, the day of this compilation, and states data through October 2026."
+  },
+  {
+    "key": "work-anthropic-economic-index-data-release-december-4bea77",
+    "title": "Anthropic Economic Index data release: December 2026",
+    "title_fragment": "Anthropic Economic Index data release: December 2026",
+    "domain": "work",
+    "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+    "alt_urls": [],
+    "line": 79,
+    "file": "work.md",
+    "verified": "All three pages fetched (200) and read as text. The December 2026 release is dated 15 December 2026, the day of this compilation, and states data through October 2026."
+  },
+  {
+    "key": "work-the-genai-divide-state-of-ai-d043fb",
+    "title": "The GenAI Divide: State of AI in Business 2025",
+    "title_fragment": "The GenAI Divide: State of AI in Business 2025",
+    "domain": "work",
+    "url": "https://static1.squarespace.com/static/6500be7b90b0f770653f355f/t/691cc39e865ddb4ded472c4c/1763492766933/MIT+-+2025+The+GenAI+Divide+-+State+of+AI+in+Business+2025.pdf",
+    "alt_urls": [],
+    "line": 92,
+    "file": "work.md",
+    "verified": "The PDF was downloaded (200, 924 KB) and read in full. Title, four authors, July 2025 date, research period January-June 2025 and methodology are on page 1. The MIT-hosted original path now redirects to a NANDA group page; the copy above is a mirror of the report text."
+  },
+  {
+    "key": "work-the-state-of-ai-in-2026-bbd5bb",
+    "title": "The state of AI in 2026: On the road to ROI",
+    "title_fragment": "The state of AI in 2026: On the road to ROI",
+    "domain": "work",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+    "alt_urls": [
+      "https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf"
+    ],
+    "line": 104,
+    "file": "work.md",
+    "verified": "The McKinsey article page and PDF were read (the PDF is served from McKinsey's own media domain; scripted fetch of mckinsey.com intermittently fails, so the PDF text was read via search-engine extraction). Methodology, dates and all figures below were confirmed in the page's \"About the research\" section. This supersedes McKinsey's November 2025 survey (1,993 participants, fielded 25 June-29 July 2"
+  },
+  {
+    "key": "work-driving-sustained-structural-cost-advantage-with-1bdbe7",
+    "title": "Driving Sustained Structural Cost Advantage with Applied AI\" (BCG Executive Perspectives, July 2026), citing \"BCG AI Radar 2026 Survey (n = ",
+    "title_fragment": "Driving Sustained Structural Cost Advantage with Applied AI\" (BCG Executive Perspectives, July 2026), citing \"BCG AI Radar 2026 Survey (n = ",
+    "domain": "work",
+    "url": "https://www.bcg.com/assets/2026/executive-perspectives-cost-advantage-with-applied-ai.pdf",
+    "alt_urls": [],
+    "line": 117,
+    "file": "work.md",
+    "verified": "The BCG PDF and the BCG publication page return HTTP 403 to scripted clients; both were read via search-engine extraction of BCG's own documents, so the figures and the sample sizes are BCG's own and BCG is the primary author of the numbers. The sample size, CEO subset size and the 2025 comparator sample (n = 1,803) are stated on the slides."
+  },
+  {
+    "key": "work-now-decides-next-generating-a-new-1cab34",
+    "title": "Now decides next: Generating a new future -- Deloitte's State of Generative AI in the Enterprise, Quarter four report",
+    "title_fragment": "Now decides next: Generating a new future -- Deloitte's State of Generative AI in the Enterprise, Quarter four report",
+    "domain": "work",
+    "url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/campaigns/2025/us-state-of-gen-ai-2024-q4.pdf",
+    "alt_urls": [
+      "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/"
+    ],
+    "line": 127,
+    "file": "work.md",
+    "verified": "The Deloitte PDF was downloaded (200, 7.22 MB) and read; methodology and all figures come from Deloitte's own PDF. Menlo's page and methodology section were read via search extraction. Deloitte's own site lists the 2024 year-end (Q4) wave as the most recent of its quarterly series, so this is the latest Deloitte wave I could verify."
+  },
+  {
+    "key": "work-klarna-group-plc-annual-report-2025-2dd6bf",
+    "title": "Klarna Group plc Annual Report 2025\", filed with the SEC as Form 6-K exhibit 99.3 on 27 May 2026",
+    "title_fragment": "Klarna Group plc Annual Report 2025\", filed with the SEC as Form 6-K exhibit 99.3 on 27 May 2026",
+    "domain": "work",
+    "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828026038366/annualreport2025.htm",
+    "alt_urls": [],
+    "line": 139,
+    "file": "work.md",
+    "verified": "The annual report HTML was downloaded from SEC EDGAR (200, 505 KB) and searched; the quoted sentences are from the filing itself. The 2024 press release page returns HTTP 202 with an empty body to scripted clients, so its text was read via search-engine extraction of the klarna.com page."
+  },
+  {
+    "key": "work-the-simple-macroeconomics-of-ai-c1289f",
+    "title": "The simple macroeconomics of AI",
+    "title_fragment": "The simple macroeconomics of AI",
+    "domain": "work",
+    "url": "https://academic.oup.com/economicpolicy/article-abstract/40/121/13/7728473",
+    "alt_urls": [
+      "https://doi.org/10.1093/epolic/eiae042"
+    ],
+    "line": 149,
+    "file": "work.md",
+    "verified": "Publisher records for Acemoglu (Economic Policy 40(121), January 2025, pp. 13-58, DOI and Editor's Choice status) and the ILO 2025 update were confirmed; the NBER working-paper text, the IMF executive summary and the ILO 2023 abstract were read through search-engine extraction of the PDFs, because nber.org, imf.org and ilo.org return HTTP 403 to scripted clients from this sandbox."
+  },
+  {
+    "key": "work-gen-ai-artificial-intelligence-and-the-2d1a10",
+    "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+    "title_fragment": "Gen-AI: Artificial Intelligence and the Future of Work",
+    "domain": "work",
+    "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+    "alt_urls": [],
+    "line": 149,
+    "file": "work.md",
+    "verified": "Publisher records for Acemoglu (Economic Policy 40(121), January 2025, pp. 13-58, DOI and Editor's Choice status) and the ILO 2025 update were confirmed; the NBER working-paper text, the IMF executive summary and the ILO 2023 abstract were read through search-engine extraction of the PDFs, because nber.org, imf.org and ilo.org return HTTP 403 to scripted clients from this sandbox."
+  },
+  {
+    "key": "work-generative-ai-and-jobs-a-global-772b8c",
+    "title": "Generative AI and jobs: A global analysis of potential effects on job quantity and quality",
+    "title_fragment": "Generative AI and jobs: A global analysis of potential effects on job quantity and quality",
+    "domain": "work",
+    "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@inst/documents/publication/wcms_890761.pdf",
+    "alt_urls": [],
+    "line": 149,
+    "file": "work.md",
+    "verified": "Publisher records for Acemoglu (Economic Policy 40(121), January 2025, pp. 13-58, DOI and Editor's Choice status) and the ILO 2025 update were confirmed; the NBER working-paper text, the IMF executive summary and the ILO 2023 abstract were read through search-engine extraction of the PDFs, because nber.org, imf.org and ilo.org return HTTP 403 to scripted clients from this sandbox."
+  },
+  {
+    "key": "work-generative-ai-and-jobs-a-refined-02587c",
+    "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
+    "title_fragment": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
+    "domain": "work",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+    "alt_urls": [],
+    "line": 149,
+    "file": "work.md",
+    "verified": "Publisher records for Acemoglu (Economic Policy 40(121), January 2025, pp. 13-58, DOI and Editor's Choice status) and the ILO 2025 update were confirmed; the NBER working-paper text, the IMF executive summary and the ILO 2023 abstract were read through search-engine extraction of the PDFs, because nber.org, imf.org and ilo.org return HTTP 403 to scripted clients from this sandbox."
+  }
+]

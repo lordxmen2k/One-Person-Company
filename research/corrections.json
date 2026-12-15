@@ -1,0 +1,22 @@
+{
+  "_readme": [
+    "Corrections to addresses the researchers wrote down, each with the reason.",
+    "The findings themselves are left exactly as they were written; the",
+    "correction lives here so that the change is visible rather than buried.",
+    "The collector applies these before the verifier runs."
+  ],
+  "https://pypi.org/pypi/": {
+    "url": "https://pypi.org/pypi/crewai/json",
+    "title_fragment": "crewai",
+    "why": "the source line gives the endpoint as a template, with the package name in angle brackets; the ledger cites one real instance of the endpoint, and the versions of the other four packages were read from the same endpoint on the same day"
+  },
+  "https://docs.crewai.com/v1.15.52/en/installation.md": {
+    "url": "https://docs.crewai.com/en/installation",
+    "title_fragment": "CrewAI installation",
+    "why": "the version-prefixed path serves the site's search shell rather than the page; the installation page itself is served at the unversioned path"
+  },
+  "https://content.leg.colorado.gov/sites/default/files/images/25-0004.pdf": {
+    "title_fragment": "CONCERNING ARTIFICIAL INTELLIGENCE SYSTEMS",
+    "why": "the researchers named the bill by its long title; the document the address serves is the bill paper, whose own title is the short title of the act"
+  }
+}

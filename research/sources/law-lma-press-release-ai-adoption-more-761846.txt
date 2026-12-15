@@ -1,0 +1,1977 @@
+(func ion(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'g m.s ar ':
+ new Da e().ge Time(),even :'g m.js'});var f=d.ge Elemen sByTagName(s)[0],
+ j=d.crea eElemen (s),dl=l!='da aLayer'?'&l='+l:'';j.async= rue;j.src='h ps://www.google agmanager.com/g m.js?id='+i+dl;f.paren Node.inser Before(j,f);
+ })(window,documen ,'scrip ','da aLayer','GTM-5G8BPSGD');
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ LMA - AI adop ion more han doubles across he Lloyd’s marke in 12 mon hs, wi h 93% of survey responden s building governance frameworks 
+
+
+
+
+ 
+
+ -->
+ 
+
+
+ 
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+img:is([sizes=au o i],[sizes^="au o," i]){con ain-in rinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-au o-sizes-con ain-inline-css */
+
+
+
+
+
+	img.wp-smiley, img.emoji {
+		display: inline !impor an ;
+		border: none !impor an ;
+		box-shadow: none !impor an ;
+		heigh : 1em !impor an ;
+		wid h: 1em !impor an ;
+		margin: 0 0.07em !impor an ;
+		ver ical-align: -0.1em !impor an ;
+		background: none !impor an ;
+		padding: 0 !impor an ;
+	}
+/*# sourceURL=wp-emoji-s yles-inline-css */
+
+
+
+
+:roo {--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-edi or-canvas-background:#ddd;--wp-admin- heme-color:#007cba;--wp-admin- heme-color--rgb:0,124,186;--wp-admin- heme-color-darker-10:#006ba1;--wp-admin- heme-color-darker-10--rgb:0,107,160.5;--wp-admin- heme-color-darker-20:#005a87;--wp-admin- heme-color-darker-20--rgb:0,90,135;--wp-admin-border-wid h-focus:2px}@media (min-resolu ion:192dpi){:roo {--wp-admin-border-wid h-focus:1.5px}}.wp-elemen -bu on{cursor:poin er}:roo .has-very-ligh -gray-background-color{background-color:#eee}:roo .has-very-dark-gray-background-color{background-color:#313131}:roo .has-very-ligh -gray-color{color:#eee}:roo .has-very-dark-gray-color{color:#313131}:roo .has-vivid-green-cyan- o-vivid-cyan-blue-gradien -background{background:linear-gradien (135deg,#00d084,#0693e3)}:roo .has-purple-crush-gradien -background{background:linear-gradien (135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:roo .has-hazy-dawn-gradien -background{background:linear-gradien (135deg,#faaca8,#dad0ec)}:roo .has-subdued-olive-gradien -background{background:linear-gradien (135deg,#fafae1,#67a671)}:roo .has-a omic-cream-gradien -background{background:linear-gradien (135deg,#fdd79a,#004a59)}:roo .has-nigh shade-gradien -background{background:linear-gradien (135deg,#330968,#31cdcf)}:roo .has-midnigh -gradien -background{background:linear-gradien (135deg,#020381,#2874fc)}:roo {--wp--prese --fon -size--normal:16px;--wp--prese --fon -size--huge:42px}.has-regular-fon -size{fon -size:1em}.has-larger-fon -size{fon -size:2.625em}.has-normal-fon -size{fon -size:var(--wp--prese --fon -size--normal)}.has-huge-fon -size{fon -size:var(--wp--prese --fon -size--huge)}:roo .has- ex -align-cen er{ ex -align:cen er}:roo .has- ex -align-lef { ex -align:lef }:roo .has- ex -align-righ { ex -align:righ }.has-fi - ex {whi e-space:nowrap!impor an }#end-resizable-edi or-sec ion{display:none}.aligncen er{clear:bo h}.i ems-jus ified-lef {jus ify-con en :flex-s ar }.i ems-jus ified-cen er{jus ify-con en :cen er}.i ems-jus ified-righ {jus ify-con en :flex-end}.i ems-jus ified-space-be ween{jus ify-con en :space-be ween}.screen-reader- ex {word-wrap:normal!impor an ;border:0;clip-pa h:inse (50%);heigh :1px;margin:-1px;overflow:hidden;padding:0;posi ion:absolu e;wid h:1px;word-break:normal!impor an }.screen-reader- ex :focus{background-color:#ddd;clip-pa h:none;color:#444;display:block;fon -size:1em;heigh :au o;lef :5px;line-heigh :normal;padding:15px 23px 14px; ex -decora ion:none; op:5px;wid h:au o;z-index:100000}h ml :where(.has-border-color){border-s yle:solid}h ml :where([s yle^=border-color],[s yle*=";border-color"],[s yle*="; border-color"]){border-s yle:solid}h ml :where([s yle^=border- op-color],[s yle*=";border- op-color"],[s yle*="; border- op-color"]){border- op-s yle:solid}h ml :where([s yle^=border-righ -color],[s yle*=";border-righ -color"],[s yle*="; border-righ -color"]){border-righ -s yle:solid}h ml :where([s yle^=border-bo om-color],[s yle*=";border-bo om-color"],[s yle*="; border-bo om-color"]){border-bo om-s yle:solid}h ml :where([s yle^=border-lef -color],[s yle*=";border-lef -color"],[s yle*="; border-lef -color"]){border-lef -s yle:solid}h ml :where([s yle^=border-wid h],[s yle*=";border-wid h"],[s yle*="; border-wid h"]){border-s yle:solid}h ml :where([s yle^=border- op-wid h],[s yle*=";border- op-wid h"],[s yle*="; border- op-wid h"]){border- op-s yle:solid}h ml :where([s yle^=border-righ -wid h],[s yle*=";border-righ -wid h"],[s yle*="; border-righ -wid h"]){border-righ -s yle:solid}h ml :where([s yle^=border-bo om-wid h],[s yle*=";border-bo om-wid h"],[s yle*="; border-bo om-wid h"]){border-bo om-s yle:solid}h ml :where([s yle^=border-lef -wid h],[s yle*=";border-lef -wid h"],[s yle*="; border-lef -wid h"]){border-lef -s yle:solid}h ml :where(img[class*=wp-image-]){heigh :au o;max-wid h:100%}:where(figure){margin:0 0 1em}h ml :where(.is-posi ion-s icky){--wp-admin--admin-bar--posi ion-offse :var(--wp-admin--admin-bar--heigh ,0px)}@media screen and (max-wid h:600px){h ml :where(.is-posi ion-s icky){--wp-admin--admin-bar--posi ion-offse :0px}}
+
+/*# sourceURL=/wp-includes/css/dis /block-library/common.min.css */
+
+
+
+
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has- ex -align-lef [s yle*=wri ing-mode]:where([s yle*=ver ical-lr]),h1.has- ex -align-righ [s yle*=wri ing-mode]:where([s yle*=ver ical-rl]),h2.has- ex -align-lef [s yle*=wri ing-mode]:where([s yle*=ver ical-lr]),h2.has- ex -align-righ [s yle*=wri ing-mode]:where([s yle*=ver ical-rl]),h3.has- ex -align-lef [s yle*=wri ing-mode]:where([s yle*=ver ical-lr]),h3.has- ex -align-righ [s yle*=wri ing-mode]:where([s yle*=ver ical-rl]),h4.has- ex -align-lef [s yle*=wri ing-mode]:where([s yle*=ver ical-lr]),h4.has- ex -align-righ [s yle*=wri ing-mode]:where([s yle*=ver ical-rl]),h5.has- ex -align-lef [s yle*=wri ing-mode]:where([s yle*=ver ical-lr]),h5.has- ex -align-righ [s yle*=wri ing-mode]:where([s yle*=ver ical-rl]),h6.has- ex -align-lef [s yle*=wri ing-mode]:where([s yle*=ver ical-lr]),h6.has- ex -align-righ [s yle*=wri ing-mode]:where([s yle*=ver ical-rl]){ro a e:180deg}
+/*# sourceURL=h ps://lmalloyds.com/wp-includes/blocks/heading/s yle.min.css */
+
+
+
+
+ol,ul{box-sizing:border-box}:roo :where(.wp-block-lis .has-background){padding:1.25em 2.375em}
+/*# sourceURL=h ps://lmalloyds.com/wp-includes/blocks/lis /s yle.min.css */
+
+
+
+
+.is-small- ex {fon -size:.875em}.is-regular- ex {fon -size:1em}.is-large- ex {fon -size:2.25em}.is-larger- ex {fon -size:3em}.has-drop-cap:no (:focus):firs -le er{floa :lef ;fon -size:8.4em;fon -s yle:normal;fon -weigh :100;line-heigh :.68;margin:.05em .1em 0 0; ex - ransform:uppercase}body.r l .has-drop-cap:no (:focus):firs -le er{floa :none;margin-lef :.1em}p.has-drop-cap.has-background{overflow:hidden}:roo :where(p.has-background){padding:1.25em 2.375em}:where(p.has- ex -color:no (.has-link-color)) a{color:inheri }p.has- ex -align-lef [s yle*="wri ing-mode:ver ical-lr"],p.has- ex -align-righ [s yle*="wri ing-mode:ver ical-rl"]{ro a e:180deg}
+/*# sourceURL=h ps://lmalloyds.com/wp-includes/blocks/paragraph/s yle.min.css */
+
+
+
+
+
+
+:roo {--wp--prese --aspec -ra io--square: 1;--wp--prese --aspec -ra io--4-3: 4/3;--wp--prese --aspec -ra io--3-4: 3/4;--wp--prese --aspec -ra io--3-2: 3/2;--wp--prese --aspec -ra io--2-3: 2/3;--wp--prese --aspec -ra io--16-9: 16/9;--wp--prese --aspec -ra io--9-16: 9/16;--wp--prese --color--black: #000000;--wp--prese --color--cyan-bluish-gray: #abb8c3;--wp--prese --color--whi e: #ffffff;--wp--prese --color--pale-pink: #f78da7;--wp--prese --color--vivid-red: #cf2e2e;--wp--prese --color--luminous-vivid-orange: #ff6900;--wp--prese --color--luminous-vivid-amber: #fcb900;--wp--prese --color--ligh -green-cyan: #7bdcb5;--wp--prese --color--vivid-green-cyan: #00d084;--wp--prese --color--pale-cyan-blue: #8ed1fc;--wp--prese --color--vivid-cyan-blue: #0693e3;--wp--prese --color--vivid-purple: #9b51e0;--wp--prese --color--base: #FFFFFF;--wp--prese --color--con ras : #242424;--wp--prese --color--accen -1: #C5143D;--wp--prese --color--accen -2: #373935;--wp--prese --color--al er-base: #F0F0F0;--wp--prese --color--al er-base-1: #FCFCFC;--wp--prese --color--al er-base-2: #F4F4F4;--wp--prese --color--al er-fon : #50524E;--wp--prese --color--al er-fon -1: #BDBDBD;--wp--prese --color--al er-fon -2: #757575;--wp--prese --color--accen -fade: color-mix(in srgb, #560A0A 13%, ransparen );--wp--prese --color--accen - ransparen : color-mix(in srgb, curren Color 0%, ransparen );--wp--prese --gradien --vivid-cyan-blue- o-vivid-purple: linear-gradien (135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--prese --gradien --ligh -green-cyan- o-vivid-green-cyan: linear-gradien (135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--prese --gradien --luminous-vivid-amber- o-luminous-vivid-orange: linear-gradien (135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--prese --gradien --luminous-vivid-orange- o-vivid-red: linear-gradien (135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--prese --gradien --very-ligh -gray- o-cyan-bluish-gray: linear-gradien (135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--prese --gradien --cool- o-warm-spec rum: linear-gradien (135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--prese --gradien --blush-ligh -purple: linear-gradien (135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--prese --gradien --blush-bordeaux: linear-gradien (135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--prese --gradien --luminous-dusk: linear-gradien (135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--prese --gradien --pale-ocean: linear-gradien (135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--prese --gradien --elec ric-grass: linear-gradien (135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--prese --gradien --midnigh : linear-gradien (135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--prese --fon -size--small: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.214), 1.15rem);--wp--prese --fon -size--medium: clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 0.357), 1.5rem);--wp--prese --fon -size--large: clamp(1.5rem, 1.5rem + ((1vw - 0.2rem) * 1.429), 2.5rem);--wp--prese --fon -size--x-large: clamp(2rem, 2rem + ((1vw - 0.2rem) * 1.607), 3.125rem);--wp--prese --fon -size--x-small: 0.875rem;--wp--prese --fon -size--regular: clamp(1.1rem, 1.1rem + ((1vw - 0.2rem) * 0.214), 1.25rem);--wp--prese --fon -size--xx-large: clamp(2.5rem, 2.5rem + ((1vw - 0.2rem) * 2.679), 4.375rem);--wp--prese --fon -family--helve ica-neue-l -pro: Helve ica Neue LT Pro, sans-serif;--wp--prese --spacing--20: clamp(12px, 2.8vw, 30px);--wp--prese --spacing--30: clamp(15px, 3vw, 40px);--wp--prese --spacing--40: clamp(15px, 4vw, 60px);--wp--prese --spacing--50: clamp(20px, 5vw, 80px);--wp--prese --spacing--60: clamp(40px, 8vw, 100px);--wp--prese --spacing--70: clamp(50px, 10vw, 140px);--wp--prese --spacing--80: clamp(60px, 12vw, 180px);--wp--prese --spacing--10: 10px;--wp--prese --shadow--na ural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--prese --shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--prese --shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--prese --shadow--ou lined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--prese --shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-bu on{--wp--prese --dimension--25: 25%;--wp--prese --dimension--50: 50%;--wp--prese --dimension--75: 75%;--wp--prese --dimension--100: 100%;}:roo { --wp--s yle--global--con en -size: 1300px;--wp--s yle--global--wide-size: 1440px; }:where(body) { margin: 0; }.wp-si e-blocks { padding- op: var(--wp--s yle--roo --padding- op); padding-bo om: var(--wp--s yle--roo --padding-bo om); }.has-global-padding { padding-righ : var(--wp--s yle--roo --padding-righ ); padding-lef : var(--wp--s yle--roo --padding-lef ); }.has-global-padding > .alignfull { margin-righ : calc(var(--wp--s yle--roo --padding-righ ) * -1); margin-lef : calc(var(--wp--s yle--roo --padding-lef ) * -1); }.has-global-padding :where(:no (.alignfull.is-layou -flow) > .has-global-padding:no (.wp-block-block, .alignfull)) { padding-righ : 0; padding-lef : 0; }.has-global-padding :where(:no (.alignfull.is-layou -flow) > .has-global-padding:no (.wp-block-block, .alignfull)) > .alignfull { margin-lef : 0; margin-righ : 0; }.wp-si e-blocks > .alignlef { floa : lef ; margin-righ : 2em; }.wp-si e-blocks > .alignrigh { floa : righ ; margin-lef : 2em; }.wp-si e-blocks > .aligncen er { jus ify-con en : cen er; margin-lef : au o; margin-righ : au o; }:where(.wp-si e-blocks) > * { margin-block-s ar : 1.2rem; margin-block-end: 0; }:where(.wp-si e-blocks) > :firs -child { margin-block-s ar : 0; }:where(.wp-si e-blocks) > :las -child { margin-block-end: 0; }:roo { --wp--s yle--block-gap: 1.2rem; }:roo :where(.is-layou -flow) > :firs -child{margin-block-s ar : 0;}:roo :where(.is-layou -flow) > :las -child{margin-block-end: 0;}:roo :where(.is-layou -flow) > *{margin-block-s ar : 1.2rem;margin-block-end: 0;}:roo :where(.is-layou -cons rained) > :firs -child{margin-block-s ar : 0;}:roo :where(.is-layou -cons rained) > :las -child{margin-block-end: 0;}:roo :where(.is-layou -cons rained) > *{margin-block-s ar : 1.2rem;margin-block-end: 0;}:roo :where(.is-layou -flex){gap: 1.2rem;}:roo :where(.is-layou -grid){gap: 1.2rem;}.is-layou -flow > .alignlef {floa : lef ;margin-inline-s ar : 0;margin-inline-end: 2em;}.is-layou -flow > .alignrigh {floa : righ ;margin-inline-s ar : 2em;margin-inline-end: 0;}.is-layou -flow > .aligncen er{margin-lef : au o !impor an ;margin-righ : au o !impor an ;}.is-layou -cons rained > .alignlef {floa : lef ;margin-inline-s ar : 0;margin-inline-end: 2em;}.is-layou -cons rained > .alignrigh {floa : righ ;margin-inline-s ar : 2em;margin-inline-end: 0;}.is-layou -cons rained > .aligncen er{margin-lef : au o !impor an ;margin-righ : au o !impor an ;}.is-layou -cons rained > :where(:no (.alignlef ):no (.alignrigh ):no (.alignfull)){max-wid h: var(--wp--s yle--global--con en -size);margin-lef : au o !impor an ;margin-righ : au o !impor an ;}.is-layou -cons rained > .alignwide{max-wid h: var(--wp--s yle--global--wide-size);}body .is-layou -flex{display: flex;}.is-layou -flex{flex-wrap: wrap;align-i ems: cen er;}.is-layou -flex > :is(*, div){margin: 0;}body .is-layou -grid{display: grid;}.is-layou -grid > :is(*, div){margin: 0;}body{background-color: var(--wp--prese --color--base);color: var(--wp--prese --color--con ras );fon -family: var(--wp--prese --fon -family--helve ica-neue-l -pro);fon -size: var(--wp--prese --fon -size--small);fon -weigh : 400;le er-spacing: 0;line-heigh : 1.4;--wp--s yle--roo --padding- op: 0px;--wp--s yle--roo --padding-righ : var(--wp--prese --spacing--40);--wp--s yle--roo --padding-bo om: 0px;--wp--s yle--roo --padding-lef : var(--wp--prese --spacing--40);}a:where(:no (.wp-elemen -bu on)){color: curren Color;}:roo :where(a:where(:no (.wp-elemen -bu on)):hover){ ex -decora ion: none;}h1, h2, h3, h4, h5, h6{fon -weigh : 300;le er-spacing: 0;line-heigh : 1.2;}h1{fon -size: var(--wp--prese --fon -size--xx-large);fon -weigh : 300;}h2{fon -size: var(--wp--prese --fon -size--x-large);}h3{fon -size: var(--wp--prese --fon -size--large);}h4{fon -size: var(--wp--prese --fon -size--medium);}h5{fon -size: var(--wp--prese --fon -size--regular);le er-spacing: 0.5px;}h6{fon -size: var(--wp--prese --fon -size--small);fon -weigh : 700;le er-spacing: 0.8px;}:roo :where(.wp-elemen -bu on, .wp-block-bu on__link){background-color: var(--wp--prese --color--con ras );border-wid h: 0;color: var(--wp--prese --color--base);fon -family: inheri ;fon -size: var(--wp--prese --fon -size--regular);fon -s yle: inheri ;fon -weigh : inheri ;le er-spacing: inheri ;line-heigh : inheri ;padding- op: 1rem;padding-righ : 2.25rem;padding-bo om: 1rem;padding-lef : 2.25rem; ex -decora ion: none; ex - ransform: inheri ;}:roo :where(.wp-elemen -bu on:hover, .wp-block-bu on__link:hover){background-color: color-mix(in srgb, var(--wp--prese --color--con ras ) 85%, ransparen );border-color: ransparen ;color: var(--wp--prese --color--base);}:roo :where(.wp-elemen -bu on:focus, .wp-block-bu on__link:focus){ou line-color: var(--wp--prese --color--accen -4);ou line-offse : 2px;}:roo :where(.wp-elemen -cap ion, .wp-block-audio figcap ion, .wp-block-embed figcap ion, .wp-block-gallery figcap ion, .wp-block-image figcap ion, .wp-block- able figcap ion, .wp-block-video figcap ion){fon -size: var(--wp--prese --fon -size--small);line-heigh : 1.4;}.has-black-color{color: var(--wp--prese --color--black) !impor an ;}.has-cyan-bluish-gray-color{color: var(--wp--prese --color--cyan-bluish-gray) !impor an ;}.has-whi e-color{color: var(--wp--prese --color--whi e) !impor an ;}.has-pale-pink-color{color: var(--wp--prese --color--pale-pink) !impor an ;}.has-vivid-red-color{color: var(--wp--prese --color--vivid-red) !impor an ;}.has-luminous-vivid-orange-color{color: var(--wp--prese --color--luminous-vivid-orange) !impor an ;}.has-luminous-vivid-amber-color{color: var(--wp--prese --color--luminous-vivid-amber) !impor an ;}.has-ligh -green-cyan-color{color: var(--wp--prese --color--ligh -green-cyan) !impor an ;}.has-vivid-green-cyan-color{color: var(--wp--prese --color--vivid-green-cyan) !impor an ;}.has-pale-cyan-blue-color{color: var(--wp--prese --color--pale-cyan-blue) !impor an ;}.has-vivid-cyan-blue-color{color: var(--wp--prese --color--vivid-cyan-blue) !impor an ;}.has-vivid-purple-color{color: var(--wp--prese --color--vivid-purple) !impor an ;}.has-base-color{color: var(--wp--prese --color--base) !impor an ;}.has-con ras -color{color: var(--wp--prese --color--con ras ) !impor an ;}.has-accen -1-color{color: var(--wp--prese --color--accen -1) !impor an ;}.has-accen -2-color{color: var(--wp--prese --color--accen -2) !impor an ;}.has-al er-base-color{color: var(--wp--prese --color--al er-base) !impor an ;}.has-al er-base-1-color{color: var(--wp--prese --color--al er-base-1) !impor an ;}.has-al er-base-2-color{color: var(--wp--prese --color--al er-base-2) !impor an ;}.has-al er-fon -color{color: var(--wp--prese --color--al er-fon ) !impor an ;}.has-al er-fon -1-color{color: var(--wp--prese --color--al er-fon -1) !impor an ;}.has-al er-fon -2-color{color: var(--wp--prese --color--al er-fon -2) !impor an ;}.has-accen -fade-color{color: var(--wp--prese --color--accen -fade) !impor an ;}.has-accen - ransparen -color{color: var(--wp--prese --color--accen - ransparen ) !impor an ;}.has-black-background-color{background-color: var(--wp--prese --color--black) !impor an ;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--prese --color--cyan-bluish-gray) !impor an ;}.has-whi e-background-color{background-color: var(--wp--prese --color--whi e) !impor an ;}.has-pale-pink-background-color{background-color: var(--wp--prese --color--pale-pink) !impor an ;}.has-vivid-red-background-color{background-color: var(--wp--prese --color--vivid-red) !impor an ;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--prese --color--luminous-vivid-orange) !impor an ;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--prese --color--luminous-vivid-amber) !impor an ;}.has-ligh -green-cyan-background-color{background-color: var(--wp--prese --color--ligh -green-cyan) !impor an ;}.has-vivid-green-cyan-background-color{background-color: var(--wp--prese --color--vivid-green-cyan) !impor an ;}.has-pale-cyan-blue-background-color{background-color: var(--wp--prese --color--pale-cyan-blue) !impor an ;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--prese --color--vivid-cyan-blue) !impor an ;}.has-vivid-purple-background-color{background-color: var(--wp--prese --color--vivid-purple) !impor an ;}.has-base-background-color{background-color: var(--wp--prese --color--base) !impor an ;}.has-con ras -background-color{background-color: var(--wp--prese --color--con ras ) !impor an ;}.has-accen -1-background-color{background-color: var(--wp--prese --color--accen -1) !impor an ;}.has-accen -2-background-color{background-color: var(--wp--prese --color--accen -2) !impor an ;}.has-al er-base-background-color{background-color: var(--wp--prese --color--al er-base) !impor an ;}.has-al er-base-1-background-color{background-color: var(--wp--prese --color--al er-base-1) !impor an ;}.has-al er-base-2-background-color{background-color: var(--wp--prese --color--al er-base-2) !impor an ;}.has-al er-fon -background-color{background-color: var(--wp--prese --color--al er-fon ) !impor an ;}.has-al er-fon -1-background-color{background-color: var(--wp--prese --color--al er-fon -1) !impor an ;}.has-al er-fon -2-background-color{background-color: var(--wp--prese --color--al er-fon -2) !impor an ;}.has-accen -fade-background-color{background-color: var(--wp--prese --color--accen -fade) !impor an ;}.has-accen - ransparen -background-color{background-color: var(--wp--prese --color--accen - ransparen ) !impor an ;}.has-black-border-color{border-color: var(--wp--prese --color--black) !impor an ;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--prese --color--cyan-bluish-gray) !impor an ;}.has-whi e-border-color{border-color: var(--wp--prese --color--whi e) !impor an ;}.has-pale-pink-border-color{border-color: var(--wp--prese --color--pale-pink) !impor an ;}.has-vivid-red-border-color{border-color: var(--wp--prese --color--vivid-red) !impor an ;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--prese --color--luminous-vivid-orange) !impor an ;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--prese --color--luminous-vivid-amber) !impor an ;}.has-ligh -green-cyan-border-color{border-color: var(--wp--prese --color--ligh -green-cyan) !impor an ;}.has-vivid-green-cyan-border-color{border-color: var(--wp--prese --color--vivid-green-cyan) !impor an ;}.has-pale-cyan-blue-border-color{border-color: var(--wp--prese --color--pale-cyan-blue) !impor an ;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--prese --color--vivid-cyan-blue) !impor an ;}.has-vivid-purple-border-color{border-color: var(--wp--prese --color--vivid-purple) !impor an ;}.has-base-border-color{border-color: var(--wp--prese --color--base) !impor an ;}.has-con ras -border-color{border-color: var(--wp--prese --color--con ras ) !impor an ;}.has-accen -1-border-color{border-color: var(--wp--prese --color--accen -1) !impor an ;}.has-accen -2-border-color{border-color: var(--wp--prese --color--accen -2) !impor an ;}.has-al er-base-border-color{border-color: var(--wp--prese --color--al er-base) !impor an ;}.has-al er-base-1-border-color{border-color: var(--wp--prese --color--al er-base-1) !impor an ;}.has-al er-base-2-border-color{border-color: var(--wp--prese --color--al er-base-2) !impor an ;}.has-al er-fon -border-color{border-color: var(--wp--prese --color--al er-fon ) !impor an ;}.has-al er-fon -1-border-color{border-color: var(--wp--prese --color--al er-fon -1) !impor an ;}.has-al er-fon -2-border-color{border-color: var(--wp--prese --color--al er-fon -2) !impor an ;}.has-accen -fade-border-color{border-color: var(--wp--prese --color--accen -fade) !impor an ;}.has-accen - ransparen -border-color{border-color: var(--wp--prese --color--accen - ransparen ) !impor an ;}.has-vivid-cyan-blue- o-vivid-purple-gradien -background{background: var(--wp--prese --gradien --vivid-cyan-blue- o-vivid-purple) !impor an ;}.has-ligh -green-cyan- o-vivid-green-cyan-gradien -background{background: var(--wp--prese --gradien --ligh -green-cyan- o-vivid-green-cyan) !impor an ;}.has-luminous-vivid-amber- o-luminous-vivid-orange-gradien -background{background: var(--wp--prese --gradien --luminous-vivid-amber- o-luminous-vivid-orange) !impor an ;}.has-luminous-vivid-orange- o-vivid-red-gradien -background{background: var(--wp--prese --gradien --luminous-vivid-orange- o-vivid-red) !impor an ;}.has-very-ligh -gray- o-cyan-bluish-gray-gradien -background{background: var(--wp--prese --gradien --very-ligh -gray- o-cyan-bluish-gray) !impor an ;}.has-cool- o-warm-spec rum-gradien -background{background: var(--wp--prese --gradien --cool- o-warm-spec rum) !impor an ;}.has-blush-ligh -purple-gradien -background{background: var(--wp--prese --gradien --blush-ligh -purple) !impor an ;}.has-blush-bordeaux-gradien -background{background: var(--wp--prese --gradien --blush-bordeaux) !impor an ;}.has-luminous-dusk-gradien -background{background: var(--wp--prese --gradien --luminous-dusk) !impor an ;}.has-pale-ocean-gradien -background{background: var(--wp--prese --gradien --pale-ocean) !impor an ;}.has-elec ric-grass-gradien -background{background: var(--wp--prese --gradien --elec ric-grass) !impor an ;}.has-midnigh -gradien -background{background: var(--wp--prese --gradien --midnigh ) !impor an ;}.has-small-fon -size{fon -size: var(--wp--prese --fon -size--small) !impor an ;}.has-medium-fon -size{fon -size: var(--wp--prese --fon -size--medium) !impor an ;}.has-large-fon -size{fon -size: var(--wp--prese --fon -size--large) !impor an ;}.has-x-large-fon -size{fon -size: var(--wp--prese --fon -size--x-large) !impor an ;}.has-x-small-fon -size{fon -size: var(--wp--prese --fon -size--x-small) !impor an ;}.has-regular-fon -size{fon -size: var(--wp--prese --fon -size--regular) !impor an ;}.has-xx-large-fon -size{fon -size: var(--wp--prese --fon -size--xx-large) !impor an ;}.has-helve ica-neue-l -pro-fon -family{fon -family: var(--wp--prese --fon -family--helve ica-neue-l -pro) !impor an ;}
+:roo :where(.wp-block-lis li){margin- op: 0.5rem;}
+/*# sourceURL=global-s yles-inline-css */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+var fe_roo = ["h ps://lmalloyds.com/wp-con en / hemes/lma/asse s/libs/formError/"];
+var homeUrl = ["h ps://lmalloyds.com"];
+var s yleshee Url = ["h ps://lmalloyds.com/wp-con en / hemes/lma"];
+//# sourceURL=common_form-js-ex ra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ #wpadminbar {
+ display: none;
+ }
+ 
+
+
+
+.wp-elemen s-1 a:where(:no (.wp-elemen -bu on)){color:var(--wp--prese --color--accen -1);}
+/*# sourceURL=core-block-suppor s-inline-css */
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+0
+
+ 
+resul s
+
+ 
+
+
+ 
+
+ 
+Show me more resul s
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+Who We Are
+
+
+
+	
+
+Our People
+
+	
+
+		
+
+Leadership
+
+
+		
+
+LMA Board
+
+
+		
+
+Our Teams
+
+		
+
+			
+
+LMA Academy
+
+
+			
+
+Ac uarial
+
+
+			
+
+Claims
+
+
+			
+
+Delega ed Au hori y
+
+
+			
+
+Exposure Managemen 
+
+
+			
+
+Finance
+
+
+			
+
+HR
+
+
+			
+
+Legal
+
+
+			
+
+Marke ing and Communica ions
+
+
+			
+
+Opera ions
+
+
+			
+
+Regula ory
+
+
+			
+
+Risk
+
+
+			
+
+Technology & Securi y
+
+
+			
+
+Underwri ing
+
+
+		
+
+
+
+	
+
+
+
+	
+
+Vacancies a he LMA
+
+
+	
+
+LMA membership
+
+
+	
+
+Our his ory
+
+
+	
+
+Cul ure and values
+
+
+	
+
+LMA Commi ees
+
+
+	
+
+Awards
+
+
+
+
+
+
+
+
+Specialis Areas
+
+
+
+	
+
+Commi ees
+
+
+	
+
+Underwri ing
+
+	
+
+		
+
+Bodily Injury Index
+
+
+	
+
+
+
+	
+
+Claims
+
+
+	
+
+Opera ions
+
+
+	
+
+Risk
+
+
+	
+
+Finance
+
+
+	
+
+Legal
+
+
+	
+
+Wordings
+
+
+	
+
+Regula ory
+
+
+	
+
+HR
+
+
+	
+
+Reinsurance
+
+
+	
+
+Exposure Managemen 
+
+
+	
+
+Ac uarial
+
+
+	
+
+Delega ed Au hori y
+
+
+	
+
+Technology & Securi y
+
+
+
+
+
+
+
+
+LMA Academy
+
+
+
+
+Insigh s & Resources
+
+
+
+	
+
+Ar icles and newsle ers
+
+
+	
+
+Bulle ins
+
+
+	
+
+Emerging risks
+
+
+	
+
+Podcas s and videos
+
+
+	
+
+Press releases
+
+
+	
+
+Quar erly upda es
+
+
+	
+
+Repor s
+
+
+	
+
+Webinars
+
+
+
+
+
+
+
+
+Con ac us
+
+
+
+
+Regis er for an even 
+
+
+
+
+Wordings
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+My Accoun 
+
+ 
+
+ 
+
+ 
+Con ac us
+
+ 
+
+ 
+
+
+ 
+
+
+Who We Are
+
+
+
+
+
+
+Who We Are
+
+
+
+
+
+
+LMA Char er
+
+
+
+
+Awards
+
+
+
+
+LMA membership
+
+
+
+
+Our people
+
+
+
+
+
+Leadership
+
+
+
+
+LMA Board
+
+
+
+
+Our Teams
+
+
+
+
+
+LMA Academy
+
+
+
+
+Ac uarial
+
+
+
+
+Claims
+
+
+
+
+Delega ed Au hori y
+
+
+
+
+Exposure Managemen 
+
+
+
+
+Finance
+
+
+
+
+HR
+
+
+
+
+Legal
+
+
+
+
+Opera ions
+
+
+
+
+Regula ory
+
+
+
+
+Risk
+
+
+
+
+Technology & Securi y
+
+
+
+
+Underwri ing
+
+
+
+
+
+
+
+
+
+
+Media cen re
+
+
+
+
+
+Marke ing and Communica ions Team
+
+
+
+
+Press releases
+
+
+
+
+
+
+
+Vacancies a he LMA
+
+
+
+
+
+
+Our his ory
+
+
+
+
+The LMA: Making he Marke a Be er Place
+
+
+
+
+S ra egic Repor and Financial S a emen s 2024
+
+
+
+
+
+
+
+				 	
+Upcoming Even s
+
+				 
+
+				 
+
+
+
+
+
+Nick Mills Memorial Lec ure: Case Selec ion and Principles of Cervical Surgery in Horses
+
+
+
+14 January 2027
+
+ | London
+
+
+
+
+
+ 
+
+
+	 
+
+	 	
+
+
+
+
+
+
+
+Specialis Areas
+
+
+
+
+
+
+Specialis Areas
+
+
+
+
+
+
+Commi ees
+
+
+
+
+Underwri ing
+
+
+
+
+
+Commi ees
+
+
+
+
+
+Marine
+
+
+
+
+Non-Marine
+
+
+
+
+
+
+
+Bodily Injury Index
+
+
+
+
+
+
+
+Wordings
+
+
+
+
+
+Wordings Commi ee
+
+
+
+
+LMA Guidance for Managing Agen s: 2025 Brazilian Insurance Law Change
+
+
+
+
+Consumer Wordings Guidance
+
+
+
+
+
+
+
+Claims
+
+
+
+
+
+Commi ees
+
+
+
+
+Claims Lead Arrangemen s
+
+
+
+
+Talen 
+
+
+
+
+NexGen Claims Leadership Group Video Series
+
+
+
+
+
+
+
+Opera ions
+
+
+
+
+
+Commi ees
+
+
+
+
+Velone ic rela ionship
+
+
+
+
+
+
+
+Finance
+
+
+
+
+
+Commi ees
+
+
+
+
+
+
+
+
+
+Risk
+
+
+
+
+
+Commi ees
+
+
+
+
+
+
+
+Sus ainabili y
+
+
+
+
+
+Commi ees
+
+
+
+
+Underwri ing he Transi ion
+
+
+
+
+
+
+
+Third Par y Capi al
+
+
+
+
+Legal
+
+
+
+
+
+Commi ees
+
+
+
+
+Legal & Regula ory Radar
+
+
+
+
+Legal and Regula ory/Compliance Useful Documen s
+
+
+
+
+Legal Trainee Wordings Scheme
+
+
+
+
+
+
+
+Regula ory
+
+
+
+
+
+Commi ees
+
+
+
+
+Legal & Regula ory Radar
+
+
+
+
+Legal and Regula ory/Compliance Useful Documen s
+
+
+
+
+Consul a ions
+
+
+
+
+
+
+
+HR
+
+
+
+
+
+Life a he LMA
+
+
+
+
+Vacancies a he LMA
+
+
+
+
+
+
+
+
+
+Exposure Managemen 
+
+
+
+
+Ac uarial
+
+
+
+
+Reinsurance
+
+
+
+
+Delega ed Au hori y
+
+
+
+
+Technology & Securi y
+
+
+
+
+
+
+
+				 	
+Upcoming Even s
+
+				 
+
+				 
+
+
+
+
+
+Nick Mills Memorial Lec ure: Case Selec ion and Principles of Cervical Surgery in Horses
+
+
+
+14 January 2027
+
+ | London
+
+
+
+
+
+ 
+
+
+	 
+
+	 	
+
+
+
+
+
+
+
+LMA Academy
+
+
+
+
+Insigh s & Resources
+
+
+
+
+
+
+Insigh s & Resources
+
+
+
+
+
+
+Ar icles and newsle ers
+
+
+
+
+Bulle ins
+
+
+
+
+Emerging risks
+
+
+
+
+Podcas s and videos
+
+
+
+
+Press releases
+
+
+
+
+Quar erly upda es
+
+
+
+
+
+
+Repor s
+
+
+
+
+Webinars
+
+
+
+
+
+
+
+				 	
+Upcoming Even s
+
+				 
+
+				 
+
+
+
+
+
+Nick Mills Memorial Lec ure: Case Selec ion and Principles of Cervical Surgery in Horses
+
+
+
+14 January 2027
+
+ | London
+
+
+
+
+
+ 
+
+
+	 
+
+	 	
+
+
+
+
+
+
+
+Regis er for an even 
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+My Accoun 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+Search LMA
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+AI adop ion more han doubles across he Lloyd’s marke in 12 mon hs, wi h 93% of survey responden s building governance frameworks
+
+ 
+
+ 
+16 April 2026
+
+ 
+
+
+AI adop ion more han doubles across he Lloyd’s marke in 12 mon hs, wi h 93% of survey responden s building governance frameworks
+
+
+
+
+
+
+
+The Lloyd’s marke is moving from early-s age AI experimen a ion o more s ruc ured, governance-led adop ion
+
+
+
+
+
+
+
+
+
+
+
+
+
+London, 16 April 2026:
+ The Lloyd’s Marke Associa ion (LMA), in collabora ion wi h Barne Waddingham and he LMA 
+Risk Nex Genera ion Commi ee
+, has oday published new findings from i s 
+la es marke survey on ar ificial in elligence (AI) risk managemen 
+.
+
+
+
+
+
+Based on 39 responses from firms represen ing over 60% of Lloyd’s marke s amp capaci y, he findings reveal a significan shif in he marke over he pas 12 mon hs, wi h AI adop ion moving from limi ed experimen a ion o more widespread early-s age deploymen .
+
+
+
+
+
+In 2025, around 50% of firms repor ed limi ed or no AI implemen a ion. Twelve mon hs on, AI is now used across much of he marke , wi h 93% of firms who responded having, or developing, formal AI frameworks o suppor adop ion.
+
+
+
+
+
+This reflec s a clear ransi ion from cau ious explora ion owards more s ruc ured and governed adop ion, wi h firms priori ising oversigh , accoun abili y and risk managemen ahead of large-scale deploymen .
+
+
+
+
+
+Key findings from he survey include:
+
+
+
+
+
+
+
+93% of responden s have, or are developing, an AI framework, wi h 72% already in place and 21% in developmen .
+
+
+
+
+
+All in erviewees emphasised he impor ance of human ownership of ou pu s, wi h over 60% explici ly manda ing human oversigh of AI-genera ed ou pu s.
+
+
+
+
+
+44% assign AI governance o he Chief Technology Officer, while 33% have es ablished dedica ed AI governance commi ees.
+
+
+
+
+
+Da a privacy, cybersecuri y and hird-par y risk are now he leading concerns across he responden s.
+
+
+
+
+
+Talen and skills gaps were iden ified as a key challenge, wi h firms highligh ing he need o build in ernal exper ise o suppor effec ive AI adop ion.
+
+
+
+
+
+
+
+
+AI adop ion accelera es sharply year-on-year
+
+
+
+
+
+
+The survey highligh s a clear s ep change in adop ion across he Lloyd’s marke .
+
+
+
+
+
+In 2025, AI and machine learning adop ion was described as in i s infancy, wi h around 25% of survey responden s repor ing he use of AI.  A year on, here has been s eady progress across a number of func ions such as underwri ing, opera ions and compliance.
+
+
+
+
+
+This grow h is primarily driven by genera ive AI applica ions, such as Cha GPT or Microsof Copilo , and in ernal produc ivi y use cases, including summarisa ion, repor ing and da a processing. Despi e his accelera ion, hese applica ions remain largely focused on efficiency gains, wi h limi ed deploymen in core underwri ing, pricing and claims decision making.
+
+
+
+
+
+
+Governance frameworks become a clear priori y
+
+
+
+
+
+
+A defining shif over he pas year is he rapid developmen of governance frameworks across he marke .
+
+
+
+
+
+Las year’s findings highligh ed concerns around regula ory uncer ain y and he absence of robus AI frameworks. In con ras , he 2026 survey highligh s ha governance is now firmly es ablished as a priori y, wi h he vas majori y of responding firms implemen ing or developing s ruc ured frameworks.
+
+
+
+
+
+Firms are embedding policies, oversigh s ruc ures and con rols ahead of scaled deploymen , reflec ing a more delibera e and risk-aware approach o AI adop ion.
+
+
+
+
+
+Human oversigh also remains cen ral o decision making, wi h over 60% of firms explici ly requiring manda ory review of AI-genera ed ou pu s, ensuring ha AI is used o enhance, ra her han replace, exper judgemen .
+
+
+
+
+
+While progress has been made, accoun abili y and regula ory in egra ion remain areas of ongoing developmen in he marke .
+
+
+
+
+
+
+Da a risk moves o he op of he agenda
+
+
+
+
+
+
+Despi e progress in AI adop ion and governance, he findings also show a clear shif in how firms perceive AI-rela ed risks.
+
+
+
+
+
+In 2025, da a securi y and privacy were no consis en ly ranked among he op priori ies. Compara ively, in 2026, da a privacy, cybersecuri y and hird-par y risk have now emerged as some of he mos prominen concerns across he marke .
+
+
+
+
+
+This reflec s growing awareness of he risks associa ed wi h scaling AI, par icularly around da a handling, hird-par y dependencies and sys em securi y. Around one in four firms s ill rely on general hird-par y risk managemen frameworks, ra her han AI-specific provisions.
+
+
+
+
+
+Concerns around da a quali y, bias and he reliabili y of AI ou pu s remain ongoing, highligh ing he need for con inued inves men in valida ion, es ing and assurance as use cases evolve.
+
+
+
+
+
+
+
+Sanjiv Sharma, Head of Ac uarial and Exposure Managemen a he Lloyd’s Marke Associa ion, said:
+
+
+ 
+“AI adop ion across he Lloyd’s marke has accelera ed quickly over he pas 12 mon hs, bu wha ’s encouraging is ha governance is being buil alongside i , ra her han af er he fac , wi h over 93% of hose surveyed having a framework in place or being developed. Wha he survey clearly highligh s is ha he marke is s ill early in i s journey, bu he founda ions for responsible adop ion are clearly being pu in place.
+
+
+
+
+
+There is no clear consensus across he marke on where responsibili y for AI governance should si , wi h firms adop ing a range of approaches across echnology, risk and compliance func ions.”
+
+
+
+
+
+
+
+Wan Heah, Par ner and Head of General Insurance a Barne Waddingham, added:
+
+ “The marke is moving pas experimen a ion and owards a more disciplined use of AI, wi h governance, da a pro ec ion and valida ion now firmly in focus. The real es is ensuring hese frameworks keep pace as AI applica ions become more complex.
+
+
+
+
+
+There is no single blueprin for AI governance. Firms need o s rike a careful balance be ween risk and oppor uni y and pu in place prac ical, robus risk managemen s ra egies o suppor responsible adop ion.”
+
+
+
+
+
+
+No es o edi ors
+
+
+
+
+
+
+The 2026 survey builds on he LMA’s 2025 discussion paper, 
+
+Ar ificial In elligence and he Lloyd’s Ac uary: A Snapsho of Oppor uni y and Risk
+
+ which found ha around 50% of survey responden s had limi ed or no AI implemen a ion, reflec ing he early s age of adop ion a ha ime.
+
+
+
+
+
+This survey is based on 39 survey responses, represen ing over 60% of Lloyd’s marke s amp capaci y, suppor ed by 11 in-dep h in erviews wi h senior marke prac i ioners.
+
+
+
+
+
+ENDS
+
+
+
+
+
+
+Media rela ions con ac s
+
+
+
+
+
+
+
+LMA:
+
+
+
+
+
+
+Carole Por er, Head of Marke ing and Communica ions
+
+
+
+
+
++44 20 3307 3947 | 
+carole.por er@lmalloyds.com
+
+
+
+
+
+
+
+Omnia Par ners:
+
+
+
+
+
+
+Will Whi e, Par ner
+
+
+
+
+
++44 777 155 247 | 
+will.whi e@weareomniapar ners.com
+
+
+
+
+
+
+
+Abou he Lloyd’s Marke Associa ion
+
+
+
+
+
+
+The Lloyd’s Marke Associa ion (LMA) exis s a he very hear of Lloyd’s, a world-leading global marke place for complex risk where solu ions o challenges are delivered every day. 59 Lloyd’s managing agen s and members’ agen s are members of he LMA.
+
+
+
+
+
+We represen our members’ in eres s o organisa ions including governmen s, regula ors, and he marke ’s cen ral suppor ing body, he Corpora ion of Lloyd’s. We provide professional and echnical exper ise in areas ranging from model policy wordings o he implemen a ion of innova ive echnologies. We connec wi h our members o iden ify and resolve issues facing he marke , and work in par nership wi h Lloyd’s and he o her marke associa ions o influence ini ia ives and ou comes. We opera e he marke ’s mos comprehensive echnical educa ion service, he LMA Academy. For more informa ion visi : 
+www.lmalloyds.com
+.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Rela ed Pos s
+
+ 
+
+ 
+
+ 
+ 
+
+LMA and IUA announce 2027 commi ee elec ion resul s
+
+ 
+
+ 
+ 
+15 December 2026
+
+
+
+
+ 
+ 
+
+LMA publishes new US Acciden and Sickness model policy
+
+ 
+
+ 
+ 
+14 December 2026
+
+
+
+
+ 
+ 
+
+LMA launches clima e scenario analysis playbook for insurers
+
+ 
+
+ 
+ 
+08 December 2026
+
+
+
+
+ 
+ 
+
+Legal and Regula ory Upda e, November 2026
+
+ 
+
+ 
+ 
+30 November 2026
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+	
+
+		
+
+			
+
+				
+
+
+
+				
+
+
+			
+
+			
+
+				
+Naviga ion
+
+				
+
+
+
+Who We Are
+
+
+
+
+Specialis Areas
+
+
+
+
+LMA Academy
+
+
+
+
+Insigh s
+
+
+
+
+Even s
+
+
+
+
+Con ac us
+
+
+
+
+			
+
+			
+
+				
+Legal
+
+				
+
+
+
+Condi ions of use
+
+
+
+
+Privacy and Cookies No ice
+
+
+
+
+Compe i ion Guidance
+
+
+
+
+			
+
+			
+
+				
+Social
+
+				
+
+					
+
+LinkedIn
+
+
+				
+
+			
+
+			
+
+				
+S ay Connec ed
+
+				
+Join our mailing lis o s ay up- o-da e wi h LMA news, exclusive insigh s and even s.
+
+				 
+My accoun 
+
+ 				
+
+					
+
+					
+
+					
+
+
+					
+
+						
+
+						
+
+					
+
+				
+ -->
+			
+
+		
+
+
+		
+
+			
+
+				© Lloyd's Marke Associa ion 2026			
+
+			
+
+				Regis ered in England number 2571285 
+
+VAT regis ra ion number 245324967			
+
+		
+
+	
+
+
+
+
+
+
+
+	
+
+		
+
+
+		
+
+			
+
+			
+
+			
+
+				Incorrec password. Please ry again.
+			
+
+			
+Submi 
+
+		
+
+	
+
+
+
+
+
+{"prefe ch":[{"source":"documen ","where":{"and":[{"href_ma ches":"/*"},{"no ":{"href_ma ches":["/wp-*.php","/wp-admin/*","/wp-con en /uploads/*","/wp-con en /*","/wp-con en /plugins/*","/wp-con en / hemes/lma/*","/* ?(.+)"]}},{"no ":{"selec or_ma ches":"a[rel~= "nofollow "]"}},{"no ":{"selec or_ma ches":".no-prefe ch, .no-prefe ch a"}}]},"eagerness":"conserva ive"}]}
+
+
+
+
+var si eConfig = {"wpLoginUrl":"h ps://lmalloyds.com/wp-login.php"};
+//# sourceURL=pro ec edPasswordModal-js-ex ra
+
+
+
+
+
+
+
+var pvrAjax = {"url":"h ps://lmalloyds.com/wp-admin/admin-ajax.php","si e_url":"h ps://lmalloyds.com","nonce":"9cf2fa2141"};
+var imisCons an s = {"myAccLink":"h ps://my.lmalloyds.com/WP/Accoun Page"};
+var ln_vars = {"m_before_send":"Please check he fields marked by error sign before form sending.","m_send_wi h_error":"Message was sen , bu some errors was happend:","m_success_send":"Message sen successfully.","m_field_required":"This field is required","m_no _valid_email":"No valid email","m_no _valid_number":"No valid number","m_min_val":"Min value is ","m_max_val":"Max value is ","m_no _valid_val_only_digi s":"No valid value, only digi s required","m_check_required":"This field is required o be checked","m_max_file_size":"Maximum allowed size is 2GB.","m_files_forma ":"Only PDF, TXT, PNG, GIF, CSV, HTML, SVG & ZIP files are allowed o upload.","m_val_required":"Value is required","m_no _valid_phone":"No valid phone number","m_no _valid_phone_only_digi s":"No valid phone number, only digi s required","m_password_forma ":"Password (UpperCase, LowerCase, Number and min 6 Chars)","m_no _eq_pass":"Passwords is no equal","m_sm hg_wrong":"Some hing wrong.","m_bo _suspec ":"Suspicious ac ivi y from your IP. u003Cbr / u003EPlease ry la er."};
+//# sourceURL=common-js-ex ra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{"baseUrl":"h ps://s.w.org/images/core/emoji/17.0.2/72x72/","ex ":".png","svgUrl":"h ps://s.w.org/images/core/emoji/17.0.2/svg/","svgEx ":".svg","source":{"conca emoji":"h ps://lmalloyds.com/wp-includes/js/wp-emoji-release.min.js?ver=a9c1259c97e8ea8fd7eb370252f91102"}}
+
+
+
+
+/*! This file is au o-genera ed */
+var e="scrip #wp-emoji-se ings", =documen .querySelec or(e);if(!( ins anceof HTMLScrip Elemen )) hrow new Error("Elemen missing: "+e);cons r=JSON.parse( . ex ),s=(window._wpemojiSe ings=r,"wpEmojiSe ingsSuppor s"),o=["flag","emoji"];func ion i(e){ ry{var ={suppor Tes s:e, imes amp:(new Da e).valueOf()};sessionS orage.se I em(s,JSON.s ringify( ))}ca ch(e){}}func ion c(e, ,n){e.clearRec (0,0,e.canvas.wid h,e.canvas.heigh ),e.fillTex ( ,0,0); =new Uin 32Array(e.ge ImageDa a(0,0,e.canvas.wid h,e.canvas.heigh ).da a);e.clearRec (0,0,e.canvas.wid h,e.canvas.heigh ),e.fillTex (n,0,0);cons r=new Uin 32Array(e.ge ImageDa a(0,0,e.canvas.wid h,e.canvas.heigh ).da a);re urn .every((e, )=>e===r[ ])}func ion p(e, ){e.clearRec (0,0,e.canvas.wid h,e.canvas.heigh ),e.fillTex ( ,0,0);var n=e.ge ImageDa a(16,16,1,1);for(le e=0;e
+{o[e]= (s,e,n,r)}),o}func ion a(e){var =documen .crea eElemen ("scrip "); .src=e, .defer=!0,documen .head.appendChild( )}r.suppor s={every hing:!0,every hingExcep Flag:!0},new Promise( =>{le n=func ion(){ ry{var e=JSON.parse(sessionS orage.ge I em(s));if("objec "== ypeof e&&"number"== ypeof e. imes amp&&(new Da e).valueOf()
+{i(n=e.da a),a. ermina e(), (n)})}ca ch(e){}i(n=f(o,u,c,p))} (n)}). hen(e=>{for(cons n in e)r.suppor s[n]=e[n],r.suppor s.every hing=r.suppor s.every hing&&r.suppor s[n],"flag"!==n&&(r.suppor s.every hingExcep Flag=r.suppor s.every hingExcep Flag&&r.suppor s[n]);var ;r.suppor s.every hingExcep Flag=r.suppor s.every hingExcep Flag&&!r.suppor s.flag,r.suppor s.every hing||(( =r.source||{}).conca emoji?a( .conca emoji): .wpemoji&& . wemoji&&(a( . wemoji),a( .wpemoji)))});
+//# sourceURL=h ps://lmalloyds.com/wp-includes/js/wp-emoji-loader.min.js

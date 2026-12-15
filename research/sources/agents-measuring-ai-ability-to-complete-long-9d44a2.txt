@@ -1,0 +1,1509 @@
+documen .documen Elemen .classLis .add('js');
+ 
+[2503.14499] Measuring AI Abili y o Comple e Long Sof ware Tasks
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Skip o main con en 
+
+ 
+ 
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+ 
+Submi 
+
+ 
+Dona e
+
+ 
+
+
+ 
+Log in
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+Search arXiv
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Press En er o search · 
+Advanced search
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+-->
+
+
+ 
+
+ 
+
+ 
+Compu er Science > Ar ificial In elligence
+
+ 
+
+
+ 
+
+ 
+arXiv:2503.14499
+ (cs)
+ 
+
+
+
+
+
+ 
+
+ 
+
+ [Submi ed on 18 Mar 2025 (
+v1
+), las revised 10 Jul 2026 ( his version, v4)]
+
+ 
+
+Ti le:
+Measuring AI Abili y o Comple e Long Sof ware Tasks
+
+ 
+
+Au hors:
+
+Thomas Kwa
+, 
+Ben Wes 
+, 
+Joel Becker
+, 
+Amy Deng
+, 
+Ka haryn Garcia
+, 
+Max Hasin
+, 
+Sami Jawhar
+, 
+Megan Kinnimen 
+, 
+Na e Rush
+, 
+Sydney Von Arx
+, 
+Ryan Bloom
+, 
+Thomas Broadley
+, 
+Haoxing Du
+, 
+Brian Goodrich
+, 
+Nikola Jurkovic
+, 
+Luke Harold Miles
+, 
+Seraphina Nix
+, 
+Tao Lin
+, 
+Chris Pain er
+, 
+Neev Parikh
+, 
+David Rein
+, 
+Lucas Jun Koba Sa o
+, 
+Hjalmar Wijk
+, 
+Daniel M. Ziegler
+, 
+Elizabe h Barnes
+, 
+Lawrence Chan
+
+ 
+View a PDF of he paper i led Measuring AI Abili y o Comple e Long Sof ware Tasks, by Thomas Kwa and 25 o her au hors
+
+ 
+View PDF
+
+ 
+HTML (experimen al)
+
+
+
+
+ 
+
+ 
+Abs rac :
+Despi e rapid progress on AI benchmarks, he real-world meaning of benchmark performance remains unclear. To quan ify he capabili ies of AI sys ems in erms of human capabili ies, we propose a new me ric: 50%- ask-comple ion ime horizon. This is he ime humans ypically ake o comple e asks ha AI models can comple e wi h 50% success ra e. We firs imed humans wi h relevan domain exper ise on a combina ion of RE-Bench, HCAST, and 66 novel shor er asks. On hese asks, curren fron ier AI models such as Claude 3.7 Sonne have a 50% ime horizon of around 50 minu es. Fur hermore, fron ier AI ime horizon has been doubling approxima ely every seven mon hs since 2019, hough he rend may have accelera ed in 2024. The increase in AI models' ime horizons seems o be primarily driven by grea er reliabili y and abili y o adap o mis akes, combined wi h be er logical reasoning and ool use capabili ies. We discuss he limi a ions of our resul s -- including heir degree of ex ernal validi y -- and he implica ions of increased au onomy for dangerous capabili ies. If hese resul s generalize o real-world sof ware asks, ex rapola ion of his rend predic s ha wi hin 5 years, AI sys ems will be capable of au oma ing many sof ware asks ha curren ly ake humans a mon h.
+ 
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+Commen s:
+
+ 
+v4: added Chris Pain er as lis ed au hor, consis en wi h lis ing in he pdf
+
+ 
+
+
+
+ 
+Subjec s:
+
+ 
+
+ 
+Ar ificial In elligence (cs.AI)
+; Machine Learning (cs.LG)
+
+ 
+
+
+ 
+Ci e as:
+
+ 
+
+
+arXiv:2503.14499
+ [cs.AI]
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+(or 
+
+ 
+arXiv:2503.14499v4
+ [cs.AI]
+ for his version)
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+h ps://doi.org/10.48550/arXiv.2503.14499
+
+
+ 
+
+ 
+
+
+
+
+ 
+Focus o learn more
+
+ 
+
+ 
+
+ 
+
+ 
+
+ arXiv-issued DOI via Da aCi e
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+Journal reference:
+
+ 
+NeurIPS 2025
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+Submission his ory
+ From: Thomas Kwa [
+view email
+] 
+ 
+
+[v1]
+
+
+ Tue, 18 Mar 2025 17:59:31 UTC (27,258 KB)
+
+ 
+
+[v2]
+
+
+ Sun, 30 Mar 2025 17:53:28 UTC (27,258 KB)
+
+ 
+
+[v3]
+
+
+ Wed, 25 Feb 2026 02:20:56 UTC (6,625 KB)
+
+ 
+[v4]
+
+ Fri, 10 Jul 2026 21:48:09 UTC (6,625 KB)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Full- ex links:
+
+ 
+Access Paper:
+
+ 
+
+ 
+
+View a PDF of he paper i led Measuring AI Abili y o Comple e Long Sof ware Tasks, by Thomas Kwa and 25 o her au hors
+
+
+View PDF
+
+
+
+HTML (experimen al)
+
+
+
+TeX Source
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+view license
+
+ 
+
+
+ 
+
+ 
+ 
+
+ 
+Curren browse con ex :
+
+ 
+cs.AI
+
+
+ 
+
+
+
+ 
+< prev
+
+ 
+
+ 
+  |  
+ 
+
+ 
+nex  >
+
+ 
+
+
+ 
+
+
+ 
+new
+
+ 
+ | 
+
+ 
+recen 
+
+ 
+ | 
+
+2025-03
+
+ 
+
+
+ Change o browse by:
+ 
+
+ 
+cs
+
+
+ 
+cs.LG
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+References & Ci a ions
+
+ 
+
+ 
+
+NASA ADS
+
+
+
+Google Scholar
+
+
+ 
+
+Seman ic Scholar
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+expor BibTeX ci a ion
+
+ 
+Loading...
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+BibTeX forma ed ci a ion
+
+ 
+×
+
+ 
+
+ 
+
+ 
+loading...
+
+ 
+
+ 
+
+ 
+Da a provided by: 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+Bookmark
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+Bibliographic Tools
+
+ 
+
+ 
+Bibliographic and Ci a ion Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Bibliographic Explorer Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Bibliographic Explorer
+ 
+(
+Wha is he Explorer?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Connec ed Papers Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Connec ed Papers
+ 
+(
+Wha is Connec ed Papers?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Li maps Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Li maps
+ 
+(
+Wha is Li maps?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+sci e.ai Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+sci e Smar Ci a ions
+ 
+(
+Wha are Smar Ci a ions?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Code, Da a, Media
+
+ 
+
+ 
+Code, Da a and Media Associa ed wi h his Ar icle
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+alphaXiv Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+alphaXiv
+ 
+(
+Wha is alphaXiv?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Links o Code Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Ca alyzeX Code Finder for Papers
+ 
+(
+Wha is Ca alyzeX?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+DagsHub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+DagsHub
+ 
+(
+Wha is DagsHub?
+)
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Go i Pub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Go i .pub
+ 
+(
+Wha is Go i Pub?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Huggingface Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face
+ 
+(
+Wha is Huggingface?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ScienceCas Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+ScienceCas 
+ 
+(
+Wha is ScienceCas ?
+)
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Replica e Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Replica e
+ 
+(
+Wha is Replica e?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face Spaces
+ 
+(
+Wha is Spaces?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+TXYZ.AI
+ 
+(
+Wha is TXYZ.AI?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Rela ed Papers
+
+ 
+
+ 
+Recommenders and Search Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Link o Influence Flower
+
+ 
+
+ 
+
+ 
+
+ 
+Influence Flower
+ 
+(
+Wha are Influence Flowers?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Core recommender oggle
+
+ 
+
+ 
+
+ 
+
+ 
+CORE Recommender
+ 
+(
+Wha is CORE?
+)
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+Au hor
+
+
+ 
+
+Venue
+
+
+ 
+
+Ins i u ion
+
+
+ 
+
+Topic
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Abou arXivLabs
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+arXivLabs: experimen al projec s wi h communi y collabora ors
+
+ 
+arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
+
+ 
+Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
+
+ 
+Have an idea for a projec ha will add value for arXiv's communi y? 
+
+Learn more abou arXivLabs
+
+.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+Which au hors of his paper are endorsers?
+ |
+ 
+Disable Ma hJax
+ (
+Wha is Ma hJax?
+)
+ 
+
+
+ 
+
+ 
+ma hjaxToggle();
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ We gra efully acknowledge suppor from
+ our 
+major funders
+,
+ 
+
+member ins i u ions
+
+
+, 
+
+
+,
+ and all con ribu ors.
+ 
+
+ 
+
+ 
+Abou 
+
+ 
+·
+
+ 
+Help
+
+ 
+·
+
+ 
+Con ac 
+
+ 
+·
+
+ 
+Subscribe
+
+ 
+·
+
+ 
+Copyrigh 
+
+ 
+·
+
+ 
+Privacy
+
+ 
+·
+
+ 
+Accessibili y
+
+ 
+·
+
+ 
+Opera ional S a us
+ (opens in new ab)
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Major funding suppor from

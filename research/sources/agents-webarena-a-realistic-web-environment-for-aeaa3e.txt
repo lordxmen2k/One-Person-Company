@@ -1,0 +1,1457 @@
+documen .documen Elemen .classLis .add('js');
+ 
+[2307.13854] WebArena: A Realis ic Web Environmen for Building Au onomous Agen s
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Skip o main con en 
+
+ 
+ 
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+ 
+Submi 
+
+ 
+Dona e
+
+ 
+
+
+ 
+Log in
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+Search arXiv
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Press En er o search · 
+Advanced search
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+-->
+
+
+ 
+
+ 
+
+ 
+Compu er Science > Ar ificial In elligence
+
+ 
+
+
+ 
+
+ 
+arXiv:2307.13854
+ (cs)
+ 
+
+
+
+
+
+ 
+
+ 
+
+ [Submi ed on 25 Jul 2023 (
+v1
+), las revised 16 Apr 2024 ( his version, v4)]
+
+ 
+
+Ti le:
+WebArena: A Realis ic Web Environmen for Building Au onomous Agen s
+
+ 
+
+Au hors:
+
+Shuyan Zhou
+, 
+Frank F. Xu
+, 
+Hao Zhu
+, 
+Xuhui Zhou
+, 
+Rober Lo
+, 
+Abishek Sridhar
+, 
+Xianyi Cheng
+, 
+Tianyue Ou
+, 
+Yona an Bisk
+, 
+Daniel Fried
+, 
+Uri Alon
+, 
+Graham Neubig
+
+ 
+View a PDF of he paper i led WebArena: A Realis ic Web Environmen for Building Au onomous Agen s, by Shuyan Zhou and 11 o her au hors
+
+ 
+View PDF
+
+ 
+HTML (experimen al)
+
+
+
+
+ 
+
+ 
+Abs rac :
+Wi h advances in genera ive AI, here is now po en ial for au onomous agen s o manage daily asks via na ural language commands. However, curren agen s are primarily crea ed and es ed in simplified syn he ic environmen s, leading o a disconnec wi h real-world scenarios. In his paper, we build an environmen for language-guided agen s ha is highly realis ic and reproducible. Specifically, we focus on agen s ha perform asks on he web, and crea e an environmen wi h fully func ional websi es from four common domains: e-commerce, social forum discussions, collabora ive sof ware developmen , and con en managemen . Our environmen is enriched wi h ools (e.g., a map) and ex ernal knowledge bases (e.g., user manuals) o encourage human-like ask-solving. Building upon our environmen , we release a se of benchmark asks focusing on evalua ing he func ional correc ness of ask comple ions. The asks in our benchmark are diverse, long-horizon, and designed o emula e asks ha humans rou inely perform on he in erne . We experimen wi h several baseline agen s, in egra ing recen echniques such as reasoning before ac ing. The resul s demons ra e ha solving complex asks is challenging: our bes GPT-4-based agen only achieves an end- o-end ask success ra e of 14.41%, significan ly lower han he human performance of 78.24%. These resul s highligh he need for fur her developmen of robus agen s, ha curren s a e-of- he-ar large language models are far from perfec performance in hese real-life asks, and ha WebArena can be used o measure such progress.
+ 
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+Commen s:
+
+ 
+Our code, da a, environmen reproduc ion resources, and video demons ra ions are publicly available a 
+ his h ps URL
+
+
+ 
+
+
+
+ 
+Subjec s:
+
+ 
+
+ 
+Ar ificial In elligence (cs.AI)
+; Compu a ion and Language (cs.CL); Machine Learning (cs.LG)
+
+ 
+
+
+ 
+Ci e as:
+
+ 
+
+
+arXiv:2307.13854
+ [cs.AI]
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+(or 
+
+ 
+arXiv:2307.13854v4
+ [cs.AI]
+ for his version)
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+h ps://doi.org/10.48550/arXiv.2307.13854
+
+
+ 
+
+ 
+
+
+
+
+ 
+Focus o learn more
+
+ 
+
+ 
+
+ 
+
+ 
+
+ arXiv-issued DOI via Da aCi e
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+Submission his ory
+ From: Shuyan Zhou [
+view email
+] 
+ 
+
+[v1]
+
+
+ Tue, 25 Jul 2023 22:59:32 UTC (9,497 KB)
+
+ 
+
+[v2]
+
+
+ Tue, 24 Oc 2023 03:19:22 UTC (8,751 KB)
+
+ 
+
+[v3]
+
+
+ Wed, 25 Oc 2023 01:56:14 UTC (8,751 KB)
+
+ 
+[v4]
+
+ Tue, 16 Apr 2024 15:13:18 UTC (9,472 KB)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Full- ex links:
+
+ 
+Access Paper:
+
+ 
+
+ 
+
+View a PDF of he paper i led WebArena: A Realis ic Web Environmen for Building Au onomous Agen s, by Shuyan Zhou and 11 o her au hors
+
+
+View PDF
+
+
+
+HTML (experimen al)
+
+
+
+TeX Source
+ 
+
+
+
+ 
+
+view license
+
+
+ 
+
+ 
+ 
+
+ 
+Curren browse con ex :
+
+ 
+cs.AI
+
+
+ 
+
+
+
+ 
+< prev
+
+ 
+
+ 
+  |  
+ 
+
+ 
+nex  >
+
+ 
+
+
+ 
+
+
+ 
+new
+
+ 
+ | 
+
+ 
+recen 
+
+ 
+ | 
+
+2023-07
+
+ 
+
+
+ Change o browse by:
+ 
+
+ 
+cs
+
+
+ 
+cs.CL
+
+
+ 
+cs.LG
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+References & Ci a ions
+
+ 
+
+ 
+
+NASA ADS
+
+
+
+Google Scholar
+
+
+ 
+
+Seman ic Scholar
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+expor BibTeX ci a ion
+
+ 
+Loading...
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+BibTeX forma ed ci a ion
+
+ 
+×
+
+ 
+
+ 
+
+ 
+loading...
+
+ 
+
+ 
+
+ 
+Da a provided by: 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+Bookmark
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+Bibliographic Tools
+
+ 
+
+ 
+Bibliographic and Ci a ion Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Bibliographic Explorer Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Bibliographic Explorer
+ 
+(
+Wha is he Explorer?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Connec ed Papers Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Connec ed Papers
+ 
+(
+Wha is Connec ed Papers?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Li maps Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Li maps
+ 
+(
+Wha is Li maps?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+sci e.ai Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+sci e Smar Ci a ions
+ 
+(
+Wha are Smar Ci a ions?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Code, Da a, Media
+
+ 
+
+ 
+Code, Da a and Media Associa ed wi h his Ar icle
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+alphaXiv Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+alphaXiv
+ 
+(
+Wha is alphaXiv?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Links o Code Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Ca alyzeX Code Finder for Papers
+ 
+(
+Wha is Ca alyzeX?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+DagsHub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+DagsHub
+ 
+(
+Wha is DagsHub?
+)
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Go i Pub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Go i .pub
+ 
+(
+Wha is Go i Pub?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Huggingface Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face
+ 
+(
+Wha is Huggingface?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ScienceCas Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+ScienceCas 
+ 
+(
+Wha is ScienceCas ?
+)
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Replica e Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Replica e
+ 
+(
+Wha is Replica e?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face Spaces
+ 
+(
+Wha is Spaces?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+TXYZ.AI
+ 
+(
+Wha is TXYZ.AI?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Rela ed Papers
+
+ 
+
+ 
+Recommenders and Search Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Link o Influence Flower
+
+ 
+
+ 
+
+ 
+
+ 
+Influence Flower
+ 
+(
+Wha are Influence Flowers?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Core recommender oggle
+
+ 
+
+ 
+
+ 
+
+ 
+CORE Recommender
+ 
+(
+Wha is CORE?
+)
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+Au hor
+
+
+ 
+
+Venue
+
+
+ 
+
+Ins i u ion
+
+
+ 
+
+Topic
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Abou arXivLabs
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+arXivLabs: experimen al projec s wi h communi y collabora ors
+
+ 
+arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
+
+ 
+Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
+
+ 
+Have an idea for a projec ha will add value for arXiv's communi y? 
+
+Learn more abou arXivLabs
+
+.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+Which au hors of his paper are endorsers?
+ |
+ 
+Disable Ma hJax
+ (
+Wha is Ma hJax?
+)
+ 
+
+
+ 
+
+ 
+ma hjaxToggle();
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ We gra efully acknowledge suppor from
+ our 
+major funders
+,
+ 
+
+member ins i u ions
+
+
+, 
+
+
+,
+ and all con ribu ors.
+ 
+
+ 
+
+ 
+Abou 
+
+ 
+·
+
+ 
+Help
+
+ 
+·
+
+ 
+Con ac 
+
+ 
+·
+
+ 
+Subscribe
+
+ 
+·
+
+ 
+Copyrigh 
+
+ 
+·
+
+ 
+Privacy
+
+ 
+·
+
+ 
+Accessibili y
+
+ 
+·
+
+ 
+Opera ional S a us
+ (opens in new ab)
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Major funding suppor from

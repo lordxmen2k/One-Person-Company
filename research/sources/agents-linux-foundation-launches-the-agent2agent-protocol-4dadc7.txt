@@ -1,0 +1,2284 @@
+Linux Founda ion Launches he Agen 2Agen Pro ocol Projec o Enable Secure, In elligen Communica ion Be ween AI Agen s
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+
+a.c a_bu on{-moz-box-sizing:con en -box !impor an ;-webki -box-sizing:con en -box !impor an ;box-sizing:con en -box !impor an ;ver ical-align:middle}.hs-breadcrumb-menu{lis -s yle- ype:none;margin:0px 0px 0px 0px;padding:0px 0px 0px 0px}.hs-breadcrumb-menu-i em{floa :lef ;padding:10px 0px 10px 10px}.hs-breadcrumb-menu-divider:before{con en :'›';padding-lef :10px}.hs-fea ured-image-link{border:0}.hs-fea ured-image{floa :righ ;margin:0 0 20px 20px;max-wid h:50%}@media (max-wid h: 568px){.hs-fea ured-image{floa :none;margin:0;wid h:100%;max-wid h:100%}}.hs-screen-reader- ex {clip:rec (1px, 1px, 1px, 1px);heigh :1px;overflow:hidden;posi ion:absolu e !impor an ;wid h:1px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ .sec ion--module_165707532951021 .social-links__icon {
+ background-color: rgba(255, 255, 255,1.0);
+ border-radius: 0px;
+ }
+ .sec ion--module_165707532951021 .social-links__icon svg {
+ fill: #0094FF;
+ heigh : 32px;
+ wid h: 32px;
+ }
+ .sec ion--module_165707532951021 .social-links__icon:hover,
+ .sec ion--module_165707532951021 .social-links__icon:focus,
+ .sec ion--module_165707532951021 .social-links__icon:ac ive {
+ background-color: rgba(0, 148, 255,1.0);
+ }
+ .sec ion--module_165707532951021 .social-links__icon:hover svg,
+ .sec ion--module_165707532951021 .social-links__icon:focus svg,
+ .sec ion--module_165707532951021 .social-links__icon:ac ive svg {
+ fill: #ffffff;
+ }
+
+
+
+
+
+
+
+ @fon -face {
+ fon -family: "Robo o Slab";
+ fon -weigh : 400;
+ fon -s yle: normal;
+ fon -display: swap;
+ src: url("/_hcms/googlefon s/Robo o_Slab/regular.woff2") forma ("woff2"), url("/_hcms/googlefon s/Robo o_Slab/regular.woff") forma ("woff");
+ }
+ @fon -face {
+ fon -family: "Robo o Slab";
+ fon -weigh : 700;
+ fon -s yle: normal;
+ fon -display: swap;
+ src: url("/_hcms/googlefon s/Robo o_Slab/700.woff2") forma ("woff2"), url("/_hcms/googlefon s/Robo o_Slab/700.woff") forma ("woff");
+ }
+ @fon -face {
+ fon -family: "Robo o Slab";
+ fon -weigh : 300;
+ fon -s yle: normal;
+ fon -display: swap;
+ src: url("/_hcms/googlefon s/Robo o_Slab/300.woff2") forma ("woff2"), url("/_hcms/googlefon s/Robo o_Slab/300.woff") forma ("woff");
+ }
+ @fon -face {
+ fon -family: "Open Sans";
+ fon -weigh : 400;
+ fon -s yle: normal;
+ fon -display: swap;
+ src: url("/_hcms/googlefon s/Open_Sans/regular.woff2") forma ("woff2"), url("/_hcms/googlefon s/Open_Sans/regular.woff") forma ("woff");
+ }
+ @fon -face {
+ fon -family: "Open Sans";
+ fon -weigh : 700;
+ fon -s yle: normal;
+ fon -display: swap;
+ src: url("/_hcms/googlefon s/Open_Sans/700.woff2") forma ("woff2"), url("/_hcms/googlefon s/Open_Sans/700.woff") forma ("woff");
+ }
+
+
+
+ 
+
+{
+ "mainEn i yOfPage" : {
+ "@ ype" : "WebPage",
+ "@id" : "h ps://www.linuxfounda ion.org/press/linux-founda ion-launches- he-agen 2agen -pro ocol-projec - o-enable-secure-in elligen -communica ion-be ween-ai-agen s"
+ },
+ "au hor" : {
+ "name" : "The Linux Founda ion",
+ "url" : "h ps://www.linuxfounda ion.org/press/au hor/linuxfounda ion",
+ "@ ype" : "Person"
+ },
+ "headline" : "Linux Founda ion Launches he Agen 2Agen Pro ocol Projec o Enable Secure, In elligen Communica ion Be ween AI Agen s",
+ "da ePublished" : "2025-06-23T15:00:00.000Z",
+ "da eModified" : "2025-06-23T17:50:34.661Z",
+ "publisher" : {
+ "name" : "The Linux Founda ion",
+ "logo" : {
+ "url" : "h ps://www.linuxfounda ion.org/hubfs/Linux%20Logo.png",
+ "@ ype" : "ImageObjec "
+ },
+ "@ ype" : "Organiza ion"
+ },
+ "@con ex " : "h ps://schema.org",
+ "@ ype" : "BlogPos ing",
+ "image" : [ "h ps://www.linuxfounda ion.org/hubfs/Press%20Release%20(1)-1.png" ]
+}
+
+
+
+
+ 
+
+
+
+
+var _hsp = window._hsp = window._hsp || [];
+window.da aLayer = window.da aLayer || [];
+func ion g ag(){da aLayer.push(argumen s);}
+
+var useGoogleConsen ModeV2 = rue;
+var wai ForUpda eMillis = 1000;
+
+if (useGoogleConsen ModeV2) {
+
+ g ag('se ','developer_id.dZTQ1Zm', rue);
+
+ g ag('consen ', 'defaul ', {
+ 'ad_s orage': 'denied',
+ 'analy ics_s orage': 'denied',
+ 'ad_user_da a': 'denied',
+ 'ad_personaliza ion': 'denied',
+ 'wai _for_upda e': wai ForUpda eMillis
+ });
+}
+
+var hsLoadG m = func ion loadG m() {
+ if(window._hsG mLoadOnce) {
+ re urn;
+ }
+
+ if (useGoogleConsen ModeV2) {
+ _hsp.push(['useGoogleConsen ModeV2'])
+ }
+
+ (func ion(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'g m.s ar ':
+ new Da e().ge Time(),even :'g m.js'});var f=d.ge Elemen sByTagName(s)[0],
+ j=d.crea eElemen (s),dl=l!='da aLayer'?'&l='+l:'';j.async= rue;j.src=
+ 'h ps://www.google agmanager.com/g m.js?id='+i+dl;f.paren Node.inser Before(j,f);
+ })(window,documen ,'scrip ','da aLayer','GTM-WWBXMJK');
+
+ window._hsG mLoadOnce = rue;
+};
+
+_hsp.push(['addPrivacyConsen Lis ener', func ion(consen ){
+ if(consen .allowed || (consen .ca egories && consen .ca egories.analy ics)){
+ hsLoadG m();
+ }
+}]);
+
+
+
+
+
+
+
+
+
+
+ window.da aLayer = window.da aLayer ||[];
+ func ion g ag(){da aLayer.push(argumen s);}
+ g ag('consen ','defaul ',{
+ 'ad_s orage':'denied',
+ 'analy ics_s orage':'denied',
+ 'ad_user_da a':'denied',
+ 'ad_personaliza ion':'denied',
+ 'personaliza ion_s orage':'denied',
+ 'func ionali y_s orage':'gran ed',
+ 'securi y_s orage':'gran ed',
+ 'wai _for_upda e': 500
+ });
+ g ag("se ", "ads_da a_redac ion", rue);
+ g ag("se ", "url_pass hrough", rue);
+
+
+
+
+
+
+
+
+
+
+ $(documen ).ready( func ion() { 
+	Smar lingCon ex Tracker.ini ({
+		orgId: '-BHE msmrUGOM8sNYfeBSQ'
+	});
+ });
+
+
+
+
+
+
+
+
+
+ // Ini ialize wi h defaul configura ion (no cus om wri e key needed)
+ LfxAnaly ics.LfxSegmen sAnaly ics.ge Ins ance().ini ();
+
+
+
+
+
+
+(func ion(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'g m.s ar ':
+new Da e().ge Time(),even :'g m.js'});var f=d.ge Elemen sByTagName(s)[0],
+j=d.crea eElemen (s),dl=l!='da aLayer'?'&l='+l:'';j.async= rue;j.src=
+'h ps://www.google agmanager.com/g m.js?id='+i+dl;f.paren Node.inser Before(j,f);
+})(window,documen ,'scrip ','da aLayer','GTM-WWBXMJK');
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ lang: en_US
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+
+CYBER WEEK | Save Up o 65% on Courses & Cer ifica ions! • 
+ 
+EXPLORE NOW
+
+
+-->
+
+AGNTCon + MCPCon NA • Apr 28-29 • San Francisco • 
+ 
+REGISTER NOW
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+English
+ 
+ 
+Japan
+ 
+ 
+China
+ 
+ 
+Europe
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+Sign In
+
+
+ 
+
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Search
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ Join
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ ABOUT
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+Abou he LF
+
+
+ 
+
+Corpora e Members
+
+
+ 
+
+Individual Suppor ers
+
+
+ 
+
+Leadership
+
+
+ 
+
+Inclusion & Accessibili y
+
+
+ 
+
+Careers
+
+
+ 
+
+Brand Guidelines
+
+
+ 
+
+Con ac Us
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ PROJECTS
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+View All Projec s
+
+
+ 
+
+Hos Your Projec 
+
+
+ 
+
+Par ner Program
+
+
+ 
+
+Securi y
+
+
+ 
+
+S andards and Specifica ions
+
+
+ 
+
+Digi al Trus 
+
+
+ 
+
+Sus ainabili y
+
+
+ 
+
+Managemen & Bes Prac ices
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ RESOURCES
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+Blog
+
+
+ 
+
+Publica ions
+
+
+ 
+
+Open Source Guides
+
+
+ 
+
+Webinars
+
+
+ 
+
+Case S udies
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ NEWSROOM
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+Press Releases
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ LF RESEARCH
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+La es Research
+
+
+ 
+
+Leadership & Advisory Board
+
+
+ 
+
+Surveys
+
+
+ 
+
+Research Forum
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ LF EDUCATION
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+Home
+
+
+ 
+
+Course Ca alog
+
+
+ 
+
+Resources
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ LF EVENTS
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+Home
+
+
+ 
+
+Even s Calendar
+
+
+ 
+
+Sponsor
+
+
+ 
+
+Submi a Talk
+
+
+ 
+
+Code of conduc 
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ LFX PLATFORM
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+LFX Home
+
+
+ 
+
+LFX Tools
+
+
+ 
+
+LFX Insigh s
+
+
+ 
+
+Crea e an LFX Accoun 
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+ Join
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+Follow Us
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+My Accoun 
+
+
+ 
+
+Log In
+
+
+ 
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+English
+ | 
+ 
+Japan
+ | 
+ 
+China
+ | 
+ 
+Europe
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 3 MIN READ
+ 
+ 
+
+Linux Founda ion Launches he Agen 2Agen Pro ocol Projec o Enable Secure, In elligen Communica ion Be ween AI Agen s
+
+
+ 
+The Linux Founda ion | 23 June 2025 
+
+ 
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Follow us on Twi er
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Follow us on Facebook
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Follow us on LinkedIn
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+The Agen 2Agen pro ocol enables agen ic AI in eroperabili y and rus ed agen communica ion across sys ems and pla forms
+
+
+
+
+DENVER – Open Source Summi Nor h America – June 23, 2025
+ – 
+
+The Linux Founda ion
+
+, he nonprofi organiza ion enabling mass innova ion hrough open source, oday announced he launch of he Agen 2Agen (A2A) projec , an open pro ocol crea ed by Google for secure agen - o-agen communica ion and collabora ion. Developed o address he challenges of scaling AI agen s across en erprise environmen s, A2A empowers developers o build agen s ha seamlessly in eropera e, regardless of pla form, vendor or framework. To learn more, visi 
+h ps://gi hub.com/a2aprojec /A2A
+. 
+
+
+The A2A pro ocol is a collabora ive effor launched by 
+
+Google in April and wi h growing suppor from more han 100 leading 
+ echnology companies. The pro ocol 
+ addresses he growing need for agen s o opera e in dynamic, mul i-agen environmen s, coordina ing ac ions across a wide array of applica ions and da a infras ruc ure. A2A enables au onomous agen s o discover one ano her, exchange informa ion securely and collabora e across sys ems. This allows developers and organiza ions o uni e agen s from mul iple sources and pla forms, improving modulari y, mi iga ing vendor lock-in and accelera ing innova ion.
+
+
+
+“We are happy o be he new home of he Agen 2Agen Pro ocol projec ," said Jim Zemlin, Execu ive Direc or of he Linux Founda ion. “By joining he Linux Founda ion, A2A is ensuring he long- erm neu rali y, collabora ion and governance ha will unlock he nex era of agen - o-agen powered produc ivi y.”
+
+
+
+Under he Linux Founda ion’s governance, A2A will remain vendor neu ral, emphasize inclusive con ribu ions and con inue he pro ocol’s focus on ex ensibili y, securi y and real-world usabili y across indus ries.
+
+
+"The Agen 2Agen pro ocol es ablishes a vi al open s andard for communica ion, enabling he indus ry o build ruly in eroperable AI agen s across diverse pla forms and sys ems," said Rao Surapaneni, Vice Presiden and GM of Business Applica ions Pla form, Google Cloud. "By collabora ing wi h he Linux Founda ion and leading echnology providers, we will enable more innova ive and valuable AI capabili ies under a rus ed, open-governance framework."
+
+
+By joining he Linux Founda ion, A2A formalizes i s commi men o an open, collabora ive ecosys em – offering grea er au onomy and mul iplying produc ivi y. To follow he projec ’s developmen , and join he growing ecosys em, visi 
+h ps://gi hub.com/a2aprojec /A2A
+. 
+
+
+
+Suppor ing Quo es
+
+
+
+“A AWS, we believe agen ic AI will be cri ical o nearly any cus omer experience. We welcome A2A joining The Linux Founda ion and envision i will crea e broader oppor uni ies for anyone building AI-powered apps. We in end o suppor he communi y wi h projec con ribu ions, and access o he broades and deepes se of agen ic frameworks, pro ocols, and services.” 
+
+
+
+– Swami Sivasubramanian, VP of AWS Agen ic AI, AWS
+
+
+
+"We've always believed in he vision of an open, in eroperable In erne of Agen s, and we're joining he A2A Projec as founda ional members because communi y-driven developmen is he fas es pa h o widespread agen - o-agen adop ion. We're in egra ing A2A suppor direc ly in o key AGNTCY open source componen s - he Direc ory, Iden i y, SLIM Messaging, and Observabili y frameworks - o build he in eroperabili y layer ha ac ually works across vendor boundaries."
+
+
+
+– Vijoy Pandey, GM and SVP, Ou shif by Cisco
+
+
+
+
+"A Salesforce, we believe he fu ure of en erprise AI lies in seamless agen - o-agen collabora ion. Tha 's why we are exci ed o be par of he Linux Founda ion's A2A Projec . By helping se hese crucial s andards, we're ex ending our open pla form o empower Agen force o orches ra e solu ions from disconnec ed sys ems, ensuring secure, scalable in eroperabili y and an enhanced digi al workforce across all ecosys ems." 
+
+
+
+
+
+– Gary Lerhaup , Produc Archi ec ure, Salesforce
+
+
+
+
+“SAP has joined Google Cloud and o her en erprise leaders as a founding con ribu or o he new A2A pro ocol. This open s andard is designed o ensure agen s from differen vendors can in erac , share con ex , and work oge her—enabling seamless au oma ion across radi ionally disconnec ed sys ems.”
+
+
+
+– Wal er Sun, SVP and Global Head of AI, SAP SE
+
+
+
+Open s andards are essen ial—bu hey’re only par of he equa ion. Microsof is commi ed o shaping he fu ure of agen ic AI by combining open in eroperabili y wi h he en erprise-grade capabili ies ha organiza ions need o deploy agen s responsibly and a scale. We welcome he announcemen of A2A as a neu ral nonprofi projec and look forward o collabora ing as we help lead his nex chap er of open s andards for developing agen s.
+”
+
+
+
+
+– Yina Arenas, VP of Produc , Azure AI Foundry
+
+
+
+“ServiceNow is proud o be a founding par ner of he Agen 2Agen pro ocol – an open s andard buil for cross-pla form collabora ion, governed by shared principles, and evolving hrough communi y inpu . Wi h our AI Agen Con rol Tower capabili ies and en erprise-grade AI Pla form for business ransforma ion, ServiceNow is uniquely posi ioned o help bring A2A o life alongside Google Cloud and he broader communi y. This is a cri ical s ep forward – no jus for our cus omers, bu for he en ire ecosys em – as we enable in elligen agen s ha are open, secure, and scalable.”
+
+
+– Joe Davis, EVP of Pla form Engineering & AI Technology Group, ServiceNow
+
+
+ 
+
+
+###
+
+
+
+Media Con ac 
+
+Allison S okes
+The Linux Founda ion
+
+
+PR@linuxfounda ion.org
+
+  
+
+
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Abou The Linux Founda ion
+ 
+
+ 
+The Linux Founda ion is he world’s leading home for collabora ion on open source sof ware, hardware, s andards, and da a. Linux Founda ion projec s, including Linux, Kuberne es, Model Con ex Pro ocol (MCP), OpenChain, OpenSearch, OpenSSF, OpenS ack, PyTorch, Ray, RISC-V, SPDX and Zephyr, provide he founda ion for global infras ruc ure. The Linux Founda ion is focused on leveraging bes prac ices and addressing he needs of con ribu ors, users, and solu ion providers o crea e sus ainable models for open collabora ion. For more informa ion, please visi us a 
+linuxfounda ion.org
+.
+
+ 
+
+The Linux Founda ion has regis ered rademarks and uses rademarks. For a lis of rademarks of he Linux Founda ion, please see i s rademark usage page: 
+linuxfounda ion.org/ rademark-usage
+. Linux is a regis ered rademark of Linus Torvalds.
+
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+S ay Connec ed wi h he Linux Founda ion
+
+
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ABOUT THE LINUX FOUNDATION
+
+ 
+The Linux Founda ion provides a neu ral, rus ed hub for developers o code, manage, and scale open echnology projec s.
+
+ 
+
+
+
+ 
+
+ 
+
+Abou he LF
+
+
+ 
+
+Leadership
+
+
+ 
+
+Careers
+
+
+ 
+
+Corpora e Members
+
+
+ 
+
+Inclusion & Accessibili y
+
+
+ 
+
+Brand Guidelines
+
+
+ 
+
+Con ac Us
+
+
+ 
+
+S ore
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+PROJECTS
+
+ 
+
+
+
+ 
+
+ 
+
+View All Projec s
+
+
+ 
+
+Hos Your Projec 
+
+
+ 
+
+Securi y
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+NEWSROOM
+
+ 
+
+
+
+ 
+
+ 
+
+Press Releases
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+LF RESEARCH
+
+ 
+
+
+
+ 
+
+ 
+
+La es Research
+
+
+ 
+
+Sponsor a S udy
+
+
+ 
+
+Leadership & Advisory Board
+
+
+ 
+
+Research Forum
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+LFX PLATFORM
+
+ 
+
+
+
+ 
+
+ 
+
+LFX Home
+
+
+ 
+
+LFX Tools
+
+
+ 
+
+LFX Insigh s
+
+
+ 
+
+Crea e an LFX Accoun 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+RESOURCES
+
+ 
+
+
+
+ 
+
+ 
+
+Blog
+
+
+ 
+
+Publica ions
+
+
+ 
+
+Open Source Guides
+
+
+ 
+
+Webinars
+
+
+ 
+
+Case S udies
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+LF EVENTS
+
+ 
+
+
+
+ 
+
+ 
+
+Home
+
+
+ 
+
+Even s Calendar
+
+
+ 
+
+Sponsor an Even 
+
+
+ 
+
+Submi a Talk
+
+
+ 
+
+Code of Conduc 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+LF EDUCATION
+
+ 
+
+
+
+ 
+
+ 
+
+Home
+
+
+ 
+
+Course Ca alog
+
+
+ 
+
+Resources
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+Copyrigh © 2026 The Linux Founda ion®. All righ s reserved. The Linux Founda ion has regis ered rademarks and uses rademarks. For more informa ion, including erms of use, privacy policy, and rademark usage, please see our 
+
+Policies
+
+ page. 
+
+Privacy Policy
+
+ | 
+
+Trademark Usage
+
+ | 
+
+Cookie Se ings
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+var hsVars = hsVars || {}; hsVars['language'] = 'en';
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ func ion myFunc ion(x) {
+ x.classLis . oggle("change");
+ }
+
+ func ion openSlideMenu() {
+ documen .ge Elemen ById('burger-menu').classLis . oggle("open");
+ }
+
+ func ion closeSlideMenu() {
+ documen .ge Elemen ById('burger-menu').s yle.wid h = '0px';
+ }
+
+ 
+ 
+ 
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+ 
+
+ var op ions = {
+ por alId: '8112310',
+ formId: 'e5c83800-1206-402c-9050-decfe094cca8',
+ formIns anceId: '6170',
+ 
+ pageId: '191672986505',
+ 
+ region: 'na1',
+ 
+ 
+ 
+ 
+ pageName: "Linux Founda ion Launches he Agen 2Agen Pro ocol Projec o Enable Secure, In elligen Communica ion Be ween AI Agen s",
+ 
+ 
+ 
+ inlineMessage: "Thanks for submi ing he form. You have been added o he subscriber lis . ",
+ 
+ 
+ rawInlineMessage: "Thanks for submi ing he form. You have been added o he subscriber lis . ",
+ 
+ 
+ hsFormKey: "f6232cbffc42e0007e7ee95dd5306e8c",
+ 
+ 
+ css: '',
+ arge : '#hs_form_ arge _form_557291473',
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ con en Type: "blog-pos ",
+ 
+ 
+ 
+ formsBaseUrl: '/_hcms/forms/',
+ 
+ 
+ 
+ formDa a: {
+ cssClass: 'hs-form s acked hs-cus om-form'
+ }
+ };
+
+ op ions.ge Ex raMe aDa aBeforeSubmi = func ion() {
+ var me ada a = {};
+ 
+
+ if (hbsp . arge edCon en Me ada a) {
+ var coun = hbsp . arge edCon en Me ada a.leng h;
+ var arge edCon en Da a = [];
+ for (var i = 0; i 
+
+
+
+
+
+
+
+var _hsq = _hsq || [];
+_hsq.push(["se Con en Type", "blog-pos "]);
+_hsq.push(["se CanonicalUrl", "h ps: / /www.linuxfounda ion.org /press /linux-founda ion-launches- he-agen 2agen -pro ocol-projec - o-enable-secure-in elligen -communica ion-be ween-ai-agen s"]);
+_hsq.push(["se PageId", "191672986505"]);
+_hsq.push(["se Con en Me ada a", {
+ "con en PageId": 191672986505,
+ "legacyPageId": "191672986505",
+ "con en FolderId": null,
+ "con en GroupId": 83688301748,
+ "abTes Id": null,
+ "languageVarian Id": 191672986505,
+ "languageCode": "en",
+ 
+ 
+}]);
+
+
+
+
+
+
+
+
+
+
+
+
+var hsVars = {
+ render_id: "3a04a0b3-4725-4e83-b8c5-8f80de875e1d",
+ icks: 1797287641845,
+ page_id: 191672986505,
+ 
+ con en _group_id: 83688301748,
+ por al_id: 8112310,
+ app_hs_base_url: "h ps://app.hubspo .com",
+ cp_hs_base_url: "h ps://cp.hubspo .com",
+ language: "en",
+ analy ics_page_ ype: "blog-pos ",
+ scp_con en _ ype: "",
+ 
+ analy ics_page_id: "191672986505",
+ ca egory_id: 3,
+ folder_id: 0,
+ is_hubspo _user: false
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+documen .addEven Lis ener('click', func ion (e) {
+ var link = e. arge .closes ('a');
+
+ if (
+ link &&
+ link. ex Con en . rim(). oLowerCase() === 'cookie se ings'
+ ) {
+ e.preven Defaul ();
+
+ if (window. ranscend && ypeof ranscend.showConsen Manager === 'func ion') {
+ ranscend.showConsen Manager();
+ }
+ }
+});
+
+
+
+
+
+
+ 
+(func ion(d, s, id) {
+ var js, fjs = d.ge Elemen sByTagName(s)[0];
+ if (d.ge Elemen ById(id)) re urn;
+ js = d.crea eElemen (s); js.id = id;
+ js.src = "//connec .facebook.ne /en_GB/sdk.js#xfbml=1&version=v3.0";
+ fjs.paren Node.inser Before(js, fjs);
+ }(documen , 'scrip ', 'facebook-jssdk'));
+ 
+!func ion(d,s,id){var js,fjs=d.ge Elemen sByTagName(s)[0];if(!d.ge Elemen ById(id)){js=d.crea eElemen (s);js.id=id;js.src="h ps://pla form. wi er.com/widge s.js";fjs.paren Node.inser Before(js,fjs);}}(documen ,"scrip "," wi er-wjs");

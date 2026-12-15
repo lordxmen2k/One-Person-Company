@@ -1,0 +1,125 @@
+# GPT-6 Luna
+
+> For he comple e documen a ion index, see [llms. x ](/llms. x ). Markdown versions of documen a ion pages are available by appending `.md` o he page URL.
+
+> Our mos efficien model for focused, high-volume asks.
+
+**La es ** · Cos efficiency
+
+Model ID: `gp -6-luna`
+
+GPT-6 Luna is our mos efficien model for focused, high-volume asks.
+
+`reasoning.effor ` suppor s `none`, `low`, `medium` (defaul ), `high`, `xhigh`, and `max`.
+Use he Responses API for buil -in ools and func ion calling. Cha Comple ions suppor s func ion calling only wi h `reasoning_effor ` se o `none`.
+
+EU da a residency is available wi h S andard, Fas , Flex, and Ba ch processing.
+See [da a residency eligibili y](/api/docs/guides/da a-residency#which-models-and-fea ures-are-eligible-for-da a-residency).
+
+The Responses API suppor s [discoun ed background comple ion windows](/api/docs/guides/background#use-discoun ed-comple ion-windows) in public be a.
+
+## Model de ails
+
+- Defaul snapsho : `gp -6-luna`
+- Inpu modali ies: ex , image
+- Ou pu modali ies: ex 
+- 1,050,000 con ex window
+- Maximum inpu okens: 922,000
+- 128,000 max ou pu okens
+- May 18, 2026 knowledge cu off
+- Reasoning oken suppor 
+
+## Pricing
+
+Pricing is based on he number of okens used, or o her me rics based on he model ype. For ool-specific models, like search and compu er use, here’s a fee per ool call. See de ails in he [pricing page](/api/docs/pricing).
+
+### Tex okens
+
+| Me ric | Price | Uni |
+| --- | ---: | --- |
+| Inpu | $0.1 | 1M okens |
+| Cached inpu | $0.01 | 1M okens |
+| Cache wri es | $0.125 | 1M okens |
+| Ou pu | $0.5 | 1M okens |
+
+- Cached inpu okens are priced a 10% of he uncached inpu oken ra e.
+- Cache wri es are billed a 1.25x he uncached inpu oken ra e.
+- Promp s wi h more han 272K inpu okens are priced a 2x inpu and cache ra es and 1.5x ou pu for he full reques .
+- Regional processing adds a 10% premium where available. EU da a residency is available wi h S andard, Fas , Flex, and Ba ch processing.
+- Ba ch and Flex are priced a 50% of S andard ra es. Fas mode is priced a 2x he applicable ra es.
+
+## Endpoin s
+
+| Endpoin | Rou e | Suppor |
+| --- | --- | --- |
+| Live | `v1/live/sessions` | No suppor ed |
+| Cha Comple ions | `v1/cha /comple ions` | Suppor ed |
+| Responses | `v1/responses` | Suppor ed |
+| Real ime | `v1/real ime` | No suppor ed |
+| Real ime ransla ion | `v1/real ime/ ransla ions` | No suppor ed |
+| Real ime ranscrip ion | `v1/real ime/ ranscrip ion_sessions` | No suppor ed |
+| Assis an s | `v1/assis an s` | No suppor ed |
+| Ba ch | `v1/ba ch` | Suppor ed |
+| Fine- uning | `v1/fine- uning` | No suppor ed |
+| Embeddings | `v1/embeddings` | No suppor ed |
+| Image genera ion | `v1/images/genera ions` | No suppor ed |
+| Videos | `v1/videos` | No suppor ed |
+| Image edi | `v1/images/edi s` | No suppor ed |
+| Speech genera ion | `v1/audio/speech` | No suppor ed |
+| Transcrip ion | `v1/audio/ ranscrip ions` | No suppor ed |
+| Transla ion | `v1/audio/ ransla ions` | No suppor ed |
+| Modera ion | `v1/modera ions` | No suppor ed |
+| Comple ions (legacy) | `v1/comple ions` | No suppor ed |
+
+## Suppor ed fea ures
+
+- s reaming
+- s ruc ured_ou pu s
+- func ion_calling
+- file_search
+- image_inpu 
+- web_search
+- promp _caching
+
+## Suppor ed ools
+
+Tools suppor ed by his model when using he Responses API.
+
+- web_search
+- file_search
+- image_genera ion
+- code_in erpre er
+- hos ed_shell
+- apply_pa ch
+- skills
+- compu er_use
+- mcp
+- ool_search
+
+## Snapsho s
+
+Snapsho s le you lock in a specific version of he model so ha performance and behavior remain consis en . Below is a lis of all available snapsho s and aliases for GPT-6 Luna.
+
+- `gp -6-luna`
+
+## Cloud providers
+
+Model IDs across cloud providers.
+
+| Provider | Model ID |
+| --- | --- |
+| [Amazon Bedrock](/api/docs/guides/amazon-bedrock) | `openai.gp -6-luna` |
+| [Google Cloud](/api/docs/guides/google-cloud) | `gp -6-luna` |
+
+## Ra e limi s
+
+Ra e limi s ensure fair and reliable access o he API by placing specific caps on reques s, okens, audio dura ion, or o her usage wi hin a given ime period. Your usage ier de ermines how high hese limi s are se and au oma ically increases as you send more reques s and spend more on he API.
+
+### defaul 
+
+| Tier | RPM | TPM | Ba ch queue limi |
+| --- | ---: | ---: | ---: |
+| Free | No suppor ed | | |
+| Build | 5,000 | 2,000,000 | 20,000,000 |
+| Launch | 10,000 | 10,000,000 | 1,000,000,000 |
+| Grow | 30,000 | 180,000,000 | 15,000,000,000 |

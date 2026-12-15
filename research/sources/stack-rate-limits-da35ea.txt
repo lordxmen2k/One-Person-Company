@@ -1,0 +1,518 @@
+# Ra e limi s
+
+> For he comple e documen a ion index, see [llms. x ](/llms. x ). Markdown versions of documen a ion pages are available by appending `.md` o he page URL.
+
+Ra e limi s are res ric ions ha our API imposes on he number of imes a user or clien can
+access our services wi hin a specified period of ime.
+
+## Why do we have ra e limi s?
+
+Ra e limi s are a common prac ice for APIs, and hey're pu in place for a few differen reasons:
+
+- **They help pro ec agains abuse or misuse of he API.** For example, a malicious ac or could flood he API wi h reques s in an a emp o overload i or cause disrup ions in service. By se ing ra e limi s, OpenAI can preven his kind of ac ivi y.
+- **Ra e limi s help ensure ha everyone has fair access o he API.** If one person or organiza ion makes an excessive number of reques s, i could bog down he API for everyone else. By hro ling he number of reques s ha a single user can make, OpenAI ensures ha he mos number of people have an oppor uni y o use he API wi hou experiencing slowdowns.
+- **Ra e limi s can help OpenAI manage he aggrega e load on i s infras ruc ure.** If reques s o he API increase drama ically, i could ax he servers and cause performance issues. By se ing ra e limi s, OpenAI can help main ain a smoo h and consis en experience for all users.
+
+Please work hrough his documen in i s en ire y o be er unders and how
+ OpenAI’s ra e limi sys em works. We include code examples and possible
+ solu ions o handle common issues. We also include de ails around how your
+ ra e limi s are au oma ically increased in he usage iers sec ion below.
+
+## How do hese ra e limi s work?
+
+Ra e limi s use me rics such as **RPM** (reques s per minu e), **RPD** (reques s per day), **TPM** ( okens per minu e), **TPD** ( okens per day), **IPM** (images per minu e), and audio minu es per minu e for some s reaming audio models. Ra e limi s can be hi across any of he op ions depending on wha occurs firs . For example, you migh send 20 reques s wi h only 100 okens o he Cha Comple ions endpoin and ha would fill your limi (if your RPM was 20), even if you didn' send 150k okens (if your TPM limi was 150k) wi hin hose 20 reques s.
+
+The **Ba ch/Background Ra e Limi ** caps he o al inpu okens queued for a model. I applies o [Ba ch API](h ps://developers.openai.com/api/docs/guides/ba ch.md) jobs and [Background mode](h ps://developers.openai.com/api/docs/guides/background.md) reques s wi h `2h` or `8h` comple ion windows. The API coun s inpu okens a submission. Once a ba ch job comple es, i s okens no longer coun oward he limi . Background reques s wi h he defaul `soones ` window use he regular reques and oken limi s.
+
+O her impor an hings wor h no ing:
+
+- Model ra e limi s apply o [organiza ions](h ps://developers.openai.com/api/docs/guides/produc ion-bes -prac ices.md) and projec s. Limi s vary by [model](h ps://developers.openai.com/api/docs/models).
+- Reques s o he [Cos s API](h ps://developers.openai.com/api/reference/resources/admin/subresources/organiza ion/subresources/usage/me hods/cos s) from he same ne work can share a ra e limi across organiza ions.
+- For long con ex models like GPT-5.5, here is a separa e ra e limi for long con ex reques s. You can view hese ra e limi s in [developer console](h ps://pla form.openai.com/se ings/organiza ion/limi s).
+- OpenAI se s an approved mon hly usage limi for each organiza ion. This is separa e from he [spend limi s](h ps://developers.openai.com/api/docs/guides/spend-limi s.md) ha you can configure for an organiza ion or projec .
+- Some model families have shared ra e limi s. Any models lis ed under a "shared limi " in your [organiza ions limi page](h ps://pla form.openai.com/se ings/organiza ion/limi s) share a ra e limi be ween hem. For example, if he lis ed shared TPM is 3.5M, all calls o any model in he given "shared limi " lis will coun owards ha 3.5M.
+- Vec or s ore inges ion is also ra e limi ed per vec or s ore ID. `/vec or_s ores/{vec or_s ore_id}/files` and `/vec or_s ores/{vec or_s ore_id}/file_ba ches` share a limi of 300 reques s per minu e for each vec or s ore. For larger inges s, prefer `/vec or_s ores/{vec or_s ore_id}/file_ba ches`.
+
+To receive no ifica ions abou sus ained u iliza ion near a reques or oken limi , configure an [approaching ra e limi aler ](h ps://developers.openai.com/api/docs/guides/heal h-aler s.md#approaching-ra e-limi ). These aler s moni or he enforced quo a, including usage shared by mul iple models.
+
+## Usage iers
+
+The hree paid usage iers are **Build**, **Launch**, and **Grow**. Your organiza ion's usage ier upgrades au oma ically as i s o al credi purchases reach each hreshold. Higher iers generally provide higher ra e limi s across models.
+
+Usage iers describe ra e limi s. A model's ra e-limi en ry does no confirm
+ access for your organiza ion, projec , or API key. If a model is missing,
+ [check model availabili y](#model-availabili y).
+
+| Tier | Qualifica ion | Usage limi s |
+| ------ | --------------------------------------------------------------------- | ---------------- |
+| Free | User mus be in an [allowed geography](h ps://developers.openai.com/api/docs/suppor ed-coun ries.md) | $100 / mon h |
+| Build | $5 in o al credi purchases | $500 / mon h |
+| Launch | $100 in o al credi purchases | $5,000 / mon h |
+| Grow | $500 in o al credi purchases | $200,000 / mon h |
+
+### S andard ra e limi s
+
+To view he limi s for each model a your usage ier, go o [Se ings > Organiza ion > Limi s](h ps://pla form.openai.com/se ings/organiza ion/limi s) and review **Ra e limi s**. To upgrade your usage ier, selec **Upgrade ier** in he **Usage Tiers** sec ion.
+
+These S andard ra e limi s differ from [Ul rafas ra e limi s](h ps://developers.openai.com/api/docs/guides/ul rafas -mode.md#availabili y).
+
+
+
+ 
+
+ 
+
+ 
+Tier
+
+ 
+Model
+
+ 
+RPM
+
+ 
+TPM
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Build
+
+ 
+As ra, Sol, Terra
+
+ 
+5,000
+
+ 
+1,000,000
+
+ 
+
+ 
+
+ 
+Luna
+
+ 
+5,000
+
+ 
+2,000,000
+
+ 
+
+ 
+
+ 
+Launch
+
+ 
+As ra, Sol, Terra
+
+ 
+10,000
+
+ 
+4,000,000
+
+ 
+
+ 
+
+ 
+Luna
+
+ 
+10,000
+
+ 
+10,000,000
+
+ 
+
+ 
+
+ 
+Grow
+
+ 
+As ra, Sol, Terra
+
+ 
+15,000
+
+ 
+40,000,000
+
+ 
+
+ 
+
+ 
+Luna
+
+ 
+30,000
+
+ 
+180,000,000
+
+ 
+
+ 
+
+
+
+
+### Spend limi s
+
+Consider se ing [**spend limi s**](h ps://developers.openai.com/api/docs/guides/spend-limi s.md) for your organiza ion or projec s o con rol mon hly API spend. These con rols are separa e from he mon hly usage limi s above.
+
+| Con rol | Wha happens a he configured amoun | Use i when you wan o |
+| -------------------------------------------------------------------------------- | ------------------------------------------- | --------------------------------------------- |
+| [Spend aler ](h ps://developers.openai.com/api/docs/guides/spend-limi s.md#spend-aler s) | Sends a no ifica ion; API raffic con inues | Track spend wi hou in errup ing raffic |
+| [Hard spend limi ](h ps://developers.openai.com/api/docs/guides/spend-limi s.md#unders and-hard-limi -behavior) | Affec ed API reques s re urn a `429` error | Enforce a mon hly organiza ion or projec cap |
+
+### Ra e limi s in headers
+
+In addi ion o seeing your ra e limi on your [accoun page](h ps://pla form.openai.com/se ings/organiza ion/limi s), you can also view impor an informa ion abou your ra e limi s such as he remaining reques s, okens, and o her me ada a in he headers of he HTTP response.
+
+Responses can include he following header fields:
+
+| Field | Sample Value | Descrip ion |
+| ------------------------------------ | ------------ | ------------------------------------------------------------------------------------------------- |
+| Re ry-Af er | 56 | The minimum number of seconds o wai before re rying a emporary ra e-limi error, when presen . |
+| x-ra elimi -limi -reques s | 60 | The maximum number of reques s ha are permi ed before exhaus ing he ra e limi . |
+| x-ra elimi -limi - okens | 150000 | The maximum number of okens ha are permi ed before exhaus ing he ra e limi . |
+| x-ra elimi -remaining-reques s | 59 | The remaining number of reques s ha are permi ed before exhaus ing he ra e limi . |
+| x-ra elimi -remaining- okens | 149984 | The remaining number of okens ha are permi ed before exhaus ing he ra e limi . |
+| x-ra elimi -rese -reques s | 1s | The ime un il he ra e limi (based on reques s) rese s o i s ini ial s a e. |
+| x-ra elimi -rese - okens | 6m0s | The ime un il he ra e limi (based on okens) rese s o i s ini ial s a e. |
+| x-ra elimi -limi -projec - okens | 60000 | The oken limi for he projec . |
+| x-ra elimi -remaining-projec - okens | 57000 | The remaining number of okens permi ed before exhaus ing he projec -scoped oken ra e limi . |
+| x-ra elimi -rese -projec - okens | 3s | The ime un il he projec -scoped oken ra e limi rese s o i s ini ial s a e. |
+
+Projec - oken headers may be presen when a projec -scoped oken limi applies. `Re ry-Af er` may be presen on `429` responses caused by a emporary ra e limi and `503` responses caused by emporary model overload. I does no mean ha quo a, billing, or o her errors ha require user ac ion can be resolved by re rying.
+
+### Fine- uning ra e limi s
+
+The fine- uning ra e limi s for your organiza ion can be [found in he dashboard as well](h ps://pla form.openai.com/se ings/organiza ion/limi s), and can also be re rieved via API:
+
+```bash
+curl h ps://api.openai.com/v1/fine_ uning/model_limi s 
+ -H "Au horiza ion: Bearer $OPENAI_API_KEY"
+```
+
+
+## Model availabili y
+
+Model access and ra e limi s are separa e. Mee ing a usage- ier hreshold doesn' gran access o every model. If a documen ed model is missing from Playground or `GET /v1/models`, or a reques re urns `model_no _found`:
+
+1. **Check he model ID and endpoin .** Use he exac ID from he [model documen a ion](h ps://developers.openai.com/api/docs/models), confirm ha i suppor s your endpoin , and check for re iremen or availabili y no ices.
+2. **Compare he organiza ion, projec , and creden ials.** Selec he in ended organiza ion and projec in Playground. Call [Lis models](h ps://developers.openai.com/api/reference/resources/models/me hods/lis ) wi h he same API key and any `OpenAI-Organiza ion` and `OpenAI-Projec ` headers used by he failed reques . A model visible in your dashboard session may s ill be unavailable o a differen API key.
+
+ If `GET /v1/models` re urns `403` because `api.model.read` is missing, you may s ill have access o he model. For a user-owned projec key, [check he permissions](h ps://developers.openai.com/api/docs/guides/rbac.md#how-user-access-is-evalua ed) on he key and your projec roles. The key and a leas one role mus gran `api.model.read` o lis models. If you can' lis models, con inue o s ep 3.
+
+3. **Review projec res ric ions and model requiremen s.** Ask someone who can manage he projec o check i s model permissions and da a-re en ion se ings. Follow any model-specific access requiremen s and review any rollou no ices in he model documen a ion. A missing model alone does no iden ify he cause.
+4. **Refresh and check again.** Af er changing access se ings, refresh he model lis or Playground. If he model is s ill unavailable, con ac suppor wi h he model ID, organiza ion and projec IDs, reques ime, error message, and he `x-reques -id` response header, if available. Don' share your API key.
+
+## Error mi iga ion
+
+The [official OpenAI SDKs](h ps://developers.openai.com/api/docs/libraries.md#ins all-an-official-sdk) au oma ically re ry reques s af er emporary failures, using exponen ial backoff. For mos applica ions, you can [use he SDK defaul s](#re rying-wi h-exponen ial-backoff) wi hou ins alling a re ry library. If a reques s ill fails, check he error code before sending i again.
+
+### Handle rapid raffic increases and model overload
+
+The API can re urn `slow_down` when your reques ra e increases oo quickly, or `server_is_overloaded` when he reques ed model is emporarily overloaded. Check he HTTP s a us and `error.code` o ell hese condi ions apar :
+
+| HTTP s a us | Error ype | Error code | Wha i means | Wha o do |
+| ----------- | --------------------------- | ---------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `429` | `ra e_limi _error` | `slow_down` | Your reques ra e increased oo quickly. | Follow `Re ry-Af er` when i 's presen , reduce your reques ra e, and hen increase i gradually. |
+| `503` | `service_unavailable_error` | `server_is_overloaded` | The reques ed model is emporarily overloaded. | Follow `Re ry-Af er` when i 's presen , hen re ry. If he error con inues, increase he delay be ween re ry a emp s. |
+
+If `Re ry-Af er` is missing, increase he delay be ween re ries and add a small random delay.
+
+A `slow_down` error can occur even when your raffic is wi hin i s reques s-per-minu e and okens-per-minu e limi s. I reflec s how quickly raffic increased, no whe her you exhaus ed hose limi s.
+
+As a rule of humb, once your raffic reaches 1 million inpu okens per minu e (TPM), increase i by no more han 50% every 15 minu es. The exac poin a which he ramp-ra e limi applies can vary by model and raffic condi ions.
+
+En erprise cus omers whose pay-as-you-go raffic rou inely hi s ramp-ra e limi s can consider [Scale Tier](h ps://openai.com/api-scale- ier/) for more predic able capaci y on eligible models. For GPT-5.6 and la er models, see [Reserved Tier](h ps://developers.openai.com/api/docs/guides/reserved- ier.md). Capaci y iers don' change how you should handle a `slow_down` response: follow `Re ry-Af er` when i 's presen , reduce raffic, and ramp gradually.
+
+#### Upda e exis ing error handlers
+
+If your applica ion handled earlier hro ling and overload responses, check bo h he HTTP s a us and `error.code`:
+
+- On endpoin s ha previously re urned `503` wi h he `slow_down` code for bo h condi ions, rapid raffic increases now re urn `429` wi h `slow_down`. Model overload remains `503` bu uses `server_is_overloaded`.
+- Video reques s rejec ed before crea ing a job previously re urned `429` wi h he `invalid_reques _error` ype and `ra e_limi _exceeded` code for hese condi ions. Rapid raffic increases now re urn `429` wi h `ra e_limi _error` and `slow_down`; model overload re urns `503` wi h `service_unavailable_error` and `server_is_overloaded`. Errors repor ed in a video job's s a us are a separa e case.
+
+Handle bo h `429` and `503` in your SDK error handlers. For example, Py hon, TypeScrip , and Ruby use `Ra eLimi Error` for `429` and `In ernalServerError` for `503`; Java uses `Ra eLimi Excep ion` and `In ernalServerExcep ion`. Keep suppor for earlier response codes while your applica ion can s ill receive hem. O her errors can use he same HTTP s a uses, so inspec he error body before choosing a recovery ac ion.
+
+For s reaming reques s, hese HTTP error responses apply before he s ream s ar s. An error af er s reaming begins can arrive as a s ream even ; don' au oma ically replay a reques af er consuming ou pu .
+
+### Wha are some s eps I can ake o mi iga e his?
+
+Consider limi ing programma ic access, bulk processing, and au oma ed social media pos ing o rus ed cus omers.
+
+To pro ec agains au oma ed and high-volume misuse, se a usage limi for individual users wi hin a specified ime frame (daily, weekly, or mon hly). Consider implemen ing a hard cap or a manual review process for users who exceed he limi .
+
+#### Re rying wi h exponen ial backoff
+
+The SDK increases he delay be ween a emp s when i re ries a reques af er a emporary error, such as a ra e limi (HTTP `429`) or model overload (HTTP `503`). Two re ries allow up o hree a emp s, including he original reques . Each unsuccessful reques can coun oward your per-minu e limi .
+
+| SDK | Defaul re ries | Clien se ing |
+| ----------------------------------------------------------------------------- | --------------- | ----------------------- |
+| [Py hon](h ps://gi hub.com/openai/openai-py hon#re ries) | 2 | `max_re ries` |
+| [TypeScrip ](h ps://gi hub.com/openai/openai-node#re ries) | 2 | `maxRe ries` |
+| [Go](h ps://gi hub.com/openai/openai-go#re ries) | 2 | `op ion.Wi hMaxRe ries` |
+| [Java](h ps://gi hub.com/openai/openai-java#re ries) | 2 | `maxRe ries` |
+| [Ruby](h ps://gi hub.com/openai/openai-ruby#re ries) | 2 | `max_re ries` |
+| [.NET](h ps://gi hub.com/openai/openai-do ne #au oma ically-re rying-errors) | 3 | `Clien Re ryPolicy` |
+
+Some SDKs cap he delay be ween re ries. For example, he Java and Ruby SDKs can re ry af er 8 seconds by defaul even when he API re urns `Re ry-Af er: 56`. To wai he full `Re ry-Af er` delay af er a emporary ra e limi , se he re ry coun o `0` and schedule he nex a emp in your applica ion.
+
+You can also disable re ries for a single reques in suppor ed SDKs. In Py hon, call `clien .wi h_op ions(max_re ries=0)` o ge a clien for ha reques . In TypeScrip , pass `{ maxRe ries: 0 }` as he second argumen o `responses.crea e`.
+
+##### Handle a 429 af er SDK re ries
+
+Check `error.code` even if he SDK raises a ra e limi excep ion. The API also re urns `429` for billing errors. The error ype `insufficien _quo a` alone can' ell you whe her o add credi s or change a spend limi .
+
+| Error code | Wha o do |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `ra e_limi _exceeded` | Reduce your reques ra e or oken usage. If `Re ry-Af er` is presen , wai a leas ha long before rying again. |
+| `slow_down` | Reduce raffic and [increase i gradually](#handle-rapid- raffic-increases-and-model-overload). |
+| `credi _balance_exhaus ed` | Pause affec ed work un il you [add credi s](h ps://pla form.openai.com/se ings/organiza ion/billing) and he balance is available. |
+| `projec _spend_limi _exceeded` | Review he [projec 's spend limi ](h ps://developers.openai.com/api/docs/guides/spend-limi s.md) before resuming. |
+| `organiza ion_spend_limi _exceeded` | Review he [organiza ion's spend limi ](h ps://pla form.openai.com/se ings/organiza ion/limi s) before resuming. |
+
+This example allows one SDK re ry and passes he original error back o he caller. By he ime your handler runs, he SDK may already have re ried he reques af er a billing error. Avoid submi ing he same reques again un il you've resolved he [billing or quo a issue](h ps://developers.openai.com/api/docs/guides/error-codes.md#api-errors).
+
+Limi re ries and handle he final error
+
+``` ypescrip 
+impor OpenAI from "openai";
+
+cons clien = new OpenAI({ maxRe ries: 1 });
+
+ ry {
+ cons response = awai clien .responses.crea e({
+ model: "gp -6-luna",
+ inpu : "Say hello in one sen ence.",
+ reasoning: { effor : "low" },
+ max_ou pu _ okens: 2048,
+ });
+ console.log(response.ou pu _ ex );
+} ca ch (error) {
+ if (error ins anceof OpenAI.Ra eLimi Error) {
+ if (error.code === "credi _balance_exhaus ed") {
+ console.error("Add credi s before resuming reques s.");
+ } else if (
+ error.code === "ra e_limi _exceeded" ||
+ error.code === "slow_down"
+ ) {
+ console.error("Reduce he reques ra e.");
+ }
+ }
+ hrow error;
+}
+```
+
+```py hon
+impor sys
+
+from openai impor OpenAI, Ra eLimi Error
+
+clien = OpenAI(max_re ries=1)
+
+ ry:
+ response = clien .responses.crea e(
+ model="gp -6-luna",
+ inpu ="Say hello in one sen ence.",
+ reasoning={"effor ": "low"},
+ max_ou pu _ okens=2048,
+ )
+excep Ra eLimi Error as error:
+ if error.code == "credi _balance_exhaus ed":
+ prin ("Add credi s before resuming reques s.", file=sys.s derr)
+ elif error.code in ("ra e_limi _exceeded", "slow_down"):
+ prin ("Reduce he reques ra e.", file=sys.s derr)
+ raise
+
+prin (response.ou pu _ ex )
+```
+
+```go
+package main
+
+impor (
+	"con ex "
+	"errors"
+	"fm "
+	"log"
+	"ne /h p"
+
+	"gi hub.com/openai/openai-go/v3"
+	"gi hub.com/openai/openai-go/v3/op ion"
+	"gi hub.com/openai/openai-go/v3/responses"
+	"gi hub.com/openai/openai-go/v3/shared"
+)
+
+func crea eResponse(c x con ex .Con ex ) (*responses.Response, error) {
+	clien := openai.NewClien (op ion.Wi hMaxRe ries(1))
+	re urn clien .Responses.New(c x, responses.ResponseNewParams{
+		Model: "gp -6-luna",
+		Inpu : responses.ResponseNewParamsInpu Union{OfS ring: openai.S ring("Say hello in one sen ence.")},
+		Reasoning: shared.ReasoningParam{Effor : shared.ReasoningEffor Low},
+		MaxOu pu Tokens: openai.In (2048),
+	})
+}
+
+func main() {
+	response, err := crea eResponse(con ex .Background())
+	if err != nil {
+		var apiError *openai.Error
+		if errors.As(err, &apiError) && apiError.S a usCode == h p.S a usTooManyReques s {
+			swi ch apiError.Code {
+			case "credi _balance_exhaus ed":
+				log.Prin ("Add credi s before resuming reques s.")
+			case "projec _spend_limi _exceeded":
+				log.Prin ("Review he projec spend limi before resuming reques s.")
+			case "organiza ion_spend_limi _exceeded":
+				log.Prin ("Review he organiza ion spend limi before resuming reques s.")
+			case "ra e_limi _exceeded", "slow_down":
+				log.Prin ("Reduce he reques ra e.")
+			}
+		}
+		log.Fa al(err)
+	}
+	fm .Prin ln(response.Ou pu Tex ())
+}
+```
+
+```java
+impor com.openai.clien .okh p.OpenAIOkH pClien ;
+impor com.openai.errors.Ra eLimi Excep ion;
+impor com.openai.models.Reasoning;
+impor com.openai.models.ReasoningEffor ;
+impor com.openai.models.responses.ResponseCrea eParams;
+
+var clien = OpenAIOkH pClien .builder().fromEnv().maxRe ries(1).build();
+var params =
+ ResponseCrea eParams.builder()
+ .model("gp -6-luna")
+ .inpu ("Say hello in one sen ence.")
+ .reasoning(Reasoning.builder().effor (ReasoningEffor .LOW).build())
+ .maxOu pu Tokens(2048)
+ .build();
+ ry {
+ var response = clien .responses().crea e(params);
+ response.ou pu ().s ream()
+ .fla Map(i em -> i em.message().s ream())
+ .fla Map(message -> message.con en ().s ream())
+ .fla Map(con en -> con en .ou pu Tex ().s ream())
+ .forEach( ex -> Sys em.ou .prin ln( ex . ex ()));
+} ca ch (Ra eLimi Excep ion error) {
+ swi ch (error.code().orElse("")) {
+ case "credi _balance_exhaus ed" ->
+ Sys em.err.prin ln("Add credi s before resuming reques s.");
+ case "ra e_limi _exceeded", "slow_down" -> Sys em.err.prin ln("Reduce he reques ra e.");
+ }
+ hrow error;
+}
+```
+
+```csharp
+using Sys em.Clien Model;
+using Sys em.Clien Model.Primi ives;
+using Sys em.Tex .Json.Nodes;
+using OpenAI.Responses;
+#pragma warning disable OPENAI001
+
+s ring key = Environmen .Ge Environmen Variable("OPENAI_API_KEY")!;
+ResponsesClien Op ions clien Op ions = new() { Re ryPolicy = new Clien Re ryPolicy(maxRe ries: 1) };
+ResponsesClien clien = new(new ApiKeyCreden ial(key), clien Op ions);
+
+Crea eResponseOp ions op ions = new("gp -6-luna", [ResponseI em.Crea eUserMessageI em("Say hello in one sen ence.")])
+{
+ ReasoningOp ions = new() { ReasoningEffor Level = ResponseReasoningEffor Level.Low },
+ MaxOu pu TokenCoun = 2048
+};
+ ry
+{
+ ResponseResul response = awai clien .Crea eResponseAsync(op ions);
+ Console.Wri eLine(response.Ge Ou pu Tex ());
+}
+ca ch (Clien Resul Excep ion error) when (error.S a us == 429
+ && error.Ge RawResponse()?.Con en is BinaryDa a con en 
+ && JsonNode.Parse(con en .ToS ring())?["error"]?["code"] is JsonValue code)
+{
+ swi ch (code.ToS ring())
+ {
+ case "credi _balance_exhaus ed":
+ Console.Error.Wri eLine("Add credi s before resuming reques s.");
+ break;
+ case "ra e_limi _exceeded":
+ case "slow_down":
+ Console.Error.Wri eLine("Reduce he reques ra e.");
+ break;
+ }
+ hrow;
+}
+```
+
+```ruby
+require "openai"
+
+clien = OpenAI::Clien .new(max_re ries: 1)
+
+begin
+ response = clien .responses.crea e(
+ model: "gp -6-luna",
+ inpu : "Say hello in one sen ence.",
+ reasoning: { effor : :low },
+ max_ou pu _ okens: 2048
+ )
+ pu s(response.ou pu _ ex )
+rescue OpenAI::Errors::Ra eLimi Error => error
+ case error.code
+ when "credi _balance_exhaus ed"
+ warn("Add credi s before resuming reques s.")
+ when "ra e_limi _exceeded", "slow_down"
+ warn("Reduce he reques ra e.")
+ end
+ raise
+end
+```
+
+
+##### When o manage re ries yourself
+
+If you use a raw HTTP clien or coordina e a queue across workers, you may need o schedule re ries yourself. If your worker manages re ries, disable SDK re ries so he wo layers don' mul iply a emp s. For example, hree a emp s in a worker wi h wo SDK re ries each can send nine reques s.
+
+- Re ry a reques only if he failure is emporary. For a valid `Re ry-Af er` header, wai a leas he specified ime. O herwise, increase he delay exponen ially and add a small random delay (ji er) so workers don' all re ry a once.
+- Limi bo h he number of a emp s and he o al elapsed ime. SDK suppor for long server delays varies by version. If he server delay exceeds your budge , defer he work. The SDK can re urn he original error when i can' wai ha long. A per-a emp imeou doesn' bound he whole opera ion. S op when he caller cancels or i s deadline expires.
+- Pace reques s across workers so heir combined usage s ays wi hin your [reques and oken limi s](#ra e-limi s-in-headers). Use he [Ba ch API](h ps://developers.openai.com/api/docs/guides/ba ch.md) for work ha can wai .
+
+
+
+
+
+#### Ma ch he ou pu oken limi o your expec ed response size
+
+An ou pu limi ha 's oo high can cause ra e limi errors. Use [`max_ou pu _ okens`](h ps://developers.openai.com/api/reference/resources/responses/me hods/crea e) for Responses, [`max_comple ion_ okens`](h ps://developers.openai.com/api/reference/resources/cha /subresources/comple ions/me hods/crea e) for Cha Comple ions, or [`max_ okens`](h ps://developers.openai.com/api/reference/resources/comple ions/me hods/crea e) for legacy Comple ions. For reasoning models, allow for [reasoning okens as well as visible ou pu ](h ps://developers.openai.com/api/docs/guides/ oken-coun ing.md#unders and-ou pu - oken-coun s).
+
+#### Ba ching reques s
+
+If your use case does no require immedia e responses, you can use he [Ba ch API](h ps://developers.openai.com/api/docs/guides/ba ch.md) o submi and execu e large collec ions of reques s wi hou impac ing your synchronous reques ra e limi s.
+
+For use cases ha _do_ requires synchronous responses, he OpenAI API has separa e limi s for **reques s per minu e** and ** okens per minu e**.
+
+If you're hi ing he limi on reques s per minu e bu have available capaci y on okens per minu e, you can increase your hroughpu by ba ching mul iple asks in o each reques . This will allow you o process more okens per minu e, especially wi h our smaller models.
+
+Sending in a ba ch of promp s works exac ly he same as a normal API call, excep you pass in a lis of s rings o he promp parame er ins ead of a single s ring. [Learn more in he Ba ch API guide](h ps://developers.openai.com/api/docs/guides/ba ch.md).

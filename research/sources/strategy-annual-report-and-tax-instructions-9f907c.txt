@@ -1,0 +1,1250 @@
+window.da aLayer = window.da aLayer || [];
+			func ion g ag(){da aLayer.push(argumen s);}
+			g ag('js', new Da e());
+
+			g ag('config', 'G-9CKDGGFKGV');
+		
+
+		
+
+		
+
+		
+
+		
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+		
+
+		
+
+		
+
+		
+
+
+	
+
+	
+Annual Repor and Tax Ins ruc ions - Division of Corpora ions - S a e of Delaware
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+{"@con ex ":"h ps: / /schema.org","@graph":[{"@ ype":"WebPage","@id":"h ps: / /corp.delaware.gov /pay axes /","url":"h ps: / /corp.delaware.gov /pay axes /","name":"Annual Repor and Tax Ins ruc ions - Division of Corpora ions - S a e of Delaware","isPar Of":{"@id":"h ps: / /corp.delaware.gov /#websi e"},"primaryImageOfPage":{"@id":"h ps: / /corp.delaware.gov /pay axes /#primaryimage"},"image":{"@id":"h ps: / /corp.delaware.gov /pay axes /#primaryimage"}," humbnailUrl":"h ps: / /corp.delaware.gov /wp-con en /uploads /si es /164 /2018 /06 /favcheck.jpg","da ePublished":"2018-06-05T14:07:33+00:00","da eModified":"2026-12-03T10:10:29+00:00","descrip ion":"This applica ion is available daily be ween 8:00 am and 11:45 pm Eas ern Time. Only use he English version of charac ers when en ering da a, o herwise i may cause an inaccura e record on your Annual Repor .","breadcrumb":{"@id":"h ps: / /corp.delaware.gov /pay axes /#breadcrumb"},"inLanguage":"en-US","po en ialAc ion":[{"@ ype":"ReadAc ion"," arge ":["h ps: / /corp.delaware.gov /pay axes /"]}]},{"@ ype":"ImageObjec ","inLanguage":"en-US","@id":"h ps: / /corp.delaware.gov /pay axes /#primaryimage","url":"h ps: / /corp.delaware.gov /wp-con en /uploads /si es /164 /2018 /06 /favcheck.jpg","con en Url":"h ps: / /corp.delaware.gov /wp-con en /uploads /si es /164 /2018 /06 /favcheck.jpg","wid h":89,"heigh ":61,"cap ion":"ACH Check accep ed online"},{"@ ype":"BreadcrumbLis ","@id":"h ps: / /corp.delaware.gov /pay axes /#breadcrumb","i emLis Elemen ":[{"@ ype":"Lis I em","posi ion":1,"name":"Home","i em":"h ps: / /corp.delaware.gov /"},{"@ ype":"Lis I em","posi ion":2,"name":"Annual Repor and Tax Ins ruc ions"}]},{"@ ype":"WebSi e","@id":"h ps: / /corp.delaware.gov /#websi e","url":"h ps: / /corp.delaware.gov /","name":"Division of Corpora ions - S a e of Delaware","descrip ion":"","po en ialAc ion":[{"@ ype":"SearchAc ion"," arge ":{"@ ype":"En ryPoin ","urlTempla e":"h ps: / /corp.delaware.gov /?s={search_ erm_s ring}"},"query-inpu ":{"@ ype":"Proper yValueSpecifica ion","valueRequired": rue,"valueName":"search_ erm_s ring"}}],"inLanguage":"en-US"}]}
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:roo {--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-edi or-canvas-background:#ddd;--wp-admin- heme-color:#007cba;--wp-admin- heme-color--rgb:0,124,186;--wp-admin- heme-color-darker-10:#006ba1;--wp-admin- heme-color-darker-10--rgb:0,107,160.5;--wp-admin- heme-color-darker-20:#005a87;--wp-admin- heme-color-darker-20--rgb:0,90,135;--wp-admin-border-wid h-focus:2px}@media (min-resolu ion:192dpi){:roo {--wp-admin-border-wid h-focus:1.5px}}.wp-elemen -bu on{cursor:poin er}:roo .has-very-ligh -gray-background-color{background-color:#eee}:roo .has-very-dark-gray-background-color{background-color:#313131}:roo .has-very-ligh -gray-color{color:#eee}:roo .has-very-dark-gray-color{color:#313131}:roo .has-vivid-green-cyan- o-vivid-cyan-blue-gradien -background{background:linear-gradien (135deg,#00d084,#0693e3)}:roo .has-purple-crush-gradien -background{background:linear-gradien (135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:roo .has-hazy-dawn-gradien -background{background:linear-gradien (135deg,#faaca8,#dad0ec)}:roo .has-subdued-olive-gradien -background{background:linear-gradien (135deg,#fafae1,#67a671)}:roo .has-a omic-cream-gradien -background{background:linear-gradien (135deg,#fdd79a,#004a59)}:roo .has-nigh shade-gradien -background{background:linear-gradien (135deg,#330968,#31cdcf)}:roo .has-midnigh -gradien -background{background:linear-gradien (135deg,#020381,#2874fc)}:roo {--wp--prese --fon -size--normal:16px;--wp--prese --fon -size--huge:42px}.has-regular-fon -size{fon -size:1em}.has-larger-fon -size{fon -size:2.625em}.has-normal-fon -size{fon -size:var(--wp--prese --fon -size--normal)}.has-huge-fon -size{fon -size:var(--wp--prese --fon -size--huge)}:roo .has- ex -align-cen er{ ex -align:cen er}:roo .has- ex -align-lef { ex -align:lef }:roo .has- ex -align-righ { ex -align:righ }.has-fi - ex {whi e-space:nowrap!impor an }#end-resizable-edi or-sec ion{display:none}.aligncen er{clear:bo h}.i ems-jus ified-lef {jus ify-con en :flex-s ar }.i ems-jus ified-cen er{jus ify-con en :cen er}.i ems-jus ified-righ {jus ify-con en :flex-end}.i ems-jus ified-space-be ween{jus ify-con en :space-be ween}.screen-reader- ex {word-wrap:normal!impor an ;border:0;clip-pa h:inse (50%);heigh :1px;margin:-1px;overflow:hidden;padding:0;posi ion:absolu e;wid h:1px;word-break:normal!impor an }.screen-reader- ex :focus{background-color:#ddd;clip-pa h:none;color:#444;display:block;fon -size:1em;heigh :au o;lef :5px;line-heigh :normal;padding:15px 23px 14px; ex -decora ion:none; op:5px;wid h:au o;z-index:100000}h ml :where(.has-border-color){border-s yle:solid}h ml :where([s yle^=border-color],[s yle*=";border-color"],[s yle*="; border-color"]){border-s yle:solid}h ml :where([s yle^=border- op-color],[s yle*=";border- op-color"],[s yle*="; border- op-color"]){border- op-s yle:solid}h ml :where([s yle^=border-righ -color],[s yle*=";border-righ -color"],[s yle*="; border-righ -color"]){border-righ -s yle:solid}h ml :where([s yle^=border-bo om-color],[s yle*=";border-bo om-color"],[s yle*="; border-bo om-color"]){border-bo om-s yle:solid}h ml :where([s yle^=border-lef -color],[s yle*=";border-lef -color"],[s yle*="; border-lef -color"]){border-lef -s yle:solid}h ml :where([s yle^=border-wid h],[s yle*=";border-wid h"],[s yle*="; border-wid h"]){border-s yle:solid}h ml :where([s yle^=border- op-wid h],[s yle*=";border- op-wid h"],[s yle*="; border- op-wid h"]){border- op-s yle:solid}h ml :where([s yle^=border-righ -wid h],[s yle*=";border-righ -wid h"],[s yle*="; border-righ -wid h"]){border-righ -s yle:solid}h ml :where([s yle^=border-bo om-wid h],[s yle*=";border-bo om-wid h"],[s yle*="; border-bo om-wid h"]){border-bo om-s yle:solid}h ml :where([s yle^=border-lef -wid h],[s yle*=";border-lef -wid h"],[s yle*="; border-lef -wid h"]){border-lef -s yle:solid}h ml :where(img[class*=wp-image-]){heigh :au o;max-wid h:100%}:where(figure){margin:0 0 1em}h ml :where(.is-posi ion-s icky){--wp-admin--admin-bar--posi ion-offse :var(--wp-admin--admin-bar--heigh ,0px)}@media screen and (max-wid h:600px){h ml :where(.is-posi ion-s icky){--wp-admin--admin-bar--posi ion-offse :0px}}
+
+/*# sourceURL=/wp-includes/css/dis /block-library/common.min.css */
+
+
+
+
+/*! This file is au o-genera ed */
+.wp-block-bu on__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none; ex -decora ion:none;padding:calc(.667em + 2px) calc(1.333em + 2px);fon -size:1.125em}.wp-block-file__bu on{background:#32373c;color:#fff; ex -decora ion:none}
+/*# sourceURL=/wp-includes/css/classic- hemes.min.css */
+
+
+
+
+
+:roo {--wp--prese --aspec -ra io--square: 1;--wp--prese --aspec -ra io--4-3: 4/3;--wp--prese --aspec -ra io--3-4: 3/4;--wp--prese --aspec -ra io--3-2: 3/2;--wp--prese --aspec -ra io--2-3: 2/3;--wp--prese --aspec -ra io--16-9: 16/9;--wp--prese --aspec -ra io--9-16: 9/16;--wp--prese --color--black: #000000;--wp--prese --color--cyan-bluish-gray: #abb8c3;--wp--prese --color--whi e: #ffffff;--wp--prese --color--pale-pink: #f78da7;--wp--prese --color--vivid-red: #cf2e2e;--wp--prese --color--luminous-vivid-orange: #ff6900;--wp--prese --color--luminous-vivid-amber: #fcb900;--wp--prese --color--ligh -green-cyan: #7bdcb5;--wp--prese --color--vivid-green-cyan: #00d084;--wp--prese --color--pale-cyan-blue: #8ed1fc;--wp--prese --color--vivid-cyan-blue: #0693e3;--wp--prese --color--vivid-purple: #9b51e0;--wp--prese --gradien --vivid-cyan-blue- o-vivid-purple: linear-gradien (135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--prese --gradien --ligh -green-cyan- o-vivid-green-cyan: linear-gradien (135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--prese --gradien --luminous-vivid-amber- o-luminous-vivid-orange: linear-gradien (135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--prese --gradien --luminous-vivid-orange- o-vivid-red: linear-gradien (135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--prese --gradien --very-ligh -gray- o-cyan-bluish-gray: linear-gradien (135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--prese --gradien --cool- o-warm-spec rum: linear-gradien (135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--prese --gradien --blush-ligh -purple: linear-gradien (135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--prese --gradien --blush-bordeaux: linear-gradien (135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--prese --gradien --luminous-dusk: linear-gradien (135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--prese --gradien --pale-ocean: linear-gradien (135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--prese --gradien --elec ric-grass: linear-gradien (135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--prese --gradien --midnigh : linear-gradien (135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--prese --fon -size--small: 13px;--wp--prese --fon -size--medium: 20px;--wp--prese --fon -size--large: 36px;--wp--prese --fon -size--x-large: 42px;--wp--prese --spacing--20: 0.44rem;--wp--prese --spacing--30: 0.67rem;--wp--prese --spacing--40: 1rem;--wp--prese --spacing--50: 1.5rem;--wp--prese --spacing--60: 2.25rem;--wp--prese --spacing--70: 3.38rem;--wp--prese --spacing--80: 5.06rem;--wp--prese --shadow--na ural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--prese --shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--prese --shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--prese --shadow--ou lined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--prese --shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-bu on{--wp--prese --dimension--25: 25%;--wp--prese --dimension--50: 50%;--wp--prese --dimension--75: 75%;--wp--prese --dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layou -flex){gap: 0.5em;}:where(.is-layou -grid){gap: 0.5em;}body .is-layou -flex{display: flex;}.is-layou -flex{flex-wrap: wrap;align-i ems: cen er;}.is-layou -flex > :is(*, div){margin: 0;}body .is-layou -grid{display: grid;}.is-layou -grid > :is(*, div){margin: 0;}body{padding- op: 0px;padding-righ : 0px;padding-bo om: 0px;padding-lef : 0px;}:roo :where(.wp-elemen -bu on, .wp-block-bu on__link){background-color: #32373c;border-wid h: 0;color: #fff;fon -family: inheri ;fon -size: inheri ;fon -s yle: inheri ;fon -weigh : inheri ;le er-spacing: inheri ;line-heigh : inheri ;padding- op: calc(0.667em + 2px);padding-righ : calc(1.333em + 2px);padding-bo om: calc(0.667em + 2px);padding-lef : calc(1.333em + 2px); ex -decora ion: none; ex - ransform: inheri ;}.has-black-color{color: var(--wp--prese --color--black) !impor an ;}.has-cyan-bluish-gray-color{color: var(--wp--prese --color--cyan-bluish-gray) !impor an ;}.has-whi e-color{color: var(--wp--prese --color--whi e) !impor an ;}.has-pale-pink-color{color: var(--wp--prese --color--pale-pink) !impor an ;}.has-vivid-red-color{color: var(--wp--prese --color--vivid-red) !impor an ;}.has-luminous-vivid-orange-color{color: var(--wp--prese --color--luminous-vivid-orange) !impor an ;}.has-luminous-vivid-amber-color{color: var(--wp--prese --color--luminous-vivid-amber) !impor an ;}.has-ligh -green-cyan-color{color: var(--wp--prese --color--ligh -green-cyan) !impor an ;}.has-vivid-green-cyan-color{color: var(--wp--prese --color--vivid-green-cyan) !impor an ;}.has-pale-cyan-blue-color{color: var(--wp--prese --color--pale-cyan-blue) !impor an ;}.has-vivid-cyan-blue-color{color: var(--wp--prese --color--vivid-cyan-blue) !impor an ;}.has-vivid-purple-color{color: var(--wp--prese --color--vivid-purple) !impor an ;}.has-black-background-color{background-color: var(--wp--prese --color--black) !impor an ;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--prese --color--cyan-bluish-gray) !impor an ;}.has-whi e-background-color{background-color: var(--wp--prese --color--whi e) !impor an ;}.has-pale-pink-background-color{background-color: var(--wp--prese --color--pale-pink) !impor an ;}.has-vivid-red-background-color{background-color: var(--wp--prese --color--vivid-red) !impor an ;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--prese --color--luminous-vivid-orange) !impor an ;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--prese --color--luminous-vivid-amber) !impor an ;}.has-ligh -green-cyan-background-color{background-color: var(--wp--prese --color--ligh -green-cyan) !impor an ;}.has-vivid-green-cyan-background-color{background-color: var(--wp--prese --color--vivid-green-cyan) !impor an ;}.has-pale-cyan-blue-background-color{background-color: var(--wp--prese --color--pale-cyan-blue) !impor an ;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--prese --color--vivid-cyan-blue) !impor an ;}.has-vivid-purple-background-color{background-color: var(--wp--prese --color--vivid-purple) !impor an ;}.has-black-border-color{border-color: var(--wp--prese --color--black) !impor an ;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--prese --color--cyan-bluish-gray) !impor an ;}.has-whi e-border-color{border-color: var(--wp--prese --color--whi e) !impor an ;}.has-pale-pink-border-color{border-color: var(--wp--prese --color--pale-pink) !impor an ;}.has-vivid-red-border-color{border-color: var(--wp--prese --color--vivid-red) !impor an ;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--prese --color--luminous-vivid-orange) !impor an ;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--prese --color--luminous-vivid-amber) !impor an ;}.has-ligh -green-cyan-border-color{border-color: var(--wp--prese --color--ligh -green-cyan) !impor an ;}.has-vivid-green-cyan-border-color{border-color: var(--wp--prese --color--vivid-green-cyan) !impor an ;}.has-pale-cyan-blue-border-color{border-color: var(--wp--prese --color--pale-cyan-blue) !impor an ;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--prese --color--vivid-cyan-blue) !impor an ;}.has-vivid-purple-border-color{border-color: var(--wp--prese --color--vivid-purple) !impor an ;}.has-vivid-cyan-blue- o-vivid-purple-gradien -background{background: var(--wp--prese --gradien --vivid-cyan-blue- o-vivid-purple) !impor an ;}.has-ligh -green-cyan- o-vivid-green-cyan-gradien -background{background: var(--wp--prese --gradien --ligh -green-cyan- o-vivid-green-cyan) !impor an ;}.has-luminous-vivid-amber- o-luminous-vivid-orange-gradien -background{background: var(--wp--prese --gradien --luminous-vivid-amber- o-luminous-vivid-orange) !impor an ;}.has-luminous-vivid-orange- o-vivid-red-gradien -background{background: var(--wp--prese --gradien --luminous-vivid-orange- o-vivid-red) !impor an ;}.has-very-ligh -gray- o-cyan-bluish-gray-gradien -background{background: var(--wp--prese --gradien --very-ligh -gray- o-cyan-bluish-gray) !impor an ;}.has-cool- o-warm-spec rum-gradien -background{background: var(--wp--prese --gradien --cool- o-warm-spec rum) !impor an ;}.has-blush-ligh -purple-gradien -background{background: var(--wp--prese --gradien --blush-ligh -purple) !impor an ;}.has-blush-bordeaux-gradien -background{background: var(--wp--prese --gradien --blush-bordeaux) !impor an ;}.has-luminous-dusk-gradien -background{background: var(--wp--prese --gradien --luminous-dusk) !impor an ;}.has-pale-ocean-gradien -background{background: var(--wp--prese --gradien --pale-ocean) !impor an ;}.has-elec ric-grass-gradien -background{background: var(--wp--prese --gradien --elec ric-grass) !impor an ;}.has-midnigh -gradien -background{background: var(--wp--prese --gradien --midnigh ) !impor an ;}.has-small-fon -size{fon -size: var(--wp--prese --fon -size--small) !impor an ;}.has-medium-fon -size{fon -size: var(--wp--prese --fon -size--medium) !impor an ;}.has-large-fon -size{fon -size: var(--wp--prese --fon -size--large) !impor an ;}.has-x-large-fon -size{fon -size: var(--wp--prese --fon -size--x-large) !impor an ;}
+/*# sourceURL=global-s yles-inline-css */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+	 
+
+
+	 
+
+
+	
+
+		
+
+			Fon AwesomeConfig = {
+				searchPseudoElemen s: rue
+			};
+		
+
+		
+
+		
+
+
+		
+
+
+		
+
+
+		
+
+
+		
+
+		
+
+		
+
+			
+
+	
+
+		
+
+ 
+Skip o main con en 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+Visi 
+Delaware.gov
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+Delaware S a e 
+Direc ory
+
+
+ 
+
+
+Delaware S a e 
+News
+
+
+ 
+
+
+Delaware S a e 
+Guides
+
+
+ 
+
+
+Delaware S a e 
+Con ac 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Search
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+Submi search.
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+Services 
+
+
+
+
+
+	
+
+File Annual Franchise Tax Repor 
+
+
+	
+
+Pay Quar erly Es ima ed Tax
+
+
+	
+
+Pay LLC/LP/GP Tax
+
+
+	
+
+File a UCC
+
+
+	
+
+Elec ronic Filing and Cer ifica e Reques Service
+
+
+	
+
+En i y Search/Check En i y S a us
+
+
+	
+
+Check En i y Name Availabili y
+
+
+	
+
+Valida e a Cer ifica e
+
+
+	
+
+Paymen Cen er
+
+
+
+
+
+
+
+
+Forms & Fees 
+
+
+
+
+
+	
+
+Ge Corpora e Forms
+
+
+	
+
+Ge Corpora e Fees
+
+
+	
+
+UCC Forms and Fees
+
+
+
+
+
+
+
+
+Informa ion 
+
+
+
+
+
+	
+
+How o Form a New Business En i y
+
+
+	
+
+De ails on How o Submi an Order
+
+
+	
+
+Find Ou How o Expedi e Your Order
+
+
+	
+
+Order a Good S anding Cer ifica e
+
+
+	
+
+Frequen ly Asked Ques ions
+
+
+	
+
+Delaware Laws 
+
+
+	
+
+Regis ered Agen s
+
+
+	
+
+Trademarks & Service Marks
+
+
+	
+
+Cer ifica es & Apos illes
+
+
+	
+
+Service of Process
+
+
+	
+
+Rela ed Websi es
+
+
+	
+
+Adop ion of Transparency and Sus ainabili y S andards
+
+
+	
+
+Delaware S a s and Upda es
+
+
+
+
+
+
+
+
+Con ac Us 
+
+
+
+
+
+	
+
+Con ac Informa ion
+
+
+	
+
+Media/Newsroom
+
+
+	
+
+Take a Quick Survey!
+
+
+	
+
+FOIA Reques s
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ Delaware Division of
+
+ 
+Corpora ions
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Annual Repor and Tax Ins ruc ions
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+Lis en
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+**
+
+Impor an No ice:
+ Na ure of Business is now required on all Domes ic Annual Repor s.  The na ure of a business indica es wha a company does o genera e revenue.
+**
+
+
+
+
+
+Pay Taxes / File Annual Repor 
+
+
+
+
+FILE YOUR ANNUAL REPORT AND PAY BUSINESS ENTITY TAX
+
+
+This applica ion is available daily be ween 8:00 am and 11:45 pm Eas ern Time. Only use he English version of charac ers when en ering da a, o herwise i may cause an inaccura e record on your Annual Repor .
+
+
+
+Troubleshoo errors received while filing your annual repor 
+
+
+
+Paymen Informa ion
+
+
+
+
+If paymen is by credi card click submi only once, clicking mul iple imes may resul in duplica ion of charges o your credi card.
+
+
+
+
+*Impor an No ice* The ba ch Iden ifica ion Number has recen ly been upda ed. Please use our new banking de ails for all fu ure elec ronic paymen s (ACH Debi ).
+
+
+
+
+
+Elec ronic Paymen (ACH Debi )
+
+
+
+Required for all ransac ions over $5,000.00
+.
+
+
+
+Bank Iden ifica ion Number 0383913206
+
+
+
+
+
+
+
+
+
+Checking Accoun 
+
+
+
+
+
+Credi Card
+
+
+
+
+
+
+
+
+
+Visa
+
+
+Mas er Card
+
+
+American Express
+
+
+Discover
+
+
+
+
+ 
+
+
+Corpora e Annual Repor Informa ion and Franchise Tax Fees
+
+
+
+
+
+Corpora e Annual Repor 
+
+
+
+All ac ive Domes ic Corpora ion Annual Repor s and Franchise Taxes for he prior year are due annually on or before March 1s and are required o be filed online. Failure o file he repor and pay he required franchise axes will resul in a penal y of $200.00 plus 1.5% in eres per mon h on ax and penal y.
+
+
+
+Annual Repor Filing Fees:
+
+
+
+
+Effec ive Sep ember 1, 2019, he fees for filing an Annual Repor or an Amended Annual Repor are below:
+
+
+
+
+
+
+Exemp Domes ic Corpora ions
+ – $25.00.
+
+
+Non-Exemp Domes ic Corpora ions – $50.00.
+
+
+
+
+Franchise Tax Ra es:
+
+The minimum ax is curren ly $175.00, using he Au horized Shares Me hod and he Minimum Tax using he Assumed Par Value Capi al Me hod is $400.00 wi h a maximum ax of $200,000.00 for bo h me hods unless i has been iden ified as a 
+Large Corpora e Filer
+, hen heir ax will be $250,000.00. Taxes are assessed if he corpora ion is ac ive in he records of he Division of Corpora ions any ime during January 1s hrough December 31s of he curren ax year.
+
+
+
+Me hods of Calcula ing Franchise Tax
+
+
+
+
+
+Tier 2 Delis ing
+ – In order o remove a Corpora ion from Tier 2 s a us please supply Franchise Tax wi h he delis ing form he Corpora ion filed wi h he SEC removing hem from he s ock marke .
+
+
+
+
+Ques ions while filing my Annual Repor online
+ – 
+
+Frequen ly Asked Ques ions
+
+
+
+
+Foreign Corpora ions
+
+
+
+
+Foreign Corpora ions mus file an Annual Repor wi h he Delaware Secre ary of S a e on or before June 30 each year. A $250.00 filing fee is required o be paid. If he Annual Repor and remi ance is no received by he due da e, a $250.00 penal y will be added o filing fee.
+
+
+IMPORTANT CONSUMER ALERT ABOUT TAX AND ANNUAL REPORT SCAMS
+
+
+
+
+The Division of Corpora ions recommends ha consumers be aler o decep ive solici a ions. Delaware legal en i ies should view suspiciously any correspondence, via regular mail or e-mail, ha does no come direc ly from he S a e or he en i y’s Delaware regis ered agen .
+
+
+
+Examples of decep ive solici a ions
+
+
+
+The Secre ary of S a e’s Office works closely wi h law enforcemen o inves iga e decep ive solici a ions. If a Delaware business en i y received such a solici a ion or sen paymen as a resul of receiving his solici a ion, please comple e a 
+complain form
+ and con ac he Consumer Pro ec ion Uni of he A orney General’s Office a (302) 577-8600 or 1-800-220-5424.
+
+
+Please con ac he Delaware Division of Corpora ions a (302) 739-3073 if you have any ques ions or concerns abou a solici a ion.
+
+
+
+Si e Help Con ac s
+ | 
+Privacy Policy
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 	
+
+
+
+Abou 
+
+
+
+
+Frequen ly Asked Ques ions
+
+
+
+
+Con ac Informa ion
+
+
+
+
+Delaware Laws 
+
+
+
+
+Newsroom
+
+
+
+
+Agency Regula ions
+
+
+
+
+ 
+
+ 
+
+ 	
+
+
+
+Pay Taxes/File Annual Repor 
+
+
+
+
+File a UCC
+
+
+
+
+Check Name Availabili y
+
+
+
+
+Search for a Business En i y
+
+
+
+
+Check En i y S a us
+
+
+
+
+Valida e a Cer ifica e
+
+
+
+
+ 
+
+ 
+
+ 	
+
+
+
+Corpora e Forms
+
+
+
+
+Corpora e Fees
+
+
+
+
+UCC Forms & Fees
+
+
+
+
+Tax Informa ion
+
+
+
+
+Regis ered Agen s
+
+
+
+
+FOIA Reques s
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
++
+
+Show s a e foo er menu
+
+
+
+ 
+
+	
+
+ 
+
+ 
+Delaware's Governmen 
+
+ 
+
+ 
+
+ 	
+
+ 
+
+Delaware's Governor
+
+
+ 
+S a e Direc ory
+
+
+ 
+Elec ed Officials
+
+
+ 
+General Assembly
+
+
+ 
+Delaware Cour s
+
+
+ 
+S a e Employees
+
+
+ 
+Ci ies & Towns
+
+
+ 
+Delaware S a e Code
+
+
+ 
+S a e Regula ions
+
+
+ 
+Business Firs S eps
+
+
+
+
+
+
+ 
+
+Phone Direc ory
+
+
+ 
+Loca ions Direc ory
+
+
+ 
+Delaware Public Mee ings
+
+
+ 
+Vo ing & Elec ions
+
+
+ 
+Transparency
+
+
+ 
+Choose Heal h DE
+
+
+ 
+Tax Cen er
+
+
+ 
+Personal Income Tax
+
+
+ 
+Privacy Policy
+
+
+ 
+Wea her & Travel
+
+
+
+
+
+
+ 
+
+Con ac S a e Agencies
+
+
+ 
+Corpora ions
+
+
+ 
+Franchise Tax
+
+
+ 
+Gross Receip s Tax
+
+
+ 
+Wi hholding Tax
+
+
+ 
+Guides o Services
+
+
+ 
+Help Cen er
+
+
+ 
+Mobile Apps
+
+
+ 
+E-mail / Tex Aler s
+
+
+ 
+Social Media
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 		
+
+ 		
+
+ 			
+
+ 
+
+ 
+
+
+ 
+Facebook page for Delaware.gov (opens in a new window)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+X (formerly Twi er) page for Delaware.gov (opens in a new window)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Flickr page for Delaware.gov (opens in a new window)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+YouTube page for Delaware.gov (opens in a new window)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Ins agram page for Delaware.gov (opens in a new window)
+
+ 
+
+ 
+
+ 		
+
+ 
+
+
+
+ 		
+
+ 		
+
+ 		
+
+ 			
+
+Make Tex Size Smaler
+
+
+
+
+ 			
+
+Rese Tex Size
+
+
+
+
+ 			
+
+Make Tex Size Bigger
+
+
+
+
+ 		
+
+
+
+ 		
+
+ 		
+
+ 	
+
+ 	
+Buil by he 
+Governmen Informa ion Cen er
+
+
+ 	©MMXXVI 
+Delaware.gov
+
+
+ 
+
+ 
+
+ 
+
+
+
+-
+
+Hide s a e foo er menu
+
+
+
+ 
+
+
+
+
+
+{"prefe ch":[{"source":"documen ","where":{"and":[{"href_ma ches":"/*"},{"no ":{"href_ma ches":["/wp-*.php","/wp-admin/*","/wp-con en /uploads/si es/164/*","/wp-con en /*","/wp-con en /plugins/*","/wp-con en / hemes/dosgic_CORP_ heme/*","/* ?(.+)"]}},{"no ":{"selec or_ma ches":"a[rel~= "nofollow "]"}},{"no ":{"selec or_ma ches":".no-prefe ch, .no-prefe ch a"}}]},"eagerness":"conserva ive"}]}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	documen .addEven Lis ener("click", func ion(even ) {
+		if(even . arge .className === "rsb n_righ rsimg rsplay rspar ") {
+			g ag('even ', 'readspeaker_bu on_click');
+		}
+	});

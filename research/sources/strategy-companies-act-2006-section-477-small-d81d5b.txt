@@ -1,0 +1,1713 @@
+Companies Ac 2006
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+					
+
+
+
+
+
+
+
+
+
+					
+					
+
+					
+					
+					
+					
+					
+					
+					
+										
+					
+					
+					
+					
+
+
+
+
+
+
+					
+
+
+					
+					
+
+					
+					
+					
+					
+
+
+
+					
+					
+
+ 
+									 
+					
+					
+					
+				
+
+/* Legisla ion s yleshee s - load depending on con en ype */
+@impor "/s yles/legisla ion.css";
+@impor "/s yles/primarylegisla ion.css";
+@impor "/s yles/legisla ionOverwri es.css";
+/* End of Legisla ion s yleshee s */
+
+
+
+	
+
+		@impor "/s yles/IE/ie6LegAddi ions.css";
+	
+
+
+
+
+	
+
+		@impor "/s yles/IE/ie7LegAddi ions.css";
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			func ion addG m(w, d, s, l, i) {
+				// Legisla ion.gov.uk: Check cookie preferences before running he Google analy ics code.
+				if (window.legGlobals.cookiePolicy.userSe && window.legGlobals.cookiePolicy.analy ics) {
+					w[l] = w[l] || [];
+					w[l].push({'g m.s ar ': new Da e().ge Time(), even : 'g m.js'});
+					var and = '&';
+					and = and.charA (0);
+					var f = d.ge Elemen sByTagName(s)[0], j = d.crea eElemen (s),
+							dl = l != 'da aLayer' ? (and + 'l=' + l) : '';
+					j.async = rue;
+					j.src = 'h ps://www.google agmanager.com/g m.js?id=' + i + dl;
+					f.paren Node.inser Before(j, f);
+				} else {
+					$.removeCookie('_ga', {pa h: '/'});
+					$.removeCookie('_gid', {pa h: '/'});
+					$.removeCookie('_ga _UA-2827241-23', {pa h: '/'});
+					$.removeCookie('_ga', {pa h: '/', domain: '.legisla ion.gov.uk'});
+					$.removeCookie('_gid', {pa h: '/', domain: '.legisla ion.gov.uk'});
+					$.removeCookie('_ga _UA-2827241-23', {pa h: '/', domain: '.legisla ion.gov.uk'});
+				}
+			}
+			addG m(window, documen , 'scrip ', 'da aLayer', 'GTM-TWB7339');
+
+			$('body').on('cookie.preferences.saved.banner', func ion () {
+				addG m(window, documen , 'scrip ', 'da aLayer', 'GTM-TWB7339');
+			});
+		
+
+
+
+
+
+
+						$("body").addClass("js");
+					
+
+
+
+
+Skip o main con en 
+
+
+
+Skip o naviga ion
+
+
+
+
+
+
+legisla ion.gov.uk
+
+
+
+
+
+
+
+
+h ps://www.na ionalarchives.gov.uk
+
+
+
+
+
+Cymraeg
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Explore our collec ions
+
+
+
+
+
+Research ools
+
+
+
+
+
+Help and guidance
+
+
+
+
+
+Wha 's new
+
+
+
+
+
+Abou us
+
+
+
+
+
+Search Legisla ion
+
+
+
+
+
+
+
+
+
+
+Search Legisla ion
+
+
+Ti le: 
+(or keywords in he i le)
+
+
+
+
+
+Year:
+
+
+
+
+Number:
+
+
+
+
+Type:
+
+
+All UK Legisla ion (excluding origina ing from he EU)
+
+--------------------------------------------
+
+All Legisla ion (including origina ing from EU)
+
+--------------------------------------------
+
+All Legisla ion origina ing from he EU ha is amended by he UK
+
+--------------------------------------------
+
+All Primary Legisla ion
+
+    UK Public General Ac s
+
+    UK Local Ac s
+
+    UK Priva e and Personal Ac s
+
+    Ac s of he Sco ish Parliamen 
+
+    Ac s of Senedd Cymru
+
+    Ac s of he Na ional Assembly for Wales
+
+    Measures of he Na ional Assembly for Wales
+
+    Church Measures
+
+    Ac s of he Nor hern Ireland Assembly
+
+    Ac s of he Old Sco ish Parliamen 
+
+    Ac s of he English Parliamen 
+
+    Ac s of he Old Irish Parliamen 
+
+    Ac s of he Parliamen of Grea Bri ain
+
+    Local Ac s of he Parliamen of Grea Bri ain
+
+    Priva e and Personal Ac s of he Parliamen of Grea Bri ain
+
+    Nor hern Ireland Orders in Council
+
+    Measures of he Nor hern Ireland Assembly
+
+    Ac s of he Nor hern Ireland Parliamen 
+
+--------------------------------------------
+
+All Secondary Legisla ion
+
+    UK S a u ory Ins rumen s
+
+    Welsh S a u ory Ins rumen s
+
+    Sco ish S a u ory Ins rumen s
+
+    Nor hern Ireland S a u ory Rules
+
+    Church Ins rumen s
+
+    UK Minis erial Direc ions
+
+    UK Minis erial Orders
+
+    UK S a u ory Rules and Orders
+
+    Nor hern Ireland S a u ory Rules and Orders
+
+--------------------------------------------
+
+All Legisla ion origina ing from he EU
+
+    Regula ions origina ing from he EU
+
+    Regula ions origina ing from he EU ha are amended by he UK
+
+    Decisions origina ing from he EU
+
+    Decisions origina ing from he EU ha are amended by he UK
+
+    Direc ives origina ing from he EU
+
+    European Union Trea ies
+
+--------------------------------------------
+
+All Draf Legisla ion
+
+    UK Draf S a u ory Ins rumen s
+
+    Sco ish Draf S a u ory Ins rumen s
+
+    Nor hern Ireland Draf S a u ory Rules
+
+--------------------------------------------
+
+All Impac Assessmen s
+
+    UK Impac Assessmen s
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Advanced Search
+
+
+
+Companies Ac 2006
+
+
+You are here:
+
+
+
+UK Public General Ac s
+
+
+
+2006 c. 46
+
+
+
+Par 16
+
+
+
+
+ 
+ Chap er 1
+
+
+
+Exemp ion from audi : small...
+
+
+Sec ion 477
+
+
+
+
+
+
+
+Table of Con en s
+
+
+
+
+
+Con en 
+
+
+
+
+
+Explana ory No es
+
+
+
+
+
+
+
+
+More Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Previous:
+										Provision
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nex :
+										Provision
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Plain View
+
+
+
+
+
+
+
+
+
+
+
+Prin Op ions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Wha Version
+
+
+
+
+
+
+
+
+
+
+La es available (Revised)
+
+
+
+
+
+
+
+
+
+
+
+
+
+Original (As enac ed)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Advanced Fea ures
+
+
+
+
+
+Show Geographical Ex en 
+
+(e.g. 
+E
+ngland, 
+W
+ales, 
+S
+co land and 
+N
+or hern 
+I
+reland)
+
+
+
+Show Timeline of Changes
+
+
+
+
+
+
+
+
+
+
+Opening Op ions
+
+
+
+
+
+Open whole Ac 
+
+
+
+Open Ac wi hou Schedules
+
+
+
+Open Schedules only
+
+
+
+
+
+
+
+More Resources
+
+
+
+
+
+
+Original: King's Prin er Version
+
+
+
+Original: King's Prin er Version
+
+
+
+Original: King's Prin er Version
+
+
+
+Original: King's Prin er Version
+
+
+
+Correc ion Slip - 15/10/2010
+
+
+
+
+
+View more
+
+
+
+
+
+
+
+
+
+Changes over ime for: Sec ion 477
+
+
+
+
+
+
+
+
+Al erna ive versions:
+
+
+
+
+
+
+06/04/2008
+- Amendmen 
+
+
+
+
+
+
+
+
+01/10/2012
+- Amendmen 
+
+
+
+
+
+
+
+
+31/12/2020
+- Amendmen 
+
+
+
+
+
+
+
+
+03/10/2022
+- Amendmen 
+
+
+
+
+
+
+
+
+01/04/2023
+- Amendmen 
+
+
+
+
+
+
+
+
+29/09/2023
+- Amendmen 
+
+
+
+
+
+
+
+
+
+
+
+
+Changes o legisla ion:
+
+There are curren ly no known ou s anding effec s for he Companies Ac 2006, Sec ion 477.
+
+
+
+
+
+
+
+
+
+
+
+Changes o Legisla ion
+
+Revised legisla ion carried on his si e may no be fully up o da e. A he curren ime any known changes or effec s made by subsequen legisla ion have been applied o he ex of he legisla ion you are viewing by he edi orial eam. Please see ‘Frequen ly Asked Ques ions’ for de ails regarding he imescales for which new effec s are iden ified and recorded on his si e.
+
+
+
+
+
+
+
+
+
+
+477
+
+Small companies: condi ions for exemp ion from audi 
+
+
+U.K.
+
+
+
+
+
+
+
+
+This sec ion has no associa ed Explana ory No es
+
+
+
+(1)
+
+A company ha 
+[
+
+F1
+
+qualifies as a small company in rela ion o
+
+]
+ a financial year is exemp from he requiremen s of his Ac rela ing o he audi of accoun s for ha year.
+
+
+
+(2)
+
+
+F2
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+(3)
+
+
+F2
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+(4)
+
+For he purposes of his sec ion—
+
+
+
+(a)
+
+whe her a company qualifies as a small company shall be de ermined in accordance wi h sec ion 382(1) o (6), 
+F3
+. . . 
+
+
+
+(b)
+
+
+F3
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+(5)
+
+This sec ion has effec subjec o—
+
+
+
+
+sec ion 475(2) and (3) (requiremen s as o s a emen s o be con ained in balance shee ),
+
+
+
+sec ion 476 (righ of members o require audi ),
+
+
+
+sec ion 478 (companies excluded from small companies exemp ion), and
+
+
+
+sec ion 479 (availabili y of small companies exemp ion in case of group company).
+
+
+
+
+Tex ual Amendmen s
+
+
+
+
+F1
+
+
+Words in s. 477(1) subs i u ed (1.10.2012 wi h applica ion in accordance wi h reg. 2 of he amending S.I.) by 
+The Companies and Limi ed Liabili y Par nerships (Accoun s and Audi Exemp ions and Change of Accoun ing Framework) Regula ions 2012 (S.I. 2012/2301)
+, 
+regs. 1
+, 
+
+4(a)
+
+
+
+
+
+
+
+
+F2
+
+
+S. 477(2)(3) omi ed (1.10.2012 wi h applica ion in accordance wi h reg. 2 of he amending S.I.) by vir ue of 
+The Companies and Limi ed Liabili y Par nerships (Accoun s and Audi Exemp ions and Change of Accoun ing Framework) Regula ions 2012 (S.I. 2012/2301)
+, 
+regs. 1
+, 
+
+4(b)
+
+
+
+
+
+
+
+
+F3
+
+
+S. 477(4)(b) and preceding word omi ed (1.10.2012 wi h applica ion in accordance wi h reg. 2 of he amending S.I.) by vir ue of 
+The Companies and Limi ed Liabili y Par nerships (Accoun s and Audi Exemp ions and Change of Accoun ing Framework) Regula ions 2012 (S.I. 2012/2301)
+, 
+regs. 1
+, 
+
+4(c)
+
+
+
+
+
+Modifica ions e c. (no al ering ex )
+
+
+
+C1
+
+Ss. 477-479 applied (wi h modifica ions) (1.10.2008) by 
+The Limi ed Liabili y Par nerships (Accoun s and Audi ) (Applica ion of Companies Ac 2006) Regula ions 2008 (S.I. 2008/1911)
+, 
+
+reg. 34
+
+ (as amended: (1.10.2012 wi h applica ion in accordance wi h reg. 2 of he amending S.I.) by 
+S.I. 2012/2301
+, 
+regs. 1
+, 
+
+20(3)
+
+; (E.W.S.) (1.10.2018) by 
+S.I. 2018/1030
+, 
+regs. 1(2)
+, 
+
+31(4)
+
+; (31.12.2020) by 
+S.I. 2019/177
+, 
+regs. 2
+, 
+
+50(a)
+
+ (as amended by 
+S.I. 2020/335
+, 
+regs. 1
+, 
+3
+, 
+4
+ and 
+S.I. 2020/523
+, 
+regs. 1(2)
+, 
+22
+, 
+25(c)
+; 
+2020 c. 1
+, 
+Sch. 5 para. 1(1)
+); (N.I.) (6.4.2022) by 
+S.R. 2022/121
+, 
+regs. 1
+, 
+
+31(4)
+
+; (N.I.) (3.10.2022) by 
+S.R. 2022/234
+, 
+regs. 1
+, 
+
+31(4)
+
+; (N.I.) (1.4.2023) by 
+S.R. 2023/59
+, 
+regs. 1
+, 
+
+31(4)
+
+; and (N.I.) (29.9.2023) by 
+S.R. 2023/148
+, 
+regs. 1
+, 
+
+31(4)
+
+
+
+(5)
+
+)
+
+
+
+
+
+C2
+
+Ss. 475-481 applied (wi h modifica ions) (1.10.2009) by 
+The Unregis ered Companies Regula ions 2009 (S.I. 2009/2436)
+, 
+regs. 3-5
+, 
+
+Sch. 1 para. 11
+
+ (wi h ransi ional provisions and savings in 
+regs. 7
+, 
+9
+, 
+Sch. 2
+)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Previous:
+										Provision
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nex :
+										Provision
+
+
+
+
+
+
+
+
+
+
+
+
+Back o op
+
+
+
+
+Op ions/Help
+
+
+Prin Op ions
+
+
+
+
+Prin 
+The Whole
+						Ac 
+
+
+
+PDF
+ The Whole
+						Ac 
+
+
+
+
+Web page
+ The Whole
+						Ac 
+
+
+
+
+
+
+
+Prin 
+The Whole
+						Par 
+	
+
+
+
+PDF
+ The Whole
+						Par 
+	
+
+
+
+
+Web page
+ The Whole
+						Par 
+	
+
+
+
+
+
+
+
+Prin 
+The Whole
+						
+		Chap er
+	
+
+
+
+PDF
+ The Whole
+						
+		Chap er
+	
+
+
+
+
+Web page
+ The Whole
+						
+		Chap er
+	
+
+
+
+
+
+
+
+Prin 
+The Whole
+						Cross Heading
+
+
+
+PDF
+ The Whole
+						Cross Heading
+
+
+
+
+Web page
+ The Whole
+						Cross Heading
+
+
+
+
+
+
+
+Prin 
+This
+						Sec ion
+	
+						only
+					
+
+
+
+PDF
+ This
+						Sec ion
+	
+						only
+					
+
+
+
+
+Web page
+ This
+						Sec ion
+	
+						only
+					
+
+
+
+
+
+
+
+
+
+You have chosen o open
+					The Whole
+						Ac 
+
+
+
+The Whole
+						Ac you have selec ed con ains over
+					200 provisions and migh ake some ime o download. You
+					may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a
+					long ime o run.
+				
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+You have chosen o open
+					The Whole
+						Ac as a PDF
+				
+
+
+
+The Whole
+						Ac you have selec ed con ains over
+					200 provisions and migh ake some ime o download.
+				
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+You have chosen o open
+					The Whole
+						Ac 
+		wi hou 
+		Schedules
+
+
+
+The Whole
+						Ac 
+		wi hou 
+		Schedules you have selec ed con ains over
+					200 provisions and migh ake some ime o download. You
+					may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a
+					long ime o run.
+				
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+You have chosen o open
+					The Whole
+						Ac 
+		wi hou 
+		Schedules as a PDF
+				
+
+
+
+The Whole
+						Ac 
+		wi hou 
+		Schedules you have selec ed con ains over
+					200 provisions and migh ake some ime o download.
+				
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+You have chosen o open he Whole Ac 
+
+
+
+The Whole Ac you have selec ed con ains over 200 provisions and migh ake some ime o download. You may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a long ime o run.
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+You have chosen o open he Whole Ac wi hou Schedules
+
+
+
+The Whole Ac wi hou Schedules you have selec ed con ains over 200 provisions and migh ake some ime o download. You may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a long ime o run.
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+You have chosen o open Schedules only
+
+
+
+The Schedules you have selec ed con ains over 200 provisions and migh ake some ime o download. You may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a long ime o run.
+
+Would you like o con inue?
+
+
+
+
+
+
+
+
+
+Con inue o open
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Legisla ion is available in differen versions:
+
+
+La es Available (revised):
+The la es available upda ed version of he legisla ion incorpora ing changes made by subsequen legisla ion and applied by our edi orial eam. Changes we have no ye applied o he ex , can be found in he ‘Changes o Legisla ion’ area.
+
+
+Original (As Enac ed or Made): 
+The original version of he legisla ion as i s ood when i was enac ed or made. No changes have been applied o he ex .
+
+
+
+
+
+
+
+
+
+
+See addi ional informa ion alongside he con en 
+
+
+Geographical Ex en :
+								
+Indica es he geographical area ha his provision applies o. For fur her informa ion see ‘Frequen ly Asked Ques ions’.
+
+
+Show Timeline of Changes:
+								
+See how his legisla ion has or could change over ime. Turning his fea ure on will show ex ra naviga ion op ions o go o hese specific poin s in ime. Re urn o he la es available version by using he con rols above in he Wha Version box.
+
+
+
+
+
+
+
+
+
+
+Opening Op ions
+
+Differen op ions o open legisla ion in order o view more con en on screen a once
+
+
+
+
+
+
+
+
+
+
+Explana ory No es
+
+Tex crea ed by he governmen depar men responsible for he subjec ma er of he Ac o explain wha he Ac se s ou o achieve and o make he Ac accessible o readers who are no legally qualified. Explana ory No es were in roduced in 1999 and accompany all Public Ac s excep Appropria ion, Consolida ed Fund, Finance and Consolida ion Ac s.
+
+
+
+
+
+
+
+
+
+
+More Resources
+
+Access essen ial accompanying documen s and informa ion for his legisla ion i em from his ab. Dependen on he legisla ion i em being viewed his may include:
+
+
+ he original prin PDF of he as enac ed version ha was used for he prin copy
+
+lis s of changes made by and/or affec ing his legisla ion i em
+
+confers power and blanke amendmen de ails
+
+all forma s of all associa ed documen s
+
+correc ion slips
+
+links o rela ed legisla ion and fur her informa ion resources
+
+
+
+
+
+
+
+
+
+
+
+Timeline of Changes
+
+This imeline shows he differen poin s in ime where a change occurred. The da es will coincide wi h he earlies da e on which he change (e.g an inser ion, a repeal or a subs i u ion) ha was applied came in o force. The firs da e in he imeline will usually be he earlies da e when he provision came in o force. In some cases he firs da e is 01/02/1991 (or for Nor hern Ireland legisla ion 01/01/2006). This da e is our baseda e. No versions before his da e are available. For fur her informa ion see he Edi orial Prac ice Guide and Glossary under Help.
+
+
+
+
+
+
+
+
+
+
+More Resources
+
+Use his menu o access essen ial accompanying documen s and informa ion for his legisla ion i em. Dependen on he legisla ion i em being viewed his may include:
+
+
+ he original prin PDF of he as enac ed version ha was used for he prin copy
+
+correc ion slips
+
+
+
+
+Click 'View More' or selec 'More Resources' ab for addi ional informa ion including:
+
+
+lis s of changes made by and/or affec ing his legisla ion i em
+
+confers power and blanke amendmen de ails
+
+all forma s of all associa ed documen s
+
+links o rela ed legisla ion and fur her informa ion resources
+
+
+
+
+
+
+The da a on his page is available in he 
+al erna ive da a forma s
+ lis ed:
+
+
+HTML5
+ al erna ive version
+
+
+
+
+HTML snippe 
+ al erna ive version
+
+
+
+
+PDF
+ al erna ive version
+
+
+
+
+XML
+ al erna ive version
+
+
+
+
+Akoma N oso
+ al erna ive version
+
+
+
+
+HTML RDFa
+ al erna ive version
+
+
+
+
+RDF/XML
+ al erna ive version
+
+
+
+
+
+
+
+
+
+
+Help
+
+
+
+Abou us
+
+
+
+Si e map
+
+
+
+Accessibili y
+
+
+
+Con ac us
+
+
+
+Privacy no ice
+
+
+
+Cookies
+
+
+
+Fair use policy
+
+
+
+
+
+
+
+
+All con en is available under he 
+Open Governmen Licence v3.0
+ excep where 
+o herwise s a ed
+. This si e addi ionally con ains con en derived from EUR-Lex, reused under he erms of he 
+Commission Decision 2011/833/EU
+ on he reuse of documen s from he EU ins i u ions. For more informa ion see he 
+EUR-Lex public s a emen on re-use
+.
+
+
+© 
+Crown and da abase righ 
+
+
+
+
+
+
+
+				if (window.legGlobals.cookiePolicy.userSe && window.legGlobals.cookiePolicy.analy ics) {
+					var oRemove = documen .ge Elemen ById('google- ag-manager');
+					documen .ge Elemen ById('google- ag-manager').paren Node.removeChild( oRemove);
+				}
+			
+
+
+
+
+
+
+
+
+
+
+
+					$("#s a usWarningSubSec ions").css("display", "none");
+					$(".help").css("display", "none");
+					$("#searchChanges", "#exis ingSearch").css({"display": "none"});

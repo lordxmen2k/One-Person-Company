@@ -23,8 +23,8 @@
   },
   {
     "key": "agents-ai-r-d-relevant-model-capabilities-5fc49c",
-    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure\" (Q4 2026 capability update)",
-    "title_fragment": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure\" (Q4 2026 capability update)",
+    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+    "title_fragment": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
     "domain": "agents",
     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
     "alt_urls": [],
@@ -33,9 +33,9 @@
     "verified": "fetched the arXiv PDF and read the abstract; fetched both METR posts and read the trend tables."
   },
   {
-    "key": "agents-clarifying-limitations-of-time-horizon-research-44123a",
-    "title": "Clarifying limitations of time horizon\" (research note)",
-    "title_fragment": "Clarifying limitations of time horizon\" (research note)",
+    "key": "agents-clarifying-limitations-of-time-horizon-44123a",
+    "title": "Clarifying limitations of time horizon",
+    "title_fragment": "Clarifying limitations of time horizon",
     "domain": "agents",
     "url": "https://metr.org/notes/2026-01-22-time-horizon-limitations/",
     "alt_urls": [],
@@ -182,9 +182,9 @@
     "verified": "downloaded both PDFs and read the abstracts and the specific result paragraphs."
   },
   {
-    "key": "agents-model-context-protocol-announcement-3a99f5",
-    "title": "Model Context Protocol\" (announcement)",
-    "title_fragment": "Model Context Protocol\" (announcement)",
+    "key": "agents-model-context-protocol-3a99f5",
+    "title": "Model Context Protocol",
+    "title_fragment": "Model Context Protocol",
     "domain": "agents",
     "url": "https://www.anthropic.com/news/model-context-protocol",
     "alt_urls": [],
@@ -193,9 +193,9 @@
     "verified": "fetched all five; read the MCP spec's own scope and JSON-RPC statement, Google's launch post, the"
   },
   {
-    "key": "agents-model-context-protocol-specification-version-2025-250908",
-    "title": "Model Context Protocol\" specification, version 2025-11-25",
-    "title_fragment": "Model Context Protocol\" specification, version 2025-11-25",
+    "key": "agents-model-context-protocol-250908",
+    "title": "Model Context Protocol",
+    "title_fragment": "Model Context Protocol",
     "domain": "agents",
     "url": "https://modelcontextprotocol.io/specification/2025-11-25",
     "alt_urls": [],
@@ -227,8 +227,8 @@
   },
   {
     "key": "agents-breaking-the-protocol-security-analysis-of-9c4016",
-    "title": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated",
-    "title_fragment": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated",
+    "title": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents",
+    "title_fragment": "Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents",
     "domain": "agents",
     "url": "https://arxiv.org/abs/2601.17549",
     "alt_urls": [],
@@ -670,8 +670,8 @@
   },
   {
     "key": "law-report-on-copyright-and-artificial-intelligence-a493cd",
-    "title": "Report on Copyright and Artificial Intelligence\", presented to Parliament pursuant to s. 136 of the Data (Use and Access) Act 2025",
-    "title_fragment": "Report on Copyright and Artificial Intelligence\", presented to Parliament pursuant to s. 136 of the Data (Use and Access) Act 2025",
+    "title": "Report on Copyright and Artificial Intelligence",
+    "title_fragment": "Report on Copyright and Artificial Intelligence",
     "domain": "law",
     "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
     "alt_urls": [],
@@ -928,8 +928,8 @@
   },
   {
     "key": "law-aicpa-releases-guidance-to-help-auditors-15d7f4",
-    "title": "AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing\" (practice aid \"Artificial Intelligence (",
-    "title_fragment": "AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing\" (practice aid \"Artificial Intelligence (",
+    "title": "AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing",
+    "title_fragment": "AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing",
     "domain": "law",
     "url": "https://www.aicpa-cima.com/news/article/aicpa-releases-guidance-to-help-auditors-address-the-use-of-ai-in-financial-reporting-and-auditing",
     "alt_urls": [],
@@ -950,8 +950,8 @@
   },
   {
     "key": "law-lma-survey-on-ai-risk-management-0d3100",
-    "title": "LMA Survey on AI Risk Management\", in partnership with Barnett Waddingham",
-    "title_fragment": "LMA Survey on AI Risk Management\", in partnership with Barnett Waddingham",
+    "title": "LMA Survey on AI Risk Management",
+    "title_fragment": "LMA Survey on AI Risk Management",
     "domain": "law",
     "url": "https://lmalloyds.com/wp-content/uploads/2026/04/LMA-Survey-on-AI-Risk-Management.pdf",
     "alt_urls": [],
@@ -2000,6 +2000,182 @@
     "verified": "All HTTP 200. The model card states the parameter counts, the 80GB and 16GB memory figures and the Apache-2.0 licence ('Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk'). The Ollama page gives the run command and the local HTTP endpoint on port 11434. The RunPod page prices H200 at $6.99/hr, H100 at $5.89/hr, A100 80GB at $2.99/hr, 48GB L40S/RTX 6000 Ada an"
   },
   {
+    "key": "strategy-companies-act-2006-section-477-small-d81d5b",
+    "title": "Companies Act 2006, section 477 (Small companies: conditions for exemption from audit)",
+    "title_fragment": "Companies Act 2006, section 477 (Small companies: conditions for exemption from audit)",
+    "domain": "strategy",
+    "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/477",
+    "alt_urls": [],
+    "line": 25,
+    "file": "strategy.md",
+    "verified": "Fetched via legislation.gov.uk HTML section page; HTTP 200, 52,835 bytes. I read subsection (1) and subsection (5) of s.477 as rendered on the page. The /data.xml route for this section returned only bibliographic metadata and the statute's amendment history, not the operative text, so the HTML route was used. Note the bracketed amendment marker in the text as shown on the site."
+  },
+  {
+    "key": "strategy-become-a-sole-trader-what-a-84bfa3",
+    "title": "Become a sole trader: What a sole trader is",
+    "title_fragment": "Become a sole trader: What a sole trader is",
+    "domain": "strategy",
+    "url": "https://www.gov.uk/set-up-sole-trader",
+    "alt_urls": [],
+    "line": 34,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 99,753 bytes. I read the sections \"Registering as a sole trader\", \"Keeping records and accounts\" and \"Taxes\". The page carries no visible date stamp, so the date field in the SOURCE line is the publication date as displayed, which is absent; treat the content as current as retrieved on 2026-12-15."
+  },
+  {
+    "key": "strategy-26-cfr-301-7701-3-classification-a73cc4",
+    "title": "26 CFR 301.7701-3, Classification of certain business entities",
+    "title_fragment": "26 CFR 301.7701-3, Classification of certain business entities",
+    "domain": "strategy",
+    "url": "https://www.law.cornell.edu/cfr/text/26/301.7701-3",
+    "alt_urls": [],
+    "line": 43,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 110,834 bytes. I read subsection (a) \"In general\" and part of (c)(1) and (c)(3)(ii). The official eCFR HTML page was attempted and returned an anti-scraping CAPTCHA wall, so the Cornell LII reproduction of the same CFR text was used instead; the eCFR API route for title 17 (section 240.15c3-5) returned HTTP 406 and was therefore not usable for eCFR content in this session."
+  },
+  {
+    "key": "strategy-publication-583-what-new-business-owners-5c2c79",
+    "title": "Publication 583, What New Business Owners Need To Know",
+    "title_fragment": "Publication 583, What New Business Owners Need To Know",
+    "domain": "strategy",
+    "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf",
+    "alt_urls": [],
+    "line": 52,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 1,365,106 bytes PDF, converted with pdftotext -layout into research/raw/txt/irs_pub583.txt. I read the \"Determining Which Type of Business to Use\" section and Table 2 \"Which Forms Must I File?\". The PDF is two-column, so extracted text interleaves the columns; the quotations below are limited to fragments I could confirm as contiguous."
+  },
+  {
+    "key": "strategy-annual-report-and-tax-instructions-9f907c",
+    "title": "Annual Report and Tax Instructions",
+    "title_fragment": "Annual Report and Tax Instructions",
+    "domain": "strategy",
+    "url": "https://corp.delaware.gov/paytaxes/",
+    "alt_urls": [],
+    "line": 61,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 53,256 bytes. I read the \"Corporate Annual Report Information and Franchise Tax Fees\" section of the page as rendered. The page is a live fee/filing page with no version date, so it reflects the rules as displayed on 2026-12-15."
+  },
+  {
+    "key": "strategy-regulation-eu-2024-1689-artificial-intelligence-aa1f04",
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14 (Human oversight)",
+    "title_fragment": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14 (Human oversight)",
+    "domain": "strategy",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+    "alt_urls": [],
+    "line": 70,
+    "file": "strategy.md",
+    "verified": "Fetched via EUR-Lex HTML rendition of CELEX 32024R1689; HTTP 200, 1,264,462 bytes; tags stripped to 582,491 characters of text and searched. I read Article 14(1) to 14(3) verbatim in the retrieved text. The article text appears in the EUR-Lex consolidated HTML (the same route used for Finding 1)."
+  },
+  {
+    "key": "strategy-business-demography-by-size-class-and-091b9f",
+    "title": "Business demography by size class and other typologies (Eurostat dataset bd size), EU27 2020, reference year 2023",
+    "title_fragment": "Business demography by size class and other typologies (Eurostat dataset bd size), EU27 2020, reference year 2023",
+    "domain": "strategy",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?lang=EN&geo=EU27_2020&time=2023",
+    "alt_urls": [],
+    "line": 79,
+    "file": "strategy.md",
+    "verified": "Fetched the Eurostat dissemination API JSON; HTTP 200, 684,987 bytes. I parsed the JSON dimension index for age, sizeclas, indic_sbs, nace_r2, geo and time and read values with filters age=TOTAL, sizeclas=0 and sizeclas=TOTAL, indic_sbs=ENT_NR, nace_r2=B-S_X_O_S94 (industry, construction and market services excluding public administration), geo=EU27_2020, time=2023. Earlier attempts with explicit "
+  },
+  {
+    "key": "strategy-structural-business-statistics-overview-statistics-explained-bba97a",
+    "title": "Structural business statistics overview (Statistics Explained)",
+    "title_fragment": "Structural business statistics overview (Statistics Explained)",
+    "domain": "strategy",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/1168.pdf",
+    "alt_urls": [],
+    "line": 106,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 464,520 bytes PDF, converted with pdftotext -layout. I read the size-class section and the source line at the head of the document, which prints the date of the Statistics Explained version."
+  },
+  {
+    "key": "strategy-2024-nonemployer-statistics-data-user-guide-9d6a0d",
+    "title": "2024 Nonemployer Statistics Data User Guide",
+    "title_fragment": "2024 Nonemployer Statistics Data User Guide",
+    "domain": "strategy",
+    "url": "https://www2.census.gov/programs-surveys/nonemployer-statistics/2024_nonemployer_data_user_guide.pdf",
+    "alt_urls": [],
+    "line": 115,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 2,514,373 bytes PDF, converted with pdftotext -layout. I read the \"Definitions\" section at the head of the guide. The census.gov HTML programme pages returned HTTP 403 to scripted requests, so the data files were reached through the www2.census.gov host instead."
+  },
+  {
+    "key": "strategy-center-for-economic-studies-research-report-4f8158",
+    "title": "Center for Economic Studies Research Report: 2024, chapter \"Improving Measurement of Nonemployer Businesses: Integrating the Job and Busines",
+    "title_fragment": "Center for Economic Studies Research Report: 2024, chapter \"Improving Measurement of Nonemployer Businesses: Integrating the Job and Busines",
+    "domain": "strategy",
+    "url": "https://www2.census.gov/library/publications/2025/adrm/2024_CES_Research_Report.pdf",
+    "alt_urls": [],
+    "line": 124,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 3,713,421 bytes PDF, converted with pdftotext -layout (6,365 lines). I read the chapter that describes the Longitudinal Business Database for Nonemployers (LBD-NE) and the statement of the measurement gap, plus the reference list."
+  },
+  {
+    "key": "strategy-measuring-the-impact-of-early-2025-3e4667",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "title_fragment": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "domain": "strategy",
+    "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "alt_urls": [],
+    "line": 133,
+    "file": "strategy.md",
+    "verified": "Fetched; HTTP 200, 92,647 bytes. I read the \"Core Result\" and \"Methodology\" sections and the limitations text as rendered. The page carries an update notice referring to a February 2026 release; I did not fetch that later release, so all numbers here are the July 2025 result."
+  },
+  {
+    "key": "strategy-the-rebundling-of-freelance-work-in-dd348d",
+    "title": "The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)",
+    "title_fragment": "The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)",
+    "domain": "strategy",
+    "url": "https://arxiv.org/abs/2611.14708",
+    "alt_urls": [],
+    "line": 196,
+    "file": "strategy.md",
+    "verified": "Fetched the arXiv PDF at https://arxiv.org/pdf/2611.14708 (HTTP 200, 2,030,573 bytes), converted with pdftotext -layout; I read the title block, the abstract and the section presenting Exhibit 2.4. I fetched the PDF directly; no search-engine extraction was needed."
+  },
+  {
+    "key": "strategy-gpts-are-gpts-an-early-look-810762",
+    "title": "GPTs are GPTs: An Early Look at the Productivity Effects of Generative Artificial Intelligence (arXiv:2303.10130)",
+    "title_fragment": "GPTs are GPTs: An Early Look at the Productivity Effects of Generative Artificial Intelligence (arXiv:2303.10130)",
+    "domain": "strategy",
+    "url": "https://arxiv.org/abs/2303.10130",
+    "alt_urls": [],
+    "line": 205,
+    "file": "strategy.md",
+    "verified": "Fetched the arXiv abstract page (HTTP 200, 44,068 bytes) and the full PDF at https://arxiv.org/pdf/2303.10130 (HTTP 200, 2,119,311 bytes), converted with pdftotext -layout; I read the abstract and the exposure-results paragraph in the body."
+  },
+  {
+    "key": "strategy-shifting-work-patterns-with-generative-ai-4551d3",
+    "title": "Shifting Work Patterns with Generative AI (arXiv:2504.11436)",
+    "title_fragment": "Shifting Work Patterns with Generative AI (arXiv:2504.11436)",
+    "domain": "strategy",
+    "url": "https://arxiv.org/abs/2504.11436",
+    "alt_urls": [],
+    "line": 214,
+    "file": "strategy.md",
+    "verified": "Fetched the arXiv PDF at https://arxiv.org/pdf/2504.11436 (HTTP 200, 1,464,866 bytes), converted with pdftotext -layout; I read the title block, the abstract and the appendix description of the sample. I had also retrieved the arXiv HTML page via search-engine extraction; the direct PDF fetch succeeded, so the PDF is the source of the quotations."
+  },
+  {
+    "key": "strategy-the-anthropic-economic-index-b5c67c",
+    "title": "The Anthropic Economic Index",
+    "title_fragment": "The Anthropic Economic Index",
+    "domain": "strategy",
+    "url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+    "alt_urls": [],
+    "line": 223,
+    "file": "strategy.md",
+    "verified": "The obvious route failed: a direct fetch of https://www.anthropic.com/research/economic-index returned HTTP 404, and the research index page at /research/the-anthropic-economic-index was not fetched directly in this session; the figures below were read from a search-engine extraction of that exact Anthropic URL, and the page's own date line (10 February 2025) is included in the extraction. Treat t"
+  },
+  {
+    "key": "strategy-canaries-in-the-coal-mine-six-894ab1",
+    "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+    "title_fragment": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+    "domain": "strategy",
+    "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+    "alt_urls": [],
+    "line": 232,
+    "file": "strategy.md",
+    "verified": "Direct fetch of the PDF URL returned HTTP 200 but a 3,038-byte HTML interstitial rather than the PDF (the same happened for the May 2025 version at digitaleconomy.stanford.edu/app/uploads/2025/05/Canaries_5-27-25.pdf). I therefore used a search-engine extraction of that exact PDF URL and read the abstract and the section on levels. PARTIAL: abstract and several body passages read via extraction; t"
+  },
+  {
     "key": "work-generative-ai-at-work-a71467",
     "title": "Generative AI at Work",
     "title_fragment": "Generative AI at Work",
@@ -2091,17 +2267,6 @@
     "verified": "Publisher page and abstract fetched via the publisher's page (the PDF itself returns 403 to scripted clients). Volume, issue, pages, DOI and the 791-professional sample were confirmed from the publisher record and the abstract text; quality-score table values were read from the publisher's full-text HTML as returned by search extraction. Note: the HBS working paper 25-043 (March 2025) reports 776 "
   },
   {
-    "key": "work-the-anthropic-economic-index-b5c67c",
-    "title": "The Anthropic Economic Index",
-    "title_fragment": "The Anthropic Economic Index",
-    "domain": "work",
-    "url": "https://www.anthropic.com/research/the-anthropic-economic-index",
-    "alt_urls": [],
-    "line": 79,
-    "file": "work.md",
-    "verified": "All three pages fetched (200) and read as text. The December 2026 release is dated 15 December 2026, the day of this compilation, and states data through October 2026."
-  },
-  {
     "key": "work-anthropic-economic-index-september-2025-report-edfe31",
     "title": "Anthropic Economic Index: September 2025 report",
     "title_fragment": "Anthropic Economic Index: September 2025 report",
@@ -2149,8 +2314,8 @@
   },
   {
     "key": "work-driving-sustained-structural-cost-advantage-with-1bdbe7",
-    "title": "Driving Sustained Structural Cost Advantage with Applied AI\" (BCG Executive Perspectives, July 2026), citing \"BCG AI Radar 2026 Survey (n = ",
-    "title_fragment": "Driving Sustained Structural Cost Advantage with Applied AI\" (BCG Executive Perspectives, July 2026), citing \"BCG AI Radar 2026 Survey (n = ",
+    "title": "Driving Sustained Structural Cost Advantage with Applied AI",
+    "title_fragment": "Driving Sustained Structural Cost Advantage with Applied AI",
     "domain": "work",
     "url": "https://www.bcg.com/assets/2026/executive-perspectives-cost-advantage-with-applied-ai.pdf",
     "alt_urls": [],

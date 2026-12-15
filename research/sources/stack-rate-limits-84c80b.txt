@@ -1,0 +1,3237 @@
+> ## AI Agen Con ex 
+> - Full documen a ion index: h ps://ais udio.google.com/llms. x 
+> - Gemini Docs MCP server (consis en live info): h ps://gemini-api-docs-mcp.dev
+> - Coding agen skills & se up guide: h ps://ais udio.google.com/docs/coding-agen s.md
+> - S ep-by-s ep agen se up ins ruc ions: h ps://ais udio.google.com/docs/agen -se up-promp .md
+
+# Ra e limi s
+
+Ra e limi s regula e he number of reques s you can make o he Gemini API
+wi hin a given imeframe. These limi s help main ain fair usage, pro ec agains 
+abuse, and help main ain sys em performance for all users.
+
+[View your ac ive ra e limi s in AI S udio](h ps://ais udio.google.com/ra e-limi ? imeRange=las -28-days)
+
+## How ra e limi s work {#how-ra e-limi s-work}
+
+Ra e limi s are usually measured across hree dimensions:
+
+* Reques s per minu e (**RPM**)
+* Tokens per minu e (inpu ) (**TPM**)
+* Reques s per day (**RPD**)
+
+Your usage is evalua ed agains each limi , and exceeding any of hem will
+ rigger a ra e limi error. For example, if your RPM limi is 20, making 21
+reques s wi hin a minu e will resul in an error, even if you haven' exceeded
+your TPM or o her limi s.
+
+Ra e limi s are applied per projec , no per API key. Reques s per day (**RPD**)
+quo as rese a midnigh Pacific ime.
+
+Limi s vary depending on he specific model being used, and some limi s only
+apply o specific models. For example, Images per minu e, or IPM, is only
+calcula ed for models capable of genera ing images (Nano Banana), bu is
+concep ually similar o TPM. O her models migh have a oken per day limi 
+(TPD). Buil -in ools also have specific ra e limi s. For example, Grounding
+wi h Google Search on Gemini 3 and newer models is subjec o a defaul limi of
+1,500 reques s per day (RPD) per projec on he Gemini Developer API (see
+[Grounding wi h Google Search](/docs/google-search#pricing)).
+
+Ra e limi s are more res ric ed for experimen al and preview models.
+
+### Spend-based ra e limi s {#spend-ra e-limi s}
+
+In addi ion o reques s per minu e (RPM) and okens per minu e (TPM) limi s, he
+Gemini API enforces spend-based ra e limi s o pro ec agains unexpec ed
+charges. Whe her hese limi s apply o your accoun depends on your billing
+his ory and [usage ier](/docs/ra e-limi s#usage- iers).
+
+The following able shows he spend-based ra e limi s for each
+[usage ier](/docs/ra e-limi s#usage- iers). These limi s are evalua ed on a rolling 10-minu e
+window. Whe her hese limi s apply o your accoun depends on your billing
+his ory and accoun s anding.
+
+| Usage ier | Spend ra e limi (per 10 minu es) |
+| :--- | :--- |
+| **Free** | N/A |
+| **Tier 1** | $10 |
+| **Tier 2** | $200 |
+| **Tier 3** | $200 |
+
+Toward he rolling 10-minu e spend limi , cache-hi inpu okens
+(`cached_con en _ oken_coun ` or ` o al_cached_ okens`) coun a he discoun ed
+cached oken ra e, while uncached inpu okens and ou pu okens coun a heir
+s andard ra es. By con ras , s andard okens per minu e (TPM) limi s coun 
+cached inpu okens a a 1:1 ra io oward o al inpu okens.
+
+If you hi a spend-based ra e limi , he API re urns a `429 RESOURCE_EXHAUSTED`
+error. To resolve his:
+
+* Wai and re ry af er a shor period.
+* Reduce he ra e of expensive reques s, for example by using smaller con ex 
+ windows or shor er ou pu s.
+* If you consis en ly hi his limi during normal usage,
+ [reques a ra e limi increase](/docs/ra e-limi s#reques -ra e-limi -increase).
+
+## Usage iers {#usage- iers}
+
+Ra e limi s are ied o your billing accoun 's usage ier. As you mee he
+qualifica ion cri eria, your accoun upgrades au oma ically o a higher ier
+wi h higher ra e limi s.
+
+* **Prepay:** Upgrades o Tiers 2 and 3 are based on o al credi s added o your
+ Prepay balance (manual purchases and au o-reloads, minus any chargebacks or
+ reversals). Credi s coun as soon as he paymen clears. You don' need o
+ spend hem firs , and here is no wai ing period.
+* **Pos pay:** Qualifica ions for Tiers 2 and 3 are based on o al cumula ive
+ paymen s on Google Cloud services (including, bu no limi ed o, he Gemini
+ API) and ime elapsed since he firs successful paymen for he billing
+ accoun linked o your projec .
+
+| Usage ier | [Prepay](/docs/billing#prepay) qualifica ion | [Pos pay](/docs/billing#pos pay) qualifica ion | [Billing ier cap](/docs/billing# ier-spend-caps) |
+| :--- | :--- | :--- | :--- |
+| **Free** | [Ac ive projec ](/docs/api-key#google-cloud-projec s) or free rial; some projec s need [verifica ion](/docs/verifica ion) | Same as Prepay | N/A |
+| **Tier 1** | [Se up billing](/docs/billing#se up-billing) and add a leas $5 o your Prepay balance | [Se up and link an ac ive billing accoun ](/docs/billing#se up-billing) | $250 |
+| **Tier 2** | Add $100 o al o your Prepay balance (no wai ing period) | Paid $100 + 3 days from firs successful paymen | $2,000 |
+| **Tier 3** | Add $1,000 o al o your Prepay balance (no wai ing period) | Paid $1,000 + 30 days from firs successful paymen | $20,000 - $100,000+ |
+
+While mee ing he s a ed qualifica ion cri eria is generally
+sufficien for approval, in rare cases an upgrade reques may be denied based on
+o her fac ors iden ified during he review process.
+
+This sys em helps main ain he securi y and in egri y of he Gemini API pla form
+for all users.
+
+## Gemini API ra e limi s {#curren -ra e-limi s}
+
+Ra e limi s depend on a varie y of fac ors (such as your usage ier) and can be
+viewed in Google AI S udio. As your ier and accoun s a us change over ime,
+your ra e limi s will au oma ically upda e.
+
+[View your ac ive ra e limi s in AI S udio](h ps://ais udio.google.com/ra e-limi ? imeRange=las -28-days)
+
+Specified ra e limi s are no guaran eed and ac ual capaci y may vary.
+
+### Gemini Transcribe 1 ra e limi s {#gemini- ranscribe-1}
+
+The following s andard in erac ive ra e limi s apply o
+[`gemini- ranscribe-1`](/docs/models/gemini- ranscribe-1) on he
+[In erac ions API](/docs/ ranscribe) and
+[`genera eCon en `](/docs/ ranscribe?genera e-con en = rue) API:
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+30
+
+
+
+
+
+
+100,000
+
+
+
+
+
+
+300
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+150
+
+
+
+
+
+
+1,000,000
+
+
+
+
+
+
+1,500
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+1,000
+
+
+
+
+
+
+2,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+4,000
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Gemini Transcribe 1 doesn' suppor he [Ba ch API](/docs/ba ch-api),
+[Flex inference](/docs/flex-inference), or
+[Priori y inference](/docs/priori y-inference).
+
+### Gemini Transcribe Live 1 ra e limi s {#gemini- ranscribe-live-1}
+
+The following s andard in erac ive ra e limi s apply o
+[`gemini- ranscribe-live-1`](/docs/models/gemini- ranscribe-live-1) on he
+[Gemini Live API](/docs/live-api/live- ranscribe):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+50,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+200,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+1,000,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+2,000,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+### Gemini Nano Banana 3 ra e limi s {#gemini-nano-banana-3}
+
+The following s andard in erac ive ra e limi s apply o
+[`gemini-nano-banana-3`](/docs/models/gemini-nano-banana-3):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+100
+
+
+
+
+
+
+500,000
+
+
+
+
+
+
+1,000
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+1,000
+
+
+
+
+
+
+1,000,000
+
+
+
+
+
+
+15,000
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+5,000
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+### Lyria 4 ra e limi s {#lyria-4}
+
+The following s andard in erac ive ra e limi s apply o
+[`lyria-4`](/docs/models/lyria-4):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+150
+
+
+
+
+
+
+4,000,000
+
+
+
+
+
+
+500
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+500
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+5,000
+
+
+
+
+
+
+30,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Lyria 4 doesn' suppor he [Ba ch API](/docs/ba ch-api),
+[Flex inference](/docs/flex-inference), or
+[Priori y inference](/docs/priori y-inference).
+
+### Gemini 4 Live ra e limi s {#gemini-4-live}
+
+The following s andard in erac ive ra e limi s apply o
+[`gemini-4-live`](/docs/models/gemini-4-live) on he
+[Gemini Live API](/docs/live-api):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+65,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+250,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+600,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+15,000,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+### Gemini 4 Live Transla e ra e limi s {#gemini-4-live- ransla e}
+
+The following s andard in erac ive ra e limi s apply o
+[`gemini-4-live- ransla e`](/docs/models/gemini-4-live- ransla e) on he
+[Gemini Live API](/docs/live-api/live- ransla e):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+20,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+100,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+1,000,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+No se 
+
+
+
+
+
+
+
+
+
+
+### Gemini Omni Flash ra e limi s {#gemini-omni-flash-ra e-limi s}
+
+The following s andard in erac ive ra e limi s apply o
+[`gemini-omni-1.2-flash`](/docs/models/gemini-omni-flash):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+8
+
+
+
+
+
+
+40
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+16
+
+
+
+
+
+
+200
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+40
+
+
+
+
+
+
+2,000
+
+
+
+
+
+
+
+
+
+
+### Genie 4 ra e limi s {#genie-4}
+
+The following concurren session and daily reques limi s apply o
+[`genie-4`](/docs/models/genie-4) on he [In erac ions API](/docs/genie):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Concurren ac ive sessions
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+No suppor ed
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+2
+
+
+
+
+
+
+50
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+5
+
+
+
+
+
+
+250
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+10
+
+
+
+
+
+
+1,000
+
+
+
+
+
+
+
+
+
+
+Real- ime in-session con rol messages (`user_ac ion` and mid-session `inpu `
+even s) do no consume separa e RPM or RPD quo a. Genie 4 doesn' suppor he
+[Ba ch API](/docs/ba ch-api), [Flex inference](/docs/flex-inference), or
+[Priori y inference](/docs/priori y-inference).
+
+### Gemini Decision 2 ra e limi s {#gemini-decision-2}
+
+The following s andard in erac ive ra e limi s apply o
+[Gemini Decision 2](/docs/models/gemini-decision-2) on he
+[Decisions API](/docs/decisions-api):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+200
+
+
+
+
+
+
+50,000
+
+
+
+
+
+
+10,000
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+4,500
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+150,000
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+15,000
+
+
+
+
+
+
+12,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+90,000
+
+
+
+
+
+
+60,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Gemini Decision 2 doesn' suppor he [Ba ch API](/docs/ba ch-api) or Flex or
+Priori y inference.
+
+### Gemini Decision 1 ra e limi s {#gemini-decision}
+
+The following s andard in erac ive ra e limi s apply o
+[Gemini Decision 1](/docs/models/gemini-decision-1) on he
+[Decisions API](/docs/decisions-api):
+
+
+
+
+
+
+
+
+
+
+Usage ier
+
+
+
+
+
+
+Reques s per minu e (RPM)
+
+
+
+
+
+
+Tokens per minu e (TPM)
+
+
+
+
+
+
+Reques s per day (RPD)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+
+
+200
+
+
+
+
+
+
+50,000
+
+
+
+
+
+
+10,000
+
+
+
+
+
+
+
+
+
+
+Tier 1
+
+
+
+
+
+
+4,500
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+150,000
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+15,000
+
+
+
+
+
+
+12,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+90,000
+
+
+
+
+
+
+60,000,000
+
+
+
+
+
+
+Unlimi ed
+
+
+
+
+
+
+
+
+
+
+Gemini Decision 1 doesn' suppor he [Ba ch API](/docs/ba ch-api).
+
+## Priori y inference ra e limi s {#priori y}
+
+[Priori y](/docs/priori y-inference) consump ion holds i s own ra e
+limi s even hough consump ion is coun ed owards overall in erac ive raffic
+ra e limi s. **Defaul ra e limi s are: 0.3x he [s andard ra e limi ](h ps://ais udio.google.com/ra e-limi ) for each model and ier**
+
+## Ba ch API ra e limi s {#ba ch-api}
+
+[Ba ch API](/docs/ba ch-api) reques s are subjec o heir own ra e
+limi s, separa e from he non-ba ch API calls.
+
+* **Concurren ba ch reques s:** 100
+* **Inpu file size limi :** 2GB
+* **File s orage limi :** 20GB
+* **Enqueued okens per model:** The **Ba ch enqueued okens** able lis s he
+ maximum number of okens ha can be enqueued for ba ch processing across
+ all your ac ive ba ch jobs for a given model.
+
+Tier 1
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Ba ch enqueued okens
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Carbon
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Argon
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Neon
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Hydrogen
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Pro Preview
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.8 Flash
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.6 Flash
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.5 Flash-Li e
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e Preview
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Pro TTS
+
+
+
+
+
+
+25,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Image Preview
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash TTS
+
+
+
+
+
+
+100,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Li e
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Li e Preview
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash Image
+
+
+
+
+
+
+3,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash Li e
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini Nano Banana 3 🍌
+
+
+
+
+
+
+2,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Image Preview 🍌
+
+
+
+
+
+
+1,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e Image 🍌
+
+
+
+
+
+
+2,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3 Pro Image Preview 🍌
+
+
+
+
+
+
+2,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini Embedding
+
+
+
+
+
+
+500,000
+
+
+
+
+
+
+
+
+
+
+Tier 2
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Ba ch enqueued okens
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Carbon
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Argon
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Neon
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Hydrogen
+
+
+
+
+
+
+400,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Pro Preview
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.5 Flash-Li e
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e Preview
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.8 Flash
+
+
+
+
+
+
+400,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.6 Flash
+
+
+
+
+
+
+400,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Pro TTS
+
+
+
+
+
+
+100,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Image Preview
+
+
+
+
+
+
+400,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash TTS
+
+
+
+
+
+
+100,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Li e
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Li e Preview
+
+
+
+
+
+
+500,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash Image
+
+
+
+
+
+
+400,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash Li e
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini Nano Banana 3 🍌
+
+
+
+
+
+
+400,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Image Preview 🍌
+
+
+
+
+
+
+250,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e Image 🍌
+
+
+
+
+
+
+270,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3 Pro Image Preview 🍌
+
+
+
+
+
+
+270,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini Embedding
+
+
+
+
+
+
+5,000,000
+
+
+
+
+
+
+
+
+
+
+Tier 3
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Ba ch enqueued okens
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Carbon
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Argon
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Neon
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 4 Hydrogen
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Pro Preview
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.5 Flash-Li e
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e Preview
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.8 Flash
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.6 Flash
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Pro TTS
+
+
+
+
+
+
+1,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Image Preview
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash TTS
+
+
+
+
+
+
+4,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Li e
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.5 Flash Li e Preview
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash
+
+
+
+
+
+
+5,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash Image
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 2.0 Flash Li e
+
+
+
+
+
+
+5,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini Nano Banana 3 🍌
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Image Preview 🍌
+
+
+
+
+
+
+750,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3.1 Flash Li e Image 🍌
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini 3 Pro Image Preview 🍌
+
+
+
+
+
+
+1,000,000,000
+
+
+
+
+
+
+
+
+
+
+Gemini Embedding
+
+
+
+
+
+
+10,000,000
+
+
+
+
+
+
+
+
+
+
+## How o upgrade o he nex ier {#how- o-upgrade- o- he-nex - ier}
+
+To ransi ion from he Free ier o a paid ier, you mus firs 
+[se up billing in AI S udio](/docs/billing).
+
+Once your billing accoun mee s he [specified cri eria](/docs/ra e-limi s#usage- iers),
+i upgrades au oma ically o he nex ier. On Prepay, adding enough credi s o
+reach Tier 2 ($100 o al) or Tier 3 ($1,000 o al) riggers he upgrade wi h no
+wai ing period once he paymen clears. Card paymen s ypically clear righ 
+away, while bank ransfers can ake several days. Upgrades from Free o Tier 1
+ ypically ake effec ins an ly, and subsequen ier upgrades usually reflec 
+wi hin 10 minu es. Naviga e o he
+[Projec s page](h ps://ais udio.google.com/projec s) or
+[Billing page](h ps://ais udio.google.com/billing) in AI S udio o check your
+ iers.
+
+## Reques a ra e limi increase {#reques -ra e-limi -increase}
+
+Each model varia ion has an associa ed ra e limi (reques s per minu e, RPM).
+For de ails on hose ra e limi s, see he
+[AI S udio Ra e Limi ](h ps://ais udio.google.com/ra e-limi ) page.
+
+If you need an unlimi ed billing ier cap or cus om ra e limi s beyond Tier 3,
+submi a reques using he form below.
+
+[Reques paid ier ra e limi increase](h ps://forms.gle/ETzX94k8jf7iSo H9)
+
+We offer no guaran ees abou increasing your ra e limi , bu we'll do our bes 
+ o review your reques .

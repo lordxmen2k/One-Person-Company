@@ -50,13 +50,39 @@ jurisdictions, and the primary sources are unambiguous about it.
   the owner elects otherwise. Entry costs USD 100 and USD 60 a year.
 
 **The uncomfortable fact is in the business demography, not in the law.**
-Eurostat's one-year survival of the 2022 cohort: zero-employee enterprises
-**79.96%**, one-to-four **86.61%**, five-to-nine **90.44%**, ten or more
-**89.77%**, all sizes **81.17%**. The death rate of zero-employee
-enterprises rose from 10.41% to 11.73% between 2023 and 2024 while the
-one-to-four class rose from 5.05% to 5.98% and the all-sizes rate from
-8.07% to 9.20%. Firms with no employees are the *least* likely to survive
-and the *most* likely to die, of any size class.
+In 2023 the EU had **21,479,915 enterprises with zero employees** — 64.5% of
+all **33,311,582** enterprises in the business economy. Those firms churned
+far harder than the average firm: **2,916,161 births** and **2,235,301
+deaths**, a combined rate of **23.98%** against **18.57%** for all
+enterprises. Cohort survival for EU one-person enterprises was **78.9%**
+after one year and **64.44%** after two. Eurostat's size-class series says
+the same thing: one-year survival of the 2022 cohort was **79.96%** for
+zero-employee enterprises, **86.61%** for one-to-four, **90.44%** for
+five-to-nine, **89.77%** for ten or more, **81.17%** for all sizes. The
+death rate of zero-employee enterprises rose from 10.41% to 11.73% between
+2023 and 2024 while the one-to-four class rose from 5.05% to 5.98% and the
+all-sizes rate from 8.07% to 9.20%. Firms with no employees are the *least*
+likely to survive and the *most* likely to die, of any size class.
+
+(The two survival figures are not in conflict: they are two indicators of
+the same Eurostat dataset. The 78.9% and 64.44% are cohort survival — the
+survivors of a given birth year at one and two years of age. The 79.96% and
+its neighbours are the survival rate of the 2022 cohort. The book will use
+the cohort figures for the one-person case, because a reader asking
+"will my firm still exist in two years" is asking a cohort question, and
+will print the size-class table beside it.)
+
+Micro firms are 94.4% of EU enterprises and account for about 19.5% of
+business-economy value added. That gap is what a one-person firm is trying
+to close, and nothing found here says agent labour closes it faster than
+the owner does.
+
+**And the United States will not give you the failure rate.** The Census
+Bureau's own definition is precise and restrictive — no paid employees,
+annual receipts of $1,000 or more, subject to federal income tax — but
+official US statistics do not currently publish reliable entry, exit or
+survival rates for nonemployer businesses. The book's US survival
+statements therefore have to be absent, not inferred.
 
 This is the single most important correction the book has to make to the
 story it was commissioned to tell. It does not mean a one-person firm is a
@@ -98,6 +124,14 @@ This is the strongest evidence in the whole project, and it is measured.
   automating a task reliably typically needs about **98%+** success, not
   50%. The book will teach the distinction, because the forty-hour figure
   is the number that will be quoted out of context.
+- **A reconciliation the ledger forced.** Two research passes reached the
+  same paper and reported different frontiers: the arXiv abstract still
+  prints the March 2025 figures — about 110 minutes, doubling every seven
+  months — while METR's own Q4 2026 update reports a doubling every
+  **3.61 months** and a pooled 50% horizon of **40 hours** for GPT-6 Astra
+  and 39 hours for Opus 5.5. Both are primary; only one is current. The
+  book prints the current figure and says where the stale one still
+  circulates.
 - **The simulated company.** In the best-performing run of a full workplace
   simulation, the agent completed **30%** of tasks autonomously.
 - **The frontier is a cliff, not a slope.** Among 758 consultants, GPT-4
@@ -134,9 +168,15 @@ This is the strongest evidence in the whole project, and it is measured.
 roughly **4× a chat** for a single-agent loop and **15× for multi-agent**
 systems, token spend is the dominant predictor of research performance,
 and per-task agent prices are set by the vendor rather than by the
-beneficiary. A published dollar cost for one long-horizon agent task does
-not exist; the book will show the arithmetic from published per-token
-prices instead and say plainly that no published figure exists.
+beneficiary. A published dollar cost for one *long-horizon* agent task does
+not exist. What does exist is close: one published agent run on SWE-bench
+Lite solved **32.00%** of real GitHub issues at **$0.70 per task** — so the
+price of an agent task is a fraction of a dollar while two-thirds of tasks
+still went undone. List token prices for current frontier models put a
+single long agent run at cents to a few dollars, which makes inference a
+trivial cost line next to the owner's own time. The book will show that
+arithmetic from published per-token prices and say plainly that no
+published figure exists for a long-horizon task.
 
 ## 3. The economics: nobody is being given a discount
 
@@ -153,6 +193,11 @@ will lead with in its second part.
 - **Creative work.** In an incentive-compatible experiment with 1,025
   participants, consumers paid *more* for AI-designed games ($0.47 against
   $0.37), and disclosing which was which made no difference.
+- **Freelance work, measured at the point of purchase.** Fixed-price
+  budgets for AI-related freelance postings were about **52% higher** after
+  controlling for work subcategory and skill, hourly rates only about
+  **1.5% higher**, and clients bought **41% more hours** per contract. The
+  buyer does not get a discount; the buyer gets more of the work.
 - **Accounting.** Among 486 accounting and bookkeeping firms, **95%** are
   using or exploring AI and **27%** are solo practitioners — but only **one
   in five** can point to a measurable return.
@@ -160,6 +205,17 @@ will lead with in its second part.
   hire by **8%**; an AI interview got recruiters to shortlist 17.5 to 20
   percentage points more candidates — and **75% of candidates dropped out**
   of that process.
+
+**And the balance of use is augmentation, not automation.** In Anthropic's
+own task-level usage data, **57%** of conversations are classified as
+augmentation and **43%** as automation. That is a better description of what
+a one-person firm with agents is doing than "replacing staff", and it is
+consistent with the exposure numbers: about **15%** of all US worker tasks
+could be completed significantly faster at the same quality with an LLM,
+rising to between **47% and 56%** of tasks once software is in the loop. In
+a field experiment across **66 firms and 7,137 knowledge workers**,
+generative AI saved about **two hours of email per week per user** and cut
+out-of-hours work, but did not measurably change customer satisfaction.
 
 **The one-person gradient in adoption.** Nationally representative data:
 AI use among businesses with four or fewer employees is **under 20%**,
@@ -204,7 +260,17 @@ the book will treat it as one.
   from pirate sites, finally approved in July 2026.
 - **The EU AI Act reaches a one-person company.** The owner is a
   *deployer*, and AI-literacy and transparency duties apply from 2025–26
-  while the high-risk obligations phase in later.
+  while the high-risk obligations phase in later. Article 14 requires that
+  high-risk systems be effectively overseen by natural persons during use —
+  a human review gate fixed into the legal stack, which a one-person firm
+  must staff with itself.
+- **The UK's two entry points are both cheap, and neither is free.** A sole
+  trader may start trading with no registration at all, but must keep
+  records and must register for Self Assessment once annual turnover passes
+  **£1,000**. A one-person company may switch off the statutory audit
+  requirement under Companies Act 2006 s.477 — but the option to demand an
+  audit is retained, and so it rests with the owner. The exemption is from
+  having accounts *audited*, not from producing them.
 - **Colorado is the state-law test case.** SB 24-205 was postponed to
   August 2027 and exempted businesses with fewer than 250 employees and
   under $5 million in revenue — the businesses this book is about — and
@@ -276,8 +342,10 @@ Across all eight domains:
   education, recruitment, ecommerce, trades or journalism.
 - Sequoia's widely quoted percentage of solo-founded companies could not be
   found in any Sequoia primary document and will not be used.
-- The claim that Klarna reversed its customer-service automation is not
-  supported by Klarna's own annual report; the report says the opposite.
+- The claim that Klarna reversed its customer-service automation is press
+  coverage. Klarna's own 2025 annual report announces no retreat: it says the
+  assistant handled 80% of customer service chats in the year to 31 December
+  2025 with no drop in consumer satisfaction.
 - The much-quoted "95% of enterprise AI pilots fail" traces to a
   six-month preliminary study whose own text hedges its deployment
   figures.

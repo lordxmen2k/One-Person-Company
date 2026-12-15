@@ -1,0 +1,3826 @@
+eCFR :: 26 CFR 301.7701-3 -- Classifica ion of cer ain business en i ies.
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+{
+ "impor s": {
+ "applica ion": "h ps://asse s.ecfr.gov/asse s/applica ion-86b2ef01ce0161a6b677a38cf0878ff806df3be48e36def17153a52db0f13493.js",
+ "jquery": "h ps://code.jquery.com/jquery-4.0.0.min.js",
+ "@ho wired/ urbo-rails": "h ps://asse s.ecfr.gov/asse s/ urbo.min-55ce4457048caf8de296e9f0588ba3face6ce35d5488a4468af82a06bb24c159.js",
+ "@ho wired/s imulus": "h ps://asse s.ecfr.gov/asse s/@ho wired--s imulus-d7988e16a93333941ba2b5aae02a3b7131f9ec809f9619a876aa2180ab9b0767.js",
+ "@ho wired/s imulus-loading": "h ps://asse s.ecfr.gov/asse s/s imulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js",
+ "@lodash/debounce": "h ps://ga.jspm.io/npm:lodash.debounce@4.0.8/index.js",
+ "s imulus-au ocomple e": "h ps://asse s.ecfr.gov/asse s/s imulus-au ocomple e-8dec7f228b22a09ff8de84bde25790e34d2a18c951f6b0c60551402dde3f8641.js",
+ "s imulus-use": "h ps://asse s.ecfr.gov/asse s/ecfr-s imulus-use-1bd5af38b3bb45d04813e34ff0d30010885bcfb4234c71257145e66b29fb4cd7.js",
+ "con rollers/parallel_ able_of_au hori ies_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/parallel_ able_of_au hori ies_con roller-894bb52a6370034a7d400a9fdaf40817c7756cc54a143384078ad77b63c7536b.js",
+ "con rollers/agencies_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/agencies_con roller-0e1896b75104d957cd3e00b44dfb84b0f670440ce130364ebb72512fa80f0de8.js",
+ "con rollers/agency_index_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/agency_index_con roller-f35c634983f1d93d99f7f3596dff1a71ae0f2092a7dd746da2b1bfb491560207.js",
+ "con rollers/applica ion": "h ps://asse s.ecfr.gov/asse s/con rollers/applica ion-c37741df0c4784168d57faf81c44612b887c7c64c9dd62d7f91448d50d5b1bac.js",
+ "con rollers/changes_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/changes_con roller-8d9275f5dba6826d20dd3852ddd8c707f4a016ea8218a78a34bfbdfe8fe02c1b.js",
+ "con rollers/compare_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/compare_con roller-11fa379a5818337d4a30d035e4fd65b5afbb0ed310fe7f59b80e3d8dc68bc82c.js",
+ "con rollers/elemen _con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/elemen _con roller-9cd6b110089c5cc7c054678591f58f1c263e2eb70ae23f93ac2bdd80621bf26f.js",
+ "con rollers/form_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/form_con roller-667b0a649468d61ec446d684b744aa557b4cf9c271fe8d404afbcfce7f50b545.js",
+ "con rollers": "h ps://asse s.ecfr.gov/asse s/con rollers/index-67f80bb27e0720011d4d24fd86f0cfd94726e1b2fc7ba89b2ecb83d5871ab63f.js",
+ "con rollers/index_naviga ion_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/index_naviga ion_con roller-5fb66e45908158a368099343d23512c09306c50ccdd43bd285dda4c9da8e693b.js",
+ "con rollers/modal_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/modal_con roller-aaece04be93ae08720df3c80a888deea12959a2592176d31fb95d0bd148a27c3.js",
+ "con rollers/placeholder_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/placeholder_con roller-df3112a8983692459b804063a5765de3504653a034861e87fa38de54c054eeee.js",
+ "con rollers/recen _changes_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/recen _changes_con roller-e5e35ac28b2b2c0b981183620f9061384f277b661496859186903575c8f70ddd.js",
+ "con rollers/subjec _index_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/subjec _index_con roller-a2abc502ea5b6d097597aade101bf6f1eca9c84e4157714f8d358e88fe3475c4.js",
+ "con rollers/subjec _index_ hesaurus_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/subjec _index_ hesaurus_con roller-8e54fe344ead02dc5cac1a40d6d7585478c380713e22ead89e5cb54b0274563b.js",
+ "con rollers/sugges ions_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/sugges ions_con roller-023374d146e2c5dae0443ffcb5707732e1461e8ca2cf53db72f77dfa0e2b02eb.js",
+ "con rollers/ imeline_con roller": "h ps://asse s.ecfr.gov/asse s/con rollers/ imeline_con roller-2bdd5bf0f9ecaa9f40683d58a2773d699fc4e21fd9c49bd2f19f0f902ba16b43.js",
+ "subjec _index/au hori ies_assembler": "h ps://asse s.ecfr.gov/asse s/subjec _index/au hori ies_assembler-94c1e9b47697be35d9726520827fbf8e6504f246b9510bb93a650f0230e214c4.js",
+ "subjec _index/au hori ies_s ore": "h ps://asse s.ecfr.gov/asse s/subjec _index/au hori ies_s ore-d897979771014931d47f39433b54001f3b675198ec760c223f54281895e81d14.js",
+ "subjec _index/hash_s a e": "h ps://asse s.ecfr.gov/asse s/subjec _index/hash_s a e-958baa328c6a30cc03d0c0e0b4973663cb5f40f2d7db1346c6107086bf789752.js",
+ "subjec _index/index_helpers": "h ps://asse s.ecfr.gov/asse s/subjec _index/index_helpers-85e3f7b0e5876a6a9c7ec42dc587dad1745e653d6ed0c995bb4f89e8c0c94c60.js",
+ "subjec _index/reference_ ool ips": "h ps://asse s.ecfr.gov/asse s/subjec _index/reference_ ool ips-cfed86552d37414895ed7889918a9eece18b6fc96aa01c68bf02f196469b2bba.js",
+ "subjec _index/ hesaurus_s ore": "h ps://asse s.ecfr.gov/asse s/subjec _index/ hesaurus_s ore-395fbab0f45e57cc57584309ba5ac5798a8777ed6076e34e9e8e826457f46dd9.js",
+ "subjec _index/ iming": "h ps://asse s.ecfr.gov/asse s/subjec _index/ iming-616175d95780eb6f0e59a4853e32362962cb4fec04ccf47a01037dacc5177590.js",
+ "subjec _index/ opic_i em_ empla e": "h ps://asse s.ecfr.gov/asse s/subjec _index/ opic_i em_ empla e-bb47160e101819b1a2ee3323b939bbc1e7bdaa3e0f9050ae5c5da98771236e11.js",
+ "subjec _index/ opic_sugges ions": "h ps://asse s.ecfr.gov/asse s/subjec _index/ opic_sugges ions-2547e4c5d32bafbb01cf08cb7ffb2e56e9b4cdd94253d3140403ea19c243e04c.js",
+ "subjec _index/ opics_assembler": "h ps://asse s.ecfr.gov/asse s/subjec _index/ opics_assembler-a2d10c71d5ed77cc42c80f8cb00b1ee64942174ddb5d72521a0e6ca684ef05bf.js",
+ "subjec _index/ opics_s ore": "h ps://asse s.ecfr.gov/asse s/subjec _index/ opics_s ore-3b1fc229102cc651e30b476f52462a71b845a2d29958c45700817674a95244c8.js",
+ "agency_index/s ore": "h ps://asse s.ecfr.gov/asse s/agency_index/s ore-85f0d4c3d04610a342e6cf2f494440c4bc05e33fc0b7d5bd5708b4d69fe22a5a.js"
+ }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+impor "applica ion"
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+	
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+Si e Feedback
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+You are using an unsuppor ed browser
+ 
+
+ 
+×
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ You are using an unsuppor ed browser. This web si e is designed for he curren versions of
+ Microsof Edge, Google Chrome, Mozilla Firefox, or Safari.
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+×
+
+ 
+
+ 
+Si e Feedback
+
+ 
+
+ 
+
+ 
+
+ The Office of he Federal Regis er publishes documen s on behalf of Federal agencies bu does no have any au hori y over heir programs. We recommend you direc ly con ac he agency associa ed wi h he con en in ques ion.
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ If you have commen s or sugges ions on how o improve he www.ecfr.gov websi e or have ques ions abou using www.ecfr.gov, please choose he 'Websi e Feedback' bu on below.
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ Websi e Feedback
+
+ 
+
+ 
+
+ 
+
+ 
+
+ If you would like o commen on he curren con en , please use he 'Con en Feedback' bu on below for ins ruc ions on con ac ing he issuing agency
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ Con en Feedback
+
+ 
+
+ 
+
+ 
+
+ 
+If you have ques ions for he Agency ha issued he curren documen please con ac he agency direc ly.
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+×
+
+ 
+
+ 
+Websi e Feedback
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+*
+ Your Name
+
+
+
+ 
+
+
+*
+ Email
+
+
+
+ 
+
+A achmen 
+
+
+
+ 
+
+
+*
+ How can we help you?
+
+
+
+
+
+ 
+
+
+
+
+
+*
+ I am reques ing echnical help or providing websi e feedback
+
+
+
+ 
+
+ This con ac form is only for websi e help or websi e sugges ions. If you have ques ions or commen s regarding a published documen please
+ con ac he publishing agency. Commen s or ques ions abou documen con en can no be answered by OFR s aff. Please do no provide confiden ial
+ informa ion or personal da a.
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ ☰
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ Home
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ Browse
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ Ti les
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ Agencies
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ CFR Upda es
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ Recen Changes
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ Issue Summaries
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ Correc ions
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ Finding Aids
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ Parallel Table of Au hori ies
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ Subjec Index
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ Agency-prepared Indexes
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ Reader Aids
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Reader Aids Home
+
+ 
+
+ 
+
+ 
+Using he eCFR Poin -in-Time Sys em
+
+ 
+
+ 
+
+ 
+Unders anding he eCFR
+
+ 
+
+ 
+
+ 
+Governmen Policy and OFR Procedures
+
+ 
+
+ 
+
+ 
+Developer Resources
+
+ 
+
+ 
+
+ 
+Recen Si e Upda es
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ My eCFR
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+My Subscrip ions
+
+ 
+
+ 
+
+ 
+Sign Ou 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+Sign In / Sign Up
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+eCFR
+
+
+ 
+The Elec ronic Code of Federal Regula ions
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+Enhanced Con en :: FR Reference
+
+
+
+Enhanced con en is provided o he user o provide addi ional con ex .
+
+
+
+
+
+
+ 
+
+
+
+
+
+Enhanced Con en :: FR Reference
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ Ti le 26
+
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+This con en is from he eCFR and is au hori a ive bu unofficial.
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+
+ Displaying i le 26, up o da e as of 12/11/2026. Ti le 26 was las amended 12/10/2026.
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+view his orical versions
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ A 
+draf ing si e is available
+ for use when draf ing amenda ory language
+ 
+
+
+ 
+
+ 
+swi ch o draf ing si e
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+modal#escClose"
+ da a-sugges ions- arge ="modal">
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Naviga e by en ering ci a ions or phrases
+
+ (eg:
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">1 CFR 1.1
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">49 CFR 172.101
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">Organiza ion and Purpose
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">1/1.1
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">Regula ion Y
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">FAR
+).
+ 
+
+ 
+
+ Choosing an i em from
+ 
+ci a ions and headings
+
+ will bring you direc ly o he con en . Choosing an i em from
+ 
+full ex search resul s
+
+ will bring you o hose resul s. Pressing en er in he search box
+ will also bring you o search resul s.
+ 
+
+ 
+
+ Background and more de ails are available in he
+ 
+
+ 
+Search & Naviga ion
+
+ 
+
+ guide.
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+sugges ions#goDefaul ">
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+sugges ions#modal"
+ placeholder="En er a search erm or CFR reference (eg. fishing or 1 CFR 1.1)"
+ aria-label="Search he eCFR"
+ da a-sugges ions- arge ="nonModalInpu "
+ name="cfr[reference]"
+ id="sugges ion_reference">
+ 
+sugges ions#go">
+
+ 
+sugges ions#go">
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+placeholder#sugges ions"
+ placeholder="En er a search erm or CFR reference (eg. fishing or 1 CFR 1.1)"
+ aria-label="Search he eCFR"
+ da a-sugges ions- arge ="nonModalInpu "
+ name="cfr[reference]"
+ id="sugges ion">
+ 
+placeholder#sugges ions">
+
+ 
+placeholder#sugges ions"
+ aria-label="Search">
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Ti le 26 
+—In ernal Revenue
+
+
+ 
+
+ 
+
+ 
+ Chap er I 
+—In ernal Revenue Service, Depar men of he Treasury
+
+
+ 
+
+ 
+
+ 
+Subchap er F 
+—Procedure and Adminis ra ion
+
+
+ 
+
+ 
+
+ 
+Par 301 
+—Procedure and Adminis ra ion
+
+
+ 
+
+ 
+
+ 
+Defini ions
+
+ 
+
+ 
+
+ § 301.7701-3
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Previous
+
+ 
+
+
+ 
+
+ 
+Nex 
+
+ 
+
+
+ 
+
+ 
+Top
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+Table of Con en s
+
+
+
+
+Enhanced Con en - Table of Con en s
+
+
+
+ 
+
+ The in-page Table of Con en s is available only when mul iple sec ions are being viewed.
+ 
+
+ 
+
+ Use he naviga ion links in he gray bar above o view he able of con en s ha his con en belongs o.
+ 
+
+
+
+
+Enhanced Con en - Table of Con en s
+
+
+
+
+
+ 
+
+
+
+
+De ails
+
+
+
+
+Enhanced Con en - De ails
+
+
+
+ 
+
+ 
+URL
+
+ 
+
+ h ps://www.ecfr.gov/curren / i le-26/par -301/sec ion-301.7701-3
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+Ci a ion
+
+ 
+
+ 26 CFR 301.7701-3
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+ Agency
+ 
+
+
+
+
+
+
+ 
+
+ 
+In ernal Revenue Service, Depar men of Treasury
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Par 301
+
+ 
+
+ 
+
+ 
+Au hori y:
+
+ 
+
+ 
+26 U.S.C. 7805
+.
+ 
+Sec ion 301.1474-1
+ also issued under 
+26 U.S.C. 1474(f)
+.
+ 
+Sec ion 301.6011-2
+ also issued under 
+26 U.S.C. 6011(e)
+.
+
+
+ 
+See 
+Par 301
+ for more
+
+ 
+
+ 
+
+ 
+
+ 
+Source:
+
+ 
+
+ 
+32 FR 15241
+, Nov. 3, 1967, unless o herwise no ed.
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+Enhanced Con en - De ails
+
+
+
+
+
+ 
+
+
+
+
+Prin /PDF
+
+
+
+
+Enhanced Con en - Prin 
+
+
+
+ 
+
+ 
+(approxima ely 10+ pages)
+" href="#">Genera e PDF 
+(approxima ely 10+ pages)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ This con en is from he eCFR and may include recen changes applied o he CFR.
+ The official, published CFR, is upda ed annually and available below under
+ "Published Edi ion". You can learn more abou he process
+ 
+here
+.
+ 
+
+
+
+
+Enhanced Con en - Prin 
+
+
+
+
+
+ 
+
+
+
+
+Display Op ions
+
+
+
+
+Enhanced Con en - Display Op ions
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+
+
+
+Enhanced Con en - Display Op ions
+
+
+
+
+
+ 
+
+
+
+
+Subscribe
+
+
+
+
+Enhanced Con en - Subscribe
+
+
+
+ 
+
+Subscribe o:
+ 26 CFR 301.7701-3
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+Via Email:
+
+ 
+
+ 
+
+
+ 
+ -->
+ 
+Via RSS:
+ -->
+
+ 
+ -->
+
+ 
+
+
+
+
+Enhanced Con en - Subscribe
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+Timeline
+
+
+
+
+Enhanced Con en - Timeline
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 4/08/2020
+ 
+
+
+ 
+
+ 
+view on his da e
+
+ 
+
+
+ 
+
+ 
+
+view change 
+
+in roduced
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+Enhanced Con en - Timeline
+
+
+
+
+
+ 
+
+
+
+
+Go o Da e
+
+
+
+
+Enhanced Con en - Go o Da e
+
+
+
+ 
+
+
+ 
+
+Da e
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+Enhanced Con en - Go o Da e
+
+
+
+
+
+ 
+
+
+
+
+
+Compare Da es
+
+
+
+
+Enhanced Con en - Compare Da es
+
+
+
+ 
+
+
+ 
+
+Compare
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ o
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+ 
+ 
+
+Show changes as:
+
+
+
+red/green
+
+
+
+
+purple/orange
+
+
+
+
+ 
+
+Show s rike- hrough for removed con en 
+
+
+
+yes
+
+
+
+
+no
+
+
+
+ 
+
+
+
+
+Enhanced Con en - Compare Da es
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+Published Edi ion
+
+
+
+
+Enhanced Con en - Published Edi ion
+
+
+
+ 
+
+ View he mos recen official publica ion:
+ 
+
+
+ 
+
+ 
+
+ 
+View Ti le 26 on govinfo.gov
+
+ 
+
+ 
+
+ 
+View he PDF for 26 CFR 301.7701-3
+
+ 
+
+ 
+
+
+ 
+
+ These links go o he official, published CFR, which is upda ed annually. As a
+ resul , i may no include he mos recen changes applied o he CFR.
+ 
+Learn more
+.
+ 
+
+
+
+
+Enhanced Con en - Published Edi ion
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+Developer Tools
+
+
+
+
+Enhanced Con en - Developer Tools
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ Informa ion and documen a ion can be found in our
+ 
+developer resources
+.
+ 
+
+
+
+
+Enhanced Con en - Developer Tools
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+eCFR Con en 
+
+
+
+
+The 
+Code of Federal Regula ions
+ (CFR) is he official legal prin publica ion con aining he codifica ion of he general and permanen rules published in he 
+Federal Regis er
+ by he depar men s and agencies of he Federal Governmen . The Elec ronic Code of Federal Regula ions (eCFR) is a con inuously upda ed online version of he CFR. I is no an official legal edi ion of he CFR.
+ 
+
+Learn more
+ abou he eCFR, i s s a us, and he edi orial process.
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+Edi orial No e on 
+Par 301
+
+
+
+
+
+Edi orial No e:
+
+In he ex of his par , in egral sec ion references are o sec ions of he In ernal Revenue Code of 1954; decimal sec ion references are o he Code of Federal Regula ions.
+
+
+References in he ex o he “Code” are references o sec ions of he In ernal Revenue Code of 1954.
+
+
+
+
+
+
+§ 301.7701-3 Classifica ion of cer ain business en i ies.
+
+
+
+
+
+
+(
+a
+)
+
+ 
+In general.
+ A business en i y ha is no classified as a corpora ion under 
+§ 301.7701-2(b) (1)
+, 
+(3)
+, 
+(4)
+, 
+(5)
+, 
+(6)
+, 
+(7)
+, or 
+(8)
+ (an 
+eligible en i y
+) can elec i s classifica ion for federal ax purposes as provided in his sec ion. An eligible en i y wi h a leas wo members can elec o be classified as ei her an associa ion (and hus a corpora ion under 
+§ 301.7701-2(b)(2)
+) or a par nership, and an eligible en i y wi h a single owner can elec o be classified as an associa ion or o be disregarded as an en i y separa e from i s owner. 
+Paragraph (b)
+ of his sec ion provides a defaul classifica ion for an eligible en i y ha does no make an elec ion. Thus, elec ions are necessary only when an eligible en i y chooses o be classified ini ially as o her han he defaul classifica ion or when an eligible en i y chooses o change i s classifica ion. An en i y whose classifica ion is de ermined under he defaul classifica ion re ains ha classifica ion (regardless of any changes in he members' liabili y ha occurs a any ime during he ime ha he en i y's classifica ion is relevan as defined in 
+paragraph (d)
+ of his sec ion) un il he en i y makes an elec ion o change ha classifica ion under 
+paragraph (c)(1)
+ of his sec ion. 
+Paragraph (c)
+ of his sec ion provides rules for making express elec ions, including a rule under which a domes ic eligible en i y ha elec s o be classified as an associa ion consen s o be subjec o he dual consolida ed loss rules of sec ion 1503(d). 
+Paragraph (d)
+ of his sec ion provides special rules for foreign eligible en i ies. 
+Paragraph (e)
+ of his sec ion provides special rules for classifying en i ies resul ing from par nership ermina ions and divisions under sec ion 708(b). 
+Paragraph (f)
+ of his sec ion se s for h he effec ive da e of his sec ion and a special rule rela ing o prior periods.
+
+
+
+
+
+
+
+
+(
+b
+)
+
+ 
+Classifica ion of eligible en i ies ha do no file an elec ion
+ —
+
+
+
+
+
+
+(
+1
+)
+
+ 
+Domes ic eligible en i ies.
+ Excep as provided in 
+paragraph (b)(3)
+ of his sec ion, unless he en i y elec s o herwise, a domes ic eligible en i y is—
+
+
+
+
+
+
+(
+i
+)
+
+ A par nership if i has wo or more members; or
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ Disregarded as an en i y separa e from i s owner if i has a single owner.
+
+
+
+
+
+
+
+
+
+
+(
+2
+)
+
+ 
+Foreign eligible en i ies
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+In general.
+ Excep as provided in 
+paragraph (b)(3)
+ of his sec ion, unless he en i y elec s o herwise, a foreign eligible en i y is—
+
+
+
+
+
+
+(
+A
+)
+
+ A par nership if i has wo or more members and a leas one member does no have limi ed liabili y;
+
+
+
+
+
+
+
+
+(
+B
+)
+
+ An associa ion if all members have limi ed liabili y; or
+
+
+
+
+
+
+
+
+(
+C
+)
+
+ Disregarded as an en i y separa e from i s owner if i has a single owner ha does no have limi ed liabili y.
+
+
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Defini ion of limi ed liabili y.
+ For purposes of 
+paragraph (b)(2)(i)
+ of his sec ion, a member of a foreign eligible en i y has limi ed liabili y if he member has no personal liabili y for he deb s of or claims agains he en i y by reason of being a member. This de ermina ion is based solely on he s a u e or law pursuan o which he en i y is organized, excep ha if he underlying s a u e or law allows he en i y o specify in i s organiza ional documen s whe her he members will have limi ed liabili y, he organiza ional documen s may also be relevan . For purposes of his sec ion, a member has personal liabili y if he credi ors of he en i y may seek sa isfac ion of all or any por ion of he deb s or claims agains he en i y from he member as such. A member has personal liabili y for purposes of his paragraph even if he member makes an agreemen under which ano her person (whe her or no a member of he en i y) assumes such liabili y or agrees o indemnify ha member for any such liabili y.
+
+
+
+
+
+
+
+
+
+
+(
+3
+)
+
+ 
+Exis ing eligible en i ies
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+In general.
+ Unless he en i y elec s o herwise, an eligible en i y in exis ence prior o he effec ive da e of his sec ion will have he same classifica ion ha he en i y claimed under 
+§§ 301.7701-1
+ hrough 
+301.7701-3
+ as in effec on he da e prior o he effec ive da e of his sec ion; excep ha if an eligible en i y wi h a single owner claimed o be a par nership under hose regula ions, he en i y will be disregarded as an en i y separa e from i s owner under his 
+paragraph (b)(3)(i)
+. For special rules regarding he classifica ion of such en i ies prior o he effec ive da e of his sec ion, see 
+paragraph (h)(2)
+ of his sec ion.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Special rules.
+ For purposes of 
+paragraph (b)(3)(i)
+ of his sec ion, a foreign eligible en i y is rea ed as being in exis ence prior o he effec ive da e of his sec ion only if he en i y's classifica ion was relevan (as defined in 
+paragraph (d)
+ of his sec ion) a any ime during he six y mon hs prior o he effec ive da e of his sec ion. If an en i y claimed differen classifica ions prior o he effec ive da e of his sec ion, he en i y's classifica ion for purposes of 
+paragraph (b)(3)(i)
+ of his sec ion is he las classifica ion claimed by he en i y. If a foreign eligible en i y's classifica ion is relevan prior o he effec ive da e of his sec ion, bu no federal ax or informa ion re urn is filed or he federal ax or informa ion re urn does no indica e he classifica ion of he en i y, he en i y's classifica ion for he period prior o he effec ive da e of his sec ion is de ermined under he regula ions in effec on he da e prior o he effec ive da e of his sec ion.
+
+
+
+
+
+
+
+
+
+
+
+
+(
+c
+)
+
+ 
+Elec ions
+ —
+
+
+
+
+
+
+(
+1
+)
+
+ 
+Time and place for filing
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+In general.
+ Excep as provided in 
+paragraphs (c)(1) (iv)
+ and 
+(v)
+ of his sec ion, an eligible en i y may elec o be classified o her han as provided under 
+paragraph (b)
+ of his sec ion, or o change i s classifica ion, by filing Form 8832, En i y Classifica ion Elec ion, wi h he service cen er designa ed on Form 8832. An elec ion will no be accep ed unless all of he informa ion required by he form and ins ruc ions, including he axpayer iden ifying number of he en i y, is provided on Form 8832. See 
+§ 301.6109-1
+ for rules on applying for and displaying Employer Iden ifica ion Numbers.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Fur her no ifica ion of elec ions.
+ An eligible en i y required o file a Federal ax or informa ion re urn for he axable year for which an elec ion is made under 
+§ 301.7701-3(c)(1)(i)
+ mus a ach a copy of i s Form 8832 o i s Federal ax or informa ion re urn for ha year. If he en i y is no required o file a re urn for ha year, a copy of i s Form 8832 (“En i y Classifica ion Elec ion”) mus be a ached o he Federal income ax or informa ion re urn of any direc or indirec owner of he en i y for he axable year of he owner ha includes he da e on which he elec ion was effec ive. An indirec owner of he en i y does no have o a ach a copy of he Form 8832 o i s re urn if an en i y in which i has an in eres is already filing a copy of he Form 8832 wi h i s re urn. If an en i y, or one of i s direc or indirec owners, fails o a ach a copy of a Form 8832 o i s re urn as direc ed in his sec ion, an o herwise valid elec ion under 
+§ 301.7701-3(c)(1)(i)
+ will no be invalida ed, bu he non-filing par y may be subjec o penal ies, including any applicable penal ies if he Federal ax or informa ion re urns are inconsis en wi h he en i y's elec ion under 
+§ 301.7701-3(c)(1)(i)
+. In he case of re urns for axable years beginning af er December 31, 2002, he copy of Form 8832 a ached o a re urn pursuan o his 
+paragraph (c)(1)(ii)
+ is no required o be a signed copy.
+
+
+
+
+
+
+
+
+(
+iii
+)
+
+ 
+Effec ive da e of elec ion.
+ An elec ion made under 
+paragraph (c)(1)(i)
+ of his sec ion will be effec ive on he da e specified by he en i y on Form 8832 or on he da e filed if no such da e is specified on he elec ion form. The effec ive da e specified on Form 8832 can no be more han 75 days prior o he da e on which he elec ion is filed and can no be more han 12 mon hs af er he da e on which he elec ion is filed. If an elec ion specifies an effec ive da e more han 75 days prior o he da e on which he elec ion is filed, i will be effec ive 75 days prior o he da e i was filed. If an elec ion specifies an effec ive da e more han 12 mon hs from he da e on which he elec ion is filed, i will be effec ive 12 mon hs af er he da e i was filed. If an elec ion specifies an effec ive da e before January 1, 1997, i will be effec ive as of January 1, 1997. If a purchasing corpora ion makes an elec ion under sec ion 338 regarding an acquired subsidiary, an elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion for he acquired subsidiary can be effec ive no earlier han he day af er he acquisi ion da e (wi hin he meaning of sec ion 338(h)(2)).
+
+
+
+
+
+
+
+
+(
+iv
+)
+
+ 
+Limi a ion.
+ If an eligible en i y makes an elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion o change i s classifica ion (o her han an elec ion made by an exis ing en i y o change i s classifica ion as of he effec ive da e of his sec ion), he en i y canno change i s classifica ion by elec ion again during he six y mon hs succeeding he effec ive da e of he elec ion. However, he Commissioner may permi he en i y o change i s classifica ion by elec ion wi hin he six y mon hs if more han fif y percen of he ownership in eres s in he en i y as of he effec ive da e of he subsequen elec ion are owned by persons ha did no own any in eres s in he en i y on he filing da e or on he effec ive da e of he en i y's prior elec ion. An elec ion by a newly formed eligible en i y ha is effec ive on he da e of forma ion is no considered a change for purposes of his 
+paragraph (c)(1)(iv)
+.
+
+
+
+
+
+
+
+
+(
+v
+)
+
+ 
+Deemed elec ions
+ —
+
+
+
+
+
+
+(
+A
+)
+
+ 
+Exemp organiza ions.
+ An eligible en i y ha has been de ermined o be, or claims o be, exemp from axa ion under sec ion 501(a) is rea ed as having made an elec ion under his sec ion o be classified as an associa ion. Such elec ion will be effec ive as of he firs day for which exemp ion is claimed or de ermined o apply, regardless of when he claim or de ermina ion is made, and will remain in effec unless an elec ion is made under 
+paragraph (c)(1)(i)
+ of his sec ion af er he da e he claim for exemp s a us is wi hdrawn or rejec ed or he da e he de ermina ion of exemp s a us is revoked.
+
+
+
+
+
+
+
+
+(
+B
+)
+
+ 
+Real es a e inves men rus s.
+ An eligible en i y ha files an elec ion under sec ion 856(c)(1) o be rea ed as a real es a e inves men rus is rea ed as having made an elec ion under his sec ion o be classified as an associa ion. Such elec ion will be effec ive as of he firs day he en i y is rea ed as a real es a e inves men rus .
+
+
+
+
+
+
+
+
+(
+C
+)
+
+ 
+S corpora ions.
+ An eligible en i y ha imely elec s o be an S corpora ion under sec ion 1362(a)(1) is rea ed as having made an elec ion under his sec ion o be classified as an associa ion, provided ha (as of he effec ive da e of he elec ion under sec ion 1362(a)(1)) he en i y mee s all o her requiremen s o qualify as a small business corpora ion under sec ion 1361(b). Subjec o 
+§ 301.7701-3(c)(1)(iv)
+, he deemed elec ion o be classified as an associa ion will apply as of he effec ive da e of he S corpora ion elec ion and will remain in effec un il he en i y makes a valid elec ion, under 
+§ 301.7701-3(c)(1)(i)
+, o be classified as o her han an associa ion.
+
+
+
+
+
+
+
+
+
+
+(
+vi
+)
+
+ 
+Examples.
+ The following examples illus ra e he rules of his 
+paragraph (c)(1)
+:
+
+
+
+
+
+Example 1.
+ On July 1, 1998, X, a domes ic corpora ion, purchases a 10% in eres in Y, an eligible en i y formed under Coun ry A law in 1990. The en i y's classifica ion was no relevan o any person for federal ax or informa ion purposes prior o X's acquisi ion of an in eres in Y. Thus, Y is no considered o be in exis ence on he effec ive da e of his sec ion for purposes of 
+paragraph (b)(3)
+ of his sec ion. Under he applicable Coun ry A s a u e, all members of Y have limi ed liabili y as defined in 
+paragraph (b)(2)(ii)
+ of his sec ion. Accordingly, Y is classified as an associa ion under 
+paragraph (b)(2)(i)(B)
+ of his sec ion unless i elec s under his 
+paragraph (c)
+ o be classified as a par nership. To be classified as a par nership as of July 1, 1998, Y mus file a Form 8832 by Sep ember 14, 1998. See 
+paragraph (c)(1)(i)
+ of his sec ion. Because an elec ion canno be effec ive more han 75 days prior o he da e on which i is filed, if Y files i s Form 8832 af er Sep ember 14, 1998, i will be classified as an associa ion from July 1, 1998, un il he effec ive da e of he elec ion. In ha case, i could no change i s classifica ion by elec ion under his 
+paragraph (c)
+ during he six y mon hs succeeding he effec ive da e of he elec ion.
+
+
+
+
+Example 2.
+
+
+(i) Z is an eligible en i y formed under Coun ry B law and is in exis ence on he effec ive da e of his sec ion wi hin he meaning of 
+paragraph (b)(3)
+ of his sec ion. Prior o he effec ive da e of his sec ion, Z claimed o be classified as an associa ion. Unless Z files an elec ion under his 
+paragraph (c)
+, i will con inue o be classified as an associa ion under 
+paragraph (b)(3)
+ of his sec ion.
+
+
+
+(ii) Z files a Form 8832 pursuan o his 
+paragraph (c)
+ o be classified as a par nership, effec ive as of he effec ive da e of his sec ion. Z can file an elec ion o be classified as an associa ion a any ime hereaf er, bu hen would no be permi ed o change i s classifica ion by elec ion during he six y mon hs succeeding he effec ive da e of ha subsequen elec ion.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(
+2
+)
+
+ 
+Au horized signa ures
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+In general.
+ An elec ion made under 
+paragraph (c)(1)(i)
+ of his sec ion mus be signed by—
+
+
+
+
+
+
+(
+A
+)
+
+ Each member of he elec ing en i y who is an owner a he ime he elec ion is filed; or
+
+
+
+
+
+
+
+
+(
+B
+)
+
+ Any officer, manager, or member of he elec ing en i y who is au horized (under local law or he en i y's organiza ional documen s) o make he elec ion and who represen s o having such au horiza ion under penal ies of perjury.
+
+
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Re roac ive elec ions.
+ For purposes of 
+paragraph (c)(2)(i)
+ of his sec ion, if an elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion is o be effec ive for any period prior o he ime ha i is filed, each person who was an owner be ween he da e he elec ion is o be effec ive and he da e he elec ion is filed, and who is no an owner a he ime he elec ion is filed, mus also sign he elec ion.
+
+
+
+
+
+
+
+
+(
+iii
+)
+
+ 
+Changes in classifica ion.
+ For 
+paragraph (c)(2)(i)
+ of his sec ion, if an elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion is made o change he classifica ion of an en i y, each person who was an owner on he da e ha any ransac ions under 
+paragraph (g)
+ of his sec ion are deemed o occur, and who is no an owner a he ime he elec ion is filed, mus also sign he elec ion. This 
+paragraph (c)(2)(iii)
+ applies o elec ions filed on or af er November 29, 1999.
+
+
+
+
+
+
+
+
+
+
+(
+3
+)
+
+ 
+Consen o be subjec o sec ion 1503(d)
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+Rule.
+ A domes ic eligible en i y ha elec s o be classified as an associa ion consen s o be rea ed as a dual residen corpora ion for purposes of sec ion 1503(d) (such an en i y, a 
+domes ic consen ing corpora ion
+), for any axable year for which i is classified as an associa ion and he condi ion se for h in 
+§ 1.1503(d)-1(c)(1) of his chap er
+ is sa isfied.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Transi ion rule—deemed consen .
+ If, as a resul of he applicabili y da e (see 
+paragraph (c)(3)(iii)
+ of his sec ion) rela ing o 
+paragraph (c)(3)(i)
+ of his sec ion, a domes ic eligible en i y ha is classified as an associa ion has no consen ed o be rea ed as a domes ic consen ing corpora ion pursuan o 
+paragraph (c)(3)(i)
+ of his sec ion, hen he domes ic eligible en i y is deemed o consen o be so rea ed as of i s firs axable year beginning on or af er December 20, 2019. The firs sen ence of his 
+paragraph (c)(3)(ii)
+ does no apply if he domes ic eligible en i y elec s, on or af er December 20, 2018 and effec ive before i s firs axable year beginning on or af er December 20, 2019, o be classified as a par nership or disregarded en i y such ha i ceases o be a domes ic eligible en i y ha is classified as an associa ion. For purposes of he elec ion described in he second sen ence of his 
+paragraph (c)(3)(ii)
+, he six y mon h limi a ion under 
+paragraph (c)(1)(iv)
+ of his sec ion is waived.
+
+
+
+
+
+
+
+
+(
+iii
+)
+
+ 
+Applicabili y da e.
+ The six h sen ence of 
+paragraph (a)
+ of his sec ion and 
+paragraph (c)(3)(i)
+ of his sec ion apply o a domes ic eligible en i y ha on or af er December 20, 2018 files an elec ion o be classified as an associa ion (regardless of whe her he elec ion is effec ive before December 20, 2018). 
+Paragraph (c)(3)(ii)
+ of his sec ion applies as of December 20, 2018.
+
+
+
+
+
+
+
+
+
+
+
+
+(
+d
+)
+
+ 
+Special rules for foreign eligible en i ies
+ —
+
+
+
+
+
+
+(
+1
+)
+
+ 
+Defini ion of relevance
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+General rule.
+ For purposes of his sec ion, a foreign eligible en i y's classifica ion is relevan when i s classifica ion affec s he liabili y of any person for federal ax or informa ion purposes. For example, a foreign en i y's classifica ion would be relevan if U.S. income was paid o he en i y and he de ermina ion by he wi hholding agen of he amoun o be wi hheld under chap er 3 of he In ernal Revenue Code (if any) would vary depending upon whe her he en i y is classified as a par nership or as an associa ion. Thus, he classifica ion migh affec he documen a ion ha he wi hholding agen mus receive from he en i y, he ype of ax or informa ion re urn o file, or how he re urn mus be prepared. The da e ha he classifica ion of a foreign eligible en i y is relevan is he da e an even occurs ha crea es an obliga ion o file a federal ax re urn, informa ion re urn, or s a emen for which he classifica ion of he en i y mus be de ermined. Thus, he classifica ion of a foreign en i y is relevan , for example, on he da e ha an in eres in he en i y is acquired which will require a U.S. person o file an informa ion re urn on Form 5471.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Deemed relevance
+ —
+
+
+
+
+
+
+(
+A
+)
+
+ 
+General rule.
+ For purposes of his sec ion, excep as provided in 
+paragraph (d)(1)(ii)(B)
+ of his sec ion, he classifica ion for Federal ax purposes of a foreign eligible en i y ha files Form 8832, “En i y Classifica ion Elec ion”, shall be deemed o be relevan only on he da e he en i y classifica ion elec ion is effec ive.
+
+
+
+
+
+
+
+
+(
+B
+)
+
+ 
+Excep ion.
+ If he classifica ion of a foreign eligible en i y is relevan wi hin he meaning of 
+paragraph (d)(1)(i)
+ of his sec ion, hen he rule in 
+paragraph (d)(1)(ii)(A)
+ of his sec ion shall no apply.
+
+
+
+
+
+
+
+
+
+
+
+
+(
+2
+)
+
+ 
+En i ies he classifica ion of which has never been relevan .
+ If he classifica ion of a foreign eligible en i y has never been relevan (as defined in 
+paragraph (d)(1)
+ of his sec ion), hen he en i y's classifica ion will ini ially be de ermined pursuan o he provisions of 
+paragraph (b)(2)
+ of his sec ion when he classifica ion of he en i y firs becomes relevan (as defined in 
+paragraph (d)(1)(i)
+ of his sec ion).
+
+
+
+
+
+
+
+
+(
+3
+)
+
+ 
+Special rule when classifica ion is no longer relevan .
+ If he classifica ion of a foreign eligible en i y is no relevan (as defined in 
+paragraph (d)(1)
+ of his sec ion) for 60 consecu ive mon hs, hen he en i y's classifica ion will ini ially be de ermined pursuan o he provisions of 
+paragraph (b)(2)
+ of his sec ion when he classifica ion of he foreign eligible en i y becomes relevan (as defined in 
+paragraph (d)(1)(i)
+ of his sec ion). The da e ha he classifica ion of a foreign en i y is no relevan is he da e an even occurs ha causes he classifica ion o no longer be relevan , or, if no even occurs in a axable year ha causes he classifica ion o be relevan , hen he da e is he firs day of ha axable year.
+
+
+
+
+
+
+
+
+(
+4
+)
+
+ 
+Effec ive da e.
+ 
+Paragraphs (d)(1)(ii)
+, 
+(d)(2)
+, and 
+(d)(3)
+ of his sec ion apply on or af er Oc ober 22, 2003.
+
+
+
+
+
+
+
+
+
+
+(
+e
+)
+
+ 
+Coordina ion wi h sec ion 708(b).
+ Excep as provided in 
+§ 301.7701-2(d)(3)
+ (regarding ermina ion of grandfa her s a us for cer ain foreign business en i ies), an en i y resul ing from a ransac ion described in sec ion 708(b)(1)(B) (par nership ermina ion due o sales or exchanges) or sec ion 708(b)(2)(B) (par nership division) is a par nership.
+
+
+
+
+
+
+
+
+(
+f
+)
+
+ 
+Changes in number of members of an en i y
+ —
+
+
+
+
+
+
+(
+1
+)
+
+ 
+Associa ions.
+ The classifica ion of an eligible en i y as an associa ion is no affec ed by any change in he number of members of he en i y.
+
+
+
+
+
+
+
+
+(
+2
+)
+
+ 
+Par nerships and single member en i ies.
+ An eligible en i y classified as a par nership becomes disregarded as an en i y separa e from i s owner when he en i y's membership is reduced o one member. A single member en i y disregarded as an en i y separa e from i s owner is classified as a par nership when he en i y has more han one member. If an elec ive classifica ion change under 
+paragraph (c)
+ of his sec ion is effec ive a he same ime as a membership change described in his 
+paragraph (f)(2)
+, he deemed ransac ions in 
+paragraph (g)
+ of his sec ion resul ing from he elec ive change preemp he ransac ions ha would resul from he change in membership.
+
+
+
+
+
+
+
+
+(
+3
+)
+
+ 
+Effec on six y mon h limi a ion.
+ A change in he number of members of an en i y does no resul in he crea ion of a new en i y for purposes of he six y mon h limi a ion on elec ions under 
+paragraph (c)(1)(iv)
+ of his sec ion.
+
+
+
+
+
+
+
+
+(
+4
+)
+
+ 
+Examples.
+ The following examples illus ra e he applica ion of his 
+paragraph (f)
+:
+
+
+
+
+
+Example 1. A,
+ a U.S. person, owns a domes ic eligible en i y ha is disregarded as an en i y separa e from i s owner. On January 1, 1998, 
+B,
+ a U.S. person, buys a 50 percen in eres in he en i y from 
+A.
+ Under his 
+paragraph (f)
+, he en i y is classified as a par nership when 
+B
+ acquires an in eres in he en i y. However, 
+A
+ and 
+B
+ elec o have he en i y classified as an associa ion effec ive on January 1, 1998. Thus, 
+B
+ is rea ed as buying shares of s ock on January 1, 1998. (Under 
+paragraph (c)(1)(iv)
+ of his sec ion, his elec ion is rea ed as a change in classifica ion so ha he en i y generally canno change i s classifica ion by elec ion again during he six y mon hs succeeding he effec ive da e of he elec ion.) Under 
+paragraph (g)(1)
+ of his sec ion, 
+A
+ is rea ed as con ribu ing he asse s and liabili ies of he en i y o he newly formed associa ion immedia ely before he close of December 31, 1997. Because 
+A
+ does no re ain con rol of he associa ion as required by sec ion 351, 
+A
+'s con ribu ion will be a axable even . Therefore, under sec ion 1012, he associa ion will ake a fair marke value basis in he asse s con ribu ed by 
+A,
+ and 
+A
+ will have a fair marke value basis in he s ock received. 
+A
+ will have no addi ional gain upon he sale of s ock o 
+B,
+ and 
+B
+ will have a cos basis in he s ock purchased from 
+A.
+
+
+
+
+
+Example 2.
+
+
+(i) On April 1, 1998, 
+A
+ and 
+B,
+ U.S. persons, form 
+X,
+ a foreign eligible en i y. 
+X
+ is rea ed as an associa ion under he defaul provisions of 
+paragraph (b)(2)(i)
+ of his sec ion, and 
+X
+ does no make an elec ion o be classified as a par nership. 
+A
+ subsequen ly purchases all of 
+B
+'s in eres in 
+X.
+
+
+
+
+(ii) Under 
+paragraph (f)(1)
+ of his sec ion, 
+X
+ con inues o be classified as an associa ion. 
+X,
+ however, can subsequen ly elec o be disregarded as an en i y separa e from 
+A.
+ The six y mon h limi a ion of 
+paragraph (c)(1)(iv)
+ of his sec ion does no preven 
+X
+ from making an elec ion because 
+X
+ has no made a prior elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion.
+
+
+
+
+
+
+Example 3.
+
+
+(i) On April 1, 1998, 
+A
+ and 
+B,
+ U.S. persons, form 
+X,
+ a foreign eligible en i y. 
+X
+ is rea ed as an associa ion under he defaul provisions of 
+paragraph (b)(2)(i)
+ of his sec ion, and 
+X
+ does no make an elec ion o be classified as a par nership. On January 1, 1999, 
+X
+ elec s o be classified as a par nership effec ive on ha da e. Under he six y mon h limi a ion of 
+paragraph (c)(1)(iv)
+ of his sec ion, 
+X
+ canno elec o be classified as an associa ion un il January 1, 2004 (
+i.e.
+, six y mon hs af er he effec ive da e of he elec ion o be classified as a par nership).
+
+
+
+(ii) On June 1, 2000, 
+A
+ purchases all of 
+B
+'s in eres in 
+X.
+ Af er 
+A
+'s purchase of 
+B
+'s in eres , 
+X
+ can no longer be classified as a par nership because 
+X
+ has only one member. Under 
+paragraph (f)(2)
+ of his sec ion, 
+X
+ is disregarded as an en i y separa e from 
+A
+ when 
+A
+ becomes he only member of 
+X. X,
+ however, is no rea ed as a new en i y for purposes of 
+paragraph (c)(1)(iv)
+ of his sec ion. As a resul , he six y mon h limi a ion of 
+paragraph (c)(1)(iv)
+ of his sec ion con inues o apply o 
+X,
+ and 
+X
+ canno elec o be classified as an associa ion un il January 1, 2004 (
+i.e.
+, six y mon hs af er January 1, 1999, he effec ive da e of he elec ion by 
+X
+ o be classified as a par nership).
+
+
+
+
+
+
+
+
+
+
+
+
+(
+5
+)
+
+ 
+Effec ive da e.
+ This 
+paragraph (f)
+ applies as of November 29, 1999.
+
+
+
+
+
+
+
+
+
+
+(
+g
+)
+
+ 
+Elec ive changes in classifica ion
+ —
+
+
+
+
+
+
+(
+1
+)
+
+ 
+Deemed rea men of elec ive change
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+Par nership o associa ion.
+ If an eligible en i y classified as a par nership elec s under 
+paragraph (c)(1)(i)
+ of his sec ion o be classified as an associa ion, he following is deemed o occur: The par nership con ribu es all of i s asse s and liabili ies o he associa ion in exchange for s ock in he associa ion, and immedia ely hereaf er, he par nership liquida es by dis ribu ing he s ock of he associa ion o i s par ners.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Associa ion o par nership.
+ If an eligible en i y classified as an associa ion elec s under 
+paragraph (c)(1)(i)
+ of his sec ion o be classified as a par nership, he following is deemed o occur: The associa ion dis ribu es all of i s asse s and liabili ies o i s shareholders in liquida ion of he associa ion, and immedia ely hereaf er, he shareholders con ribu e all of he dis ribu ed asse s and liabili ies o a newly formed par nership.
+
+
+
+
+
+
+
+
+(
+iii
+)
+
+ 
+Associa ion o disregarded en i y.
+ If an eligible en i y classified as an associa ion elec s under 
+paragraph (c)(1)(i)
+ of his sec ion o be disregarded as an en i y separa e from i s owner, he following is deemed o occur: The associa ion dis ribu es all of i s asse s and liabili ies o i s single owner in liquida ion of he associa ion.
+
+
+
+
+
+
+
+
+(
+iv
+)
+
+ 
+Disregarded en i y o an associa ion.
+ If an eligible en i y ha is disregarded as an en i y separa e from i s owner elec s under 
+paragraph (c)(1)(i)
+ of his sec ion o be classified as an associa ion, he following is deemed o occur: The owner of he eligible en i y con ribu es all of he asse s and liabili ies of he en i y o he associa ion in exchange for s ock of he associa ion.
+
+
+
+
+
+
+
+
+
+
+(
+2
+)
+
+ 
+Effec of elec ive changes
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+In general.
+ The ax rea men of a change in he classifica ion of an en i y for federal ax purposes by elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion is de ermined under all relevan provisions of he In ernal Revenue Code and general principles of ax law, including he s ep ransac ion doc rine.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Adop ion of plan of liquida ion.
+ For purposes of sa isfying he requiremen of adop ion of a plan of liquida ion under sec ion 332, unless a formal plan of liquida ion ha con empla es he elec ion o be classified as a par nership or o be disregarded as an en i y separa e from i s owner is adop ed on an earlier da e, he making, by an associa ion, of an elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion o be classified as a par nership or o be disregarded as an en i y separa e from i s owner is considered o be he adop ion of a plan of liquida ion immedia ely before he deemed liquida ion described in 
+paragraph (g)(1)(ii)
+ or 
+(iii)
+ of his sec ion. This 
+paragraph (g)(2)(ii)
+ applies o elec ions filed on or af er December 17, 2001. Taxpayers may apply his 
+paragraph (g)(2)(ii)
+ re roac ively o elec ions filed before December 17, 2001, if he corpora e owner claiming rea men under sec ion 332 and i s subsidiary making he elec ion ake consis en posi ions wi h respec o he federal ax consequences of he elec ion.
+
+
+
+
+
+
+
+
+
+
+(
+3
+)
+
+ 
+Timing of elec ion
+ —
+
+
+
+
+
+
+(
+i
+)
+
+ 
+In general.
+ An elec ion under 
+paragraph (c)(1)(i)
+ of his sec ion ha changes he classifica ion of an eligible en i y for federal ax purposes is rea ed as occurring a he s ar of he day for which he elec ion is effec ive. Any ransac ions ha are deemed o occur under his 
+paragraph (g)
+ as a resul of a change in classifica ion are rea ed as occurring immedia ely before he close of he day before he elec ion is effec ive. For example, if an elec ion is made o change he classifica ion of an en i y from an associa ion o a par nership effec ive on January 1, he deemed ransac ions specified in 
+paragraph (g)(1)(ii)
+ of his sec ion (including he liquida ion of he associa ion) are rea ed as occurring immedia ely before he close of December 31 and mus be repor ed by he owners of he en i y on December 31. Thus, he las day of he associa ion's axable year will be December 31 and he firs day of he par nership's axable year will be January 1.
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ 
+Coordina ion wi h sec ion 338 elec ion.
+ A purchasing corpora ion ha makes a qualified s ock purchase of an eligible en i y axed as a corpora ion may make an elec ion under sec ion 338 regarding he acquisi ion if i sa isfies he requiremen s for he elec ion, and may also make an elec ion o change he classifica ion of he arge corpora ion. If a axpayer makes an elec ion under sec ion 338 regarding i s acquisi ion of ano her en i y axable as a corpora ion and makes an elec ion under 
+paragraph (c)
+ of his sec ion for he acquired corpora ion (effec ive a he earlies possible da e as provided by 
+paragraph (c)(1)(iii)
+ of his sec ion), he ransac ions under 
+paragraph (g)
+ of his sec ion are deemed o occur immedia ely af er he deemed asse purchase by he new arge corpora ion under sec ion 338.
+
+
+
+
+
+
+
+
+(
+iii
+)
+
+ 
+Applica ion o successive elec ions in iered si ua ions.
+ When elec ions under 
+paragraph (c)(1)(i)
+ of his sec ion for a series of iered en i ies are effec ive on he same da e, he eligible en i ies may specify he order of he elec ions on Form 8832. If no order is specified for he elec ions, any ransac ions ha are deemed o occur in his 
+paragraph (g)
+ as a resul of he classifica ion change will be rea ed as occurring firs for he highes ier en i y's classifica ion change, hen for he nex highes ier en i y's classifica ion change, and so for h down he chain of en i ies un il all he ransac ions under his 
+paragraph (g)
+ have occurred. For example, Paren , a corpora ion, wholly owns all of he in eres of an eligible en i y classified as an associa ion (S1), which wholly owns ano her eligible en i y classified as an associa ion (S2), which wholly owns ano her eligible en i y classified as an associa ion (S3). Elec ions under 
+paragraph (c)(1)(i)
+ of his sec ion are filed o classify S1, S2, and S3 each as disregarded as an en i y separa e from i s owner effec ive on he same day. If no order is specified for he elec ions, he following ransac ions are deemed o occur under his 
+paragraph (g)
+ as a resul of he elec ions, wi h each successive ransac ion occurring on he same day immedia ely af er he preceding ransac ion S1 is rea ed as liquida ing in o Paren , hen S2 is rea ed as liquida ing in o Paren , and finally S3 is rea ed as liquida ing in o Paren .
+
+
+
+
+
+
+
+
+
+
+(
+4
+)
+
+ 
+Effec ive da e.
+ Excep as o herwise provided in 
+paragraph (g)(2)(ii)
+ of his sec ion, his 
+paragraph (g)
+ applies o elec ions ha are filed on or af er November 29, 1999. Taxpayers may apply his 
+paragraph (g)
+ re roac ively o elec ions filed before November 29, 1999 if all axpayers affec ed by he deemed ransac ions file consis en ly wi h his 
+paragraph (g)
+.
+
+
+
+
+
+
+
+
+
+
+(
+h
+)
+
+ 
+Effec ive da e
+ —
+
+
+
+
+
+
+(
+1
+)
+
+ 
+In general.
+ Excep as o herwise provided in his sec ion, he rules of his sec ion are applicable as of January 1, 1997.
+
+
+
+
+
+
+
+
+(
+2
+)
+
+ 
+Prior rea men of exis ing en i ies.
+ In he case of a business en i y ha is no described in 
+§ 301.7701-2(b) (1)
+, 
+(3)
+, 
+(4)
+, 
+(5)
+, 
+(6)
+, or 
+(7)
+, and ha was in exis ence prior o January 1, 1997, he en i y's claimed classifica ion(s) will be respec ed for all peri0ods prior o January 1, 1997, if—
+
+
+
+
+
+
+(
+i
+)
+
+ The en i y had a reasonable basis (wi hin he meaning of sec ion 6662) for i s claimed classifica ion;
+
+
+
+
+
+
+
+
+(
+ii
+)
+
+ The en i y and all members of he en i y recognized he federal ax consequences of any change in he en i y's classifica ion wi hin he six y mon hs prior o January 1, 1997; and
+
+
+
+
+
+
+
+
+(
+iii
+)
+
+ Nei her he en i y nor any member was no ified in wri ing on or before May 8, 1996, ha he classifica ion of he en i y was under examina ion (in which case he en i y's classifica ion will be de ermined in he examina ion).
+
+
+
+
+
+
+
+
+
+(
+3
+)
+
+ 
+Deemed elec ions for S corpora ions.
+ 
+Paragraph (c)(1)(v)(C)
+ of his sec ion applies o imely S corpora ion elec ions under sec ion 1362(a) filed on or af er July 20, 2004. Eligible en i ies ha filed imely S elec ions before July 20, 2004 may also rely on he provisions of he regula ion.
+
+
+
+
+
+
+
+
+
+
+Edi orial No e
+
+
+
+
+
+
+Edi orial No e:
+
+
+For 
+Federal Regis er
+ ci a ions affec ing 
+§ 301.7701-3
+, see he Lis of CFR Sec ions Affec ed, which appears in he Finding Aids sec ion of he prin ed volume and a 
+
+www.govinfo.gov
+.
+
+
+
+
+
+
+
+
+
+
+{"origins":[{"level":"par ","iden ifier":"301","label_level":"Par 301","hierarchy":{" i le":"26","chap er":"I","subchap er":"F","par ":"301"},"curren ":false,"au hori y":[" u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7805 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7805 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.1474-1 " class= "cfr ex ernal " u003eSec ion 301.1474-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1474 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 1474(f) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-2 " class= "cfr ex ernal " u003eSec ion 301.6011-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011(e) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-3 " class= "cfr ex ernal " u003eSec ion 301.6011-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-5 " class= "cfr ex ernal " u003eSec ion 301.6011-5 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-6 " class= "cfr ex ernal " u003eSec ion 301.6011-6 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011(a) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-7 " class= "cfr ex ernal " u003eSec ion 301.6011-7 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011(e) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-10 " class= "cfr ex ernal " u003eSec ion 301.6011-10 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-11 " class= "cfr ex ernal " u003eSec ion 301.6011-11 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-12 " class= "cfr ex ernal " u003eSec ion 301.6011-12 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-13 " class= "cfr ex ernal " u003eSec ion 301.6011-13 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-14 " class= "cfr ex ernal " u003eSec ion 301.6011-14 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6011-15 " class= "cfr ex ernal " u003eSec ion 301.6011-15 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6012-2 " class= "cfr ex ernal " u003eSec ion 301.6012-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6012 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6012 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6033-4 " class= "cfr ex ernal " u003eSec ion 301.6033-4 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6033 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6033 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6036-1 " class= "cfr ex ernal " u003eSec ion 301.6036-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6036 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6036 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6037-2 " class= "cfr ex ernal " u003eSec ion 301.6037-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6037 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6037 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6039E-1 " class= "cfr ex ernal " u003eSec ion 301.6039E-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6039E " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6039E u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6050M-1 " class= "cfr ex ernal " u003eSec ion 301.6050M-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6050M " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6050M u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6057-3 " class= "cfr ex ernal " u003eSec ion 301.6057-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6057 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6057 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6058-2 " class= "cfr ex ernal " u003eSec ion 301.6058-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6058 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6058 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6059-2 " class= "cfr ex ernal " u003eSec ion 301.6059-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6059 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6059 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6061-1 " class= "cfr ex ernal " u003eSec ion 301.6061-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6061 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6061 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6081-2 " class= "cfr ex ernal " u003eSec ion 301.6081-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6081 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6081(a) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(c)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(c)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(c) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(h)(4)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(h)(4)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(h)(4) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(j)(1)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(j)(1)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(j)(1) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6103 u003c/a u003e(q).\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(j)(5)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(j)(5)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(j)(5) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(k)(6)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(k)(6)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(k)(6) u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(k)(6)-1T " class= "cfr ex ernal " u003eSec ion 301.6103(k)(6)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(k)(6) u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(k)(9)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(k)(9)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(k)(9) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(l)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(l)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(l)(14)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(l)(14)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(l)(14) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103#p-301.6103(l)(21) " class= "cfr ex ernal " u003eSec ion 301.6103(l)(21)-(1) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(l)(21) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6103 u003c/a u003e(q).\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(m)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(m)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(n)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(n)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(n) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(n)-2 " class= "cfr ex ernal " u003eSec ion 301.6103(n)-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(n) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(n)-2 " class= "cfr ex ernal " u003eSec ion 301.6103(n)-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(p)(2)(B)-1 " class= "cfr ex ernal " u003eSec ion 301.6103(p)(2)(B)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(p)(2) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6103(p)(2)(B)-1T " class= "cfr ex ernal " u003eSec ion 301.6103(p)(2)(B)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(p)(2) u003c/a u003e.\n","Sec ions 301.6103(p)(4)-1 and 301.6103(p)(7)-1T also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(p)(4) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(7) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(q) u003c/a u003e,\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(a)-6#p-301.6104(a)-6(d) " class= "cfr ex ernal " u003eSec ion 301.6104(a)-6(d) u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/552 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 552 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(b)-1#p-301.6104(b)-1(d)(4) " class= "cfr ex ernal " u003eSec ion 301.6104(b)-1(d)(4) u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/552 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 552 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(c)-1 " class= "cfr ex ernal " u003eSec ion 301.6104(c)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6104 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6104(c) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(d)-1#p-301.6104(d)-1(d)(3)(i) " class= "cfr ex ernal " u003eSec ion 301.6104(d)-1(d)(3)(i) u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/552 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 552 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(d)-2 " class= "cfr ex ernal " u003eSec ion 301.6104(d)-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6104 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6104(d)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(d)-3 " class= "cfr ex ernal " u003eSec ion 301.6104(d)-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6104 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6104(d)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(d)-4 " class= "cfr ex ernal " u003eSec ion 301.6104(d)-4 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6104 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6104(e)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6104(d)-5 " class= "cfr ex ernal " u003eSec ion 301.6104(d)-5 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6104 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6104(e)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6109-1 " class= "cfr ex ernal " u003eSec ion 301.6109-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6109 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6109 u003c/a u003e (a), u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6109 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(c), and (d) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6109-3 " class= "cfr ex ernal " u003eSec ion 301.6109-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6109 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6109 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6111-1T " class= "cfr ex ernal " u003eSec ion 301.6111-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6111 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6111 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6111-2T " class= "cfr ex ernal " u003eSec ion 301.6111-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6111 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6111(f)(4) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6111-3 " class= "cfr ex ernal " u003eSec ion 301.6111-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6111 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6111 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6111-3T " class= "cfr ex ernal " u003eSec ion 301.6111-3T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6111 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6111 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6112-1T " class= "cfr ex ernal " u003eSec ion 301.6112-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6112 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6112 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6114-1 " class= "cfr ex ernal " u003eSec ion 301.6114-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6114 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6114 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6213-2 " class= "cfr ex ernal " u003eSec ion 301.6213-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6213 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6213 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6221(a)-1 " class= "cfr ex ernal " u003eSec ion 301.6221(a)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6221 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6221 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6221(b)-1 " class= "cfr ex ernal " u003eSec ion 301.6221(b)-1 u003c/a u003e also issued under sec ions 6221 and 6241.\n"," u003ca href= "/curren / i le-26/sec ion-301.6222-1 " class= "cfr ex ernal " u003eSec ion 301.6222-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6222 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6222 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6223 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6223 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6222(a)-1T " class= "cfr ex ernal " u003eSec ion 301.6222(a)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6222(a)-2T " class= "cfr ex ernal " u003eSec ion 301.6222(a)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6222(b)-1T " class= "cfr ex ernal " u003eSec ion 301.6222(b)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6222(b)-2T " class= "cfr ex ernal " u003eSec ion 301.6222(b)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6222(b)-3T " class= "cfr ex ernal " u003eSec ion 301.6222(b)-3T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(a)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(a)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(a)-2T " class= "cfr ex ernal " u003eSec ion 301.6223(a)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(b)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(b)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(b)-2T " class= "cfr ex ernal " u003eSec ion 301.6223(b)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(c)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(c)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6223 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6223(c) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6230 (i) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(e)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(e)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(e)-2T " class= "cfr ex ernal " u003eSec ion 301.6223(e)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(f)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(f)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(g)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(g)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6223 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6223(g) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6230 (i) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6223(h)-1T " class= "cfr ex ernal " u003eSec ion 301.6223(h)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6224(a)-1T " class= "cfr ex ernal " u003eSec ion 301.6224(a)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6224(b)-1T " class= "cfr ex ernal " u003eSec ion 301.6224(b)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6224(c)-1T " class= "cfr ex ernal " u003eSec ion 301.6224(c)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6224(c)-2T " class= "cfr ex ernal " u003eSec ion 301.6224(c)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6224(c)-3T " class= "cfr ex ernal " u003eSec ion 301.6224(c)-3T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6225-1 " class= "cfr ex ernal " u003eSec ion 301.6225-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6225 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6225 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6225-2 " class= "cfr ex ernal " u003eSec ion 301.6225-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6223 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6223 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6225 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6225 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6225-3 " class= "cfr ex ernal " u003eSec ion 301.6225-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6225 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6225 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226-1 " class= "cfr ex ernal " u003eSec ion 301.6226-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6223 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6223 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6226 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6226 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226-2 " class= "cfr ex ernal " u003eSec ion 301.6226-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6226 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6226 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226-3 " class= "cfr ex ernal " u003eSec ion 301.6226-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6226 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6226 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226(a)-1T " class= "cfr ex ernal " u003eSec ion 301.6226(a)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226(b)-1T " class= "cfr ex ernal " u003eSec ion 301.6226(b)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226(e)-1T " class= "cfr ex ernal " u003eSec ion 301.6226(e)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6226(f)-1T " class= "cfr ex ernal " u003eSec ion 301.6226(f)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/C " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6227-1 " class= "cfr ex ernal " u003eSec ion 301.6227-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6223 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6223 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6227 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6227 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6227-2 " class= "cfr ex ernal " u003eSec ion 301.6227-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6227 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6227 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6227-3 " class= "cfr ex ernal " u003eSec ion 301.6227-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6227 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6227 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6229(c)(2)-1 " class= "cfr ex ernal " u003eSec ion 301.6229(c)(2)-1 u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6229(c)(2)-1T " class= "cfr ex ernal " u003eSec ion 301.6229(c)(2)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. § 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231-1 " class= "cfr ex ernal " u003eSec ion 301.6231-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6231 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(a)(6)-1T " class= "cfr ex ernal " u003eSec ion 301.6231(a)(6)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(a)(7)-1 " class= "cfr ex ernal " u003eSec ion 301.6231(a)(7)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(a)(7)-2 " class= "cfr ex ernal " u003eSec ion 301.6231(a)(7)-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(a)(12)-1T " class= "cfr ex ernal " u003eSec ion 301.6231(a)(12)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231(a)(12) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-1 " class= "cfr ex ernal " u003eSec ion 301.6231(c)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6231(c)(1) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-2 " class= "cfr ex ernal " u003eSec ion 301.6231(c)-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6231(c)(1) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-3T " class= "cfr ex ernal " u003eSec ion 301.6231(c)-3T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-4T " class= "cfr ex ernal " u003eSec ion 301.6231(c)-4T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-5T " class= "cfr ex ernal " u003eSec ion 301.6231(c)-5T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-6T " class= "cfr ex ernal " u003eSec ion 301.6231(c)-6T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-7T " class= "cfr ex ernal " u003eSec ion 301.6231(c)-7T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(c)-8T " class= "cfr ex ernal " u003eSec ion 301.6231(c)-8T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(d)-1T " class= "cfr ex ernal " u003eSec ion 301.6231(d)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(e)-1T " class= "cfr ex ernal " u003eSec ion 301.6231(e)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(e)-2T " class= "cfr ex ernal " u003eSec ion 301.6231(e)-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6231(f)-1T " class= "cfr ex ernal " u003eSec ion 301.6231(f)-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230 u003c/a u003e (i) and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6231 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6231 u003c/a u003e(f).\n"," u003ca href= "/curren / i le-26/sec ion-301.6232-1 " class= "cfr ex ernal " u003eSec ion 301.6232-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6232 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6232 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6233-1T " class= "cfr ex ernal " u003eSec ion 301.6233-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6233 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6233 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6233(a)-1 " class= "cfr ex ernal " u003eSec ion 301.6233(a)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6233 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6233 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6233(b)-1 " class= "cfr ex ernal " u003eSec ion 301.6233(b)-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6233 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6233 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6234-1 " class= "cfr ex ernal " u003eSec ion 301.6234-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6234 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6234 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6235-1 " class= "cfr ex ernal " u003eSec ion 301.6235-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6235 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6235 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-1 " class= "cfr ex ernal " u003eSec ion 301.6241-1 u003c/a u003e also issued under sec ions 48D(d), 6241, and 6417.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-2 " class= "cfr ex ernal " u003eSec ion 301.6241-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6241 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6241 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-3 " class= "cfr ex ernal " u003eSec ion 301.6241-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6241 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6241 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-4 " class= "cfr ex ernal " u003eSec ion 301.6241-4 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6241 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6241 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-5 " class= "cfr ex ernal " u003eSec ion 301.6241-5 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6241 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6241 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-6 " class= "cfr ex ernal " u003eSec ion 301.6241-6 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6241 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6241 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6241-7 " class= "cfr ex ernal " u003eSec ion 301.6241-7 u003c/a u003e also issued under sec ions 48D(d), 6241, and 6417.\n"," u003ca href= "/curren / i le-26/sec ion-301.6311-2 " class= "cfr ex ernal " u003eSec ion 301.6311-2 u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6311 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6311 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6323#p-301.6323(f) " class= "cfr ex ernal " u003eSec ion 301.6323(f)-(1)(c) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6323 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6323(f)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6325-1T " class= "cfr ex ernal " u003eSec ion 301.6325-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6326 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6326 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6335-1 " class= "cfr ex ernal " u003eSec ion 301.6335-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6335 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6335(e)(2) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6343-1 " class= "cfr ex ernal " u003eSec ion 301.6343-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6343 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6343 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6343-2 " class= "cfr ex ernal " u003eSec ion 301.6343-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6343 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6343 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6402-2#p-301.6402-2(g) " class= "cfr ex ernal " u003eSec ion 301.6402-2(g) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6402 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6402(n) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6402-3 " class= "cfr ex ernal " u003eSec ion 301.6402-3 u003c/a u003e also issued under 95 S a . 357 amending 88 S a . 2351.\n"," u003ca href= "/curren / i le-26/sec ion-301.6402-7 " class= "cfr ex ernal " u003eSec ion 301.6402-7 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6402 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6402(i) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6411 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6411 u003c/a u003e(c).\n"," u003ca href= "/curren / i le-26/sec ion-301.6404-2 " class= "cfr ex ernal " u003eSec ion 301.6404-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6404 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6404 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6404-3 " class= "cfr ex ernal " u003eSec ion 301.6404-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6404 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6404(f)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6621-1 " class= "cfr ex ernal " u003eSec ion 301.6621-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6230 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6230(k) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6689-1 " class= "cfr ex ernal " u003eSec ion 301.6689-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6689 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6689(a) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6227 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6227(d) u003c/a u003e, and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6241 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6241(11) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6689-1T " class= "cfr ex ernal " u003eSec ion 301.6689-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6689 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6689(a) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6708-1 " class= "cfr ex ernal " u003eSec ion 301.6708-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6708 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6708 u003c/a u003e\n"," u003ca href= "/curren / i le-26/sec ion-301.6721-1 " class= "cfr ex ernal " u003eSec ion 301.6721-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6011 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6011 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6721 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6721 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.6751(b)-1#p-301.6751(b)-1(a)(4) " class= "cfr ex ernal " u003eSec ion 301.6751(b)-1(a)(4) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6751 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6751(b)(1) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7216-2 " class= "cfr ex ernal " u003eSec ion 301.7216-2 u003c/a u003e, paragraphs (o) and (p) also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7216 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7216(b)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7502-1 " class= "cfr ex ernal " u003eSec ion 301.7502-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7502 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7502 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7502-2 " class= "cfr ex ernal " u003eSec ion 301.7502-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7502 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7502 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7507-1 " class= "cfr ex ernal " u003eSec ion 301.7507-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/597 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 597 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7507-9 " class= "cfr ex ernal " u003eSec ion 301.7507-9 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/597 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 597 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7508-1 " class= "cfr ex ernal " u003eSec ion 301.7508-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7508 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7508(a)(1)(K) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7508A-1 " class= "cfr ex ernal " u003eSec ion 301.7508A-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7508 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7508(a)(1)(K) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7508A " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7508A(a) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7605-1 " class= "cfr ex ernal " u003eSec ion 301.7605-1 u003c/a u003e also issued under sec ion 6228(b) of he Technical and Miscellaneous Revenue Ac of 1988.\n","Sec ions 301.7623-1 hrough 301.7623-4 also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7623 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7623 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7624-1 " class= "cfr ex ernal " u003eSec ion 301.7624-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7624 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7624 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7701-1#p-301.7701-1(a)(4) " class= "cfr ex ernal " u003eSec ion 301.7701-1(a)(4) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7701 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7701(a)(40) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7701-2 " class= "cfr ex ernal " u003eSec ion 301.7701-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7701 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7701 u003c/a u003e.\n","Sec ions 301.7701(b)-1 hrough 301.7701(b)-9 also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7701 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7701(b)(11) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7701(i)-1#p-301.7701(i)-1(g)(1) " class= "cfr ex ernal " u003eSec ion 301.7701(i)-1(g)(1) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7701 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7701(i)(2)(D) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7701(i)-4#p-301.7701(i)-4(b) " class= "cfr ex ernal " u003eSec ion 301.7701(i)-4(b) u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7701 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7701(i)(3) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7705-1 " class= "cfr ex ernal " u003eSec ion 301.7705-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7705 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7705(h) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7705-2 " class= "cfr ex ernal " u003eSec ion 301.7705-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7705 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7705(h) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7803-2 " class= "cfr ex ernal " u003eSec ion 301.7803-2 u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7803 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7803(e) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.7803-3 " class= "cfr ex ernal " u003eSec ion 301.7803-3 u003c/a u003e is also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7803 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 7803(e) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9000-1 " class= "cfr ex ernal " u003eSec ion 301.9000-1 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/301 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 301 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7804 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7804 u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.9000-2 " class= "cfr ex ernal " u003eSec ion 301.9000-2 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/301 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 301 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7804 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7804 u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.9000-3 " class= "cfr ex ernal " u003eSec ion 301.9000-3 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/301 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 301 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7804 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7804 u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.9000-4 " class= "cfr ex ernal " u003eSec ion 301.9000-4 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/301 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 301 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7804 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7804 u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.9000-5 " class= "cfr ex ernal " u003eSec ion 301.9000-5 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/301 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 301 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7804 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7804 u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.9000-6 " class= "cfr ex ernal " u003eSec ion 301.9000-6 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/5/301 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5 U.S.C. 301 u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6103(q) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7804 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7804 u003c/a u003e;\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-1T " class= "cfr ex ernal " u003eSec ion 301.9100-1T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6081 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6081 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-2T " class= "cfr ex ernal " u003eSec ion 301.9100-2T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6081 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6081 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-3T " class= "cfr ex ernal " u003eSec ion 301.9100-3T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6081 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 6081 u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-4T " class= "cfr ex ernal " u003eSec ion 301.9100-4T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/168 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 168(f)(8)(G) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-7T " class= "cfr ex ernal " u003eSec ion 301.9100-7T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 42 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/48 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e48 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/56 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e56 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/83 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e83 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/141 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e141 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/142 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e142 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/143 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e143 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/145 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e145 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/147 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e147 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/165 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e165 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/168 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e168 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/216 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e216 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/263 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e263 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/263A " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e263A u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/448 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e448 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/453C " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e453C u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/468B " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e468B u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/469 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e469 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/474 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e474 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/585 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e585 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/616 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e616 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/617 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e617 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1059 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1059 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2632 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2632 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2652 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2652 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/3121 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e3121 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/4982 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e4982 u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7701 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7701 u003c/a u003e; and under he Tax Reform Ac of 1986, 100 S a . 2746, sec ions 203, 204, 243, 311, 646, 801, 806, 905, 1704, 1801, 1802, and 1804.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-8 " class= "cfr ex ernal " u003eSec ion 301.9100-8 u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 1(i)(7) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/41 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e41(h) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e42(b)(2)(A)(ii) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e42(d)(3) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e42(f)(1) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e42(g)(3) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e42(i)(2)(B) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/42 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e42(j)(5)(B) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/121 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e121(d)(9) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/142 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e142(i)(2) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/165 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e165(l) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/168 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e168(b)(2) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/219 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e219(g)(4) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/245 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e245(a)(10) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/263A " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e263A(d)(1) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/263A " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e263A(d)(3)(B) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/263A " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e263A(h) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/460 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e460(b)(3) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/643 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e643(g)(2) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/831 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e831(b)(2)(A) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/835 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e835(a) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/865 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e865(f) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/865 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e865(g)(3) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/865 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e865(h)(2) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/904 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e904(g)(10) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2056 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2056(b)(7)(c)(ii) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2056A " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2056A(d) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2523 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2523(f)(6)(B) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/3127 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e3127 u003c/a u003e, and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/7520 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e7520 u003c/a u003e(a); he Technical and Miscellaneous Revenue Ac of 1988, 102 S a . 3324, sec ions 1002(a)(23)(B), u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1005 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1005(c)(11) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1006 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1006(d)(15) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1006 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1006(j)(1)(C) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1006 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1006( )(18)(B) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1012 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1012(n)(3) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1014 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1014(c)(1) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1014 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1014(c)(2) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2004 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2004(j)(1) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/2004 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e2004(m)(5) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/5012 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e5012(e)(4) u003c/a u003e, u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6181 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6181(c)(2) u003c/a u003e, and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6277 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6277 u003c/a u003e; and under he Tax Reform Ac of 1986, 100 S a . 2746, sec ion 905(a).\n","Sec ions 301.9100-9T, 301.9100-10T and 301.9100-11T also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1103 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 1103 (g) and (h) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/6158 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e6158 u003c/a u003e(a).\n","Sec ions 301.9100-13T, 301.9100-14T and 301.9100-15T also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/108 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 108(d)(8) u003c/a u003e and u003ca href= "h ps://www.govinfo.gov/link/uscode/26/1017 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e1017(b)(3)(E) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-16T " class= "cfr ex ernal " u003eSec ion 301.9100-16T u003c/a u003e also issued under u003ca href= "h ps://www.govinfo.gov/link/uscode/26/463 " class= "usc ex ernal " arge = "_blank " rel= "noopener noreferrer " u003e26 U.S.C. 463(d) u003c/a u003e.\n"," u003ca href= "/curren / i le-26/sec ion-301.9100-22T " class= "cfr ex ernal " u003eSec ion 301.9100-22T u003c/a u003e is also issued under sec ion 1101(g)(4) of u003ca href= "h ps://www.govinfo.gov/link/plaw/114/public/74 " class= "publ ex ernal " arge = "_blank " rel= "noopener noreferrer " u003ePublic Law 114-74 u003c/a u003e.\n"],"source":[" u003ca href= "h ps://www.federalregis er.gov/ci a ion/32-FR-15241 " class= "fr-reference " da a-reference= "32 FR 15241 " u003e32 FR 15241 u003c/a u003e, Nov. 3, 1967, unless o herwise no ed.\n"],"link":"/curren / i le-26/par -301"," i le":"Par 301"}]}
+
+
+
+
+
+eCFR Con en 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Pages
+
+ 
+
+ 
+
+Home
+
+
+ 
+
+Ti les
+
+
+ 
+
+Search
+
+
+ 
+
+Recen Changes
+
+
+ 
+
+Correc ions
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Reader Aids
+
+ 
+
+ 
+
+ 
+Using he eCFR Poin -in-Time Sys em
+
+ 
+
+ 
+
+ 
+Unders anding he eCFR
+
+ 
+
+ 
+
+ 
+Governmen Policy and OFR Procedures
+
+ 
+
+ 
+
+ 
+Developer Resources
+
+ 
+
+ 
+
+ 
+Recen Si e Upda es
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Informa ion
+
+ 
+
+ 
+
+Abou This Si e
+
+
+ 
+
+Legal S a us
+
+
+ 
+
+Privacy
+
+
+ 
+
+Accessibili y
+
+
+ 
+
+FOIA
+
+
+ 
+
+No Fear Ac 
+
+
+ 
+
+Con inui y Informa ion
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+My eCFR
+
+ 
+
+ 
+
+ 
+My Subscrip ions
+
+ 
+
+ 
+
+ 
+Sign In / Sign Up

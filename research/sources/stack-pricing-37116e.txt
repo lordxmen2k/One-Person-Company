@@ -1,0 +1,1376 @@
+Pricing | Promp foo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+!func ion(){var =func ion(){ ry{re urn new URLSearchParams(window.loca ion.search).ge ("docusaurus- heme")}ca ch( ){}}()||func ion(){ ry{re urn window.localS orage.ge I em(" heme")}ca ch( ){}}();documen .documen Elemen .se A ribu e("da a- heme", ||(window.ma chMedia("(prefers-color-scheme: dark)").ma ches?"dark":"ligh ")),documen .documen Elemen .se A ribu e("da a- heme-choice", ||"sys em")}(),func ion(){ ry{cons c=new URLSearchParams(window.loca ion.search).en ries();for(var[ ,e]of c)if( .s ar sWi h("docusaurus-da a-")){var a= .replace("docusaurus-da a-","da a-");documen .documen Elemen .se A ribu e(a,e)}}ca ch( ){}}()
+
+
+
+
+
+
+
+
+
+Skip o main con en 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+promp foo
+
+
+
+Produc s
+
+
+
+
+
+
+
+
+
+
+Red Teaming
+
+Proac ively iden ify and fix vulnerabili ies in your AI applica ions
+
+
+
+Guardrails
+
+Real- ime pro ec ion agains jailbreaks and adversarial a acks
+
+
+
+Model Securi y
+
+Comprehensive securi y es ing and moni oring for AI models
+
+
+
+MCP Proxy
+
+Secure proxy for Model Con ex Pro ocol communica ions
+
+
+
+Code Scanning
+
+Find LLM vulnerabili ies in your IDE and CI/CD
+
+
+
+Evalua ions
+
+Tes and evalua e your promp s, models, and RAG pipelines
+
+
+
+
+
+
+
+
+Solu ions
+
+
+
+
+
+
+
+
+By Indus ry
+
+
+
+Financial Services
+
+FINRA-aligned securi y es ing
+
+
+
+Insurance
+
+Policyholder da a & coverage accuracy
+
+
+
+Telecommunica ions
+
+Voice & ex AI agen securi y
+
+
+
+Real Es a e
+
+Fair housing compliance es ing
+
+
+
+
+
+
+
+
+Company
+
+
+
+
+
+
+
+
+
+
+Abou 
+
+Learn abou our mission and eam
+
+
+
+Press
+
+Media coverage and press releases
+
+
+
+Even s
+
+Mee he eam a conferences and even s
+
+
+
+Swag
+
+Official Promp foo merch and swag
+
+
+
+
+
+
+
+Docs
+
+Blog
+
+Pricing
+
+
+
+Book a Demo
+
+Log in
+
+
+
+
+
+
+28.5k
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LLM securi y and es ing for eams of all sizes
+
+Choose he plan ha 's righ for your eam.
+
+
+
+
+
+Communi y
+
+Free Forever
+
+Our open-source ool, perfec for individual developers and small eams.
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+All LLM evalua ion fea ures
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+All model providers and in egra ions
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Red eaming (10k probes/mon h)
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Cus om in egra ion wi h your own app
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Run locally or self-hos on your own infras ruc ure
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Vulnerabili y scanning
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Communi y suppor 
+
+
+
+Ge S ar ed
+
+
+
+
+En erprise
+
+Cus om
+
+For eams ha need advanced fea ures. 
+Learn more
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+All Communi y fea ures
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Cus om red eaming limi s
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Team sharing & collabora ion
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Con inuous moni oring
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Cen ralized securi y/compliance dashboard
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Cus omizable a ack profiles and arge se ings
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+SSO and granular permission profiles
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Promp foo API access
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Managed cloud deploymen 
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Professional services suppor 
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Priori y suppor & SLA guaran ees
+
+
+
+Schedule Demo
+
+
+
+
+On-Premise
+
+Cus om
+
+For organiza ions ha require full con rol over heir infras ruc ure.
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+All En erprise fea ures
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Deploymen on your own infras ruc ure
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Comple e da a isola ion
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Dedica ed runner
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+Assigned deploymen engineer
+
+
+
+Con ac Us
+
+
+
+
+En erprise Fea ures
+
+
+
+Repor s & Con inuous Moni oring
+
+Unders and your LLM securi y s a us across all projec s wi h real- ime aler s and au oma ed evalua ions.
+
+
+
+
+
+
+
+
+Issue Tracking & Guided Remedia ion
+
+Track remedia ion progress and ge sugges ed s eps for each issue.
+
+
+
+
+
+
+
+
+Comprehensive Scanning & Compliance
+
+Verify compliance wi h indus ry frameworks and s andards.
+
+
+
+
+
+
+
+
+Organiza ion-Specific Configura ions
+
+Crea e cus omizable plugin collec ions, scan configura ions, and arge se ings ha can be shared among colleagues.
+
+
+
+
+
+
+
+
+Teams-Based Con rols
+
+Manage your LLM applica ions wi h eams-based access con rol and SSO, granular permission profiles, and cus omizable API access.
+
+
+
+
+
+
+
+
+Fea ure Comparison
+
+
+
+
+
+Fea ure
+
+Communi y
+
+En erprise
+
+En erprise On-Premise
+
+
+
+
+
+Securi y & Tes ing
+
+
+
+LLM evalua ion capabili ies
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Basic vulnerabili y scanning
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Advanced vulnerabili y de ec ion
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Remedia ion recommenda ions
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Cen ralized guardrail dashboard
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Cus omized red eaming plugins
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Organiza ion-specific a ack profiles
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Saved arge configura ions
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Searchable scan his ory
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Team & Collabora ion
+
+
+
+Teams-based access con rol and SSO
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Team sharing & collabora ion
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Cus om roles & permissions
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Cen ralized dashboard
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+In egra ions
+
+
+
+CI/CD in egra ion
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Promp foo API in egra ion
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Webhooks
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Infras ruc ure
+
+
+
+Cloud deploymen 
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+—
+
+
+
+On-premise deploymen 
+
+—
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Comple e da a isola ion
+
+—
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Suppor & Services
+
+
+
+Communi y suppor 
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Priori y suppor & SLA guaran ees
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Dedica ed suppor eam
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+Dedica ed deploymen engineer
+
+—
+
+—
+
+
+.css-q7mez {-webki -user-selec :none;-moz-user-selec :none;-ms-user-selec :none;user-selec :none;wid h:1em;heigh :1em;display:inline-block;-webki -flex-shrink:0;-ms-flex-nega ive:0;flex-shrink:0;-webki - ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; ransi ion:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:curren Color;fon -size:1.5rem;}
+
+
+
+
+
+
+
+
+
+
+
+
+Frequen ly Asked Ques ions
+
+
+
+Wha 's included in he Communi y version?
+
+The Communi y version includes all core fea ures for local es ing, evalua ion, and vulnerabili y scanning.
+
+
+
+Wha is a probe?
+
+A probe is a single reques made o your arge sys em during red eam es ing.
+
+
+
+Why are here usage limi s on red eaming?
+
+Cer ain red eaming plugins require inference for dynamic es genera ion and grading. The open-source Communi y version includes up o 10k probes per mon h a no charge. En erprise cus omers can purchase addi ional probes for larger scale es ing.
+
+
+
+Who needs he En erprise version?
+
+Larger eams and organiza ions ha wan o con inuously moni or risk in developmen and produc ion.
+
+
+
+How does En erprise pricing work?
+
+En erprise pricing is cus omized based on your eam's size and needs. Con ac us for a personalized quo e.
+
+
+
+Can I upgrade from Communi y o En erprise?
+
+Yes, you can easily upgrade o En erprise a any ime o access addi ional fea ures and suppor .
+
+
+
+
+
+Ready o ge s ar ed?
+
+Schedule a demo o see how Promp foo can help secure your LLM applica ions.
+
+Schedule a Demo
+
+
+
+.css-14yoxd{z-index:1200;}
+
+
+
+
+
+
+Produc 
+
+
+
+Red Teaming
+
+
+
+Guardrails
+
+
+
+Model Securi y
+
+
+
+Evalua ions
+
+
+
+En erprise
+
+
+
+MCP Proxy
+
+
+
+S a us
+
+
+
+
+
+
+
+
+
+Solu ions
+
+
+
+Financial Services
+
+
+
+Insurance
+
+
+
+Telecommunica ions
+
+
+
+Real Es a e
+
+
+
+
+
+Resources
+
+
+
+API Reference
+
+
+
+LLM Red Teaming
+
+
+
+Founda ion Model Repor s
+
+
+
+Running Benchmarks
+
+
+
+Evalua ing Fac uali y
+
+
+
+Evalua ing RAGs
+
+
+
+Minimizing Hallucina ions
+
+
+
+Config Valida or
+
+
+
+
+
+Company
+
+
+
+Abou 
+
+
+
+Blog
+
+
+
+Release No es
+
+
+
+Press
+
+
+
+Even s
+
+
+
+Con ac 
+
+
+
+Swag
+
+
+
+Log in
+
+
+
+
+
+Legal & Social
+
+
+
+Gi Hub
+
+
+
+
+
+
+
+Discord
+
+
+
+
+
+
+
+LinkedIn
+
+
+
+
+
+
+
+Privacy Policy
+
+
+
+Terms of Service
+
+
+
+Trus Cen er
+
+
+
+
+
+
+
+Cookie Se ings
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+© 2026 Promp foo, Inc.

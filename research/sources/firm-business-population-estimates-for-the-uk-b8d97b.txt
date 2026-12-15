@@ -1,0 +1,5054 @@
+Business popula ion es ima es for he UK and regions 2025: s a is ical release - GOV.UK
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "FAQPage",
+ "mainEn i yOfPage": {
+ "@ ype": "WebPage",
+ "@id": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release"
+ },
+ "name": "Business popula ion es ima es for he UK and regions 2025: s a is ical release",
+ "da ePublished": "2025-10-02T09:30:02+01:00",
+ "da eModified": "2025-10-02T09:30:01+01:00",
+ " ex ": null,
+ "publisher": {
+ "@ ype": "Organiza ion",
+ "name": "GOV.UK",
+ "url": "h ps://www.gov.uk",
+ "logo": {
+ "@ ype": "ImageObjec ",
+ "url": "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-logo-b8553f688131fad665e52a8c2df7633f9cd1c0fffb9f69703cc68c728e7b3b74.png"
+ }
+ },
+ "image": [
+ "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
+ "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-4x3-194fde4197f00e669f6f52c182df2ed707bfb2024c9ef39f7a2ed20da62b90eb.png",
+ "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-16x9-30e6c0e035636ee6b9dc72ae254bcd4a925182805afe7c5b7170cf2394894b28.png"
+ ],
+ "au hor": {
+ "@ ype": "Organiza ion",
+ "name": "Depar men for Business and Trade",
+ "url": "h ps://www.gov.uk/governmen /organisa ions/depar men -for-business-and- rade"
+ },
+ "mainEn i y": [
+ {
+ "@ ype": "Ques ion",
+ "name": "Headline s a is ics",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#headline-s a is ics",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#headline-s a is ics",
+ " ex ": " u003ch3 id= " he-number-of-priva e-sec or-businesses-in- he-uni ed-kingdom-uk-a - he-s ar -of-2025-was " u003eThe number of priva e sec or businesses in he Uni ed Kingdom ( u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e) a he s ar of 2025 was u003c/h3 u003e u003cdiv class= "s a -headline " u003e\nu003cp u003e u003cem u003e5.7 million u003c/em u003e u003c/p u003e\nu003c/div u003e u003cp u003e5.64 million businesses were small (0 o 49 employees) u003c/p u003e u003cp u003e38,435 businesses were medium-sized (50 o 249 employees) u003c/p u003e u003cp u003e8,335 businesses were large (250 or more employees) u003c/p u003e u003ch3 id= "compared-wi h-2024- he-priva e-sec or-business-popula ion-has-increased-by-35-191000-businesses " u003eCompared wi h 2024, he priva e sec or business popula ion has increased by 3.5% (191,000 businesses) u003c/h3 u003e u003ch4 id= "figure-1-number-of-priva e-sec or-businesses-in- he-uk-2010- o-2025 " u003eFigure 1: Number of priva e sec or businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e, 2010 o 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b8146111b4ded2da19fd6e/number_of_uk_business_by_year.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eAs shown in Figure 1, business numbers in he priva e sec or increased from 4.5 million in 2010 o a peak of around 6.0 million a he s ar of 2020, prior o he COVID-19 pandemic and he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e wi hdrawal from he European Union. u003c/p u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Wha you need o know abou hese s a is ics",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#wha -you-need- o-know-abou - hese-s a is ics",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#wha -you-need- o-know-abou - hese-s a is ics",
+ " ex ": " u003cp u003eThe s a us of he publica ion was changed o u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/policies/official-s a is ics-policies/official-s a is ics-in-developmen / " u003eofficial s a is ics in developmen u003c/a u003e (from accredi ed official s a is ics) in 2024 o reflec a similar change in s a us o Labour Force Survey da a ha underlies es ima es of unregis ered business da a included in he publica ion. The s a us of he 2025 publica ion remains as official s a is ics in developmen . The sec ion headed ‘Official s a is ics in developmen ’ provides fur her informa ion. u003c/p u003e u003cp u003eThis publica ion provides he only official es ima e of he o al number of priva e sec or businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e a he s ar of each year. u003c/p u003e u003cp u003eBusinesses covered in his publica ion include bo h hose regis ered for Value Added Tax ( u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e) and/or Pay As You Earn ( u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e) and unregis ered businesses. Da a on unregis ered businesses is es ima ed and herefore subjec o uncer ain y, as are es ima es ha combine da a from regis ered and unregis ered businesses. The u003ca href= "h ps://www.gov.uk/governmen /publica ions/va -increasing- he-regis ra ion-and-deregis ra ion- hresholds/increasing- he-va -regis ra ion- hreshold " u003e u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e hreshold u003c/a u003e was increased from £85,000 o £90,000 from 1 April 2024. u003c/p u003e u003cp u003eBecause unregis ered business numbers are es ima ed, changes in coun s of businesses ha include unregis ered businesses may reflec real changes in he popula ion, or may be due o sampling error. A more de ailed levels of breakdown by geography and indus ry, levels of uncer ain y increase and es ima es become less robus . The sec ion ‘Uncer ain y in he business popula ion’ provides fur her informa ion. u003c/p u003e u003cp u003eThese es ima es, produced by he Depar men for Business and Trade ( u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e), cover a wider range of businesses han Office for Na ional S a is ics ( u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e) ou pu s, which repor on regis ered businesses only. See sec ion headed ‘Rela ed s a is ics’ for links o u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e publica ions and u003ca href= "h ps://www.gov.uk/governmen /s a is ics/guide- o-business-s a is ics " u003eGuide o business s a is ics u003c/a u003e explaining how each publica ion differs. u003c/p u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "In roduc ion",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#in roduc ion",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#in roduc ion",
+ " ex ": " u003cp u003eThis publica ion provides informa ion on priva e sec or businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e a he s ar of 2025, broken down by number of employees, legal s a us, indus ry, and geography. Employmen and urnover da a are also provided, primarily for use in classifying businesses by employee size band and o calcula e shares of employmen and urnover across indus rial sec ors, regions, and legal s a uses. The recommended source of da a on priva e sec or employmen is u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e’s mon hly Labour Marke S a is ics u003c/a u003e. For urnover da a, u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/businessservices/bulle ins/nonfinancialbusinesseconomyukannualbusinesssurvey/2023resul s " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e’s Annual Business Survey u003c/a u003e is he recommended source. u003c/p u003e u003cp u003eCoun s of businesses (and associa ed employmen and urnover) are based on businesses’ head office loca ion. A business opera ing in a par icular English region or coun ry wi h a head office loca ed elsewhere is no included in he business coun for he region or coun ry in ques ion. u003c/p u003e u003cp u003eThe publica ion: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003erepor s on businesses in he priva e sec or u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eexcludes he governmen and no -for-profi sec ors; an overview of he number of businesses in he whole economy is provided in Table 2 of he de ailed ables u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ees ima es numbers of priva e sec or businesses by combining es ima ed numbers of unregis ered businesses wi h da a on regis ered businesses derived from a comprehensive business regis er ( he u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e In er Depar men al Business Regis er) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003emeasures ne changes in numbers of priva e sec or businesses, bu canno be used o es ima e numbers of business s ar -ups or closures u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003equan ifies uncer ain y around key es ima es of business numbers u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ecomprises his s a is ical release, a se of u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e, u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ea me hodology no e u003c/a u003e and u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eda a underlying char s u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003c/ul u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Trends in he business popula ion",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release# rends-in- he-business-popula ion",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release# rends-in- he-business-popula ion",
+ " ex ": " u003cp u003eBe ween 2010 and 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he o al business popula ion has increased by 1.2 million (26.9%)  u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ebusiness numbers increased from 4.5 million in 2010 o a peak of 6.0 million a he s ar of 2020, prior o he COVID-19 pandemic and he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e wi hdrawal from he European Union u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he highes ra e of increase was 6.8% be ween 2013 and 2014, followed by 5.0% be ween 2011 and 2012 u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein con ras , he decrease of 6.5% be ween 2020 and 2021 is he larges year-on-year decrease in he series since 2010 u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003enumbers of regis ered businesses increased by 524,000 (24.7%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eBe ween 2020 and 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he o al business popula ion decreased by 290,000 (4.9%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003enumbers of employing businesses increased by 5,000 (0.4%), while non-employing business numbers decreased by 295,000 (6.5%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he decrease in non-employing businesses resul ed from a decrease of 283,000 (8.5%) unregis ered businesses and a decrease in non-employing regis ered businesses of 12,000 (1.0%)  u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003enumbers of all regis ered businesses decreased by 7,000 (0.3%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eBe ween 2024 and 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he o al business popula ion increased by 191,000 (3.5%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003enumbers of employing businesses decreased by 9,000 (0.7%), while non-employing business numbers increased by 201,000 (4.9%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he increase in non-employing businesses resul ed from an increase of 174,000 (6.1%) unregis ered businesses, and an increase in non-employing regis ered businesses of 27,000 (2.2%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003enumbers of all regis ered businesses increased by 17,000 (0.7%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eThe ne change in he business popula ion is de ermined by he balance of new business s ar -ups and de-mergers (inflows) agains hose businesses ha closed, merged or were aken over by ano her business (ou flows) u003c/p u003e u003cp u003eFur her informa ion on rends is in Tables A and B, Figures 2 and 3, and Tables 25 o 29 of he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e. u003c/p u003e u003ch4 id= " able-a-es ima ed-number-of-businesses-in- housands-in- he-uk-priva e-sec or-by-employmen -size-band-s ar -of-2010-and-2020- o-2025 " u003eTable A: Es ima ed number of businesses (in housands) in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or by employmen size band, s ar of 2010, and 2020 o 2025 u003c/h4 u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eEmploymen size band u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2010 u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2020 u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2021 u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2022 u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2023 u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2024 u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003e2025 u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c h scope= "row " u003eAll priva e sec or u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e4,483 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,981 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,591 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,509 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,555 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,499 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,690 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eAll u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e (0 o 249) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e4,477 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,973 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,583 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,501 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,547 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,491 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,682 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eAll small (0 o 49) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e4,447 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,937 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,548 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,465 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,510 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,453 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,643 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eAll employers (1+) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e1,224 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,413 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,416 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,448 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,445 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,427 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,418 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eNon-employers u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e3,259 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,568 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,175 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,061 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,110 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,072 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,273 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eMicro (1 o 9) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e1,015 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,157 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,162 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,187 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,177 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,161 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,151 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eSmall (10 o 49) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e174 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e212 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e211 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e217 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e223 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e220 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e220 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eMedium (50 o 249) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e29 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e36 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e36 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e36 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e37 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e38 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e38 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eLarge (250+) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e6 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e8 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e8 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e8 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e8 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e8 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e8 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his able’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eGrow h in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or business popula ion since 2010 has mainly been due o increasing numbers of non-employing businesses, as shown in Figures 2 and 3. Since 2010: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he number of non-employing businesses has increased by 1.014 million (31%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he number of employing businesses has increased by 193,000 (16%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003enon-employing businesses accoun ed for 84% of o al business grow h over he period u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= "figure-2-grow h-in- he-number-of-uk-priva e-sec or-businesses-by-size-band-2010- o-2025-index-base-year--2010 " u003eFigure 2: Grow h in he number of u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or businesses by size band, 2010 o 2025 (index: base year = 2010) u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b814cab0a373a01819fd7e/number_of_uk_business_by_year_by_size.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003ch4 id= "figure-3-non-employing-and-employing-businesses-in- he-uk-priva e-sec or-2010-and-2020- o-2025 " u003eFigure 3: Non-employing and employing businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or, 2010 and 2020 o 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b814e1536d629f9c82aa11/number_of_businesses_wi h_wi hou _employees_by_year.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eOverall, he number of small and medium en erprises ( u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e) has increased by 1.21 million (27%) since 2010, including 191,000 u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e employers (16%). Over his period: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he number of small employing businesses increased by 15% u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he number of medium-sized employers increased by 32% u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he number of large businesses increased by 32% u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eIn erms of u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2024/business-popula ion-es ima es-for- he-uk-and-regions-2024-s a is ical-release#defini ions-and- erminology " u003elegal s a us u003c/a u003e, be ween 2010 and 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he number of sole proprie orships (an unincorpora ed business run by one self-employed person) increased by 462,000 (17%) and he number of companies increased by 833,000 (66%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein con ras , he number of ordinary par nerships has decreased by 88,000 (19%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eBe ween 2024 and 2025 (as shown in Table B): u003c/p u003e u003cul u003e\nu003cli u003e he number of companies increased by 40,200 (2%), sole proprie orships increased by 138,900 (5%) and ordinary par nerships increased by 12,200 (3%) u003c/li u003e\nu003c/ul u003e u003ch4 id= " able-b-changes-in- he-number-of-businesses-by-legal-s a us-be ween- he-s ar -of-2024-and- he-s ar -of-2025 " u003eTable B: Changes in he number of businesses, by legal s a us, be ween he s ar of 2024 and he s ar of 2025 u003c/h4 u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eType of Business u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eSole proprie orships u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOrdinary  par nerships u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eCompanies u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eTo al u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c h scope= "row " u003eUnregis ered businesses u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e155,500 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e18,500 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003eN/A u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e174,100 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eRegis ered businesses u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e-16,600 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e-6,400 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e40,200 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e17,200 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBreakdown of regis ered business u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003ewi h employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e-17,600 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e-4,700 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e12,900 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e-9,400 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003ewi hou employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e1,000 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e-1,700 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e27,300 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e26,600 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eAll priva e sec or businesses u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e138,900 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e12,200 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e40,200 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e191,300 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cp u003eNo es for Table B: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003enumbers of businesses are rounded, in order o avoid disclosure. Consequen ly, o als may no exac ly ma ch he sum of heir par s u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eunregis ered business (none of which have employees) comprise self-employed people working alone or in par nership u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eN/A (no applicable) - u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e me hodology assumes all companies are regis ered u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e‘regis ered’ businesses are hose businesses regis ered for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his able’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eIn erms of employmen rends, be ween 2024 and 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e o al employmen across all priva e sec or businesses increased from 27.8 million o 28.1 million, an increase of 1.3% u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e o al employmen in u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e increased from 16.6 million o 16.9 million, an increase of 1.5% u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e share of o al employmen remains he same a 60% u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003efur her informa ion on employmen rends is in Table 28 of he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003c/ul u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Composi ion of he 2025 business popula ion",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#composi ion-of- he-2025-business-popula ion",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#composi ion-of- he-2025-business-popula ion",
+ " ex ": " u003cp u003eThe u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or comprises largely of non-employing businesses and small employers, as shown in Table C. u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e (small and medium-sized en erprises) accoun for 99.85% of he business popula ion. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e here were es ima ed o be 5.7 million u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or businesses u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e1.4 million (25%) businesses had employees and 4.3 million (75%) did no employ anyone aside from he owners u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e here were 5.64 million small businesses (wi h 0 o 49 employees), 99.18% of he o al business popula ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e here were 38,435 medium-sized businesses (wi h 50 o 249 employees), 0.67% of he o al business popula ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ea fur her 8,335 businesses were large businesses (wi h 250 or more employees), 0.15% of he o al business popula ion u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= " able-c-es ima ed-number-of-businesses-in- he-uk-priva e-sec or-and- heir-associa ed-employmen -and- urnover-by-size-of-business-s ar -of-2025 " u003eTable C: Es ima ed number of businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or and heir associa ed employmen and urnover, by size of business, s ar of 2025 u003c/h4 u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eBusiness Size u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eBusinesses u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eEmploymen u003cbr u003e ( housands) u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eTurnover u003cbr u003e (£ millions) u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c h scope= "row " u003eAll businesses u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e5,690,265 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e28,128 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,524,662 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003e\nu003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e (0 o 249 employees) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e5,681,930 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e16,882 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e2,828,662 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eSmall businesses (0 o 49 employees) u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e5,643,495 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e13,144 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e1,880,023 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eWi h no employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e4,272,535 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,664 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e402,611 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eAll employers u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e1,417,730 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e23,464 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e5,122,051 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eof which: u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003e1 o 9 employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e1,150,875 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,156 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e701,248 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003e10 o 49 employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e220,085 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e4,324 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e776,163 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003e50 o 249 employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e38,435 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e3,738 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e948,639 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003e250 or more employees u003c/ h u003e\nu003c d class= "cell- ex -righ " u003e8,335 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e11,246 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e2,696,001 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cp u003eNo es for Table C: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e urnover column: figures exclude businesses in S andard Indus rial Classifica ion ( u003cabbr i le= "S andard Indus rial Classifica ion " u003eSIC u003c/abbr u003e) 2007 Sec ion K  (Financial and Insurance Ac ivi ies) where urnover is no available on a comparable basis u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e“wi h no employees” ca egory comprises sole proprie orships and par nerships wi h only self-employed owner-managers and companies wi h one employee, assumed o be a working proprie or u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his able’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eThe 8,335 large businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e make a major con ribu ion o employmen and urnover. None heless, as shown in Figure 4, a he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e o al employmen in u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e was 16.9 million (60% of he o al), while urnover was es ima ed a £2.8 rillion (51%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eemploymen in small businesses was 13.1 million (47%) and urnover £1.9 rillion (34%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eemploymen in medium-sized businesses was 3.7 million (13%) and urnover £0.9 rillion (17%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eemploymen in large businesses was 11.2 million (40%) and urnover £2.7 rillion (49%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003efur her informa ion on composi ion is shown in Table 1 in he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e ha accompany his publica ion and in Figure 4 u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= "figure-4-con ribu ion-of-differen -sized-businesses- o- o al-popula ion-employmen -and- urnover-s ar -of-2025 " u003eFigure 4: Con ribu ion of differen sized businesses o o al popula ion, employmen and urnover, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68bdc763b0a373a01819fefb/con ribu ion_of_differen _sized_businesses_ o_ o al_popula ion__employmen _and_ urnover.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cp u003eNo e for figure 4 u003c/p u003e u003cul u003e\nu003cli u003e urnover figures exclude u003cabbr i le= "S andard Indus rial Classifica ion " u003eSIC u003c/abbr u003e 2007 Sec ion K (Financial and Insurance Ac ivi ies) where urnover is no available on a comparable basis u003c/li u003e\nu003c/ul u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Legal form",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#legal-form",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#legal-form",
+ " ex ": " u003cp u003eThere are 3 main u003ca href= "h ps://www.gov.uk/governmen /publica ions/legal-forms-for-business-a-guide " u003elegal forms of businesses in he priva e sec or u003c/a u003e; sole proprie orships, ordinary par nerships, and companies. Sole proprie orships are he mos common legal form, as shown in Figure 5. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or business popula ion comprised 3.2 million sole proprie orships (57% of he o al), 2.1 million ac ively rading companies (37%) and 368,000 ordinary par nerships (6%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e1.2 million companies were employers, as were 180,000 sole proprie orships and 81,000 ordinary par nerships u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e3.0 million sole proprie orships, 948,000 companies and 287,000 ordinary par nerships did no employ anyone aside from he owners u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003efur her informa ion on legal form is given in Figure 5 and Table B, and Table 3 of he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= "figure-5-number-of-businesses-in- he-uk-priva e-sec or-wi h-and-wi hou -employees-by-legal-s a us-s ar -of-2025 " u003eFigure 5: Number of businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or wi h and wi hou employees, by legal s a us, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b814feb0a373a01819fd7f/number_of__businesses_wi h_wi hou _employees_by_s a us.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Regis ra ion for VAT and PAYE\n",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#regis ra ion-for-va -and-paye",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#regis ra ion-for-va -and-paye",
+ " ex ": " u003cp u003eAround hree quar ers of u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or businesses are non-employers. The majori y of hese are no regis ered for ei her u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e recorded 2.6 million priva e sec or businesses as regis ered for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e, 46% of he es ima ed o al popula ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e3.0 million businesses (54%) raded wi hou being regis ered for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e and are classified here as unregis ered u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e12% of sole proprie orships and 44% of ordinary par nerships were regis ered for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eThe propor ion of regis ered o unregis ered businesses has increased since 2020, when 44% of businesses were regis ered. u003c/p u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "\nUK coun ries and he regions",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#uk-coun ries-and- he-regions",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#uk-coun ries-and- he-regions",
+ " ex ": " u003cp u003eCoun s of businesses (and associa ed employmen and urnover) are based on businesses’ head office loca ion. A business opera ing in a par icular English region/coun ry wi h a head office loca ed elsewhere is no included in he business coun for he region/coun ry in ques ion. u003c/p u003e u003cp u003ePriva e sec or businesses are no evenly dis ribu ed across he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e. London and he Sou h Eas of England have considerably more businesses han any o her u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e coun ry or region of England, as shown in Figure 6. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e here were 5.0 million priva e sec or businesses in England, 361,000 in Sco land, 194,000 in Wales, and 139,000 in Nor hern Ireland u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eLondon (1.042 million) and he Sou h Eas of England (877,000) had he mos priva e sec or businesses, accoun ing for 34% of he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e business popula ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he Nor h Eas had he fewes priva e sec or businesses of he English regions (167,000) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003efur her informa ion on loca ion is in Table 9 of he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= "figure-6-number-of-priva e-sec or-businesses-by-english-region-and-uk-coun ry-s ar -of-2025 " u003eFigure 6: Number of priva e sec or businesses by English region and u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e coun ry, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b814d7d723ba6f74dba931/number_of_priva e_sec or_businesses_by_English_region_and_UK_coun ry.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eIn he las year: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003enumbers of priva e sec or businesses increased by 206,000 in England, 6,000 in Sco land and 6,000 in Nor hern Ireland - here was a decrease by 26,000 in Wales u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein percen age erms numbers of priva e sec or businesses increased by 4% in England, by 2% in Sco land and 4% in Nor hern Ireland - whereas numbers decreased by 12% in Wales u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he number of priva e sec or businesses increased in 8 of he 9 English regions u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eLondon was he English region wi h he larges numeric increase (59,000), followed by he Eas of England (51,000) and he Eas Midlands (45,000), while he larges percen age increase was in he Eas Midlands (13%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eSou h Eas was he only English region wi h a decrease since 2024 of 30,000 (3%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein all regions and coun ries, changes were driven largely by changes in numbers of unregis ered businesses u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eSince 2020: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he number of businesses has decreased in all he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e coun ries and regions, excep Eas Midlands and he Nor h Eas u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he number of businesses has increased by 6,000 in Eas Midlands and by 3,000 in he Nor h Eas u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he coun ry wi h he larges percen age decrease was Wales (7%), where numbers of businesses have decreased by 15,000 - he larges numeric decrease in businesses was in England (257,000) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he English region wi h he larges decrease, in percen age erms, was he Nor h Wes (9%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eSince 2010: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he number of businesses has increased in all he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e coun ries and regions u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he larges increase, in percen age erms, was in London (45%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he smalles percen age increase was in Wales (2%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eFur her informa ion on regional rends is in Table 26 of he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e. u003c/p u003e u003cp u003eA he s ar of 2025, as shown in Figure 7: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003eLondon (1,436) had he highes number of businesses per 10,000 adul s; here were also rela ively high ra es in he Sou h Wes (1,163), Sou h Eas (1,135) and he Eas of England (1,102) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eWales had he lowes business densi y ra e (742) of any u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e coun ry and he Nor h Eas had he lowes ra e for any English region (744) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eNor hern Ireland (905) and Sco land (786) had lower business densi y ra es compared o England (1,062) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eFur her informa ion on business densi y is in Table 8 in he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e. u003c/p u003e u003ch4 id= "figure-7-number-of-businesses-in- he-uk-priva e-sec or-per-10000-adul s-uk-region-and-coun ry-s ar -of-2025 " u003eFigure 7: Number of businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or per 10,000 adul s, u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e region and coun ry, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b855f9536d629f9c82aa3e/number_of_businesses_in_ he_UK_priva e_sec or_per_10_000_adul s__UK_region_and_coun ry.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Indus ries",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#indus ries",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#indus ries",
+ " ex ": " u003cp u003e u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e accoun for a leas 99% of he overall popula ion in each of he main indus ry sec ors and herefore de ermine he dis ribu ion of he business popula ion overall, as shown in Figure 8. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he larges number of u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e (885,000 or 16%) were opera ing in Cons ruc ion, compared wi h less han 1% in he Mining, Quarrying and U ili ies sec or (28,000) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e here were also a large numbers of u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e opera ing in he Professional, Scien ific and Technical Ac ivi ies (819,000 or 14%), and Wholesale and Re ail Trade (547,000 or 10%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= "figure-8-indus rial-sec ors-wi h-mos -smes-as-percen age-of- o al-sme-numbers-s ar -of-2025 " u003eFigure 8: Indus rial sec ors wi h mos u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e, as percen age of o al u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e numbers, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b8150d3f3e5483efdba920/indus rial_sec ors_wi h_mos _SMEs_as_percen age_ o al_SME_numbers.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003e u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e accoun ed for 60% of employmen and 51% of urnover a he s ar of 2025. The Wholesale and Re ail Trade sec or has he highes share of bo h u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e employmen and urnover, as shown in Figure 9. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003eWholesale and Re ail Trade accoun ed for 14% of all u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e employmen and 32% of u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e urnover in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003earound 41% of u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e urnover was spread across 4 more sec ors; Cons ruc ion (11%), Professional, Scien ific and Technical (11%), Adminis ra ive and Suppor Service Ac ivi ies (10%) and Manufac uring (9%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he same 4 sec ors also accoun ed for around 41% of u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e employmen u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eFur her informa ion for indus ries is in Table 5 in he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e. u003c/p u003e u003ch4 id= "figure-9-indus rial-sec ors-wi h-highes -sme- urnover-and-employmen -as-percen age-of- o al-sme-employmen -and- urnover-s ar -of-2025 " u003eFigure 9: Indus rial sec ors wi h highes u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e urnover and employmen , as percen age of o al u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e employmen and urnover, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b8151bcc8356c3c882a9ff/indus rial_sec ors_wi h_highes _SME_ urnover_and_employmen _as_percen age_of_ o al_SME_employmen _and_ urnover.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cp u003eNo es for figure 9 u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e urnover figures exclude u003cabbr i le= "S andard Indus rial Classifica ion " u003eSIC u003c/abbr u003e 2007 Sec ion K (Financial and Insurance Ac ivi ies) where urnover is no available on a comparable basis u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eAccommoda ion and Food Service Ac ivi ies had he four h larges share of u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e employmen in 2025 (9.2%), bu accoun ed for only 2.9% of u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e urnover u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eLarge businesses accoun ed for 40% of employmen and 49% of urnover. A he s ar of 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he sec or wi h he mos large businesses was Manufac uring (1,240), followed by Wholesale and Re ail Trade (1,170) and Adminis ra ive and Suppor Service Ac ivi ies (1,165) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eWholesale and Re ail Trade was he larges sec or in erms of large business employmen and urnover. I accoun ed for 22% of all large business employmen and 32% of large business urnover in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he second larges sec or in erms of large business employmen was Adminis ra ive and Suppor Service Ac ivi ies, which accoun ed for 14% of he o al u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he second larges sec or in erms of large business urnover was Manufac uring, which accoun ed for 19% of he o al u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eIn he las year: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he grea es numeric increase in o al business numbers was in Professional, Scien ific and Technical Ac ivi ies (65,000) - he percen age increase was grea es in Human Heal h and Social Work Ac ivi ies (12%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he grea es numeric decrease in o al business numbers was in Adminis ra ive and Suppor Service Ac ivi ies (20,000) - he percen age decrease was grea es in Mining, Quarrying and U ili ies (9%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eamong regis ered businesses, he larges increase in business numbers was in Cons ruc ion and Real Es a e Ac ivi ies where business numbers increased by 5,000 in bo h he sec ors - he percen age increase was grea es in Mining, Quarrying and U ili ies (6%), followed by Financial and Insurance Ac ivi ies (4%). u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he larges decreases in regis ered business numbers were in Adminis ra ive and Suppor Service Ac ivi ies (5,000), Transpor a ion and S orage (3,000) and Manufac uring (2,000), while he larges percen age decreases were in Transpor a ion and S orage (3%) and Adminis ra ive and Suppor Service Ac ivi ies (2%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eSince 2020: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003eReal Es a e Ac ivi ies had he larges numeric (28,000) and percen age increases (22%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he decreases in o al business numbers were larges in Cons ruc ion (107,000) and Professional, Scien ific and Technical Ac ivi ies (54,000) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein percen age erms, he larges decreases were in Mining, Quarrying and U ili ies (28%) and Ar s, En er ainmen and Recrea ion (11%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eamong regis ered businesses, he larges increases in business numbers were in Cons ruc ion (35,000), Real Es a e Ac ivi ies (20,000) and Accommoda ion and Food Service Ac ivi ies (17,000), wi h he larges percen age increases in Real Es a e Ac ivi ies (20%) and Human Heal h and Social Work Ac ivi ies (17%) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he larges decreases in regis ered business numbers were in Professional, Scien ific and Technical Ac ivi ies (48,000), and Informa ion and Communica ion (38,000) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he larges decreases in regis ered business numbers in percen age erms were in Informa ion and Communica ion (17%) and Professional, Scien ific and Technical Ac ivi ies (10%) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Uncer ain y in he business popula ion es ima es",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#uncer ain y-in- he-business-popula ion-es ima es",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#uncer ain y-in- he-business-popula ion-es ima es",
+ " ex ": " u003cp u003eNumbers of unregis ered businesses repor ed in his publica ion are es ima ed, based on Labour Force Survey ( u003cabbr i le= "Labour Force Survey " u003eLFS u003c/abbr u003e) da a. This leads o uncer ain y in he o al coun of businesses in he priva e sec or, which comprises he sum of unregis ered business numbers and regis ered business numbers. Regis ered businesses are no es ima ed, being derived from an adminis ra ive da a source, he In er-Depar men al Business Regis er ( u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e). u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e da a does con ain o her sources of error, which are likely o be small for coun s of businesses. These are no cap ured in he measuremen s of uncer ain y used in his publica ion, 95% confidence in ervals ( u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e) and coefficien s of varia ion ( u003cabbr i le= "Coefficien s of varia ion " u003eCVs u003c/abbr u003e). u003c/p u003e u003cp u003e u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e indica e a range of values around an es ima e wi hin which he ‘ rue’ value of he es ima e is likely o lie, wi h 95% probabili y. u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e are he same bo h for es ima es of unregis ered business numbers and es ima es of all priva e sec or businesses numbers. u003c/p u003e u003cp u003e u003cabbr i le= "Coefficien s of varia ion " u003eCVs u003c/abbr u003e, he ra io of an es ima e’s s andard error ( u003cabbr i le= "quan ifies he accuracy wi h a sample dis ribu ion represen s a popula ion " u003eSE u003c/abbr u003e) o he es ima e i self expressed as a percen age, indica e he quali y of es ima es. The smaller he u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e, he more precise he es ima e. Values less han 5% indica e an es ima e is precise for mos prac ical purposes, hose over 20% indica e an es ima e is unreliable. u003cabbr i le= "Coefficien s of varia ion " u003eCVs u003c/abbr u003e are larger for es ima es of unregis ered business numbers han es ima es which combine regis ered wi h unregis ered business numbers. u003c/p u003e u003cp u003eA he s ar of 2025, he 95% u003cabbr i le= "Confidence in erval " u003eCI u003c/abbr u003e around he o al number of priva e sec or businesses, es ima ed a 5,690,000, was ±123,000. On his basis: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e here was a 95% probabili y ha he o al number of businesses in he priva e sec or was be ween 5,567,000 and 5,813,000 u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e was 1%, indica ing he es ima e was precise u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch4 id= "figure-10-es ima ed-priva e-sec or-businesses-numbers-in-each-english-region-sco land-wales-and-nor hern-ireland-wi h-95-cis-s ar -of-2025 " u003eFigure 10: Es ima ed priva e sec or businesses numbers in each English region, Sco land, Wales and Nor hern Ireland, wi h 95% u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b81523536d629f9c82aa12/es ima ed_businesses_numbers_in_each_English_region_Sco land_Wales_Nor her__Ireland_wi h_95_percen _CIs.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eFor da a shown in Figure 10: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e he smalles u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e for he coun ries and English regions shown in Figure 10 was 3% for he Nor h Wes , London, Sou h Eas and Sou h Wes indica ing he es ima e was precise u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eWales and he Nor h Eas had he larges u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e (6%), hough es ima e quali y was s ill good u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eFor priva e sec or businesses numbers in England (no shown in Figure 10), es ima ed a 4,996,000 he 95% u003cabbr i le= "Confidence in erval " u003eCI u003c/abbr u003e was ±117,000 and he u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e was 1%, indica ing a precise es ima e. u003c/p u003e u003ch4 id= "figure-11-es ima ed-priva e-sec or-businesses-numbers-by-indus rial-sec or-wi h-95-cis-s ar -of-2025 " u003eFigure 11: Es ima ed priva e sec or businesses numbers by indus rial sec or, wi h 95% u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e, s ar of 2025 u003c/h4 u003e u003cfigure class= "image embedded " u003e u003cdiv class= "img " u003e u003cimg src= "h ps://asse s.publishing.service.gov.uk/media/68b81c9cd723ba6f74dba936/es ima ed_businesses_numbers_by_sec or_wi h_95_percen _CIs.svg " al = " " u003e u003c/div u003e u003c/figure u003e u003cdiv class= "call- o-ac ion " u003e\nu003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eDownload his char ’s da a u003c/a u003e u003c/p u003e\nu003c/div u003e u003cp u003eFor da a shown in Figure 11: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Coefficien s of varia ion " u003eCVs u003c/abbr u003e for Sec ors F (Cons ruc ion), G (Wholesale and Re ail Trade), and M (Professional, Scien ific and Technical Ac ivi ies) were smalles (3%) indica ing es ima es were precise u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he combined sec or B, D and E (Mining, Quarrying and U ili ies) had he larges u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e (11%), indica ing he es ima e was accep able u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eLevels of uncer ain y in he es ima es have increased sligh ly since hey were firs produced in 2020. While uncer ain y around op-level es ima es remains low, a lower levels changes are more marked. For ins ance, he average u003cabbr i le= "Coefficien of varia ion " u003eCV u003c/abbr u003e for unregis ered businesses in English regions has increased from around 6% in 2020 o 7% in 2025, al hough his is down from 8% in 2024. u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e da a indica es hese changes are driven by u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke /peopleinwork/employmen andemployee ypes/me hodologies/labourforcesurveyperformanceandquali ymoni oringrepor s " u003echanges in u003cabbr i le= "Labour Force Survey " u003eLFS u003c/abbr u003e sample u003c/a u003e. u003c/p u003e u003cp u003eTable 30 in he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e provides fur her de ails of u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e and u003cabbr i le= "Coefficien s of varia ion " u003eCVs u003c/abbr u003e for all business numbers and unregis ered business numbers a he coun ry and English region level, by indus ry sec or, and a he more de ailed level of indus ry sec or by coun ry and English region. u003c/p u003e u003cp u003eThe s a is ical significance of changes in he business popula ion over ime can be par ially assessed by comparing u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e around es ima es. Non-overlapping u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e indica e significan changes. However, in cases where u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e do overlap, changes may also be significan . u003c/p u003e u003cul u003e\nu003cli u003e\nu003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e around 2025 es ima es overlapped wi h u003cabbr i le= "Confidence in ervals " u003eCIs u003c/abbr u003e for 2024 es ima es for all English regions, u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e coun ries and sec or level breakdowns u003c/li u003e\nu003c/ul u003e u003cp u003eIn comparison o 2020: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003e here were significan decreases in es ima es of bo h o al and unregis ered business numbers in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e and England u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e here were significan decreases in bo h o al and unregis ered es ima es of business numbers in sec or F (Cons ruc ion), and a significan increase in o al business numbers in sec or L (Real Es a e Ac ivi ies) u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eThe processes used o quan ify uncer ain y in his publica ion is described in he sec ion “Accuracy” in he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eMe hodology and Quali y No e u003c/a u003e. u003c/p u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Technical informa ion",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release# echnical-informa ion",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release# echnical-informa ion",
+ " ex ": " u003cul u003e\nu003cli u003e\nu003cp u003eThis publica ion is he la es in a series providing es ima es of he o al number of priva e sec or businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e. I es ima es he o al number of u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e priva e sec or businesses a he s ar of each calendar year, including hose ha are regis ered for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e and hose ha are unregis ered. Rela ed u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e publica ions repor only on u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e regis ered businesses u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eA u003ca href= "h ps://www.gov.uk/governmen /s a is ics/guide- o-business-s a is ics " u003eGuide o business s a is ics u003c/a u003e explains how his publica ion rela es o o her official s a is ics on business popula ion and demography, helping users unders and he differences and choose he mos appropria e source. u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eThere is no single da abase con aining all priva e sec or businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e. The main source for his publica ion is he In er-Depar men al Business Regis er ( u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e), managed by u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e, which is used o provide da a on u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e regis ered businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e. This publica ion also includes es ima es of smaller non-employing (unregis ered) businesses which are calcula ed using a combina ion of informa ion from he u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Labour Force Survey and u003cabbr i le= "His Majes y's Revenue and Cus oms " u003eHMRC u003c/abbr u003e self-assessmen ax re urn da a. More de ail on he es ima ion process is provided in he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eMe hodology and Quali y No e u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eCompanies can ake a range of legal forms, including Public Limi ed Companies, Priva e Limi ed Companies, Limi ed Liabili y Par nerships, and o hers. The u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e only includes hose companies regis ered for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e and/or u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e, ra her han all hose recorded on he Companies House regis er. u003ca rel= "ex ernal " href= "h ps://asse s.publishing.service.gov.uk/media/65169ee56dfda6000d8e3881/es ima ing_numbers_of_unregis ered_ac ive_companies_no _included_in_ he_business_popula ion_es ima es.pdf " u003eA paper published as par of he 2023 u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e assesses how his may impac da a in he publica ion u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eThis edi ion uses he same me hodology as ha used since he 2011 edi ion of his publica ion. The me hodology differs from ha used for u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e 2010 and he older u003ca rel= "ex ernal " href= "h p://webarchive.na ionalarchives.gov.uk/20110920151722/h p:/s a s.bis.gov.uk/ed/sme/index.h m " u003e u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e S a is ics series (1994 o 2009) u003c/a u003e, available on The Na ional Archives websi e. u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eInforma ion on business employmen and urnover is also provided. The func ion of his da a is primarily o (i) classify businesses by employee size band and (ii) calcula e shares of employmen and urnover across indus rial sec ors, regions, and legal s a uses. This release includes an employmen ime-series in Table 28 of he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003ede ailed ables u003c/a u003e. However, users should no e ha hese employmen es ima es are indica ive: u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e publishes o her sources of employmen da a more sui able for moni oring o al jobs and people in employmen . See he u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke /peopleinwork/employmen andemployee ypes " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Workforce Jobs series u003c/a u003e, he u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke /peopleinwork/employmen andemployee ypes/bulle ins/businessregis erandemploymen surveybresprovisionalresul s/previousReleases " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Business Regis ers Employmen Survey u003c/a u003e ( u003cabbr i le= "Business Regis ers Employmen Survey " u003eBRES u003c/abbr u003e), and he wider Labour Marke S a is ics (refer o he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eMe hodology and Quali y No e u003c/a u003e for more informa ion). Likewise, for regis ered businesses he recommended source of urnover da a is he u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/businessservices/bulle ins/nonfinancialbusinesseconomyukandregionalannualbusinesssurvey/2023resul s " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Annual Business Survey u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e employmen da a is upda ed from adminis ra ive sources (His Majes y’s Revenue u0026amp; Cus oms ( u003cabbr i le= "His Majes y's Revenue and Cus oms " u003eHMRC u003c/abbr u003e) Pay As You Earn ( u003cabbr i le= "Pay As You Earn " u003ePAYE u003c/abbr u003e) records and u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Surveys. I is recommended ha u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke /peopleinwork/employmen andemployee ypes/bulle ins/businessregis erandemploymen surveybresprovisionalresul s/provisionalresul s2023 " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Business Regis er Employmen Survey ( u003cabbr i le= "Business Regis ers Employmen Survey " u003eBRES u003c/abbr u003e) es ima es u003c/a u003e are used as he main source of employmen informa ion for de ailed indus ry and geographical employmen comparisons for regis ered businesses. The only ime ha u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e employmen should be considered for use is for very small areas, below he level of u003cabbr i le= "Business Regis ers Employmen Survey " u003eBRES u003c/abbr u003e publica ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e urnover is upda ed via adminis ra ive sources ( u003cabbr i le= "His Majes y's Revenue and Cus oms " u003eHMRC u003c/abbr u003e u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e records) and u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Business Surveys. I is recommended ha he u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/businessservices/bulle ins/nonfinancialbusinesseconomyukandregionalannualbusinesssurvey/2023resul s " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Annual Business Survey u003c/a u003e (ABS) urnover es ima es are used as he main source of urnover informa ion for de ailed indus ry and geographical urnover comparisons. The only ime ha u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e urnover should be considered for use is for very small areas, or fine cross abula ions, below he level of ABS publica ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e urnover da a hroughou his release excludes u003cabbr i le= "S andard Indus rial Classifica ion " u003eSIC u003c/abbr u003e 2007 Sec ion K (Financial and Insurance Ac ivi ies) as urnover is no available on a comparable basis u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he defini ion of he priva e sec or used in his publica ion excludes he non-profi sec or bu includes public corpora ions and na ionalised bodies u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ebusinesses ha have si es (and employees) in more han one region or coun ry are coun ed here only in he region or coun ry where hey are regis ered. These es ima es will herefore differ from ac ual employmen in a region u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eall figures and percen ages in his documen are rounded. Therefore, o als may no exac ly ma ch he sum of heir par s. Suppression and con rolled rounding have been used o pro ec he da a in his publica ion from disclosure. For fur her informa ion, refer o he Me hodology and Quali y No e u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003efor da a rela ing o business bir hs, dea hs and survivals, i is recommended ha he u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/businessdemography/2023 " u003eBusiness Demography u003c/a u003e publica ion is used as he main source of informa ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003edue o delays in he rollou of he u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke /peopleinwork/employmen andemployee ypes/ar icles/labourmarke ransforma ionupda eonprogressandplans/july2025 " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Labour Force Survey ransforma ion u003c/a u003e, changes o he me hodology flagged in he 2023 edi ion of he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e have no been implemen ed u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he firs se of changes under he Economic Crime and Corpora e Transparency Ac were in roduced on 4 March 2024. The ac gives Companies House he power o play a more significan role in ackling economic crime and suppor ing economic grow h. Over ime, he measures will lead o improved ransparency and more accura e and rus ed informa ion on he Companies House regis er. I also increased he cos of regis ering a company. u003c/p u003e\nu003c/li u003e\nu003c/ul u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Defini ions and erminology",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#defini ions-and- erminology",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#defini ions-and- erminology",
+ " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eTerm u003c/ h u003e\nu003c h scope= "col " u003eDescrip ion u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c h scope= "row " u003eCompany u003c/ h u003e\nu003c d u003ecompanies can ake a range of legal forms, including Public Limi ed Companies, Priva e Limi ed Companies, Limi ed Liabili y Par nerships, and o hers such as public corpora ions and na ionalised bodies in which he working direc ors are classed as employees u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eEmployers u003c/ h u003e\nu003c d u003ea business employing one or more employees - o no e a company wi h a single employee direc or is rea ed as having no employees u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eLarge business u003c/ h u003e\nu003c d u003ea business wi h 250 or more employees u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eMedium-sized business u003c/ h u003e\nu003c d u003ea business wi h 50 o 249 employees u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eOrdinary par nership u003c/ h u003e\nu003c d u003ean unincorpora ed business run by 2 or more self-employed people u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eNon-employing business u003c/ h u003e\nu003c d u003enon-employing businesses are hose wi hou employees - however, in he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e companies wi h only wi h one employee are classified as having no employees under he assump ion ha his will be a working proprie or u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eSmall business u003c/ h u003e\nu003c d u003ea business wi h 0 o 49 employees u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eSmall and medium-sized en erprises ( u003cabbr i le= "small and medium-sized en erprises " u003eSMEs u003c/abbr u003e) u003c/ h u003e\nu003c d u003ebusinesses wi h 0 o 249 employees u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c h scope= "row " u003eSole proprie orship u003c/ h u003e\nu003c d u003ean unincorpora ed business run by one self-employed person u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Fur her informa ion",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#fur her-informa ion",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release#fur her-informa ion",
+ " ex ": " u003ch3 id= "fu ure-upda es- o- hese-s a is ics " u003eFu ure upda es o hese s a is ics u003c/h3 u003e u003cp u003eThe nex publica ion in his series is scheduled for au umn 2026. u003c/p u003e u003ch3 id= "rela ed-s a is ics " u003eRela ed s a is ics u003c/h3 u003e u003cp u003e u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/ukbusinessac ivi ysizeandloca ion/previousReleases " u003e u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e business; ac ivi y, size and loca ion u003c/a u003e, published annually by he u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e, gives informa ion abou regis ered u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e businesses broken down by legal s a us, indus ry, region, employmen and urnover size bands. u003c/p u003e u003cp u003e u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/businessdemography/previousReleases " u003eBusiness Demography u003c/a u003e, published annually by he u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e, provides informa ion on bir hs, dea hs and survivals of regis ered businesses in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e, by geographical areas and s andard indus rial classifica ion groups. u003c/p u003e u003cp u003e u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/businessdemographyquar erlyexperimen als a is icsuk/previousReleases " u003eBusiness Demography, Quar erly u003c/a u003e, official s a is ics in developmen , has also been published since Augus 2020. u003c/p u003e u003cp u003e u003ca href= "h ps://www.gov.uk/governmen /collec ions/small-business-survey-repor s " u003eSmall Business Survey u003c/a u003e repor s are published annually by he Depar men for Business and Trade and de ail he performance of small and medium-sized businesses. Repor s also con ain sociodemographic informa ion abou business owners (gender, e hnici y, disabili y and whe her a family business). u003c/p u003e u003cp u003e u003ca rel= "ex ernal " href= "h ps://www.gov.sco /publica ions/businesses-in-sco land-2024/ " u003eBusinesses in Sco land u003c/a u003e, published annually by he Sco ish Governmen , provides informa ion on numbers of regis ered en erprises (businesses) opera ing in Sco land, broken down by indus ry, business size, local au hori y area, urban/rural area, and coun ry of ownership. u003c/p u003e u003cp u003e u003ca rel= "ex ernal " href= "h ps://s a swales.gov.wales/Ca alogue/Business-Economy-and-Labour-Marke /Businesses/Business-S ruc ure " u003eBusiness S ruc ure u003c/a u003e, published annually by he Welsh Governmen , con ains da a on he es ima ed number of regis ered businesses ac ive in Wales. u003c/p u003e u003cp u003e u003ca href= "h ps://www.gov.uk/governmen /s a is ics/nor hern-ireland-business-ac ivi y-size-and-loca ion-2025 " u003eNor hern Ireland business; ac ivi y, size and loca ion u003c/a u003e, published annually by he Nor hern Ireland S a is ics and Research Agency, provides an overview of Nor hern Ireland’s regis ered business popula ion. u003c/p u003e u003cp u003eFur her informa ion on o her sources of business and employmen da a are available in Annex E of u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eMe hodology and Quali y No e u003c/a u003e. u003c/p u003e u003ch3 id= "revisions-policy " u003eRevisions policy u003c/h3 u003e u003cp u003e u003ca href= "h ps://www.gov.uk/governmen /publica ions/db -s andards-for-official-s a is ics/db -s a is ics-error-policy " u003eThe u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e s a is ical revisions policy u003c/a u003e se s ou he revisions policy for hese s a is ics, which has been developed in accordance wi h he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e S a is ics Au hori y u003ca rel= "ex ernal " href= "h ps://www.s a is icsau hori y.gov.uk/code-of-prac ice/ " u003eCode of Prac ice for S a is ics u003c/a u003e. u003c/p u003e u003ch3 id= "uses-of- hese-s a is ics " u003eUses of hese s a is ics u003c/h3 u003e u003cp u003eThis publica ion is used ex ensively by governmen , he public, public bodies, and businesses o analyse he scale, s ruc ure and significance of he o al business popula ion in he u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e and o moni or change over ime. For example, hey are used by: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003egovernmen in unders anding he likely impac of policy changes and moni oring he impac of recessions on differen sec ions of he business popula ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ebusinesses in unders anding marke share and planning marke ing s ra egies u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ebanks in developing an unders anding of heir cus omer base u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eforeign firms in making u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e loca ion decisions u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eacademics o inform research in o businesses a a local and na ional level u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ea range of public bodies in decision making and in evalua ing he success of regenera ion and business-rela ed policies u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003epublic and priva e business suppor providers in arge ing business suppor u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch3 id= "user-engagemen " u003eUser engagemen u003c/h3 u003e u003cp u003eUsers are encouraged o provide commen s and feedback on how hese s a is ics are used and how well hey mee user needs. Commen s on any issues rela ing o his s a is ical release are welcomed and should be sen o: u003ca href= "mail o:business.s a is ics@businessand rade.gov.uk " u003ebusiness.s a is ics@businessand rade.gov.uk u003c/a u003e. u003c/p u003e u003cp u003eThe Office for S a is ics Regula ion ( u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e) reviewed he u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/businessdemography/previousReleases " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e’s Business Demography u003c/a u003e s a is ics and u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/publica ion/assessmen -repor -uk-business-demography-s a is ics/ " u003erepor ed heir findings u003c/a u003e in Oc ober 2020. In de ermining how o mee he requiremen s se ou in he repor , u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e se up a s eering group of impor an business demography users. Since he business demography s eering group was accoun ing for he underlying da a source and general quali y issues on he u003cabbr i le= "In er-Depar men al Business Regis er " u003eIDBR u003c/abbr u003e, he scope of he group was expanded o cover all ou pu s from he business regis er and any issues facing regis er users. The name of he group was changed o he ‘Business Regis er User Group’. u003c/p u003e u003cp u003eThe u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e s a emen on u003ca href= "h ps://www.gov.uk/governmen /publica ions/db -s andards-for-official-s a is ics/s a is ical-public-engagemen -and-da a-s andards " u003es a is ical public engagemen and da a s andards u003c/a u003e se s ou he depar men ’s commi men s on public engagemen and da a s andards as ou lined by he S a is ics Au hori y u003ca rel= "ex ernal " href= "h ps://www.s a is icsau hori y.gov.uk/code-of-prac ice/ " u003eCode of Prac ice for S a is ics u003c/a u003e. u003c/p u003e u003ch3 id= "official-s a is ics-in-developmen " u003eOfficial s a is ics in developmen u003c/h3 u003e u003cp u003eBe ween 2012 and 2023 edi ions of he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e were accredi ed official s a is ics (referred o as Na ional S a is ics in he S a is ics and Regis ra ion Service Ac 2007). u003c/p u003e u003cp u003eThe s a us of hese s a is ics was u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/correspondence/ed-humpherson- o-jane-naylor-business-popula ion-es ima es-s a is ics-2024/ " u003elowered o official s a is ics in developmen by u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e in 2024 u003c/a u003e, a u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/correspondence/jane-naylor- o-ed-humpherson-business-popula ion-es ima es-s a is ics-2024/ " u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e’s reques u003c/a u003e, o reflec a similar u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/employmen andlabourmarke /peopleinwork/employmen andemployee ypes/ar icles/impac ofreweigh ingonlabourforcesurveykeyindica ors/2024 " u003echange in he s a us of he u003cabbr i le= "Labour Force Survey " u003eLFS u003c/abbr u003e da a u003c/a u003e from which es ima es of unregis ered businesses included in he publica ion are derived. The s a us of he 2025 publica ion remains as official s a is ics in developmen . u003c/p u003e u003cp u003eOur s a is ical prac ice is regula ed by he  u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/ " u003eOffice for S a is ics Regula ion ( u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e) u003c/a u003e. u003c/p u003e u003cp u003eThe u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e se s he s andards of rus wor hiness, quali y and value in he S a is ics Au hori y u003ca rel= "ex ernal " href= "h ps://code.s a is icsau hori y.gov.uk/ he-code/ " u003eCode of Prac ice for S a is ics u003c/a u003e  ha all producers of official s a is ics should adhere o. u003c/p u003e u003cp u003eUsers are welcome o con ac us direc ly wi h any commen s abou how we mee hese s andards. u003c/p u003e u003cp u003eAl erna ively, con ac   he u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e by emailing u003ca href= "mail o:regula ion@s a is ics.gov.uk " u003eregula ion@s a is ics.gov.uk u003c/a u003e or via he  u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e websi e. u003c/p u003e u003cp u003eThe mos recen accredi a ion of he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e as an accredi ed official s a is ic, prior o he change of s a us described above, was in Augus 2022 following a  u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/correspondence/mark-pon - o-jessie-evans-business-popula ion-es ima es/ " u003ecompliance check u003c/a u003e by he  u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e. The u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e S a is ics Au hori y u003ca rel= "ex ernal " href= "h ps://uksa.s a is icsau hori y.gov.uk/publica ion/s a is ics-on-uk-business-popula ion-and-demography-le er-of-confirma ion-as-na ional-s a is ics-2/ " u003epreviously assessed hese s a is ics in 2012 u003c/a u003e. Be ween 2012 and 2023 hey complied wi h he s andards se ou in he Code of Prac ice for S a is ics and should be labelled ‘accredi ed official s a is ics’. u003c/p u003e u003cp u003eSince he 2012 review, he following improvemen s have been made: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003eal era ions o processing of u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Labour Force Survey (2013 and 2016) and u003cabbr i le= "His Majes y's Revenue and Cus oms " u003eHMRC u003c/abbr u003e self-assessmen ax re urns (2016) da a have improved da a quali y u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ereduc ion in numbers of people wi h pre-release access o he publica ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003echanges have been made o forma and layou of he s a is ical release in 2019 o make i more accessible and consis en wi h forma of similar publica ions u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003esince 2019 de ailed ables are published in OpenDocumen spreadshee forma as well as Excel forma – for accessibili y purposes u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein 2020, uncer ain y around key es ima es of business numbers was quan ified, wi h fur her informa ion de ailing uncer ain y a he sec or by region level added in he 2021 publica ion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein 2021 a new ime series able was added o he de ailed ables de ailing changes in numbers of businesses by indus rial sec or u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein 2022 he de ailed ables were published in accessible forma u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ein 2023 Tables 1 o 3 included addi ional employmen size spli s for large businesses and a research paper exploring unregis ered companies (which are no included in he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e) was published alongside he publica ion u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eThe u003cabbr i le= "Office for S a is ics Regula ion " u003eOSR u003c/abbr u003e u003ca rel= "ex ernal " href= "h ps://osr.s a is icsau hori y.gov.uk/correspondence/mark-pon - o-jessie-evans-business-popula ion-es ima es/ " u003ecompliance check u003c/a u003e in Augus 2022 iden ified 3 areas ha would enhance he rus wor hiness, quali y and value of Business Popula ion Es ima es ( u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e): u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003eensure users are informed abou differences be ween he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e, u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/businessdemography/previousreleases " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e’s Business Demography u003c/a u003e and u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/ukbusinessac ivi ysizeandloca ion/previousReleases " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e’s u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e Business; Ac ivi y, Size and Loca ion s a is ics u003c/a u003e and changes made o u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e s a is ics, such as he inclusion of composi e managemen service companies be ween 2004 and 2017 u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e he eam confirmed i has a user-led programme of developmen for he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e which is reviewed regularly and mee s user priori ies. Adding a summary of he developmen plans o he bulle in may fur her enhance user engagemen and con ribu e posi ively o he developmen of he s a is ics u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e is aware of he user need for o her informa ion abou businesses, such as sociodemographic informa ion abou business owners men ioned in he me hodology no e. I may be beneficial o users for u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e o include links o al erna ive da a sources such as he u003ca href= "h ps://www.gov.uk/governmen /collec ions/small-business-survey-repor s " u003eLongi udinal Small Business Survey u003c/a u003e in he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e bulle in u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003cp u003eIn response o hese recommenda ions: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003ean u003ca href= "h ps://www.gov.uk/governmen /s a is ics/guide- o-business-s a is ics " u003eup- o-da e guide u003c/a u003e has been produced o inform abou he differences be ween u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e, u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/businessdemography/previousreleases " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Business Demography u003c/a u003e and u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/businessindus ryand rade/business/ac ivi ysizeandloca ion/bulle ins/ukbusinessac ivi ysizeandloca ion/previousReleases " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e u003cabbr i le= "Uni ed Kingdom " u003eUK u003c/abbr u003e Business; Ac ivi y, Size and Loca ion s a is ics u003c/a u003e. The echnical informa ion sec ion and he u003ca href= "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025 " u003eMe hodology and Quali y No e u003c/a u003e inform users abou changes o u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e s a is ics u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003ecomposi e and managed service companies were se up o ake advan age of specific ax benefi s. They were excluded from previous u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e and rela ed u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e publica ions be ween 2004 and 2017. The exclusion was applied a he pos code level. Since 2018, hese pos codes have been included in he da a, as here is no evidence o suppor heir con inued exclusion u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e welcomes user feedback – see he user engagemen sec ion. Developmen s since he 2012 assessmen are ou lined above. Fu ure developmen plans are closely linked o he developmen of a new S a is ical Business Regis er ( u003cabbr i le= "S a is ical Business Regis er " u003eSBR u003c/abbr u003e), under developmen by he u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e. An upda e on he S a is ical Business Regis er is included in u003ca rel= "ex ernal " href= "h ps://www.ons.gov.uk/abou us/ours ra egyandplans/onssurveyimprovemen andenhancemen planforeconomics a is ics#business-surveys-pas -presen -and-fu ure " u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Survey Improvemen and Enhancemen Plan for Economic S a is ics u003c/a u003e. The u003cabbr i le= "S a is ical Business Regis er " u003eSBR u003c/abbr u003e could make use of new da a sources, such as Corpora ion Tax and Self-Assessmen da a. Curren ly he u003cabbr i le= "Business popula ion es ima es " u003eBPE u003c/abbr u003e uses a combina ion of u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Labour Force Survey and u003cabbr i le= "His Majes y's Revenue and Cus oms " u003eHMRC u003c/abbr u003e da a o es ima e he unregis ered business popula ion. This process could po en ially be replaced wi h he u003cabbr i le= "S a is ical Business Regis er " u003eSBR u003c/abbr u003e adminis ra ive da a source, pos valida ion and comparison.  Fur her work will be under aken inves iga ing bo h he ra ionale and feasibili y of adding da a on unregis ered companies o he publica ion, while he assump ion ha no unregis ered companies are ac ive businesses will be reviewed u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch3 id= "pre-release-access- o-s a is ics " u003ePre-release access o s a is ics u003c/h3 u003e u003cp u003ePrinciple T3 of he S a is ics Au hori y u003ca rel= "ex ernal " href= "h ps://code.s a is icsau hori y.gov.uk/ " u003eCode of Prac ice for S a is ics u003c/a u003e requires ha access o official s a is ics before heir public release is limi ed o cer ain individuals. This includes hose involved in he produc ion of he s a is ics and he prepara ion of he release, and hose involved for quali y assurance and opera ional purposes. Pre-release access may only be gran ed in accordance wi h he rules and principles se ou in he u003ca rel= "ex ernal " href= "h p://www.legisla ion.gov.uk/uksi/2008/2998/con en s/made " u003ePre-release Access o Official S a is ics Order 2008 u003c/a u003e. In addi ion, he order requires ha records are published of hose who have access prior o public release u003c/p u003e u003cp u003eThe role holders who received pre-release access o Business Popula ion Es ima es 2025: u003c/p u003e u003cul u003e\nu003cli u003e\nu003cp u003eSecre ary of S a e, Depar men for Business and Trade ( u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e Parliamen ary Under-Secre ary of S a e (Minis er for Small Business and Economic Transforma ion) u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e Special Advisers u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e Permanen Secre ary u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e Direc or of Analysis u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e Chief S a is ician u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e u003cabbr i le= "small and medium-sized en erprise " u003eSME u003c/abbr u003e S ra egy Analys u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Depar men for Business and Trade " u003eDBT u003c/abbr u003e Press Officer u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003e u003cabbr i le= "Office for Na ional S a is ics " u003eONS u003c/abbr u003e Analys s x4 u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eWelsh Governmen - Head of Economy and Transpor S a is ics u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch3 id= "con ac " u003eCon ac u003c/h3 u003e u003cul u003e\nu003cli u003e\nu003cp u003eresponsible s a is ician: Darren Bar on u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003eemail: u003ca href= "mail o:business.s a is ics@businessand rade.gov.uk " u003ebusiness.s a is ics@businessand rade.gov.uk u003c/a u003e u003c/p u003e\nu003c/li u003e\nu003cli u003e\nu003cp u003emedia enquiries: 020 7215 2000, Public enquiries 07741 700122 u003c/p u003e\nu003c/li u003e\nu003c/ul u003e u003ch3 id= "depar men -for-business-and- rade " u003eDepar men for Business and Trade u003c/h3 u003e u003cp u003eThe Depar men for Business and Trade is an economic grow h depar men . We ensure fair, compe i ive marke s a home, secure access o new marke s abroad and suppor businesses o inves , expor and grow. Our priori ies are he Indus rial S ra egy, Make Work Pay, he Trade S ra egy and he Plan for Small Business. u003c/p u003e u003ch3 id= "legal-disclaimer " u003eLegal disclaimer u003c/h3 u003e u003cp u003eWhereas every effor has been made o ensure ha he informa ion in his documen is accura e, he Depar men for Business and Trade does no accep liabili y for any errors, omissions or misleading s a emen s, and no warran y is given or responsibili y accep ed as o he s anding of any individual, firm, company or o her organisa ion men ioned. u003c/p u003e u003ch3 id= "crown-copyrigh -2025 " u003e© Crown copyrigh 2025 u003c/h3 u003e u003cp u003eYou may re-use his publica ion (no including logos) free of charge in any forma or medium, under he erms of he Open Governmen Licence. u003c/p u003e u003cp u003eWhere we have iden ified any hird par y copyrigh informa ion in he ma erial ha you wish o use, you will need o ob ain permission from he copyrigh holder(s) concerned. u003c/p u003e"
+ }
+ }
+ ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+//
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Cookies on GOV.UK
+
+ 
+
+ 
+
+We use some essen ial cookies o make his websi e work.
+
+We’d like o se addi ional cookies o unders and how you use GOV.UK, remember your se ings and improve governmen services.
+
+We also use cookies se by o her si es o help us deliver con en from heir services.
+
+
+ 
+You have accep ed addi ional cookies. 
+You can 
+change your cookie se ings
+ a any ime.
+
+
+ 
+You have rejec ed addi ional cookies. 
+You can 
+change your cookie se ings
+ a any ime.
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Accep addi ional cookies
+
+
+
+ 
+
+ 
+Rejec addi ional cookies
+
+
+
+ 
+View cookies
+
+ 
+
+ 
+
+ 
+
+ Hide cookie message
+ 
+
+ 
+
+ 
+
+
+
+ 
+Skip o main con en 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+GOV.UK
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+ Naviga ion menu
+ 
+
+
+
+ 
+
+ 
+
+ Menu
+
+
+
+ 
+
+ 
+Menu
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ Services and informa ion
+ 
+
+ 
+
+ 
+
+ 
+Benefi s
+
+ 
+ 
+
+ 
+
+ 
+Bir hs, dea h, marriages and care
+
+ 
+ 
+
+ 
+
+ 
+Business and self-employed
+
+ 
+ 
+
+ 
+
+ 
+Childcare and paren ing
+
+ 
+ 
+
+ 
+
+ 
+Ci izenship and living in he UK
+
+ 
+ 
+
+ 
+
+ 
+Crime, jus ice and he law
+
+ 
+ 
+
+ 
+
+ 
+Disabled people
+
+ 
+ 
+
+ 
+
+ 
+Driving and ranspor 
+
+ 
+ 
+
+ 
+
+ 
+Educa ion and learning
+
+ 
+ 
+
+ 
+
+ 
+Employing people
+
+ 
+ 
+
+ 
+
+ 
+Environmen and coun ryside
+
+ 
+ 
+
+ 
+
+ 
+Housing and local services
+
+ 
+ 
+
+ 
+
+ 
+Money and ax
+
+ 
+ 
+
+ 
+
+ 
+Passpor s, ravel and living abroad
+
+ 
+ 
+
+ 
+
+ 
+Visas and immigra ion
+
+ 
+ 
+
+ 
+
+ 
+Working, jobs and pensions
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ Governmen ac ivi y
+ 
+
+ 
+
+ 
+
+ 
+Depar men s
+
+ 
+Depar men s, agencies and public bodies
+
+ 
+
+ 
+
+ 
+News
+
+ 
+News s ories, speeches, le ers and no ices
+
+ 
+
+ 
+
+ 
+Guidance and regula ion
+
+ 
+De ailed guidance, regula ions and rules
+
+ 
+
+ 
+
+ 
+Research and s a is ics
+
+ 
+Repor s, analysis and official s a is ics
+
+ 
+
+ 
+
+ 
+Policy papers and consul a ions
+
+ 
+Consul a ions and s ra egy
+
+ 
+
+ 
+
+ 
+Transparency
+
+ 
+Da a, Freedom of Informa ion releases and corpora e repor s
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ Search GOV.UK
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ ×
+ 
+
+
+
+ 
+
+ 
+
+ Search GOV.UK
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Search GOV.UK
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "BreadcrumbLis ",
+ "i emLis Elemen ": [
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 1,
+ "i em": {
+ "name": "Home",
+ "@id": "h ps://www.gov.uk/"
+ }
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 2,
+ "i em": {
+ "name": "Business and indus ry",
+ "@id": "h ps://www.gov.uk/business-and-indus ry"
+ }
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 3,
+ "i em": {
+ "name": "Business popula ion es ima es 2025",
+ "@id": "h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025"
+ }
+ }
+ ]
+}
+
+
+
+
+
+ 
+
+ 
+
+ 
+Home
+
+ 
+
+ 
+
+ 
+Business and indus ry
+
+ 
+
+ 
+
+ 
+Business popula ion es ima es 2025
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Depar men for
+Business & Trade
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+
+
+ 
+
+ Official S a is ics
+ 
+
+
+
+ 
+
+ Business popula ion es ima es for he UK and regions 2025: s a is ical release
+
+
+
+
+ 
+Published 2 Oc ober 2025
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Con en s
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+Headline s a is ics
+
+ 
+
+ 
+
+ 
+
+
+ 
+Wha you need o know abou hese s a is ics
+
+ 
+
+ 
+
+ 
+
+
+ 
+In roduc ion
+
+ 
+
+ 
+
+ 
+
+
+ 
+Trends in he business popula ion
+
+ 
+
+ 
+
+ 
+
+
+ 
+Composi ion of he 2025 business popula ion
+
+ 
+
+ 
+
+ 
+
+
+ 
+Legal form
+
+ 
+
+ 
+
+ 
+
+
+ 
+Regis ra ion for VAT and PAYE
+
+ 
+
+ 
+
+ 
+
+
+ 
+UK coun ries and he regions
+
+ 
+
+ 
+
+ 
+
+
+ 
+Indus ries
+
+ 
+
+ 
+
+ 
+
+
+ 
+Uncer ain y in he business popula ion es ima es
+
+ 
+
+ 
+
+ 
+
+
+ 
+Technical informa ion
+
+ 
+
+ 
+
+ 
+
+
+ 
+Defini ions and erminology
+
+ 
+
+ 
+
+ 
+
+
+ 
+Fur her informa ion
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+Prin his page
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ © Crown copyrigh 2025
+
+
+
+
+ This publica ion is licensed under he erms of he Open Governmen Licence v3.0 excep where o herwise s a ed. To view his licence, visi 
+na ionalarchives.gov.uk/doc/open-governmen -licence/version/3
+ or wri e o he Informa ion Policy Team, The Na ional Archives, Kew, London TW9 4DU, or email: 
+psi@na ionalarchives.gov.uk
+.
+
+
+
+
+ Where we have iden ified any hird par y copyrigh informa ion you will need o ob ain permission from he copyrigh holders concerned.
+
+
+
+
+ This publica ion is available a h ps://www.gov.uk/governmen /s a is ics/business-popula ion-es ima es-2025/business-popula ion-es ima es-for- he-uk-and-regions-2025-s a is ical-release
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Headline s a is ics
+
+
+
+The number of priva e sec or businesses in he Uni ed Kingdom (
+UK
+) a he s ar of 2025 was
+
+
+
+
+
+
+5.7 million
+
+
+
+
+
+
+5.64 million businesses were small (0 o 49 employees)
+
+
+
+38,435 businesses were medium-sized (50 o 249 employees)
+
+
+
+8,335 businesses were large (250 or more employees)
+
+
+
+Compared wi h 2024, he priva e sec or business popula ion has increased by 3.5% (191,000 businesses)
+
+
+
+Figure 1: Number of priva e sec or businesses in he 
+UK
+, 2010 o 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+As shown in Figure 1, business numbers in he priva e sec or increased from 4.5 million in 2010 o a peak of around 6.0 million a he s ar of 2020, prior o he COVID-19 pandemic and he 
+UK
+ wi hdrawal from he European Union.
+
+
+
+Wha you need o know abou hese s a is ics
+
+
+
+The s a us of he publica ion was changed o 
+official s a is ics in developmen 
+ (from accredi ed official s a is ics) in 2024 o reflec a similar change in s a us o Labour Force Survey da a ha underlies es ima es of unregis ered business da a included in he publica ion. The s a us of he 2025 publica ion remains as official s a is ics in developmen . The sec ion headed ‘Official s a is ics in developmen ’ provides fur her informa ion.
+
+
+
+This publica ion provides he only official es ima e of he o al number of priva e sec or businesses in he 
+UK
+ a he s ar of each year.
+
+
+
+Businesses covered in his publica ion include bo h hose regis ered for Value Added Tax (
+VAT
+) and/or Pay As You Earn (
+PAYE
+) and unregis ered businesses. Da a on unregis ered businesses is es ima ed and herefore subjec o uncer ain y, as are es ima es ha combine da a from regis ered and unregis ered businesses. The 
+
+VAT
+ hreshold
+ was increased from £85,000 o £90,000 from 1 April 2024.
+
+
+
+Because unregis ered business numbers are es ima ed, changes in coun s of businesses ha include unregis ered businesses may reflec real changes in he popula ion, or may be due o sampling error. A more de ailed levels of breakdown by geography and indus ry, levels of uncer ain y increase and es ima es become less robus . The sec ion ‘Uncer ain y in he business popula ion’ provides fur her informa ion.
+
+
+
+These es ima es, produced by he Depar men for Business and Trade (
+DBT
+), cover a wider range of businesses han Office for Na ional S a is ics (
+ONS
+) ou pu s, which repor on regis ered businesses only. See sec ion headed ‘Rela ed s a is ics’ for links o 
+ONS
+ publica ions and 
+Guide o business s a is ics
+ explaining how each publica ion differs.
+
+
+
+In roduc ion
+
+
+
+This publica ion provides informa ion on priva e sec or businesses in he 
+UK
+ a he s ar of 2025, broken down by number of employees, legal s a us, indus ry, and geography. Employmen and urnover da a are also provided, primarily for use in classifying businesses by employee size band and o calcula e shares of employmen and urnover across indus rial sec ors, regions, and legal s a uses. The recommended source of da a on priva e sec or employmen is 
+
+ONS
+’s mon hly Labour Marke S a is ics
+. For urnover da a, 
+
+ONS
+’s Annual Business Survey
+ is he recommended source.
+
+
+
+Coun s of businesses (and associa ed employmen and urnover) are based on businesses’ head office loca ion. A business opera ing in a par icular English region or coun ry wi h a head office loca ed elsewhere is no included in he business coun for he region or coun ry in ques ion.
+
+
+
+The publica ion:
+
+
+
+
+ 
+
+ 
+repor s on businesses in he priva e sec or
+
+ 
+
+ 
+
+ 
+excludes he governmen and no -for-profi sec ors; an overview of he number of businesses in he whole economy is provided in Table 2 of he de ailed ables
+
+ 
+
+ 
+
+ 
+es ima es numbers of priva e sec or businesses by combining es ima ed numbers of unregis ered businesses wi h da a on regis ered businesses derived from a comprehensive business regis er ( he 
+ONS
+ In er Depar men al Business Regis er)
+
+ 
+
+ 
+
+ 
+measures ne changes in numbers of priva e sec or businesses, bu canno be used o es ima e numbers of business s ar -ups or closures
+
+ 
+
+ 
+
+ 
+quan ifies uncer ain y around key es ima es of business numbers
+
+ 
+
+ 
+
+ 
+comprises his s a is ical release, a se of 
+de ailed ables
+, 
+a me hodology no e
+ and 
+da a underlying char s
+
+
+ 
+
+
+
+
+
+Trends in he business popula ion
+
+
+
+Be ween 2010 and 2025:
+
+
+
+
+ 
+
+ 
+ he o al business popula ion has increased by 1.2 million (26.9%) 
+
+ 
+
+ 
+
+ 
+business numbers increased from 4.5 million in 2010 o a peak of 6.0 million a he s ar of 2020, prior o he COVID-19 pandemic and he 
+UK
+ wi hdrawal from he European Union
+
+ 
+
+ 
+
+ 
+ he highes ra e of increase was 6.8% be ween 2013 and 2014, followed by 5.0% be ween 2011 and 2012
+
+ 
+
+ 
+
+ 
+in con ras , he decrease of 6.5% be ween 2020 and 2021 is he larges year-on-year decrease in he series since 2010
+
+ 
+
+ 
+
+ 
+numbers of regis ered businesses increased by 524,000 (24.7%)
+
+ 
+
+
+
+
+
+Be ween 2020 and 2025:
+
+
+
+
+ 
+
+ 
+ he o al business popula ion decreased by 290,000 (4.9%)
+
+ 
+
+ 
+
+ 
+numbers of employing businesses increased by 5,000 (0.4%), while non-employing business numbers decreased by 295,000 (6.5%)
+
+ 
+
+ 
+
+ 
+ he decrease in non-employing businesses resul ed from a decrease of 283,000 (8.5%) unregis ered businesses and a decrease in non-employing regis ered businesses of 12,000 (1.0%) 
+
+ 
+
+ 
+
+ 
+numbers of all regis ered businesses decreased by 7,000 (0.3%)
+
+ 
+
+
+
+
+
+Be ween 2024 and 2025:
+
+
+
+
+ 
+
+ 
+ he o al business popula ion increased by 191,000 (3.5%)
+
+ 
+
+ 
+
+ 
+numbers of employing businesses decreased by 9,000 (0.7%), while non-employing business numbers increased by 201,000 (4.9%)
+
+ 
+
+ 
+
+ 
+ he increase in non-employing businesses resul ed from an increase of 174,000 (6.1%) unregis ered businesses, and an increase in non-employing regis ered businesses of 27,000 (2.2%)
+
+ 
+
+ 
+
+ 
+numbers of all regis ered businesses increased by 17,000 (0.7%)
+
+ 
+
+
+
+
+
+The ne change in he business popula ion is de ermined by he balance of new business s ar -ups and de-mergers (inflows) agains hose businesses ha closed, merged or were aken over by ano her business (ou flows)
+
+
+
+Fur her informa ion on rends is in Tables A and B, Figures 2 and 3, and Tables 25 o 29 of he 
+de ailed ables
+.
+
+
+
+Table A: Es ima ed number of businesses (in housands) in he 
+UK
+ priva e sec or by employmen size band, s ar of 2010, and 2020 o 2025
+
+
+
+
+ 
+
+ 
+
+ 
+Employmen size band
+
+ 
+2010
+
+ 
+2020
+
+ 
+2021
+
+ 
+2022
+
+ 
+2023
+
+ 
+2024
+
+ 
+2025
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+All priva e sec or
+
+ 
+4,483
+
+ 
+5,981
+
+ 
+5,591
+
+ 
+5,509
+
+ 
+5,555
+
+ 
+5,499
+
+ 
+5,690
+
+ 
+
+ 
+
+ 
+All 
+SME
+ (0 o 249)
+
+ 
+4,477
+
+ 
+5,973
+
+ 
+5,583
+
+ 
+5,501
+
+ 
+5,547
+
+ 
+5,491
+
+ 
+5,682
+
+ 
+
+ 
+
+ 
+All small (0 o 49)
+
+ 
+4,447
+
+ 
+5,937
+
+ 
+5,548
+
+ 
+5,465
+
+ 
+5,510
+
+ 
+5,453
+
+ 
+5,643
+
+ 
+
+ 
+
+ 
+All employers (1+)
+
+ 
+1,224
+
+ 
+1,413
+
+ 
+1,416
+
+ 
+1,448
+
+ 
+1,445
+
+ 
+1,427
+
+ 
+1,418
+
+ 
+
+ 
+
+ 
+Non-employers
+
+ 
+3,259
+
+ 
+4,568
+
+ 
+4,175
+
+ 
+4,061
+
+ 
+4,110
+
+ 
+4,072
+
+ 
+4,273
+
+ 
+
+ 
+
+ 
+Micro (1 o 9)
+
+ 
+1,015
+
+ 
+1,157
+
+ 
+1,162
+
+ 
+1,187
+
+ 
+1,177
+
+ 
+1,161
+
+ 
+1,151
+
+ 
+
+ 
+
+ 
+Small (10 o 49)
+
+ 
+174
+
+ 
+212
+
+ 
+211
+
+ 
+217
+
+ 
+223
+
+ 
+220
+
+ 
+220
+
+ 
+
+ 
+
+ 
+Medium (50 o 249)
+
+ 
+29
+
+ 
+36
+
+ 
+36
+
+ 
+36
+
+ 
+37
+
+ 
+38
+
+ 
+38
+
+ 
+
+ 
+
+ 
+Large (250+)
+
+ 
+6
+
+ 
+8
+
+ 
+8
+
+ 
+8
+
+ 
+8
+
+ 
+8
+
+ 
+8
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+Download his able’s da a
+
+
+
+
+
+
+Grow h in he 
+UK
+ priva e sec or business popula ion since 2010 has mainly been due o increasing numbers of non-employing businesses, as shown in Figures 2 and 3. Since 2010:
+
+
+
+
+ 
+
+ 
+ he number of non-employing businesses has increased by 1.014 million (31%)
+
+ 
+
+ 
+
+ 
+ he number of employing businesses has increased by 193,000 (16%)
+
+ 
+
+ 
+
+ 
+non-employing businesses accoun ed for 84% of o al business grow h over he period
+
+ 
+
+
+
+
+
+Figure 2: Grow h in he number of 
+UK
+ priva e sec or businesses by size band, 2010 o 2025 (index: base year = 2010)
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+Figure 3: Non-employing and employing businesses in he 
+UK
+ priva e sec or, 2010 and 2020 o 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+Overall, he number of small and medium en erprises (
+SMEs
+) has increased by 1.21 million (27%) since 2010, including 191,000 
+SME
+ employers (16%). Over his period:
+
+
+
+
+ 
+
+ 
+ he number of small employing businesses increased by 15%
+
+ 
+
+ 
+
+ 
+ he number of medium-sized employers increased by 32%
+
+ 
+
+ 
+
+ 
+ he number of large businesses increased by 32%
+
+ 
+
+
+
+
+
+In erms of 
+legal s a us
+, be ween 2010 and 2025:
+
+
+
+
+ 
+
+ 
+ he number of sole proprie orships (an unincorpora ed business run by one self-employed person) increased by 462,000 (17%) and he number of companies increased by 833,000 (66%)
+
+ 
+
+ 
+
+ 
+in con ras , he number of ordinary par nerships has decreased by 88,000 (19%)
+
+ 
+
+
+
+
+
+Be ween 2024 and 2025 (as shown in Table B):
+
+
+
+
+ 
+ he number of companies increased by 40,200 (2%), sole proprie orships increased by 138,900 (5%) and ordinary par nerships increased by 12,200 (3%)
+
+
+
+
+
+Table B: Changes in he number of businesses, by legal s a us, be ween he s ar of 2024 and he s ar of 2025
+
+
+
+
+ 
+
+ 
+
+ 
+Type of Business
+
+ 
+Sole proprie orships
+
+ 
+Ordinary  par nerships
+
+ 
+Companies
+
+ 
+To al
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Unregis ered businesses
+
+ 
+155,500
+
+ 
+18,500
+
+ 
+N/A
+
+ 
+174,100
+
+ 
+
+ 
+
+ 
+Regis ered businesses
+
+ 
+-16,600
+
+ 
+-6,400
+
+ 
+40,200
+
+ 
+17,200
+
+ 
+
+ 
+
+ 
+Breakdown of regis ered business
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+wi h employees
+
+ 
+-17,600
+
+ 
+-4,700
+
+ 
+12,900
+
+ 
+-9,400
+
+ 
+
+ 
+
+ 
+wi hou employees
+
+ 
+1,000
+
+ 
+-1,700
+
+ 
+27,300
+
+ 
+26,600
+
+ 
+
+ 
+
+ 
+All priva e sec or businesses
+
+ 
+138,900
+
+ 
+12,200
+
+ 
+40,200
+
+ 
+191,300
+
+ 
+
+ 
+
+
+
+
+
+No es for Table B:
+
+
+
+
+ 
+
+ 
+numbers of businesses are rounded, in order o avoid disclosure. Consequen ly, o als may no exac ly ma ch he sum of heir par s
+
+ 
+
+ 
+
+ 
+unregis ered business (none of which have employees) comprise self-employed people working alone or in par nership
+
+ 
+
+ 
+
+ 
+N/A (no applicable) - 
+BPE
+ me hodology assumes all companies are regis ered
+
+ 
+
+ 
+
+ 
+‘regis ered’ businesses are hose businesses regis ered for 
+VAT
+ and/or 
+PAYE
+
+
+ 
+
+
+
+
+
+
+ 
+
+Download his able’s da a
+
+
+
+
+
+
+In erms of employmen rends, be ween 2024 and 2025:
+
+
+
+
+ 
+
+ 
+ o al employmen across all priva e sec or businesses increased from 27.8 million o 28.1 million, an increase of 1.3%
+
+ 
+
+ 
+
+ 
+ o al employmen in 
+SMEs
+ increased from 16.6 million o 16.9 million, an increase of 1.5%
+
+ 
+
+ 
+
+ 
+ he 
+SME
+ share of o al employmen remains he same a 60%
+
+ 
+
+ 
+
+ 
+fur her informa ion on employmen rends is in Table 28 of he 
+de ailed ables
+
+
+ 
+
+
+
+
+
+Composi ion of he 2025 business popula ion
+
+
+
+The 
+UK
+ priva e sec or comprises largely of non-employing businesses and small employers, as shown in Table C. 
+SMEs
+ (small and medium-sized en erprises) accoun for 99.85% of he business popula ion. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+ here were es ima ed o be 5.7 million 
+UK
+ priva e sec or businesses
+
+ 
+
+ 
+
+ 
+1.4 million (25%) businesses had employees and 4.3 million (75%) did no employ anyone aside from he owners
+
+ 
+
+ 
+
+ 
+ here were 5.64 million small businesses (wi h 0 o 49 employees), 99.18% of he o al business popula ion
+
+ 
+
+ 
+
+ 
+ here were 38,435 medium-sized businesses (wi h 50 o 249 employees), 0.67% of he o al business popula ion
+
+ 
+
+ 
+
+ 
+a fur her 8,335 businesses were large businesses (wi h 250 or more employees), 0.15% of he o al business popula ion
+
+ 
+
+
+
+
+
+Table C: Es ima ed number of businesses in he 
+UK
+ priva e sec or and heir associa ed employmen and urnover, by size of business, s ar of 2025
+
+
+
+
+ 
+
+ 
+
+ 
+Business Size
+
+ 
+Businesses
+
+ 
+Employmen 
+ ( housands)
+
+ 
+Turnover 
+ (£ millions)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+All businesses
+
+ 
+5,690,265
+
+ 
+28,128
+
+ 
+5,524,662
+
+ 
+
+ 
+
+ 
+
+
+SMEs
+ (0 o 249 employees)
+
+ 
+5,681,930
+
+ 
+16,882
+
+ 
+2,828,662
+
+ 
+
+ 
+
+ 
+Small businesses (0 o 49 employees)
+
+ 
+5,643,495
+
+ 
+13,144
+
+ 
+1,880,023
+
+ 
+
+ 
+
+ 
+Wi h no employees
+
+ 
+4,272,535
+
+ 
+4,664
+
+ 
+402,611
+
+ 
+
+ 
+
+ 
+All employers
+
+ 
+1,417,730
+
+ 
+23,464
+
+ 
+5,122,051
+
+ 
+
+ 
+
+ 
+of which:
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+1 o 9 employees
+
+ 
+1,150,875
+
+ 
+4,156
+
+ 
+701,248
+
+ 
+
+ 
+
+ 
+10 o 49 employees
+
+ 
+220,085
+
+ 
+4,324
+
+ 
+776,163
+
+ 
+
+ 
+
+ 
+50 o 249 employees
+
+ 
+38,435
+
+ 
+3,738
+
+ 
+948,639
+
+ 
+
+ 
+
+ 
+250 or more employees
+
+ 
+8,335
+
+ 
+11,246
+
+ 
+2,696,001
+
+ 
+
+ 
+
+
+
+
+
+No es for Table C:
+
+
+
+
+ 
+
+ 
+ urnover column: figures exclude businesses in S andard Indus rial Classifica ion (
+SIC
+) 2007 Sec ion K  (Financial and Insurance Ac ivi ies) where urnover is no available on a comparable basis
+
+ 
+
+ 
+
+ 
+“wi h no employees” ca egory comprises sole proprie orships and par nerships wi h only self-employed owner-managers and companies wi h one employee, assumed o be a working proprie or
+
+ 
+
+
+
+
+
+
+ 
+
+Download his able’s da a
+
+
+
+
+
+
+The 8,335 large businesses in he 
+UK
+ make a major con ribu ion o employmen and urnover. None heless, as shown in Figure 4, a he s ar of 2025:
+
+
+
+
+ 
+
+ 
+ o al employmen in 
+SMEs
+ was 16.9 million (60% of he o al), while urnover was es ima ed a £2.8 rillion (51%)
+
+ 
+
+ 
+
+ 
+employmen in small businesses was 13.1 million (47%) and urnover £1.9 rillion (34%)
+
+ 
+
+ 
+
+ 
+employmen in medium-sized businesses was 3.7 million (13%) and urnover £0.9 rillion (17%)
+
+ 
+
+ 
+
+ 
+employmen in large businesses was 11.2 million (40%) and urnover £2.7 rillion (49%)
+
+ 
+
+ 
+
+ 
+fur her informa ion on composi ion is shown in Table 1 in he 
+de ailed ables
+ ha accompany his publica ion and in Figure 4
+
+ 
+
+
+
+
+
+Figure 4: Con ribu ion of differen sized businesses o o al popula ion, employmen and urnover, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+No e for figure 4
+
+
+
+
+ 
+ urnover figures exclude 
+SIC
+ 2007 Sec ion K (Financial and Insurance Ac ivi ies) where urnover is no available on a comparable basis
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+Legal form
+
+
+
+There are 3 main 
+legal forms of businesses in he priva e sec or
+; sole proprie orships, ordinary par nerships, and companies. Sole proprie orships are he mos common legal form, as shown in Figure 5. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+ he 
+UK
+ priva e sec or business popula ion comprised 3.2 million sole proprie orships (57% of he o al), 2.1 million ac ively rading companies (37%) and 368,000 ordinary par nerships (6%)
+
+ 
+
+ 
+
+ 
+1.2 million companies were employers, as were 180,000 sole proprie orships and 81,000 ordinary par nerships
+
+ 
+
+ 
+
+ 
+3.0 million sole proprie orships, 948,000 companies and 287,000 ordinary par nerships did no employ anyone aside from he owners
+
+ 
+
+ 
+
+ 
+fur her informa ion on legal form is given in Figure 5 and Table B, and Table 3 of he 
+de ailed ables
+
+
+ 
+
+
+
+
+
+Figure 5: Number of businesses in he 
+UK
+ priva e sec or wi h and wi hou employees, by legal s a us, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+Regis ra ion for 
+VAT
+ and 
+PAYE
+
+
+
+
+
+Around hree quar ers of 
+UK
+ priva e sec or businesses are non-employers. The majori y of hese are no regis ered for ei her 
+VAT
+ or 
+PAYE
+. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+
+ONS
+ recorded 2.6 million priva e sec or businesses as regis ered for 
+VAT
+ and/or 
+PAYE
+, 46% of he es ima ed o al popula ion
+
+ 
+
+ 
+
+ 
+3.0 million businesses (54%) raded wi hou being regis ered for 
+VAT
+ or 
+PAYE
+ and are classified here as unregis ered
+
+ 
+
+ 
+
+ 
+12% of sole proprie orships and 44% of ordinary par nerships were regis ered for 
+VAT
+ and/or 
+PAYE
+
+
+ 
+
+
+
+
+
+The propor ion of regis ered o unregis ered businesses has increased since 2020, when 44% of businesses were regis ered.
+
+
+
+
+
+UK
+ coun ries and he regions
+
+
+
+Coun s of businesses (and associa ed employmen and urnover) are based on businesses’ head office loca ion. A business opera ing in a par icular English region/coun ry wi h a head office loca ed elsewhere is no included in he business coun for he region/coun ry in ques ion.
+
+
+
+Priva e sec or businesses are no evenly dis ribu ed across he 
+UK
+. London and he Sou h Eas of England have considerably more businesses han any o her 
+UK
+ coun ry or region of England, as shown in Figure 6. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+ here were 5.0 million priva e sec or businesses in England, 361,000 in Sco land, 194,000 in Wales, and 139,000 in Nor hern Ireland
+
+ 
+
+ 
+
+ 
+London (1.042 million) and he Sou h Eas of England (877,000) had he mos priva e sec or businesses, accoun ing for 34% of he 
+UK
+ business popula ion
+
+ 
+
+ 
+
+ 
+ he Nor h Eas had he fewes priva e sec or businesses of he English regions (167,000)
+
+ 
+
+ 
+
+ 
+fur her informa ion on loca ion is in Table 9 of he 
+de ailed ables
+
+
+ 
+
+
+
+
+
+Figure 6: Number of priva e sec or businesses by English region and 
+UK
+ coun ry, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+In he las year:
+
+
+
+
+ 
+
+ 
+numbers of priva e sec or businesses increased by 206,000 in England, 6,000 in Sco land and 6,000 in Nor hern Ireland - here was a decrease by 26,000 in Wales
+
+ 
+
+ 
+
+ 
+in percen age erms numbers of priva e sec or businesses increased by 4% in England, by 2% in Sco land and 4% in Nor hern Ireland - whereas numbers decreased by 12% in Wales
+
+ 
+
+ 
+
+ 
+ he number of priva e sec or businesses increased in 8 of he 9 English regions
+
+ 
+
+ 
+
+ 
+London was he English region wi h he larges numeric increase (59,000), followed by he Eas of England (51,000) and he Eas Midlands (45,000), while he larges percen age increase was in he Eas Midlands (13%)
+
+ 
+
+ 
+
+ 
+Sou h Eas was he only English region wi h a decrease since 2024 of 30,000 (3%)
+
+ 
+
+ 
+
+ 
+in all regions and coun ries, changes were driven largely by changes in numbers of unregis ered businesses
+
+ 
+
+
+
+
+
+Since 2020:
+
+
+
+
+ 
+
+ 
+ he number of businesses has decreased in all he 
+UK
+ coun ries and regions, excep Eas Midlands and he Nor h Eas 
+
+ 
+
+ 
+
+ 
+ he number of businesses has increased by 6,000 in Eas Midlands and by 3,000 in he Nor h Eas 
+
+ 
+
+ 
+
+ 
+ he coun ry wi h he larges percen age decrease was Wales (7%), where numbers of businesses have decreased by 15,000 - he larges numeric decrease in businesses was in England (257,000)
+
+ 
+
+ 
+
+ 
+ he English region wi h he larges decrease, in percen age erms, was he Nor h Wes (9%)
+
+ 
+
+
+
+
+
+Since 2010:
+
+
+
+
+ 
+
+ 
+ he number of businesses has increased in all he 
+UK
+ coun ries and regions
+
+ 
+
+ 
+
+ 
+ he larges increase, in percen age erms, was in London (45%)
+
+ 
+
+ 
+
+ 
+ he smalles percen age increase was in Wales (2%)
+
+ 
+
+
+
+
+
+Fur her informa ion on regional rends is in Table 26 of he 
+de ailed ables
+.
+
+
+
+A he s ar of 2025, as shown in Figure 7:
+
+
+
+
+ 
+
+ 
+London (1,436) had he highes number of businesses per 10,000 adul s; here were also rela ively high ra es in he Sou h Wes (1,163), Sou h Eas (1,135) and he Eas of England (1,102)
+
+ 
+
+ 
+
+ 
+Wales had he lowes business densi y ra e (742) of any 
+UK
+ coun ry and he Nor h Eas had he lowes ra e for any English region (744)
+
+ 
+
+ 
+
+ 
+Nor hern Ireland (905) and Sco land (786) had lower business densi y ra es compared o England (1,062)
+
+ 
+
+
+
+
+
+Fur her informa ion on business densi y is in Table 8 in he 
+de ailed ables
+.
+
+
+
+Figure 7: Number of businesses in he 
+UK
+ priva e sec or per 10,000 adul s, 
+UK
+ region and coun ry, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+Indus ries
+
+
+
+
+SMEs
+ accoun for a leas 99% of he overall popula ion in each of he main indus ry sec ors and herefore de ermine he dis ribu ion of he business popula ion overall, as shown in Figure 8. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+ he larges number of 
+SMEs
+ (885,000 or 16%) were opera ing in Cons ruc ion, compared wi h less han 1% in he Mining, Quarrying and U ili ies sec or (28,000)
+
+ 
+
+ 
+
+ 
+ here were also a large numbers of 
+SMEs
+ opera ing in he Professional, Scien ific and Technical Ac ivi ies (819,000 or 14%), and Wholesale and Re ail Trade (547,000 or 10%)
+
+ 
+
+
+
+
+
+Figure 8: Indus rial sec ors wi h mos 
+SMEs
+, as percen age of o al 
+SME
+ numbers, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+
+SMEs
+ accoun ed for 60% of employmen and 51% of urnover a he s ar of 2025. The Wholesale and Re ail Trade sec or has he highes share of bo h 
+SME
+ employmen and urnover, as shown in Figure 9. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+Wholesale and Re ail Trade accoun ed for 14% of all 
+SME
+ employmen and 32% of 
+SME
+ urnover in he 
+UK
+ priva e sec or
+
+ 
+
+ 
+
+ 
+around 41% of 
+SME
+ urnover was spread across 4 more sec ors; Cons ruc ion (11%), Professional, Scien ific and Technical (11%), Adminis ra ive and Suppor Service Ac ivi ies (10%) and Manufac uring (9%)
+
+ 
+
+ 
+
+ 
+ he same 4 sec ors also accoun ed for around 41% of 
+SME
+ employmen 
+
+ 
+
+
+
+
+
+Fur her informa ion for indus ries is in Table 5 in he 
+de ailed ables
+.
+
+
+
+Figure 9: Indus rial sec ors wi h highes 
+SME
+ urnover and employmen , as percen age of o al 
+SME
+ employmen and urnover, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+No es for figure 9
+
+
+
+
+ 
+
+ 
+ urnover figures exclude 
+SIC
+ 2007 Sec ion K (Financial and Insurance Ac ivi ies) where urnover is no available on a comparable basis
+
+ 
+
+ 
+
+ 
+Accommoda ion and Food Service Ac ivi ies had he four h larges share of 
+SME
+ employmen in 2025 (9.2%), bu accoun ed for only 2.9% of 
+SME
+ urnover
+
+ 
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+Large businesses accoun ed for 40% of employmen and 49% of urnover. A he s ar of 2025:
+
+
+
+
+ 
+
+ 
+ he sec or wi h he mos large businesses was Manufac uring (1,240), followed by Wholesale and Re ail Trade (1,170) and Adminis ra ive and Suppor Service Ac ivi ies (1,165)
+
+ 
+
+ 
+
+ 
+Wholesale and Re ail Trade was he larges sec or in erms of large business employmen and urnover. I accoun ed for 22% of all large business employmen and 32% of large business urnover in he 
+UK
+ priva e sec or
+
+ 
+
+ 
+
+ 
+ he second larges sec or in erms of large business employmen was Adminis ra ive and Suppor Service Ac ivi ies, which accoun ed for 14% of he o al
+
+ 
+
+ 
+
+ 
+ he second larges sec or in erms of large business urnover was Manufac uring, which accoun ed for 19% of he o al
+
+ 
+
+
+
+
+
+In he las year:
+
+
+
+
+ 
+
+ 
+ he grea es numeric increase in o al business numbers was in Professional, Scien ific and Technical Ac ivi ies (65,000) - he percen age increase was grea es in Human Heal h and Social Work Ac ivi ies (12%)
+
+ 
+
+ 
+
+ 
+ he grea es numeric decrease in o al business numbers was in Adminis ra ive and Suppor Service Ac ivi ies (20,000) - he percen age decrease was grea es in Mining, Quarrying and U ili ies (9%)
+
+ 
+
+ 
+
+ 
+among regis ered businesses, he larges increase in business numbers was in Cons ruc ion and Real Es a e Ac ivi ies where business numbers increased by 5,000 in bo h he sec ors - he percen age increase was grea es in Mining, Quarrying and U ili ies (6%), followed by Financial and Insurance Ac ivi ies (4%).
+
+ 
+
+ 
+
+ 
+ he larges decreases in regis ered business numbers were in Adminis ra ive and Suppor Service Ac ivi ies (5,000), Transpor a ion and S orage (3,000) and Manufac uring (2,000), while he larges percen age decreases were in Transpor a ion and S orage (3%) and Adminis ra ive and Suppor Service Ac ivi ies (2%)
+
+ 
+
+
+
+
+
+Since 2020:
+
+
+
+
+ 
+
+ 
+Real Es a e Ac ivi ies had he larges numeric (28,000) and percen age increases (22%)
+
+ 
+
+ 
+
+ 
+ he decreases in o al business numbers were larges in Cons ruc ion (107,000) and Professional, Scien ific and Technical Ac ivi ies (54,000)
+
+ 
+
+ 
+
+ 
+in percen age erms, he larges decreases were in Mining, Quarrying and U ili ies (28%) and Ar s, En er ainmen and Recrea ion (11%)
+
+ 
+
+ 
+
+ 
+among regis ered businesses, he larges increases in business numbers were in Cons ruc ion (35,000), Real Es a e Ac ivi ies (20,000) and Accommoda ion and Food Service Ac ivi ies (17,000), wi h he larges percen age increases in Real Es a e Ac ivi ies (20%) and Human Heal h and Social Work Ac ivi ies (17%)
+
+ 
+
+ 
+
+ 
+ he larges decreases in regis ered business numbers were in Professional, Scien ific and Technical Ac ivi ies (48,000), and Informa ion and Communica ion (38,000)
+
+ 
+
+ 
+
+ 
+ he larges decreases in regis ered business numbers in percen age erms were in Informa ion and Communica ion (17%) and Professional, Scien ific and Technical Ac ivi ies (10%)
+
+ 
+
+
+
+
+
+Uncer ain y in he business popula ion es ima es
+
+
+
+Numbers of unregis ered businesses repor ed in his publica ion are es ima ed, based on Labour Force Survey (
+LFS
+) da a. This leads o uncer ain y in he o al coun of businesses in he priva e sec or, which comprises he sum of unregis ered business numbers and regis ered business numbers. Regis ered businesses are no es ima ed, being derived from an adminis ra ive da a source, he In er-Depar men al Business Regis er (
+IDBR
+). 
+IDBR
+ da a does con ain o her sources of error, which are likely o be small for coun s of businesses. These are no cap ured in he measuremen s of uncer ain y used in his publica ion, 95% confidence in ervals (
+CIs
+) and coefficien s of varia ion (
+CVs
+).
+
+
+
+
+CIs
+ indica e a range of values around an es ima e wi hin which he ‘ rue’ value of he es ima e is likely o lie, wi h 95% probabili y. 
+CIs
+ are he same bo h for es ima es of unregis ered business numbers and es ima es of all priva e sec or businesses numbers.
+
+
+
+
+CVs
+, he ra io of an es ima e’s s andard error (
+SE
+) o he es ima e i self expressed as a percen age, indica e he quali y of es ima es. The smaller he 
+CV
+, he more precise he es ima e. Values less han 5% indica e an es ima e is precise for mos prac ical purposes, hose over 20% indica e an es ima e is unreliable. 
+CVs
+ are larger for es ima es of unregis ered business numbers han es ima es which combine regis ered wi h unregis ered business numbers.
+
+
+
+A he s ar of 2025, he 95% 
+CI
+ around he o al number of priva e sec or businesses, es ima ed a 5,690,000, was ±123,000. On his basis:
+
+
+
+
+ 
+
+ 
+ here was a 95% probabili y ha he o al number of businesses in he priva e sec or was be ween 5,567,000 and 5,813,000
+
+ 
+
+ 
+
+ 
+ he 
+CV
+ was 1%, indica ing he es ima e was precise
+
+ 
+
+
+
+
+
+Figure 10: Es ima ed priva e sec or businesses numbers in each English region, Sco land, Wales and Nor hern Ireland, wi h 95% 
+CIs
+, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+For da a shown in Figure 10:
+
+
+
+
+ 
+
+ 
+ he smalles 
+CV
+ for he coun ries and English regions shown in Figure 10 was 3% for he Nor h Wes , London, Sou h Eas and Sou h Wes indica ing he es ima e was precise
+
+ 
+
+ 
+
+ 
+Wales and he Nor h Eas had he larges 
+CV
+ (6%), hough es ima e quali y was s ill good
+
+ 
+
+
+
+
+
+For priva e sec or businesses numbers in England (no shown in Figure 10), es ima ed a 4,996,000 he 95% 
+CI
+ was ±117,000 and he 
+CV
+ was 1%, indica ing a precise es ima e.
+
+
+
+Figure 11: Es ima ed priva e sec or businesses numbers by indus rial sec or, wi h 95% 
+CIs
+, s ar of 2025
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Download his char ’s da a
+
+
+
+
+
+
+For da a shown in Figure 11:
+
+
+
+
+ 
+
+ 
+
+CVs
+ for Sec ors F (Cons ruc ion), G (Wholesale and Re ail Trade), and M (Professional, Scien ific and Technical Ac ivi ies) were smalles (3%) indica ing es ima es were precise
+
+ 
+
+ 
+
+ 
+ he combined sec or B, D and E (Mining, Quarrying and U ili ies) had he larges 
+CV
+ (11%), indica ing he es ima e was accep able
+
+ 
+
+
+
+
+
+Levels of uncer ain y in he es ima es have increased sligh ly since hey were firs produced in 2020. While uncer ain y around op-level es ima es remains low, a lower levels changes are more marked. For ins ance, he average 
+CV
+ for unregis ered businesses in English regions has increased from around 6% in 2020 o 7% in 2025, al hough his is down from 8% in 2024. 
+ONS
+ da a indica es hese changes are driven by 
+changes in 
+LFS
+ sample
+.
+
+
+
+Table 30 in he 
+de ailed ables
+ provides fur her de ails of 
+CIs
+ and 
+CVs
+ for all business numbers and unregis ered business numbers a he coun ry and English region level, by indus ry sec or, and a he more de ailed level of indus ry sec or by coun ry and English region.
+
+
+
+The s a is ical significance of changes in he business popula ion over ime can be par ially assessed by comparing 
+CIs
+ around es ima es. Non-overlapping 
+CIs
+ indica e significan changes. However, in cases where 
+CIs
+ do overlap, changes may also be significan .
+
+
+
+
+ 
+
+
+CIs
+ around 2025 es ima es overlapped wi h 
+CIs
+ for 2024 es ima es for all English regions, 
+UK
+ coun ries and sec or level breakdowns
+
+
+
+
+
+In comparison o 2020:
+
+
+
+
+ 
+
+ 
+ here were significan decreases in es ima es of bo h o al and unregis ered business numbers in he 
+UK
+ and England
+
+ 
+
+ 
+
+ 
+ here were significan decreases in bo h o al and unregis ered es ima es of business numbers in sec or F (Cons ruc ion), and a significan increase in o al business numbers in sec or L (Real Es a e Ac ivi ies)
+
+ 
+
+
+
+
+
+The processes used o quan ify uncer ain y in his publica ion is described in he sec ion “Accuracy” in he 
+Me hodology and Quali y No e
+.
+
+
+
+Technical informa ion
+
+
+
+
+ 
+
+ 
+This publica ion is he la es in a series providing es ima es of he o al number of priva e sec or businesses in he 
+UK
+. I es ima es he o al number of 
+UK
+ priva e sec or businesses a he s ar of each calendar year, including hose ha are regis ered for 
+VAT
+ and/or 
+PAYE
+ and hose ha are unregis ered. Rela ed 
+ONS
+ publica ions repor only on 
+VAT
+ and/or 
+PAYE
+ regis ered businesses
+
+ 
+
+ 
+
+ 
+A 
+Guide o business s a is ics
+ explains how his publica ion rela es o o her official s a is ics on business popula ion and demography, helping users unders and he differences and choose he mos appropria e source.
+
+ 
+
+ 
+
+ 
+There is no single da abase con aining all priva e sec or businesses in he 
+UK
+. The main source for his publica ion is he In er-Depar men al Business Regis er (
+IDBR
+), managed by 
+ONS
+, which is used o provide da a on 
+VAT
+ and/or 
+PAYE
+ regis ered businesses in he 
+UK
+. This publica ion also includes es ima es of smaller non-employing (unregis ered) businesses which are calcula ed using a combina ion of informa ion from he 
+ONS
+ Labour Force Survey and 
+HMRC
+ self-assessmen ax re urn da a. More de ail on he es ima ion process is provided in he 
+Me hodology and Quali y No e
+
+
+ 
+
+ 
+
+ 
+Companies can ake a range of legal forms, including Public Limi ed Companies, Priva e Limi ed Companies, Limi ed Liabili y Par nerships, and o hers. The 
+IDBR
+ only includes hose companies regis ered for 
+VAT
+ and/or 
+PAYE
+, ra her han all hose recorded on he Companies House regis er. 
+A paper published as par of he 2023 
+BPE
+ assesses how his may impac da a in he publica ion
+
+
+ 
+
+ 
+
+ 
+This edi ion uses he same me hodology as ha used since he 2011 edi ion of his publica ion. The me hodology differs from ha used for 
+BPE
+ 2010 and he older 
+
+SME
+ S a is ics series (1994 o 2009)
+, available on The Na ional Archives websi e.
+
+ 
+
+ 
+
+ 
+Informa ion on business employmen and urnover is also provided. The func ion of his da a is primarily o (i) classify businesses by employee size band and (ii) calcula e shares of employmen and urnover across indus rial sec ors, regions, and legal s a uses. This release includes an employmen ime-series in Table 28 of he 
+de ailed ables
+. However, users should no e ha hese employmen es ima es are indica ive: 
+ONS
+ publishes o her sources of employmen da a more sui able for moni oring o al jobs and people in employmen . See he 
+
+ONS
+ Workforce Jobs series
+, he 
+
+ONS
+ Business Regis ers Employmen Survey
+ (
+BRES
+), and he wider Labour Marke S a is ics (refer o he 
+Me hodology and Quali y No e
+ for more informa ion). Likewise, for regis ered businesses he recommended source of urnover da a is he 
+
+ONS
+ Annual Business Survey
+
+
+ 
+
+ 
+
+ 
+
+IDBR
+ employmen da a is upda ed from adminis ra ive sources (His Majes y’s Revenue & Cus oms (
+HMRC
+) Pay As You Earn (
+PAYE
+) records and 
+ONS
+ Surveys. I is recommended ha 
+
+ONS
+ Business Regis er Employmen Survey (
+BRES
+) es ima es
+ are used as he main source of employmen informa ion for de ailed indus ry and geographical employmen comparisons for regis ered businesses. The only ime ha 
+IDBR
+ employmen should be considered for use is for very small areas, below he level of 
+BRES
+ publica ion
+
+ 
+
+ 
+
+ 
+
+IDBR
+ urnover is upda ed via adminis ra ive sources (
+HMRC
+ 
+VAT
+ records) and 
+ONS
+ Business Surveys. I is recommended ha he 
+
+ONS
+ Annual Business Survey
+ (ABS) urnover es ima es are used as he main source of urnover informa ion for de ailed indus ry and geographical urnover comparisons. The only ime ha 
+IDBR
+ urnover should be considered for use is for very small areas, or fine cross abula ions, below he level of ABS publica ion
+
+ 
+
+ 
+
+ 
+ urnover da a hroughou his release excludes 
+SIC
+ 2007 Sec ion K (Financial and Insurance Ac ivi ies) as urnover is no available on a comparable basis
+
+ 
+
+ 
+
+ 
+ he defini ion of he priva e sec or used in his publica ion excludes he non-profi sec or bu includes public corpora ions and na ionalised bodies
+
+ 
+
+ 
+
+ 
+businesses ha have si es (and employees) in more han one region or coun ry are coun ed here only in he region or coun ry where hey are regis ered. These es ima es will herefore differ from ac ual employmen in a region
+
+ 
+
+ 
+
+ 
+all figures and percen ages in his documen are rounded. Therefore, o als may no exac ly ma ch he sum of heir par s. Suppression and con rolled rounding have been used o pro ec he da a in his publica ion from disclosure. For fur her informa ion, refer o he Me hodology and Quali y No e
+
+ 
+
+ 
+
+ 
+for da a rela ing o business bir hs, dea hs and survivals, i is recommended ha he 
+ONS
+ 
+Business Demography
+ publica ion is used as he main source of informa ion
+
+ 
+
+ 
+
+ 
+due o delays in he rollou of he 
+
+ONS
+ Labour Force Survey ransforma ion
+, changes o he me hodology flagged in he 2023 edi ion of he 
+BPE
+ have no been implemen ed
+
+ 
+
+ 
+
+ 
+ he firs se of changes under he Economic Crime and Corpora e Transparency Ac were in roduced on 4 March 2024. The ac gives Companies House he power o play a more significan role in ackling economic crime and suppor ing economic grow h. Over ime, he measures will lead o improved ransparency and more accura e and rus ed informa ion on he Companies House regis er. I also increased he cos of regis ering a company.
+
+ 
+
+
+
+
+
+Defini ions and erminology
+
+
+
+
+ 
+
+ 
+
+ 
+Term
+
+ 
+Descrip ion
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Company
+
+ 
+companies can ake a range of legal forms, including Public Limi ed Companies, Priva e Limi ed Companies, Limi ed Liabili y Par nerships, and o hers such as public corpora ions and na ionalised bodies in which he working direc ors are classed as employees
+
+ 
+
+ 
+
+ 
+Employers
+
+ 
+a business employing one or more employees - o no e a company wi h a single employee direc or is rea ed as having no employees
+
+ 
+
+ 
+
+ 
+Large business
+
+ 
+a business wi h 250 or more employees
+
+ 
+
+ 
+
+ 
+Medium-sized business
+
+ 
+a business wi h 50 o 249 employees
+
+ 
+
+ 
+
+ 
+Ordinary par nership
+
+ 
+an unincorpora ed business run by 2 or more self-employed people
+
+ 
+
+ 
+
+ 
+Non-employing business
+
+ 
+non-employing businesses are hose wi hou employees - however, in he 
+BPE
+ companies wi h only wi h one employee are classified as having no employees under he assump ion ha his will be a working proprie or
+
+ 
+
+ 
+
+ 
+Small business
+
+ 
+a business wi h 0 o 49 employees
+
+ 
+
+ 
+
+ 
+Small and medium-sized en erprises (
+SMEs
+)
+
+ 
+businesses wi h 0 o 249 employees
+
+ 
+
+ 
+
+ 
+Sole proprie orship
+
+ 
+an unincorpora ed business run by one self-employed person
+
+ 
+
+ 
+
+
+
+
+
+Fur her informa ion
+
+
+
+Fu ure upda es o hese s a is ics
+
+
+
+The nex publica ion in his series is scheduled for au umn 2026.
+
+
+
+Rela ed s a is ics
+
+
+
+
+
+UK
+ business; ac ivi y, size and loca ion
+, published annually by he 
+ONS
+, gives informa ion abou regis ered 
+UK
+ businesses broken down by legal s a us, indus ry, region, employmen and urnover size bands.
+
+
+
+
+Business Demography
+, published annually by he 
+ONS
+, provides informa ion on bir hs, dea hs and survivals of regis ered businesses in he 
+UK
+, by geographical areas and s andard indus rial classifica ion groups.
+
+
+
+
+Business Demography, Quar erly
+, official s a is ics in developmen , has also been published since Augus 2020.
+
+
+
+
+Small Business Survey
+ repor s are published annually by he Depar men for Business and Trade and de ail he performance of small and medium-sized businesses. Repor s also con ain sociodemographic informa ion abou business owners (gender, e hnici y, disabili y and whe her a family business).
+
+
+
+
+Businesses in Sco land
+, published annually by he Sco ish Governmen , provides informa ion on numbers of regis ered en erprises (businesses) opera ing in Sco land, broken down by indus ry, business size, local au hori y area, urban/rural area, and coun ry of ownership.
+
+
+
+
+Business S ruc ure
+, published annually by he Welsh Governmen , con ains da a on he es ima ed number of regis ered businesses ac ive in Wales.
+
+
+
+
+Nor hern Ireland business; ac ivi y, size and loca ion
+, published annually by he Nor hern Ireland S a is ics and Research Agency, provides an overview of Nor hern Ireland’s regis ered business popula ion.
+
+
+
+Fur her informa ion on o her sources of business and employmen da a are available in Annex E of 
+Me hodology and Quali y No e
+.
+
+
+
+Revisions policy
+
+
+
+
+The 
+DBT
+ s a is ical revisions policy
+ se s ou he revisions policy for hese s a is ics, which has been developed in accordance wi h he 
+UK
+ S a is ics Au hori y 
+Code of Prac ice for S a is ics
+.
+
+
+
+Uses of hese s a is ics
+
+
+
+This publica ion is used ex ensively by governmen , he public, public bodies, and businesses o analyse he scale, s ruc ure and significance of he o al business popula ion in he 
+UK
+ and o moni or change over ime. For example, hey are used by:
+
+
+
+
+ 
+
+ 
+governmen in unders anding he likely impac of policy changes and moni oring he impac of recessions on differen sec ions of he business popula ion
+
+ 
+
+ 
+
+ 
+businesses in unders anding marke share and planning marke ing s ra egies
+
+ 
+
+ 
+
+ 
+banks in developing an unders anding of heir cus omer base
+
+ 
+
+ 
+
+ 
+foreign firms in making 
+UK
+ loca ion decisions
+
+ 
+
+ 
+
+ 
+academics o inform research in o businesses a a local and na ional level
+
+ 
+
+ 
+
+ 
+a range of public bodies in decision making and in evalua ing he success of regenera ion and business-rela ed policies
+
+ 
+
+ 
+
+ 
+public and priva e business suppor providers in arge ing business suppor 
+
+ 
+
+
+
+
+
+User engagemen 
+
+
+
+Users are encouraged o provide commen s and feedback on how hese s a is ics are used and how well hey mee user needs. Commen s on any issues rela ing o his s a is ical release are welcomed and should be sen o: 
+business.s a is ics@businessand rade.gov.uk
+.
+
+
+
+The Office for S a is ics Regula ion (
+OSR
+) reviewed he 
+
+ONS
+’s Business Demography
+ s a is ics and 
+repor ed heir findings
+ in Oc ober 2020. In de ermining how o mee he requiremen s se ou in he repor , 
+ONS
+ se up a s eering group of impor an business demography users. Since he business demography s eering group was accoun ing for he underlying da a source and general quali y issues on he 
+IDBR
+, he scope of he group was expanded o cover all ou pu s from he business regis er and any issues facing regis er users. The name of he group was changed o he ‘Business Regis er User Group’.
+
+
+
+The 
+DBT
+ s a emen on 
+s a is ical public engagemen and da a s andards
+ se s ou he depar men ’s commi men s on public engagemen and da a s andards as ou lined by he S a is ics Au hori y 
+Code of Prac ice for S a is ics
+.
+
+
+
+Official s a is ics in developmen 
+
+
+
+Be ween 2012 and 2023 edi ions of he 
+BPE
+ were accredi ed official s a is ics (referred o as Na ional S a is ics in he S a is ics and Regis ra ion Service Ac 2007).
+
+
+
+The s a us of hese s a is ics was 
+lowered o official s a is ics in developmen by 
+OSR
+ in 2024
+, a 
+
+DBT
+’s reques 
+, o reflec a similar 
+change in he s a us of he 
+LFS
+ da a
+ from which es ima es of unregis ered businesses included in he publica ion are derived. The s a us of he 2025 publica ion remains as official s a is ics in developmen .
+
+
+
+Our s a is ical prac ice is regula ed by he 
+Office for S a is ics Regula ion (
+OSR
+)
+.
+
+
+
+The 
+OSR
+ se s he s andards of rus wor hiness, quali y and value in he S a is ics Au hori y 
+Code of Prac ice for S a is ics
+  ha all producers of official s a is ics should adhere o.
+
+
+
+Users are welcome o con ac us direc ly wi h any commen s abou how we mee hese s andards.
+
+
+
+Al erna ively, con ac   he 
+OSR
+ by emailing 
+regula ion@s a is ics.gov.uk
+ or via he 
+OSR
+ websi e.
+
+
+
+The mos recen accredi a ion of he 
+BPE
+ as an accredi ed official s a is ic, prior o he change of s a us described above, was in Augus 2022 following a 
+compliance check
+ by he 
+OSR
+. The 
+UK
+ S a is ics Au hori y 
+previously assessed hese s a is ics in 2012
+. Be ween 2012 and 2023 hey complied wi h he s andards se ou in he Code of Prac ice for S a is ics and should be labelled ‘accredi ed official s a is ics’.
+
+
+
+Since he 2012 review, he following improvemen s have been made:
+
+
+
+
+ 
+
+ 
+al era ions o processing of 
+ONS
+ Labour Force Survey (2013 and 2016) and 
+HMRC
+ self-assessmen ax re urns (2016) da a have improved da a quali y
+
+ 
+
+ 
+
+ 
+reduc ion in numbers of people wi h pre-release access o he publica ion
+
+ 
+
+ 
+
+ 
+changes have been made o forma and layou of he s a is ical release in 2019 o make i more accessible and consis en wi h forma of similar publica ions
+
+ 
+
+ 
+
+ 
+since 2019 de ailed ables are published in OpenDocumen spreadshee forma as well as Excel forma – for accessibili y purposes
+
+ 
+
+ 
+
+ 
+in 2020, uncer ain y around key es ima es of business numbers was quan ified, wi h fur her informa ion de ailing uncer ain y a he sec or by region level added in he 2021 publica ion
+
+ 
+
+ 
+
+ 
+in 2021 a new ime series able was added o he de ailed ables de ailing changes in numbers of businesses by indus rial sec or
+
+ 
+
+ 
+
+ 
+in 2022 he de ailed ables were published in accessible forma 
+
+ 
+
+ 
+
+ 
+in 2023 Tables 1 o 3 included addi ional employmen size spli s for large businesses and a research paper exploring unregis ered companies (which are no included in he 
+BPE
+) was published alongside he publica ion
+
+ 
+
+
+
+
+
+The 
+OSR
+ 
+compliance check
+ in Augus 2022 iden ified 3 areas ha would enhance he rus wor hiness, quali y and value of Business Popula ion Es ima es (
+BPE
+):
+
+
+
+
+ 
+
+ 
+ensure users are informed abou differences be ween he 
+BPE
+, 
+
+ONS
+’s Business Demography
+ and 
+
+ONS
+’s 
+UK
+ Business; Ac ivi y, Size and Loca ion s a is ics
+ and changes made o 
+BPE
+ s a is ics, such as he inclusion of composi e managemen service companies be ween 2004 and 2017
+
+ 
+
+ 
+
+ 
+ he eam confirmed i has a user-led programme of developmen for he 
+BPE
+ which is reviewed regularly and mee s user priori ies. Adding a summary of he developmen plans o he bulle in may fur her enhance user engagemen and con ribu e posi ively o he developmen of he s a is ics
+
+ 
+
+ 
+
+ 
+
+DBT
+ is aware of he user need for o her informa ion abou businesses, such as sociodemographic informa ion abou business owners men ioned in he me hodology no e. I may be beneficial o users for 
+DBT
+ o include links o al erna ive da a sources such as he 
+Longi udinal Small Business Survey
+ in he 
+BPE
+ bulle in
+
+ 
+
+
+
+
+
+In response o hese recommenda ions:
+
+
+
+
+ 
+
+ 
+an 
+up- o-da e guide
+ has been produced o inform abou he differences be ween 
+BPE
+, 
+
+ONS
+ Business Demography
+ and 
+
+ONS
+ 
+UK
+ Business; Ac ivi y, Size and Loca ion s a is ics
+. The echnical informa ion sec ion and he 
+Me hodology and Quali y No e
+ inform users abou changes o 
+BPE
+ s a is ics
+
+ 
+
+ 
+
+ 
+composi e and managed service companies were se up o ake advan age of specific ax benefi s. They were excluded from previous 
+BPE
+ and rela ed 
+ONS
+ publica ions be ween 2004 and 2017. The exclusion was applied a he pos code level. Since 2018, hese pos codes have been included in he da a, as here is no evidence o suppor heir con inued exclusion
+
+ 
+
+ 
+
+ 
+
+DBT
+ welcomes user feedback – see he user engagemen sec ion. Developmen s since he 2012 assessmen are ou lined above. Fu ure developmen plans are closely linked o he developmen of a new S a is ical Business Regis er (
+SBR
+), under developmen by he 
+ONS
+. An upda e on he S a is ical Business Regis er is included in 
+
+ONS
+ Survey Improvemen and Enhancemen Plan for Economic S a is ics
+. The 
+SBR
+ could make use of new da a sources, such as Corpora ion Tax and Self-Assessmen da a. Curren ly he 
+BPE
+ uses a combina ion of 
+ONS
+ Labour Force Survey and 
+HMRC
+ da a o es ima e he unregis ered business popula ion. This process could po en ially be replaced wi h he 
+SBR
+ adminis ra ive da a source, pos valida ion and comparison.  Fur her work will be under aken inves iga ing bo h he ra ionale and feasibili y of adding da a on unregis ered companies o he publica ion, while he assump ion ha no unregis ered companies are ac ive businesses will be reviewed
+
+ 
+
+
+
+
+
+Pre-release access o s a is ics
+
+
+
+Principle T3 of he S a is ics Au hori y 
+Code of Prac ice for S a is ics
+ requires ha access o official s a is ics before heir public release is limi ed o cer ain individuals. This includes hose involved in he produc ion of he s a is ics and he prepara ion of he release, and hose involved for quali y assurance and opera ional purposes. Pre-release access may only be gran ed in accordance wi h he rules and principles se ou in he 
+Pre-release Access o Official S a is ics Order 2008
+. In addi ion, he order requires ha records are published of hose who have access prior o public release
+
+
+
+The role holders who received pre-release access o Business Popula ion Es ima es 2025:
+
+
+
+
+ 
+
+ 
+Secre ary of S a e, Depar men for Business and Trade (
+DBT
+)
+
+ 
+
+ 
+
+ 
+
+DBT
+ Parliamen ary Under-Secre ary of S a e (Minis er for Small Business and Economic Transforma ion)
+
+ 
+
+ 
+
+ 
+
+DBT
+ Special Advisers
+
+ 
+
+ 
+
+ 
+
+DBT
+ Permanen Secre ary
+
+ 
+
+ 
+
+ 
+
+DBT
+ Direc or of Analysis
+
+ 
+
+ 
+
+ 
+
+DBT
+ Chief S a is ician
+
+ 
+
+ 
+
+ 
+
+DBT
+ 
+SME
+ S ra egy Analys 
+
+ 
+
+ 
+
+ 
+
+DBT
+ Press Officer
+
+ 
+
+ 
+
+ 
+
+ONS
+ Analys s x4
+
+ 
+
+ 
+
+ 
+Welsh Governmen - Head of Economy and Transpor S a is ics
+
+ 
+
+
+
+
+
+Con ac 
+
+
+
+
+ 
+
+ 
+responsible s a is ician: Darren Bar on
+
+ 
+
+ 
+
+ 
+email: 
+business.s a is ics@businessand rade.gov.uk
+
+
+ 
+
+ 
+
+ 
+media enquiries: 020 7215 2000, Public enquiries 07741 700122
+
+ 
+
+
+
+
+
+Depar men for Business and Trade
+
+
+
+The Depar men for Business and Trade is an economic grow h depar men . We ensure fair, compe i ive marke s a home, secure access o new marke s abroad and suppor businesses o inves , expor and grow. Our priori ies are he Indus rial S ra egy, Make Work Pay, he Trade S ra egy and he Plan for Small Business.
+
+
+
+Legal disclaimer
+
+
+
+Whereas every effor has been made o ensure ha he informa ion in his documen is accura e, he Depar men for Business and Trade does no accep liabili y for any errors, omissions or misleading s a emen s, and no warran y is given or responsibili y accep ed as o he s anding of any individual, firm, company or o her organisa ion men ioned.
+
+
+
+© Crown copyrigh 2025
+
+
+
+You may re-use his publica ion (no including logos) free of charge in any forma or medium, under he erms of he Open Governmen Licence.
+
+
+
+Where we have iden ified any hird par y copyrigh informa ion in he ma erial ha you wish o use, you will need o ob ain permission from he copyrigh holder(s) concerned.
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ Back o op
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Is his page useful?
+
+ 
+
+ 
+
+ 
+
+ Maybe
+
+ 
+
+ 
+
+ 
+
+ Yes 
+ his page is useful
+
+
+ 
+
+ 
+
+
+ 
+
+ No 
+ his page is no useful
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Thank you for your feedback
+ 
+
+
+ 
+
+ 
+
+ Repor a problem wi h his page
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+Help us improve GOV.UK
+
+ 
+Do no include personal or financial informa ion like your Na ional Insurance number or credi card de ails.
+
+
+ 
+
+ 
+This field is for robo s only. Please leave blank
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+Wha were you doing?
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+ 
+Wha wen wrong?
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+Send
+
+
+
+
+ 
+
+ 
+Cancel
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+//
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+Help us improve GOV.UK
+
+ 
+
+ To help us improve GOV.UK, we’d like o know more abou your visi oday.
+ 
+Please fill in his survey (opens in a new ab
+ and requires JavaScrip 
+)
+.
+ 
+
+
+ 
+
+ 
+
+ 
+Cancel
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Services and informa ion
+
+ 
+
+ 
+
+ 
+Benefi s
+
+ 
+
+ 
+
+ 
+Bir hs, dea h, marriages and care
+
+ 
+
+ 
+
+ 
+Business and self-employed
+
+ 
+
+ 
+
+ 
+Childcare and paren ing
+
+ 
+
+ 
+
+ 
+Ci izenship and living in he UK
+
+ 
+
+ 
+
+ 
+Crime, jus ice and he law
+
+ 
+
+ 
+
+ 
+Disabled people
+
+ 
+
+ 
+
+ 
+Driving and ranspor 
+
+ 
+
+ 
+
+ 
+Educa ion and learning
+
+ 
+
+ 
+
+ 
+Employing people
+
+ 
+
+ 
+
+ 
+Environmen and coun ryside
+
+ 
+
+ 
+
+ 
+Housing and local services
+
+ 
+
+ 
+
+ 
+Money and ax
+
+ 
+
+ 
+
+ 
+Passpor s, ravel and living abroad
+
+ 
+
+ 
+
+ 
+Visas and immigra ion
+
+ 
+
+ 
+
+ 
+Working, jobs and pensions
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Governmen ac ivi y
+
+ 
+
+ 
+
+ 
+Depar men s
+
+ 
+
+ 
+
+ 
+News
+
+ 
+
+ 
+
+ 
+Guidance and regula ion
+
+ 
+
+ 
+
+ 
+Research and s a is ics
+
+ 
+
+ 
+
+ 
+Policy papers and consul a ions
+
+ 
+
+ 
+
+ 
+Transparency
+
+ 
+
+ 
+
+ 
+How governmen works
+
+ 
+
+ 
+
+ 
+Ge involved
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Suppor links
+
+ 
+
+ 
+
+ 
+Help
+
+ 
+
+ 
+
+ 
+Privacy
+
+ 
+
+ 
+
+ 
+Cookies
+
+ 
+
+ 
+
+ 
+Accessibili y s a emen 
+
+ 
+
+ 
+
+ 
+Con ac 
+
+ 
+
+ 
+
+ 
+Terms and condi ions
+
+ 
+
+ 
+
+ 
+Rhes r o Wasanae hau Cymraeg
+
+ 
+
+ 
+
+ 
+Governmen Digi al Service
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ All con en is available under he 
+Open Governmen Licence v3.0
+, excep where o herwise s a ed
+ 
+
+ 
+
+ 
+
+ 
+© Crown copyrigh

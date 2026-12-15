@@ -1,0 +1,900 @@
+---
+ i le: Ge s ar ed wi h Claude
+url: h ps://pla form.claude.com/docs/en/ge -s ar ed
+descrip ion: Make your firs call o he Claude API from your erminal or your own code.
+---
+
+By he end of his quicks ar , you’ll have sen Claude a ques ion and go en i s answer. You crea e a Claude Console accoun and sign in wi h he `an ` CLI or crea e an API key. Then, you make one reques wi h cURL, he `an ` CLI, or a shor program in Py hon, TypeScrip , C#, Go, Java, PHP, or Ruby.
+
+## Before you begin
+
+
+
+ 
+
+ [Sign up](h ps://pla form.claude.com/) for a Claude Console accoun , or sign in o he one you have.
+ 
+
+
+ 
+
+ Signing in wi h he CLI is recommended for local developmen .
+
+ For code ha runs in CI or on a server wi h an iden i y provider, se up [Workload Iden i y Federa ion](h ps://pla form.claude.com/docs/en/manage-claude/workload-iden i y-federa ion) ins ead. For o her ways o au hen ica e, see [Au hen ica ion](h ps://pla form.claude.com/docs/en/manage-claude/au hen ica ion).
+
+ Follow he s eps for one of he following op ions.
+ 
+
+
+
+
+**CLI**
+
+
+
+ 
+
+ 
+
+ 
+
+ ```bash
+ brew ins all an hropics/ ap/an 
+ ```
+ 
+
+
+ 
+
+ For Linux environmen s, download he release binary direc ly.
+
+ ```bash
+ VERSION=2.20.0
+ OS=$(uname -s | r '[:upper:]' '[:lower:]')
+ case $(uname -m) in
+ x86_64) ARCH=amd64 ;;
+ aarch64) ARCH=arm64 ;;
+ esac
+ curl -fsSL "h ps://gi hub.com/an hropics/an hropic-cli/releases/download/v${VERSION}/an _${VERSION}_${OS}_${ARCH}. ar.gz" 
+ | sudo ar -xz -C /usr/local/bin an 
+ ```
+
+ You can find all releases on he [Gi Hub releases page](h ps://gi hub.com/an hropics/an hropic-cli/releases).
+ 
+
+
+ 
+
+ You can also ins all he CLI from source wi h `go ins all`, which requires Go 1.26.11 or la er.
+
+ ```bash
+ go ins all gi hub.com/an hropics/an hropic-cli/v2/cmd/an @la es 
+ ```
+
+ `go ins all` places he binary in `$(go env GOPATH)/bin`. Add ha direc ory o your `PATH` if i isn’ already here:
+
+ ```bash
+ expor PATH="$PATH:$(go env GOPATH)/bin"
+ ```
+ 
+
+ 
+
+
+ On Windows, you can ins all he CLI inside [Windows Subsys em for Linux (WSL)](h ps://learn.microsof .com/windows/wsl/ins all) wi h he Linux s eps. If you sign in wi h he CLI inside WSL, also run your code here so ha i finds your sign-in.
+ 
+
+
+ 
+
+ ```bash CLI
+ an au h login
+ ```
+
+ Your browser opens. The firs ime you sign in, selec an organiza ion if you belong o more han one, and hen a workspace.
+
+ Af er you sign in, he SDK and he CLI use your creden ials au oma ically unless `ANTHROPIC_API_KEY` is se (see [Which creden ial is used](h ps://pla form.claude.com/docs/en/manage-claude/au hen ica ion#which-creden ial-is-used)).
+ 
+
+
+
+
+**API key**
+
+
+
+ 
+
+ Crea e an API key by following he s eps in [Ge your Claude API key](h ps://pla form.claude.com/docs/en/ge -api-key#crea e-an-api-key).
+ 
+
+
+ 
+
+ Se he key as an environmen variable for your curren shell session:
+
+ ```bash
+ expor ANTHROPIC_API_KEY="sk-an -..."
+ ```
+
+ The SDK and he CLI read `ANTHROPIC_API_KEY` au oma ically. To se i for every new shell or on Windows, see [API key](h ps://pla form.claude.com/docs/en/cli-sdks-libraries/cli/au hen ica ion#api-key) on he CLI au hen ica ion op ions page.
+ 
+
+
+
+
+## Call he API
+
+
+
+ 
+
+ 
+
+ 
+
+ **CLI**
+
+ Send a `POST` reques o he Messages API, wi h [ he access oken from your CLI sign-in](h ps://pla form.claude.com/docs/en/cli-sdks-libraries/cli/scrip ing#au hen ica e-curl-reques s-wi h-cli-creden ials) as a bearer oken:
+
+ ```bash cURL
+ curl h ps://api.an hropic.com/v1/messages 
+ -H "con en - ype: applica ion/json" 
+ -H "Au horiza ion: Bearer $(an au h prin -creden ials --access- oken)" 
+ -H "an hropic-version: 2026-10-21" 
+ -d '{
+ "model": "claude-opus-5-5",
+ "max_ okens": 1000,
+ "messages": [
+ {
+ "role": "user",
+ "con en ": "Wha should I search for o find he la es developmen s in renewable energy?"
+ }
+ ]
+ }'
+ ```
+
+ **API key**
+
+ Send a `POST` reques o he Messages API:
+
+ ```bash cURL
+ curl h ps://api.an hropic.com/v1/messages 
+ -H "con en - ype: applica ion/json" 
+ -H "x-api-key: $ANTHROPIC_API_KEY" 
+ -H "an hropic-version: 2026-10-21" 
+ -d '{
+ "model": "claude-opus-5-5",
+ "max_ okens": 1000,
+ "messages": [
+ {
+ "role": "user",
+ "con en ": "Wha should I search for o find he la es developmen s in renewable energy?"
+ }
+ ]
+ }'
+ ```
+
+ Claude re urns a JSON response con aining he assis an ’s message:
+
+ ```json Ou pu 
+ {
+ "model": "claude-opus-5-5",
+ "id": "msg_013mHbppMPd2PrVJzGMZP 2D",
+ " ype": "message",
+ "role": "assis an ",
+ "con en ": [
+ {
+ " ype": " ex ",
+ " ex ": "Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:\n## General Search Terms\n- "Renewable energy news 2025 "\n- ..."
+ }
+ ],
+ "s op_reason": "end_ urn",
+ "s op_sequence": null,
+ "s op_de ails": null,
+ "usage": {
+ "inpu _ okens": 21,
+ "ou pu _ okens": 305
+ }
+ }
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ **API key**
+
+ If you chose API key earlier, ins all he CLI firs :
+
+ 
+
+ 
+
+ ```bash
+ brew ins all an hropics/ ap/an 
+ ```
+ 
+
+
+ 
+
+ For Linux environmen s, download he release binary direc ly.
+
+ ```bash
+ VERSION=2.20.0
+ OS=$(uname -s | r '[:upper:]' '[:lower:]')
+ case $(uname -m) in
+ x86_64) ARCH=amd64 ;;
+ aarch64) ARCH=arm64 ;;
+ esac
+ curl -fsSL "h ps://gi hub.com/an hropics/an hropic-cli/releases/download/v${VERSION}/an _${VERSION}_${OS}_${ARCH}. ar.gz" 
+ | sudo ar -xz -C /usr/local/bin an 
+ ```
+
+ You can find all releases on he [Gi Hub releases page](h ps://gi hub.com/an hropics/an hropic-cli/releases).
+ 
+
+
+ 
+
+ You can also ins all he CLI from source wi h `go ins all`, which requires Go 1.26.11 or la er.
+
+ ```bash
+ go ins all gi hub.com/an hropics/an hropic-cli/v2/cmd/an @la es 
+ ```
+
+ `go ins all` places he binary in `$(go env GOPATH)/bin`. Add ha direc ory o your `PATH` if i isn’ already here:
+
+ ```bash
+ expor PATH="$PATH:$(go env GOPATH)/bin"
+ ```
+ 
+
+ 
+
+
+ On Windows, you can ins all he CLI inside [Windows Subsys em for Linux (WSL)](h ps://learn.microsof .com/windows/wsl/ins all) wi h he Linux s eps. If you sign in wi h he CLI inside WSL, also run your code here so ha i finds your sign-in.
+
+ Run `an messages crea e` from your erminal:
+
+ ```bash CLI
+ an messages crea e 
+ --model claude-opus-5-5 
+ --max- okens 1000 
+ --message '{
+ role: user,
+ con en : "Wha should I search for o find he la es developmen s in renewable energy?"
+ }'
+ ```
+
+ The CLI prin s he JSON response:
+
+ ```json Ou pu 
+ {
+ "model": "claude-opus-5-5",
+ "id": "msg_01N1ycuCkM5Mzd7WhTU4fwST",
+ " ype": "message",
+ "role": "assis an ",
+ "con en ": [
+ {
+ " ype": " ex ",
+ " ex ": "Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:\n## General Search Terms\n- "Renewable energy news 2025 "\n- ..."
+ }
+ ],
+ "s op_reason": "end_ urn",
+ "s op_sequence": null,
+ "s op_de ails": null,
+ "usage": { "inpu _ okens": 21, "ou pu _ okens": 305 }
+ }
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ ```bash
+ mkdir claude-quicks ar && cd claude-quicks ar 
+ py hon3 -m venv .venv && source .venv/bin/ac iva e
+ pip ins all an hropic
+ ```
+ 
+
+
+ 
+
+ Crea e a file called `quicks ar .py`:
+
+ ```py hon Py hon
+ impor an hropic
+
+ clien = an hropic.An hropic()
+
+ message = clien .messages.crea e(
+ model="claude-opus-5-5",
+ max_ okens=1000,
+ messages=[
+ {
+ "role": "user",
+ "con en ": "Wha should I search for o find he la es developmen s in renewable energy?",
+ }
+ ],
+ )
+
+ for block in message.con en :
+ if block. ype == " ex ":
+ prin (block. ex )
+ ```
+ 
+
+
+ 
+
+ ```bash
+ py hon quicks ar .py
+ ```
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ ```bash
+ mkdir claude-quicks ar && cd claude-quicks ar 
+ npm ini -y
+ npm pkg se ype=module
+ npm ins all @an hropic-ai/sdk
+ ```
+ 
+
+
+ 
+
+ Crea e a file called `quicks ar . s`:
+
+ ``` ypescrip TypeScrip 
+ impor An hropic from "@an hropic-ai/sdk";
+
+ cons clien = new An hropic();
+
+ cons message = awai clien .messages.crea e({
+ model: "claude-opus-5-5",
+ max_ okens: 1000,
+ messages: [
+ {
+ role: "user",
+ con en : "Wha should I search for o find he la es developmen s in renewable energy?"
+ }
+ ]
+ });
+
+ for (cons block of message.con en ) {
+ if (block. ype === " ex ") {
+ console.log(block. ex );
+ }
+ }
+ ```
+ 
+
+
+ 
+
+ ```bash
+ npx sx quicks ar . s
+ ```
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ Crea e a new console projec and add he An hropic package:
+
+ ```bash
+ do ne new console -n ClaudeQuicks ar 
+ cd ClaudeQuicks ar 
+ do ne add package An hropic
+ ```
+ 
+
+
+ 
+
+ Replace he con en s of `Program.cs`:
+
+ ```csharp C#
+ using An hropic;
+ using An hropic.Models.Messages;
+
+ var clien = new An hropicClien ();
+
+ var message = awai clien .Messages.Crea e(new MessageCrea eParams
+ {
+ Model = Model.ClaudeOpus5_5,
+ MaxTokens = 1000,
+ Messages =
+ [
+ new UserMessageParam
+ {
+ Con en = "Wha should I search for o find he la es developmen s in renewable energy?",
+ },
+ ],
+ });
+
+ foreach (var block in message.Con en )
+ {
+ if (block.TryPickTex (ou var ex Block))
+ {
+ Console.Wri eLine( ex Block.Tex );
+ }
+ }
+ ```
+ 
+
+
+ 
+
+ ```bash
+ do ne run
+ ```
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ Crea e a new module and add he An hropic SDK:
+
+ ```bash
+ mkdir claude-quicks ar && cd claude-quicks ar 
+ go mod ini claude-quicks ar 
+ go ge gi hub.com/an hropics/an hropic-sdk-go/v2
+ ```
+ 
+
+
+ 
+
+ Crea e a file called `main.go`:
+
+ ```go Go
+ package main
+
+ impor (
+ 	"con ex "
+ 	"fm "
+ 	"log"
+
+ 	"gi hub.com/an hropics/an hropic-sdk-go/v2"
+ )
+
+ func main() {
+ 	clien := an hropic.NewClien ()
+
+ 	message, err := clien .Messages.New(con ex .Background(), an hropic.MessageNewParams{
+ 		Model: an hropic.ModelClaudeOpus5_5,
+ 		MaxTokens: 1000,
+ 		Messages: []an hropic.MessageParam{
+ 			an hropic.NewUserMessage(an hropic.NewTex Block("Wha should I search for o find he la es developmen s in renewable energy?")),
+ 		},
+ 	})
+ 	if err != nil {
+ 		log.Fa al(err)
+ 	}
+
+ 	for _, block := range message.Con en {
+ 		if ex Block, ok := block.AsAny().(an hropic.Tex Block); ok {
+ 			fm .Prin ln( ex Block.Tex )
+ 		}
+ 	}
+ }
+ ```
+ 
+
+
+ 
+
+ ```bash
+ go run .
+ ```
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ You need a JDK (25 or la er) and ei her [Gradle](h ps://gradle.org/ins all/) or [Maven](h ps://maven.apache.org/ins all.h ml) on your `PATH`. Crea e a direc ory for your projec wi h a Java source direc ory inside i :
+
+ ```bash
+ mkdir -p claude-quicks ar /src/main/java && cd claude-quicks ar 
+ ```
+
+ Then add a build file. Find he curren SDK version on [Maven Cen ral](h ps://cen ral.sona ype.com/ar ifac /com.an hropic/an hropic-java).
+
+ 
+
+ 
+
+ Save his as `build.gradle.k s`:
+
+ ```ko lin
+ plugins {
+ applica ion
+ }
+
+ reposi ories {
+ mavenCen ral()
+ }
+
+ java {
+ oolchain {
+ languageVersion = JavaLanguageVersion.of(25)
+ }
+ }
+
+ dependencies {
+ implemen a ion("com.an hropic:an hropic-java:3.22.0")
+ }
+
+ applica ion {
+ mainClass = "QuickS ar "
+ }
+ ```
+ 
+
+
+ 
+
+ Save his as `pom.xml`:
+
+ ```xml
+ 
+
+ 
+4.0.0
+
+ 
+com.example
+
+ 
+quicks ar 
+
+ 
+1.0-SNAPSHOT
+
+ 
+
+ 
+25
+
+ 
+UTF-8
+
+ 
+
+ 
+
+ 
+
+ 
+com.an hropic
+
+ 
+an hropic-java
+
+ 
+3.22.0
+
+ 
+
+ 
+
+ 
+
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Save his as `QuickS ar .java` in your projec ’s Java source direc ory (usually `src/main/java/`):
+
+ ```java Java
+ impor com.an hropic.clien .okh p.An hropicOkH pClien ;
+ impor com.an hropic.models.messages.Message;
+ impor com.an hropic.models.messages.MessageCrea eParams;
+ impor com.an hropic.models.messages.Model;
+
+ s a ic void main() {
+ var clien = An hropicOkH pClien .fromEnv();
+
+ var params = MessageCrea eParams.builder()
+ .model(Model.CLAUDE_OPUS_5_5)
+ .maxTokens(1000)
+ .addUserMessage(
+ "Wha should I search for o find he la es developmen s in renewable energy?"
+ )
+ .build();
+
+ Message message = clien .messages().crea e(params);
+ for (var block : message.con en ()) {
+ block. ex ().ifPresen ( ex Block -> IO.prin ln( ex Block. ex ()));
+ }
+ }
+ ```
+ 
+
+
+ 
+
+ 
+
+ 
+
+ ```bash
+ gradle run
+ ```
+ 
+
+
+ 
+
+ ```bash
+ mvn compile exec:java -Dexec.mainClass=QuickS ar 
+ ```
+ 
+
+ 
+
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ ```bash
+ mkdir claude-quicks ar && cd claude-quicks ar 
+ composer require "an hropic-ai/sdk" "guzzleh p/guzzle:^7"
+ ```
+ 
+
+
+ 
+
+ Crea e a file called `quicks ar .php`:
+
+ ```php PHP
+ 
+messages->crea e(
+ model: Model::CLAUDE_OPUS_5_5,
+ maxTokens: 1000,
+ messages: [
+ [
+ 'role' => 'user',
+ 'con en ' => 'Wha should I search for o find he la es developmen s in renewable energy?',
+ ],
+ ],
+ );
+
+ foreach ($message->con en as $block) {
+ if ($block ins anceof Tex Block) {
+ echo $block-> ex . PHP_EOL;
+ }
+ }
+ ```
+ 
+
+
+ 
+
+ ```bash
+ php quicks ar .php
+ ```
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ ```bash
+ mkdir claude-quicks ar && cd claude-quicks ar 
+ bundle ini 
+ bundle add an hropic
+ ```
+ 
+
+
+ 
+
+ Crea e a file called `quicks ar .rb`:
+
+ ```ruby Ruby
+ require "an hropic"
+
+ clien = An hropic::Clien .new
+
+ message = clien .messages.crea e(
+ model: An hropic::Model::CLAUDE_OPUS_5_5,
+ max_ okens: 1000,
+ messages: [
+ {
+ role: "user",
+ con en : "Wha should I search for o find he la es developmen s in renewable energy?"
+ }
+ ]
+ )
+
+ message.con en .each do |block|
+ pu s block. ex if block.is_a?(An hropic::Models::Tex Block)
+ end
+ ```
+ 
+
+
+ 
+
+ ```bash
+ bundle exec ruby quicks ar .rb
+ ```
+
+ ``` ex Ou pu wrap
+ Here are some effec ive search s ra egies o find he la es developmen s in renewable energy:
+
+ ## General Search Terms
+ - "Renewable energy news 2025"
+ - ...
+ ```
+ 
+
+ 
+
+ 
+
+
+
+
+## Nex s eps
+
+You made your firs API call. Nex , learn he Messages API pa erns you’ll use in every Claude in egra ion.
+
+
+
+ Learn mul i- urn conversa ions, sys em promp s, s op reasons, and o her core pa erns.
+
+
+
+Once you’re comfor able wi h he basics, explore fur her:
+
+
+
+ 
+
+ Compare Claude models by capabili y and cos .
+ 
+
+
+ 
+
+ Browse all Claude capabili ies: ools, con ex managemen , s ruc ured ou pu s, and more.
+ 
+
+
+ 
+
+ Reference documen a ion for Py hon, TypeScrip , C#, and o her clien libraries.
+ 
+
+
+ 
+
+ Compare CLI sign-in, Workload Iden i y Federa ion, App A es , and API keys.

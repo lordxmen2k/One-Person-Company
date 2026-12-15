@@ -1,0 +1,1476 @@
+documen .documen Elemen .classLis .add('js');
+ 
+[2412.14161] TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Skip o main con en 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Search
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Submi 
+
+ 
+Dona e
+
+ 
+
+
+
+Log in
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+Search arXiv
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Press En er o search · 
+Advanced search
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+-->
+
+
+ 
+
+ 
+
+ 
+Compu er Science > Compu a ion and Language
+
+ 
+
+
+ 
+
+ 
+arXiv:2412.14161
+ (cs)
+ 
+
+
+
+
+
+ 
+
+ 
+
+ [Submi ed on 18 Dec 2024 (
+v1
+), las revised 10 Sep 2025 ( his version, v3)]
+
+ 
+
+Ti le:
+TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks
+
+ 
+
+Au hors:
+
+Frank F. Xu
+, 
+Yufan Song
+, 
+Boxuan Li
+, 
+Yuxuan Tang
+, 
+Kri anjali Jain
+, 
+Mengxue Bao
+, 
+Zora Z. Wang
+, 
+Xuhui Zhou
+, 
+Zhi ong Guo
+, 
+Murong Cao
+, 
+Mingyang Yang
+, 
+Hao Yang Lu
+, 
+Amaad Mar in
+, 
+Zhe Su
+, 
+Leander Maben
+, 
+Raj Meh a
+, 
+Wayne Chi
+, 
+Lawrence Jang
+, 
+Yiqing Xie
+, 
+Shuyan Zhou
+, 
+Graham Neubig
+
+ 
+View a PDF of he paper i led TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks, by Frank F. Xu and 20 o her au hors
+
+ 
+View PDF
+
+ 
+HTML (experimen al)
+
+
+
+
+ 
+
+ 
+Abs rac :
+We in erac wi h compu ers on an everyday basis, be i in everyday life or work, and many aspec s of work can be done en irely wi h access o a compu er and he In erne . A he same ime, hanks o improvemen s in large language models (LLMs), here has also been a rapid developmen in AI agen s ha in erac wi h and affec change in heir surrounding environmen s. Bu how performan are AI agen s a accelera ing or even au onomously performing work-rela ed asks? The answer o his ques ion has impor an implica ions bo h for indus ry looking o adop AI in o heir workflows and for economic policy o unders and he effec s ha adop ion of AI may have on he labor marke . To measure he progress of hese LLM agen s' performance on performing real-world professional asks, in his paper we in roduce TheAgen Company, an ex ensible benchmark for evalua ing AI agen s ha in erac wi h he world in similar ways o hose of a digi al worker: by browsing he Web, wri ing code, running programs, and communica ing wi h o her coworkers. We build a self-con ained environmen wi h in ernal web si es and da a ha mimics a small sof ware company environmen , and crea e a varie y of asks ha may be performed by workers in such a company. We es baseline agen s powered by bo h closed API-based and open-weigh s language models (LMs), and find ha he mos compe i ive agen can comple e 30% of asks au onomously. This pain s a nuanced pic ure on ask au oma ion wi h LM agen s--in a se ing simula ing a real workplace, a good por ion of simpler asks could be solved au onomously, bu more difficul long-horizon asks are s ill beyond he reach of curren sys ems. We release code, da a, environmen , and experimen s on 
+ his h ps URL
+.
+ 
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+Commen s:
+
+ 
+Preprin 
+
+ 
+
+
+
+ 
+Subjec s:
+
+ 
+
+ 
+Compu a ion and Language (cs.CL)
+
+
+ 
+
+
+ 
+Ci e as:
+
+ 
+
+
+arXiv:2412.14161
+ [cs.CL]
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+(or 
+
+ 
+arXiv:2412.14161v3
+ [cs.CL]
+ for his version)
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+h ps://doi.org/10.48550/arXiv.2412.14161
+
+
+ 
+
+ 
+
+
+
+
+ 
+Focus o learn more
+
+ 
+
+ 
+
+ 
+
+ 
+
+ arXiv-issued DOI via Da aCi e
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+Submission his ory
+ From: Frank F. Xu [
+view email
+] 
+ 
+
+[v1]
+
+
+ Wed, 18 Dec 2024 18:55:40 UTC (2,260 KB)
+
+ 
+
+[v2]
+
+
+ Mon, 19 May 2025 21:21:49 UTC (2,745 KB)
+
+ 
+[v3]
+
+ Wed, 10 Sep 2025 08:35:19 UTC (1,586 KB)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Full- ex links:
+
+ 
+Access Paper:
+
+ 
+
+ 
+
+View a PDF of he paper i led TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks, by Frank F. Xu and 20 o her au hors
+
+
+View PDF
+
+
+
+HTML (experimen al)
+
+
+
+TeX Source
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+view license
+
+ 
+
+
+ 
+
+ 
+ 
+
+ 
+Addi ional Fea ures
+
+ 
+
+ 
+
+Audio Summary
+
+
+ 
+
+ 
+
+ 
+
+ 
+Curren browse con ex :
+
+ 
+cs.CL
+
+
+ 
+
+
+
+ 
+< prev
+
+ 
+
+ 
+  |  
+ 
+
+ 
+nex  >
+
+ 
+
+
+ 
+
+
+ 
+new
+
+ 
+ | 
+
+ 
+recen 
+
+ 
+ | 
+
+2024-12
+
+ 
+
+
+ Change o browse by:
+ 
+
+ 
+cs
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+References & Ci a ions
+
+ 
+
+ 
+
+SciX
+
+
+
+Google Scholar
+
+
+ 
+
+Seman ic Scholar
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+expor BibTeX ci a ion
+
+ 
+Loading...
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+BibTeX forma ed ci a ion
+
+ 
+×
+
+ 
+
+ 
+
+ 
+loading...
+
+ 
+
+ 
+
+ 
+Da a provided by: 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+Bookmark
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+Bibliographic Tools
+
+ 
+
+ 
+Bibliographic and Ci a ion Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Bibliographic Explorer Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Bibliographic Explorer
+ 
+(
+Wha is he Explorer?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Connec ed Papers Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Connec ed Papers
+ 
+(
+Wha is Connec ed Papers?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Li maps Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Li maps
+ 
+(
+Wha is Li maps?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+sci e.ai Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+sci e Smar Ci a ions
+ 
+(
+Wha are Smar Ci a ions?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Code, Da a, Media
+
+ 
+
+ 
+Code, Da a and Media Associa ed wi h his Ar icle
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+alphaXiv Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+alphaXiv
+ 
+(
+Wha is alphaXiv?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Links o Code Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Ca alyzeX Code Finder for Papers
+ 
+(
+Wha is Ca alyzeX?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+DagsHub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+DagsHub
+ 
+(
+Wha is DagsHub?
+)
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Go i Pub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Go i .pub
+ 
+(
+Wha is Go i Pub?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Huggingface Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face
+ 
+(
+Wha is Huggingface?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ScienceCas Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+ScienceCas 
+ 
+(
+Wha is ScienceCas ?
+)
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Replica e Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Replica e
+ 
+(
+Wha is Replica e?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face Spaces
+ 
+(
+Wha is Spaces?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+TXYZ.AI
+ 
+(
+Wha is TXYZ.AI?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Rela ed Papers
+
+ 
+
+ 
+Recommenders and Search Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Link o Influence Flower
+
+ 
+
+ 
+
+ 
+
+ 
+Influence Flower
+ 
+(
+Wha are Influence Flowers?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Core recommender oggle
+
+ 
+
+ 
+
+ 
+
+ 
+CORE Recommender
+ 
+(
+Wha is CORE?
+)
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+Au hor
+
+
+ 
+
+Venue
+
+
+ 
+
+Ins i u ion
+
+
+ 
+
+Topic
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Abou arXivLabs
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+arXivLabs: experimen al projec s wi h communi y collabora ors
+
+ 
+arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
+
+ 
+Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
+
+ 
+Have an idea for a projec ha will add value for arXiv's communi y? 
+
+Learn more abou arXivLabs
+
+.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+Which au hors of his paper are endorsers?
+ |
+ 
+Disable Ma hJax
+ (
+Wha is Ma hJax?
+)
+ 
+
+
+ 
+
+ 
+ma hjaxToggle();
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ We gra efully acknowledge suppor from our 
+
+major funders
+
+,
+ 
+
+member ins i u ions
+
+
+, 
+
+
+,
+ and all con ribu ors.
+ 
+
+ 
+
+ 
+Abou 
+ 
+·
+
+ 
+Help
+ 
+·
+
+ 
+Con ac 
+ 
+·
+
+ 
+Subscribe
+ 
+·
+
+ 
+Copyrigh 
+ 
+·
+
+ 
+Privacy
+ 
+·
+
+ 
+Accessibili y
+ 
+·
+
+ 
+Opera ional S a us
+ (opens in new ab)

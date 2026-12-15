@@ -1,0 +1,2218 @@
+Announcing he Agen 2Agen Pro ocol (A2A)
+ 
+ 
+ - Google Developers Blog
+ 
+ 
+
+ 
+
+ 
+
+ 
+	
+
+ 
+
+ 
+
+ 
+
+ 
+
+ {
+ "@con ex ": "h ps://schema.org",
+ "@ ype": "BreadcrumbLis ",
+ "i emLis Elemen ": [{
+ "@ ype": "Lis I em",
+ "posi ion": 1,
+ "name": "Google for Developers Blog",
+ "i em": "h ps://developers.googleblog.com/"
+ },{
+ "@ ype": "Lis I em",
+ "posi ion": 2,
+ "name": "Announcing he Agen 2Agen Pro ocol (A2A)",
+ "i em": "h ps://developers.googleblog.com/en/a2a-a-new-era-of-agen -in eroperabili y/"
+ }]
+ }
+ 
+
+ 
+
+ {
+ "@con ex ": "h ps://schema.org",
+ "@ ype": "Ar icle",
+ "headline": "Announcing he Agen 2Agen Pro ocol (A2A)",
+ "descrip ion": "Agen 2Agen (A2A) pro ocol is an open s andard designed o enable AI agen s from differen vendors and frameworks o collabora e and exchange informa ion across en erprise pla forms aiming o fos er a fu ure of seamless AI agen in eroperabili y and enhanced au oma ion.",
+ "image": "h ps://s orage.googleapis.com/gweb-developer-goog-blog-asse s/images/Agen 2Agen -In eroperabili y.2e16d0ba.fill-800x400.png",
+ "da ePublished": "2025-04-09",
+ "au hor": [
+ 
+ 
+ { "@ ype": "Person", "name": "Rao Surapaneni", "url": "/en/search/?au hor=Rao+Surapaneni" },
+ 
+ { "@ ype": "Person", "name": "Miku Jha", "url": "/en/search/?au hor=Miku+Jha" },
+ 
+ { "@ ype": "Person", "name": "Michael Vakoc", "url": "/en/search/?au hor=Michael+Vakoc" },
+ 
+ { "@ ype": "Person", "name": "Todd Segal", "url": "/en/search/?au hor=Todd+Segal" }
+ 
+ 
+ ]
+ }
+ 
+
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+				
+
+				
+
+				
+
+				
+
+ 
+
+ 
+
+
+ 
+ 
+
+
+ 
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+				
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Communi y/Even s
+ 
+
+ 
+
+ 
+
+ 
+
+ Learn
+ 
+
+ 
+
+ 
+
+ 
+
+ Blog
+ 
+
+ 
+
+ 
+
+ 
+
+ YouTube
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Communi y/Even s
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Learn
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Blog
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ YouTube
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+ 
+
+Cloud
+
+
+ 
+
+ 
+
+ 
+
+ 
+Announcing he Agen 2Agen Pro ocol (A2A)
+
+ 
+
+
+ 
+
+ 
+
+ 
+APRIL 9, 2025
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+Rao Surapaneni
+
+ 
+ 
+VP and GM
+
+ 
+ 
+ 
+Business Applica ion Pla form
+
+ 
+ 
+
+ 
+ 
+
+ 
+Miku Jha
+
+ 
+ 
+Direc or, AI/ML Par ner Engineering
+
+ 
+ 
+ 
+Google Cloud
+
+ 
+ 
+
+ 
+ 
+
+ 
+Michael Vakoc
+
+ 
+ 
+Produc Manager
+
+ 
+ 
+ 
+Google Cloud
+
+ 
+ 
+
+ 
+ 
+
+ 
+Todd Segal
+
+ 
+ 
+Principal Engineer
+
+ 
+ 
+ 
+Business Applica ion Pla form
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Share
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Facebook
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Twi er
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+LinkedIn
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Mail
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+A new era of Agen In eroperabili y
+
+
+
+AI agen s offer a unique oppor uni y o help people be more produc ive by au onomously handling many daily recurring or complex asks. Today, en erprises are increasingly building and deploying au onomous agen s o help scale, au oma e and enhance processes hroughou he workplace–from ordering new lap ops, o aiding cus omer service represen a ives, o assis ing in supply chain planning.
+
+To maximize he benefi s from agen ic AI, i is cri ical for hese agen s o be able o collabora e in a dynamic, mul i-agen ecosys em across siloed da a sys ems and applica ions. Enabling agen s o in eropera e wi h each o her, even if hey were buil by differen vendors or in a differen framework, will increase au onomy and mul iply produc ivi y gains, while lowering long- erm cos s.
+
+
+
+Today, we’re launching a new, open pro ocol called Agen 2Agen (A2A), wi h suppor and con ribu ions from more han 50 echnology par ners
+ like A lassian, Box, Cohere, In ui , Langchain, MongoDB, PayPal, Salesforce, SAP, ServiceNow, UKG and Workday; and leading service providers including Accen ure, BCG, Capgemini, Cognizan , Deloi e, HCLTech, Infosys, KPMG, McKinsey, PwC, TCS, and Wipro. The A2A pro ocol will allow AI agen s o communica e wi h each o her, securely exchange informa ion, and coordina e ac ions on op of various en erprise pla forms or applica ions. We believe he A2A framework will add significan value for cus omers, whose AI agen s will now be able o work across heir en ire en erprise applica ion es a es.
+
+This collabora ive effor signifies a shared vision of a fu ure when AI agen s, regardless of heir underlying echnologies, can seamlessly collabora e o au oma e complex en erprise workflows and drive unpreceden ed levels of efficiency and innova ion.
+
+A2A is an open pro ocol ha complemen s An hropic's Model Con ex Pro ocol (MCP), which provides helpful ools and con ex o agen s. Drawing on Google's in ernal exper ise in scaling agen ic sys ems, we designed he A2A pro ocol o address he challenges we iden ified in deploying large-scale, mul i-agen sys ems for our cus omers. A2A empowers developers o build agen s capable of connec ing wi h any o her agen buil using he pro ocol and offers users he flexibili y o combine agen s from various providers. Cri ically, businesses benefi from a s andardized me hod for managing heir agen s across diverse pla forms and cloud environmen s. We believe his universal in eroperabili y is essen ial for fully realizing he po en ial of collabora ive AI agen s.
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+A2A design principles
+
+A2A is an open pro ocol ha provides a s andard way for agen s o collabora e wi h each o her, regardless of he underlying framework or vendor. While designing he pro ocol wi h our par ners, we adhered o five key principles:
+
+
+
+
+
+Embrace agen ic capabili ies
+: A2A focuses on enabling agen s o collabora e in heir na ural, uns ruc ured modali ies, even when hey don’ share memory, ools and con ex . We are enabling rue mul i-agen scenarios wi hou limi ing an agen o a “ ool.”
+
+
+
+
+
+
+Build on exis ing s andards:
+ The pro ocol is buil on op of exis ing, popular s andards including HTTP, SSE, JSON-RPC, which means i ’s easier o in egra e wi h exis ing IT s acks businesses already use daily.
+
+
+
+
+
+
+Secure by defaul 
+: A2A is designed o suppor en erprise-grade au hen ica ion and au horiza ion, wi h pari y o OpenAPI’s au hen ica ion schemes a launch.
+
+
+
+
+
+
+Suppor for long-running asks:
+ We designed A2A o be flexible and suppor scenarios where i excels a comple ing every hing from quick asks o deep research ha may ake hours and or even days when humans are in he loop. Throughou his process, A2A can provide real- ime feedback, no ifica ions, and s a e upda es o i s users.
+
+
+
+
+
+
+Modali y agnos ic:
+ The agen ic world isn’ limi ed o jus ex , which is why we’ve designed A2A o suppor various modali ies, including audio and video s reaming.
+
+
+
+
+
+How A2A works
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+A2A facili a es communica ion be ween a "clien " agen and a “remo e” agen . A clien agen is responsible for formula ing and communica ing asks, while he remo e agen is responsible for ac ing on hose asks in an a emp o provide he correc informa ion or ake he correc ac ion. This in erac ion involves several key capabili ies:
+
+
+
+
+
+Capabili y discovery:
+ Agen s can adver ise heir capabili ies using an “Agen Card” in JSON forma , allowing he clien agen o iden ify he bes agen ha can perform a ask and leverage A2A o communica e wi h he remo e agen .
+
+
+
+
+
+
+Task managemen :
+ The communica ion be ween a clien and remo e agen is orien ed owards ask comple ion, in which agen s work o fulfill end-user reques s. This “ ask” objec is defined by he pro ocol and has a lifecycle. I can be comple ed immedia ely or, for long-running asks, each of he agen s can communica e o s ay in sync wi h each o her on he la es s a us of comple ing a ask. The ou pu of a ask is known as an “ar ifac .”
+
+
+
+
+
+
+Collabora ion:
+ Agen s can send each o her messages o communica e con ex , replies, ar ifac s, or user ins ruc ions.
+
+
+
+
+
+
+User experience nego ia ion:
+ Each message includes “par s,” which is a fully formed piece of con en , like a genera ed image. Each par has a specified con en ype, allowing clien and remo e agen s o nego ia e he correc forma needed and explici ly include nego ia ions of he user’s UI capabili ies–e.g., iframes, video, web forms, and more.
+
+
+See he full de ails of how he pro ocol works in our 
+draf specifica ion
+.
+
+
+
+
+A real-world example: candida e sourcing
+
+
+ 
+
+
+
+ 
+ 
+
+
+
+
+Sorry, your browser doesn' suppor playback for his video
+
+
+
+
+ 
+ 
+ 
+ 
+righ click o view in new ab
+
+ 
+ 
+
+ 
+
+ 
+Hiring a sof ware engineer can be significan ly simplified wi h A2A collabora ion. Wi hin a unified in erface like Agen space, a user (e.g., a hiring manager) can ask heir agen o find candida es ma ching a job lis ing, loca ion, and skill se . The agen hen in erac s wi h o her specialized agen s o source po en ial candida es. The user receives hese sugges ions and can hen direc heir agen o schedule fur her in erviews, s reamlining he candida e sourcing process. Af er he in erview process comple es, ano her agen can be engaged o facili a e background checks. This is jus one example of how AI agen s need o collabora e across sys ems o source a qualified job candida e.
+
+
+The fu ure of agen in eroperabili y
+
+A2A has he po en ial o unlock a new era of agen in eroperabili y, fos ering innova ion and crea ing more powerful and versa ile agen ic sys ems. We believe ha his pro ocol will pave he way for a fu ure where agen s can seamlessly collabora e o solve complex problems and enhance our lives.
+
+We’re commi ed o building he pro ocol in collabora ion wi h our par ners and he communi y in he open. We’re releasing he pro ocol as open source and se ing up clear pa hways for con ribu ion.
+
+Review he 
+full specifica ion draf 
+, ry ou code samples, and see example scenarios on he 
+A2A websi e
+ and learn how you can con ribu e.
+
+We are working wi h par ners o launch a produc ion-ready version of he pro ocol la er his year.
+
+
+
+
+Feedback from our A2A par ners
+
+We're hrilled o have a growing and diverse ecosys em of par ners ac ively con ribu ing o he defini ion of he A2A pro ocol and i s echnical specifica ion. Their insigh s and exper ise are invaluable in shaping he fu ure of AI in eroperabili y.
+
+Here's wha some of our key par ners are saying abou he A2A pro ocol:
+
+
+
+Technology & Pla form Par ners
+
+
+
+ask-ai.com
+
+
+
+Ask-AI is exci ed o collabora e wi h Google on he A2A pro ocol, shaping he fu ure of AI in eroperabili y and seamless agen collabora ion, advancing i s leadership in En erprise AI for Cus omer Experience.
+
+
+
+– CEO Alon Talmor PhD
+
+
+
+
+A lassian
+
+
+
+Wi h A lassian's inves men in Rovo agen s, he developmen of a s andardized pro ocol like A2A will help agen s successfully discover, coordina e, and reason wi h one ano her o enable richer forms of delega ion and collabora ion a scale.
+
+
+
+– Brendan Haire VP, Engineering of AI Pla form. A lassian
+
+
+
+
+Ar icul8
+
+
+
+A Ar icul8, we believe ha AI mus collabora e and in eropera e o ruly scale across he en erprise. We’re exci ed o suppor he developmen of he A2A in eroperabili y pro ocol – an ini ia ive ha aligns perfec ly wi h our mission o deliver domain-specific GenAI capabili ies ha seamlessly opera e across complex sys ems and workflows. We’re enabling Ar icul8's ModelMesh (an 'Agen -of-Agen s') o rea A2A as a firs -class ci izen, enabling secure, seamless communica ion be ween in elligen agen s.
+–
+ 
+
+Arun Subramaniyan, Founder & CEO of Ar icul8
+
+
+
+
+Arize AI
+
+
+
+Arize AI is proud o par ner wi h Google as a launch par ner for he A2A in eroperabili y pro ocol, advancing seamless, secure in erac ion across AI agen s as par of Arize's commi men o open-source evalua ion and observabili y frameworks posi ions.
+
+
+
+– Jason Lopa ecki, Cofounder & CEO, Arize AI
+
+
+
+
+BCG
+
+
+
+BCG helps redesign organiza ions wi h in elligence a he core. Open and in eroperable capabili ies like A2A can accelera e his, enabling sus ained, au onomous compe i ive advan age.
+–
+ 
+
+Djon Kleine, Managing Direc or & Par ner a BCG
+
+
+
+
+Box
+
+
+
+We look forward o expanding our par nership wi h Google o enable Box agen s o work wi h Google Cloud’s agen ecosys em using A2A, innova ing oge her o shape he fu ure of AI agen s while empowering organiza ions o be er au oma e workflows, lower cos s, and genera e rus wor hy AI ou pu s.
+
+
+
+– Ke an Ki ur, VP Produc Managemen , Pla form and In egra ions a Box
+
+
+
+
+C3 AI
+
+
+
+A C3 AI, we believe ha open, in eroperable sys ems are key o making En erprise AI work and deliver value in he real world–and A2A has he po en ial o help cus omers break down silos and securely enable AI agen s o work oge her across sys ems, eams, and applica ions.
+–
+ 
+
+Nikhil Krishnan - C3 AI SVP and Chief Technology Officer, Da a Science
+
+
+
+
+Chronosphere
+
+
+
+A2A will enable reliable and secure agen specializa ion and coordina ion o open he door for a new era of compu e orches ra ion, empowering companies o deliver produc s and services fas er, more reliably, and enabling hem o refocus heir engineering effor s on driving innova ion and value.
+
+
+
+– Rob Skilling on, Founder /CTO
+
+
+
+
+Cognizan 
+
+
+
+"As a pioneer in en erprise mul i-agen sys ems, Cognizan is commi ed and ac ively pursuing agen in eroperabili y as a cri ical requiremen for our clien s."
+-
+ 
+
+Babak Hodja , CTO - AI
+
+
+
+
+Cohere
+
+
+
+A Cohere, we’re building he secure AI infras ruc ure en erprises need o adop au onomous agen s confiden ly, and he open A2A pro ocol ensures seamless, rus ed collabora ion—even in air-gapped environmen s—so ha businesses can innova e a scale wi hou compromising con rol or compliance.
+
+
+
+– Au umn Moulder, VP of Engineering a Cohere
+
+
+
+
+Confluen 
+
+
+
+A2A enables in elligen agen s o es ablish a direc , real- ime da a exchange, simplifying complex da a pipelines o fundamen ally change how agen s communica e and facili a e decisions.
+
+
+
+– Pascal Van repo e, Senior Direc or of Innova ion, Confluen 
+
+
+
+
+Co ali y (formerly CoreLogic)
+
+
+
+A2A opens he door o a new era of in elligen , real- ime communica ion and collabora ion, which Co ali y will bring o clien s in home lending, insurance, real es a e, and governmen —helping hem o improve produc ivi y, speed up decision-making.
+
+
+
+– Sachin Rajpal, Managing Direc or, Da a Solu ions, Co ali y
+
+
+
+
+Da aS ax
+
+
+
+Da aS ax is exci ed o be par of A2A and explore how i can suppor Langflow, represen ing an impor an s ep oward ruly in eroperable AI sys ems ha can collabora e on complex asks spanning mul iple environmen s.
+
+
+
+– Ed Anuff, Chief Produc Officer, Da aS ax
+
+
+
+
+Da adog
+
+
+
+We're exci ed o see Google Cloud in roduce he A2A pro ocol o s reamline he developmen of sophis ica ed agen ic sys ems, which will help Da adog enable i s users o build more innova ive, op imized, and secure agen ic AI applica ions.
+
+
+
+– Yrieix Garnier, VP of Produc a Da adog
+
+
+
+
+Elas ic
+
+
+
+Suppor ing he vision of open, in eroperable agen ecosys ems, Elas ic looks forward o working wi h Google Cloud and o her indus ry leaders on A2A and providing i s da a managemen and workflow orches ra ion experience o enhance he pro ocol.
+
+
+
+– S eve Kearns, GVP and GM of Search, Elas ic
+
+
+
+
+Grow hLoop
+
+
+
+A2A has he po en ial o accelera e Grow hLoop's vision of Compound Marke ing for our cus omers—enabling our AI agen s o seamlessly collabora e wi h o her specialized agen s, learn fas er from en erprise da a, and rapidly op imize campaigns across he marke ing ecosys em, all while respec ing da a privacy on he cus omer's cloud infras ruc ure.
+
+
+
+– An hony Ro io, Chief Da a S ra egy Officer, Grow hLoop
+
+
+
+
+Harness
+
+
+
+Harness is hrilled o suppor A2A and is commi ed o simplifying he developer experience by in egra ing AI-driven in elligence in o every s age of he sof ware lifecycle, empowering eams o gain deeper insigh s from run ime da a, au oma e complex workflows, and enhance sys em performance.
+
+
+
+– Gurashish Brar, Head of Engineering a Harness.
+
+
+
+
+Incor a
+
+
+
+Incor a is exci ed o suppor A2A and advance agen communica ion for cus omers,making he fu ure of en erprise au oma ion smar er, fas er, and ruly da a-driven.
+
+
+
+– Osama Elkady CEO Incor a
+
+
+
+
+In ui 
+
+
+
+In ui s rongly believes ha an open-source pro ocol such as A2A will enable complex agen workflows, accelera e our par ner in egra ions, and move he indus ry forward wi h cross-pla form agen s ha collabora e effec ively.
+
+
+
+– Tapasvi Mo uru, Vice Presiden , Sof ware Engineering for Agen ic Frameworks, a In ui 
+
+
+
+
+Je Brains
+
+
+
+We’re exci ed o be a launch par ner for A2A, an ini ia ive ha enhances agen ic collabora ion and brings us closer o a ruly mul i-agen world, empowering developers across Je Brains IDEs, eam ools, and Google Cloud.
+
+
+
+– Vladislav Tankov, Direc or of AI, Je Brains
+
+
+
+
+JFrog
+
+
+
+JFrog is exci ed o join he A2A pro ocol, an ini ia ive we believe will help o overcome many of oday’s in egra ion challenges and be a key driver for he nex genera ion of agen ic applica ions.
+
+
+
+– Yoav Landman, CTO and Co-founder, JFrog
+
+
+
+
+LabelBox
+
+
+
+A2A is a key s ep oward realizing he full po en ial of AI agen s, suppor ing a fu ure where AI can ruly augmen human capabili ies, au oma e complex workflows and drive innova ion.
+
+
+
+– Manu Sharma Founder & CEO
+
+
+
+
+LangChain
+
+
+
+LangChain believes agen s in erac ing wi h o her agen s is he very near fu ure, and we are exci ed o be collabora ing wi h Google Cloud o come up wi h a shared pro ocol which mee s he needs of he agen builders and users.
+
+
+
+– Harrison Chase Co-Founder and CEO a LangChain
+
+
+
+
+MongoDB
+
+
+
+By combining he power of MongoDB’s robus da abase infras ruc ure and hybrid search capabili ies wi h A2A and Google Cloud’s cu ing edge AI models, businesses can unlock new possibili ies across indus ries like re ail, manufac uring, and beyond o redefine he fu ure of AI applica ions.
+
+
+
+– Andrew Davidson, SVP of Produc s a MongoDB
+
+
+
+
+Neo4j
+
+
+
+Neo4j is proud o par ner wi h Google Cloud, combining our graph echnology's knowledge graph and GraphRAG capabili ies wi h A2A o help organiza ions unlock new levels of au oma ion and in elligence while ensuring agen in erac ions remain con ex ually relevan , explainable and rus wor hy.
+
+
+
+– Sudhir Hasbe, Chief Produc Officer a Neo4j
+
+
+
+
+New Relic
+
+
+
+We believe he collabora ion be ween Google Cloud’s A2A pro ocol and New Relic’s In elligen Observabili y pla form will provide significan value o our cus omers by simplifying in egra ions, facili a ing da a exchange across diverse sys ems, and ul ima ely crea ing a more unified AI agen ecosys em.
+
+
+
+– Thomas Lloyd, Chief Business and Opera ions Officer, New Relic
+
+
+
+
+Pendo
+
+
+
+We’re proud o par ner on Google Cloud’s A2A pro ocol, which will be a cri ical s ep oward enabling AI agen s o work oge her effec ively, while main aining rus and usabili y a scale.
+–
+ 
+
+Rahul Jain, Co-founder & CPO a Pendo
+
+
+
+
+PayPal
+
+
+
+PayPal suppor s Google Cloud’s A2A pro ocol, which represen s a new way for developers and merchan s o crea e nex -genera ion commerce experiences, powered by agen ic AI.
+
+
+
+-Prakhar Mehro ra, SVP & Head of Ar ificial In elligence a PayPal
+
+
+
+
+PwC
+
+
+
+A PwC, we believe he fu ure of en erprise AI lies in seamless collabora ion—no jus be ween people and sys ems, bu be ween agen s hemselves—which is why we’re proud o suppor agen 2agen in collabora ion wi h PwC’s agen OS, helping se he s andard for secure, scalable agen in eroperabili y across he en erprise."
+-
+ 
+
+Dallas Dolen, Global Google Cloud Alliance Leader
+
+
+
+
+SAP
+
+
+
+SAP is commi ed o collabora ing wi h Google Cloud and he broader ecosys em o shape he fu ure of agen in eroperabili y hrough he A2A pro ocol—a pivo al s ep oward enabling SAP Joule and o her AI agen s o seamlessly work across en erprise pla forms and unlock he full po en ial of end- o-end business processes.
+
+
+
+– Wal er Sun, SVP & Global Head of AI Engineering
+
+
+
+
+Salesforce
+
+
+
+Salesforce is leading wi h A2A s andard suppor o ex end our open pla form, enabling AI agen s o work oge her seamlessly across Agen force and o her ecosys ems o urn disconnec ed capabili ies in o orches ra ed solu ions and deliver an enhanced digi al workforce for cus omers and employees.
+
+
+
+– Gary Lerhaup , VP Produc Archi ec ure
+
+
+
+
+ServiceNow
+
+
+
+ServiceNow and Google Cloud are collabora ing o se a new indus ry s andard for agen - o-agen in eroperabili y, and we believe A2A will pave he way for more efficien and connec ed suppor experiences.
+
+
+
+– Pa Casey, Chief Technology Officer & EVP of DevOps, ServiceNow
+
+
+
+
+Super ab
+
+
+
+Wi h Google Cloud’s A2A pro ocol and Super ab Connec , agen s will be able o pay for, charge for, and exchange services — jus like human businesses do.
+
+
+
+– Cosmin Ene, Founder of Super ab
+
+
+
+
+UiPa h
+
+
+
+As a leader in en erprise au oma ion and a pioneer in agen ic orches ra ion, UiPa h is exci ed o par ner wi h Google on adop ing and enhancing he A2A pro ocol and es ablishing an indus ry s andard for seamless agen - o-agen communica ion – which is a significan s ep owards a fu ure in which AI agen s, robo s and humans collabora e seamlessly o drive ransforma ive business ou comes.
+–
+ 
+
+Graham Sheldon, Chief Produc Officer
+
+
+
+
+UKG
+
+
+
+We're hrilled a UKG o be collabora ing wi h Google Cloud on he new A2A pro ocol, a framework ha will allow us o build even smar er, more suppor ive human capi al and workforce experiences ha an icipa e and respond o employee needs like never before.
+
+
+
+– Eli Tsinovoi, Head of AI a UKG
+
+
+
+
+Weigh s & Biases
+
+
+
+Weigh s & Biases is proud o collabora e wi h Google Cloud on he A2A pro ocol, se ing a cri ical open s andard ha will empower organiza ions o confiden ly deploy, orches ra e, and scale diverse AI agen s, regardless of underlying echnologies.
+
+
+
+– Shawn Lewis, CTO and co-founder a Weigh s & Biases
+
+
+
+
+
+Services Par ners
+
+
+
+Accen ure
+
+
+
+The mul i-agen A2A pro ocol from Google Cloud is he bridge ha will uni e domain specific agen s across diverse pla forms o solve complex challenges, enabling seamless communica ion and collec ive in elligence for smar er and effec ive agen ic solu ions.
+
+
+
+– Sco Alfieri, AGBG Global lead, Accen ure
+
+
+
+
+Capgemini
+
+
+
+A Capgemini, we are exci ed o par ner wi h Google Cloud in he A2A in eroperabili y ini ia ive. Allowing AI Agen s o communica e across he ecosys em of pla forms can ruly accelera e he value of agen ic AI for en erprises.
+
+
+
+– Herschel Parikh, Global Google Cloud Par ner Execu ive, Capgemini
+
+
+
+
+Deloi e
+
+
+
+Agen - o-agen in eroperabili y is a founda ional elemen of enabling he evolu ion of agen ic AI archi ec ures, and Google Cloud’s A2A ini ia ive o bring oge her an ecosys em of echnology indus ry par icipan s o co-develop and suppor his pro ocol will immensely accelera e agen ic AI adop ion.
+
+
+
+– Gopal Srinivasan, Deloi e
+
+
+
+
+EPAM
+
+
+
+We are already leading he way in he A2A space by focusing on indus ry solu ions ha provide real business value—saving ime, reducing overhead and helping our clien s drive revenue and enhance processes like he developmen of FDA documen a ion during he drug discovery process.
+
+
+
+– Marc Cerro, VP of Global Google Cloud Par nership a EPAM
+
+
+
+
+HCLTech
+
+
+
+HCLTech is a he forefron of he agen ic en erprise, and we are proud o par ner wi h Google Cloud in defining agen - o-agen in eroperabili y and advancing agen ic AI possibili ies hrough he open A2A s andard.
+
+
+
+– Vijay Gun ur, Chief Technology Officer and Head of Ecosys ems, HCLTech
+
+
+
+
+KPMG
+
+
+
+A KPMG, we are exci ed o be par of his emerging ini ia ive as A2A provides he essen ial s andard we need for differen AI agen s o ruly collabora e effec ively and responsibly, which will enable cus omers and businesses o seamlessly harness AI for innova ion and efficiency gains.
+
+
+
+– Sherif AbdElGawad, Par ner, Google Cloud & AI Leader, KPMG
+
+
+
+
+Quan iphi
+
+
+
+The abili y for agen s o dynamically discover capabili ies and build user experiences across pla forms is crucial for unlocking he rue po en ial of en erprises. We see he A2A pro ocol as a pivo al s ep o empower businesses o build such in eroperable agen s.
+
+
+
+-Asif Hasan, Co-founder of Quan iphi
+
+
+
+
+TCS (Ta a Consul ancy Services)
+
+
+
+The A2A pro ocol is he founda ion for he nex era of agen ic au oma ion, where Seman ic In eroperabili y akes prominence, and we're proud o lead his ransforma ive journey.
+
+
+
+– Anupam Singhal, Presiden , Manufac uring business, Ta a Consul ancy Services (TCS)
+
+
+
+
+Wipro
+
+
+
+Because he fu ure of AI lies in seamless collabora ion, open pro ocols like A2A will be he founda ion of an ecosys em where AI agen s drive innova ion a scale.
+
+
+
+– Nagendra P Bandaru, Managing Par ner and Global Head – Technology Services (Wipro)
+
+
+
+
+Learn more abou A2A
+
+To learn more abou he A2A framework, delve in o he 
+
+full specifica ion draf 
+
+ and explore 
+
+available code samples o
+
+ examine he pro ocol's s ruc ure experimen wi h i s code.
+
+We encourage you o con ribu e o he pro ocol's evolu ion and help us define he fu ure of agen in eroperabili y by 
+submi ing ideas
+, 
+con ribu ing o he documen a ion
+, and engaging wi h he communi y.
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ pos ed in:
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+Cloud
+
+ 
+
+ 
+ 
+
+ 
+AI
+
+ 
+
+ 
+ 
+
+ 
+Cloud
+
+ 
+
+ 
+ 
+
+ 
+Announcemen s
+
+ 
+
+ 
+ 
+
+ 
+Indus ry Trends
+
+ 
+
+ 
+ 
+ 
+
+ 
+Agen ic AI
+
+ 
+
+ 
+ 
+
+ 
+AI agen s
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+Previous
+
+ 
+
+ 
+
+ 
+Nex 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+Rela ed Pos s
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+Cloud
+
+ 
+ 
+ 
+Web
+
+ 
+ 
+AI
+
+ 
+ 
+ 
+Even s
+
+ 
+ 
+ 
+
+ 
+All he news from he Google I/O 2026 Developer keyno e
+
+ 
+
+ 
+MAY 19, 2026
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+Cloud
+
+ 
+ 
+ 
+Cloud
+
+ 
+ 
+ 
+Announcemen s
+
+ 
+ 
+Explore
+
+ 
+ 
+ 
+
+ 
+Speeding Up AI: Bringing Google Colossus o PyTorch via GCSFS and Rapid Bucke 
+
+ 
+
+ 
+APRIL 29, 2026
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+Web
+
+ 
+ 
+AI
+
+ 
+ 
+ 
+Announcemen s
+
+ 
+ 
+Solu ions
+
+ 
+ 
+ 
+
+ 
+Google AI S udio: Publish more, see your da a, rack usage
+
+ 
+
+ 
+DEC. 15, 2026
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+AI
+
+ 
+ 
+Cloud
+
+ 
+ 
+ 
+Announcemen s
+
+ 
+ 
+Learn
+
+ 
+ 
+ 
+
+ 
+Discovery wi h rus : How we are connec ing he agen ic web wi h ARD and AI Ca alog
+
+ 
+
+ 
+DEC. 14, 2026
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+
+
+				
+				
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Connec 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Blog
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Bluesky
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Ins agram
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ LinkedIn
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ X (Twi er)
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ YouTube
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ Programs
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Developer Program
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Developer Groups
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Developer Exper s
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Accelera ors
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Women Techmakers
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Cloud & NVIDIA
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ Developer consoles
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google API Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Cloud Pla form Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Play Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Firebase Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Ac ions on Google Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Cas SDK Developer Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Chrome Web S ore Dashboard
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ Google Home Developer Console
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Android
+ 
+
+ 
+
+ 
+
+ 
+
+ Chrome
+ 
+
+ 
+
+ 
+
+ 
+
+ Firebase
+ 
+
+ 
+
+ 
+
+ 
+
+ Google Cloud Pla form
+ 
+
+ 
+
+ 
+
+ 
+
+ All produc s
+ 
+
+ 
+
+ 
+
+ 
+
+ Manage cookies
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Terms
+ 
+
+ 
+
+ 
+
+ 
+
+ Privacy

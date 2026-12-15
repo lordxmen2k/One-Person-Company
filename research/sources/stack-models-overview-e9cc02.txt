@@ -1,0 +1,177 @@
+---
+ i le: Models overview
+url: h ps://pla form.claude.com/docs/en/models/overview
+descrip ion: Claude is a family of s a e-of- he-ar large language models developed by An hropic. This guide in roduces he available models and compares heir performance.
+---
+
+# Models overview
+
+Claude is a family of s a e-of- he-ar large language models developed by An hropic. Compare he curren lineup, find he model ID for every pla form, and open each model's page for i s full specs and resources.
+
+
+
+ Choosing a model
+
+
+
+
+
+ Pricing
+
+
+
+
+
+ Migra ion guide
+
+
+
+## La es models
+
+If you’re unsure which model o use, s ar wi h [Claude Opus 5.5](h ps://pla form.claude.com/docs/en/models/opus-5-5/overview) for mos workloads. Use [Claude Fable 5.2](h ps://pla form.claude.com/docs/en/models/fable-5-2/overview) for demanding reasoning and long-horizon agen ic work, or when your evals on Claude Opus 5.5 a higher effor s ill fall shor . All curren models suppor ex and image inpu , ex ou pu , mul ilingual capabili ies, vision, and ool use.
+
+| Fea ure | Claude Fable 5.2 | Claude Opus 5.5 | Claude Sonne 5.5 | Claude Haiku 5.5 |
+| :---- | :---- | :---- | :---- | :---- |
+| Descrip ion | For demanding reasoning and long-horizon agen ic work | For long-running agen ic coding and knowledge work | The bes combina ion of speed and in elligence | For high-volume, la ency-sensi ive asks such as classifica ion, ex rac ion, and rou ing |
+| Model page | [Claude Fable 5.2](h ps://pla form.claude.com/docs/en/models/fable-5-2/overview) | [Claude Opus 5.5](h ps://pla form.claude.com/docs/en/models/opus-5-5/overview) | [Claude Sonne 5.5](h ps://pla form.claude.com/docs/en/models/sonne -5-5/overview) | [Claude Haiku 5.5](h ps://pla form.claude.com/docs/en/models/haiku-5-5/overview) |
+| Compara ive la ency | Modera e | Modera e | Fas | Fas es |
+| [Pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing) | $8 / inpu MTok, $40 / ou pu MTok | $4 / inpu MTok, $20 / ou pu MTok | $2 / inpu MTok, $10 / ou pu MTok | From $0.10 / inpu MTok, From $0.50 / ou pu MTok |
+| Claude API ID | `claude-fable-5-2` | `claude-opus-5-5` | `claude-sonne -5-5` | `claude-haiku-5-5` |
+| [Thinking](h ps://pla form.claude.com/docs/en/build-wi h-claude/ hinking) | Adap ive (always on) | Adap ive (always on) | Adap ive | Adap ive |
+| [Defaul effor ](h ps://pla form.claude.com/docs/en/build-wi h-claude/effor ) | `high` | `medium` | `high` | `medium` |
+| [Con ex window](h ps://pla form.claude.com/docs/en/build-wi h-claude/con ex -windows) | 1M okens | 1M okens | 1M okens | 1M okens |
+| Max ou pu | 128K okens | 128K okens | 128K okens | 128K okens |
+| Reliable knowledge cu off | Jun 2026 | Jun 2026 | Jun 2026 | Jun 2026 |
+| Training da a cu off | Jun 2026 | Jun 2026 | Jun 2026 | Jun 2026 |
+| [Re iremen ](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions) | No sooner han November 9, 2027 | No sooner han Sep ember 22, 2027 | No sooner han Sep ember 28, 2027 | No sooner han Oc ober 7, 2027 |
+| Claude API alias | `claude-fable-5-2` | `claude-opus-5-5` | `claude-sonne -5-5` | `claude-haiku-5-5` |
+| [Amazon Bedrock ID](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-amazon-bedrock) | `global.an hropic.claude-fable-5-2` | `an hropic.claude-opus-5-5` | `an hropic.claude-sonne -5-5` | `an hropic.claude-haiku-5-5` |
+| [Claude Models on Google Cloud (Google managed) ID](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/google-managed) | `claude-fable-5-2` | `claude-opus-5-5` | `claude-sonne -5-5` | `claude-haiku-5-5` |
+| [Microsof Foundry ID](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-microsof -foundry) | `claude-fable-5-2` | `claude-opus-5-5` | `claude-sonne -5-5` | `claude-haiku-5-5` |
+| [Claude Pla form on AWS ID](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws) | `claude-fable-5-2` | `claude-opus-5-5` | `claude-sonne -5-5` | `claude-haiku-5-5` |
+| [Claude Models on Google Cloud (An hropic managed) ID](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed) | `claude-fable-5-2` | `claude-opus-5-5` | `claude-sonne -5-5` | `claude-haiku-5-5` |
+
+* **Compara ive la ency:** Rela ive o he curren lineup. Ac ual la ency depends on promp leng h, ou pu leng h, and hinking effor .
+* **Pricing:** Base price per million okens. Ba ch API reques s are 50% off; promp cache reads cos 10% of he base inpu price (2.5% on Claude Fable 5.2 and Claude Fable 5.1, 5% on Claude Opus 5.5 and Claude Sonne 5.5). See Pricing for cache wri es, long-con ex , and per-pla form pricing.
+* **Claude API ID:** Every Claude model ID is a pinned snapsho , including he da eless IDs used from he 4.6 genera ion on.
+* **Thinking:** Adap ive hinking le s he model decide how much o hink, s eered by effor . Ex ended hinking is he manual hinking. ype “enabled” + budge _ okens mode on earlier models; i is depreca ed on Claude Opus 4.6 and Claude Sonne 4.6 and no accep ed on la er models.
+* **Defaul effor :** The effor parame er’s defaul on he Claude API. Se effor explici ly o use a differen level.
+* **Con ex window:** 1M okens is roughly 555k words or 2.5M Unicode charac ers on he curren okenizer (in roduced wi h Claude Opus 4.7); models before i fi abou 750k words in 1M okens. 200k okens is roughly 150k words.
+* **Max ou pu :** Synchronous Messages API limi . On he Message Ba ches API, Claude Opus 5.5, Claude Opus 5, Claude Sonne 5.5, Claude Sonne 5, Claude Haiku 5.5, Claude Opus 4.8, Claude Opus 4.7, Claude Opus 4.6, and Claude Sonne 4.6 suppor up o 300k ou pu okens wi h he ou pu -300k-2026-03-24 be a header.
+* **Reliable knowledge cu off:** The da e hrough which he model’s knowledge is mos ex ensive and reliable. Training da a cu off (under Addi ional de ails) is he broader range of da a used. See An hropic’s Transparency Hub for de ails.
+* **Re iremen :** An hropic’s commi men for he pla forms ha An hropic opera es. Par ner-opera ed pla forms se heir own da es.
+* **Claude API alias:** For models before he 4.6 genera ion, he alias is a convenience poin er ha resolves o he da ed ID. Da eless IDs are heir own pinned snapsho ; he alias row repea s hem.
+* **Amazon Bedrock ID:** The ID on Bedrock’s bedrock-man le endpoin ; a model ha Bedrock serves only on i s bedrock-run ime endpoin shows i s inference profile ID ins ead. Bedrock offers global endpoin s (dynamic rou ing) and regional endpoin s (guaran eed da a rou ing) for Claude Sonne 4.5 and la er, and se s i s own lifecycle da es.
+* **Claude Models on Google Cloud (Google managed) ID:** Claude Models on Google Cloud (Google managed) offers global, mul i-region, and regional endpoin s, and se s i s own lifecycle da es.
+* **Microsof Foundry ID:** Foundry deploymen s defaul o he Claude API model ID ( he alias, where one exis s); he deploymen name is wha you send. Foundry follows he Claude API lifecycle schedule.
+* **Claude Pla form on AWS ID:** Claude Pla form on AWS uses he Claude API model IDs ( he da eless form where he Claude API has an alias), no Bedrock-s yle IDs, and follows An hropic’s firs -par y model lifecycle.
+
+See [Model IDs and versioning](h ps://pla form.claude.com/docs/en/abou -claude/models/model-ids-and-versions) and [Pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing).
+
+Once you’ve picked a model, [learn how o make your firs API call](h ps://pla form.claude.com/docs/en/ge -s ar ed). To unders and how model IDs, aliases, and snapsho s work, see [Model IDs and versioning](h ps://pla form.claude.com/docs/en/abou -claude/models/model-ids-and-versions). For he reliable-knowledge and raining-da a cu offs behind each model, see An hropic’s [Transparency Hub](h ps://www.an hropic.com/ ransparency).
+
+## All models
+
+Older models migh s ill be available, bu where possible, you should defaul o he [la es models](h ps://pla form.claude.com/docs/en/models/overview#la es -models-comparison). To move o a newer model, see he [migra ion guides](h ps://pla form.claude.com/docs/en/abou -claude/models/migra ion-guide). For re iremen da es, see [model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions).
+
+| Model | Capabili ies: Con ex window | Capabili ies: Max ou pu | Base okens: Inpu | Base okens: Ou pu |
+| :---- | :---- | :---- | :---- | :---- |
+| [Claude Fable 5.2](h ps://pla form.claude.com/docs/en/models/fable-5-2/overview) | 1M okens | 128K okens | $8 / MTok | $40 / MTok |
+| [Claude Opus 5.5](h ps://pla form.claude.com/docs/en/models/opus-5-5/overview) | 1M okens | 128K okens | $4 / MTok | $20 / MTok |
+| [Claude Sonne 5.5](h ps://pla form.claude.com/docs/en/models/sonne -5-5/overview) | 1M okens | 128K okens | $2 / MTok | $10 / MTok |
+| [Claude Haiku 5.5](h ps://pla form.claude.com/docs/en/models/haiku-5-5/overview) | 1M okens | 128K okens | From $0.10 / MTok | From $0.50 / MTok |
+| [Claude My hos 5.2](h ps://pla form.claude.com/docs/en/models/my hos-5-2/overview) ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | 1M okens | 128K okens | $8 / MTok | $40 / MTok |
+| [Claude Fable 5.1](h ps://pla form.claude.com/docs/en/models/fable-5-1/overview) | 1M okens | 128K okens | $10 / MTok | $50 / MTok |
+| [Claude My hos 5.1](h ps://pla form.claude.com/docs/en/models/my hos-5-1/overview) ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | 1M okens | 128K okens | $10 / MTok | $50 / MTok |
+| [Claude Fable 5](h ps://pla form.claude.com/docs/en/models/fable-5/overview) | 1M okens | 128K okens | $10 / MTok | $50 / MTok |
+| [Claude My hos 5](h ps://pla form.claude.com/docs/en/models/my hos-5/overview) ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | 1M okens | 128K okens | $10 / MTok | $50 / MTok |
+| [Claude Opus 5](h ps://pla form.claude.com/docs/en/models/opus-5/overview) | 1M okens | 128K okens | $5 / MTok | $25 / MTok |
+| [Claude Opus 4.8](h ps://pla form.claude.com/docs/en/models/opus-4-8/overview) | 1M okens | 128K okens | $5 / MTok | $25 / MTok |
+| [Claude Opus 4.7](h ps://pla form.claude.com/docs/en/models/opus-4-7/overview) | 1M okens | 128K okens | $5 / MTok | $25 / MTok |
+| [Claude Opus 4.6](h ps://pla form.claude.com/docs/en/models/opus-4-6/overview) | 1M okens | 128K okens | $5 / MTok | $25 / MTok |
+| [Claude Opus 4.5](h ps://pla form.claude.com/docs/en/models/opus-4-5/overview) | 200K okens | 64K okens | $5 / MTok | $25 / MTok |
+| Claude Opus 4.1 ([re ired, excep on Claude Models on Google Cloud (Google managed) and Bedrock](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 200K okens | 32K okens | $15 / MTok | $75 / MTok |
+| Claude Opus 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 200K okens | 32K okens | $15 / MTok | $75 / MTok |
+| [Claude Sonne 5](h ps://pla form.claude.com/docs/en/models/sonne -5/overview) | 1M okens | 128K okens | $2 / MTok | $10 / MTok |
+| [Claude Sonne 4.6](h ps://pla form.claude.com/docs/en/models/sonne -4-6/overview) | 1M okens | 128K okens | $3 / MTok | $15 / MTok |
+| Claude Sonne 4.5 ([re ired, excep on Amazon Bedrock (bedrock-run ime)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 200K okens | 64K okens | $3 / MTok | $15 / MTok |
+| Claude Sonne 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 200K okens | 64K okens | $3 / MTok | $15 / MTok |
+| [Claude Haiku 4.5](h ps://pla form.claude.com/docs/en/models/haiku-4-5/overview) | 200K okens | 64K okens | $1 / MTok | $5 / MTok |
+
+* **MTok:** Million okens. $5 / MTok is $5 for every million okens.
+* **Limi ed access:** Available only o organiza ions verified hrough An hropic’s verifica ion programs, such as he [Cyber Verifica ion Program](h ps://suppor .claude.com/ar icles/14604842). To reques access, apply o he program ha covers your use case.
+* **Re ired:** May s ill be available on o her cloud pla forms. See [Model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions) for more.
+
+## Using he Models API
+
+You can query model capabili ies and oken limi s programma ically wi h he [Models API](h ps://pla form.claude.com/docs/en/api/models/lis ). The response includes [`max_inpu _ okens`](h ps://pla form.claude.com/docs/en/api/models#model_info.max_inpu _ okens), [`max_ okens`](h ps://pla form.claude.com/docs/en/api/models#model_info.max_ okens), and a [`capabili ies`](h ps://pla form.claude.com/docs/en/api/models#model_info.capabili ies) objec for every available model.
+
+Each model in he response also has a [`line`](h ps://pla form.claude.com/docs/en/api/models#model_info.line) field, which names he model line i belongs o. Claude Opus 4.5 and Claude Opus 4.6 bo h repor `opus`. Use `line` o group models, for example, in a model picker. `line` is `null` when a model belongs o no line. Read `line` ins ead of inferring i from he model’s `id`. An hropic migh add more lines, so don’ rea he se of values as fixed.
+
+Each model’s `capabili ies` objec includes [` hinking. ypes.disabled`](h ps://pla form.claude.com/docs/en/api/models# hinking_ ypes.disabled), which repor s whe her he model accep s ` hinking: { ype: "disabled"}`, he se ing ha [ urns hinking off](h ps://pla form.claude.com/docs/en/build-wi h-claude/ hinking# urning- hinking-off). `suppor ed` is `false` when he model rejec s `"disabled"` wi h a 400 error, and ` rue` on a model ha doesn’ suppor hinking. Even when `suppor ed` is ` rue`, he API can s ill rejec a `"disabled"` reques for ano her reason. One such reason is an [effor ](h ps://pla form.claude.com/docs/en/build-wi h-claude/effor ) level ha he model doesn’ allow wi h hinking off.
+
+Each model’s `capabili ies` objec also includes [` hinking. ypes.be ween_ ools`](h ps://pla form.claude.com/docs/en/api/models# hinking_ ypes.be ween_ ools), which repor s whe her he model accep s ` hinking: { ype: "be ween_ ools"}`, he se ing ha [ urns off up-fron hinking](h ps://pla form.claude.com/docs/en/build-wi h-claude/ hinking# urning- hinking-off). `suppor ed` is `false` when he model rejec s `"be ween_ ools"` wi h a 400 error. Even when `suppor ed` is ` rue`, he API can s ill rejec a `"be ween_ ools"` reques for ano her reason, such as an [effor ](h ps://pla form.claude.com/docs/en/build-wi h-claude/effor ) level ha he model doesn’ allow wi h `"be ween_ ools"`. For Claude Sonne 5.5, for example, he Models API repor s ` hinking. ypes.be ween_ ools.suppor ed` as ` rue` and ` hinking. ypes.disabled.suppor ed` as `false`.
+
+Each model’s `capabili ies` objec also includes [`server_ ools`](h ps://pla form.claude.com/docs/en/api/models#model_capabili ies.server_ ools), which repor s whe her he model accep s he [web search](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/web-search- ool) and [code execu ion](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/code-execu ion- ool) ools. I doesn’ cover o her server ools, such as web fe ch. `server_ ools.web_search.suppor ed` and `server_ ools.code_execu ion.suppor ed` are ` rue` when he model accep s a leas one version of ha ool, no necessarily every version. `server_ ools.suppor ed` is ` rue` when he model accep s a leas one of he wo ools. Even when a ool is suppor ed, your organiza ion’s se ings can s ill cause a reques ha uses i o fail. For example, an adminis ra or can [disable web search](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/web-search- ool#how- o-use-web-search).
+
+The op-level [`code_execu ion`](h ps://pla form.claude.com/docs/en/api/models#model_capabili ies.code_execu ion) capabili y is a differen check. I repor s whe her code ha Claude runs in he code execu ion ool can call he reques ’s o her ools, as in [programma ic ool calling](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/programma ic- ool-calling). For Claude Haiku 4.5, for example, he Models API repor s `server_ ools.code_execu ion.suppor ed` as ` rue` and `code_execu ion.suppor ed` as `false`.
+
+Each model’s `capabili ies` objec also includes `async_ ools`, which repor s whe her he model suppor s [async ools](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/async- ools). Wi h async ools, you answer a slow ool call righ away and send i s resul la er. When `async_ ools.suppor ed` is `false`, a reques re urns a 400 error if i has he `wai _20261101` ool or a ` ool_resul ` block wi h `s a us: "running"`. Even when `suppor ed` is ` rue`, he API can s ill rejec such a reques for ano her reason. Examples are a call ha [can’ be async](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/make- ool-calls-async#which-calls-can-be-async) and an organiza ion wi h HIPAA readiness enabled.
+
+The API reference lis s he Lis Models endpoin ’s parame ers and full response.
+
+(See he `models/lis ` me hod in [ he API reference](h ps://pla form.claude.com/docs/en/api/models/lis ).)
+
+## Promp and ou pu performance
+
+Curren Claude models excel in:
+
+* **Performance:** Top- ier resul s in reasoning, coding, mul ilingual asks, long-con ex handling, hones y, and image processing. See [Promp ing bes prac ices](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -engineering/claude-promp ing-bes -prac ices) for general and model-specific promp ing guidance.
+* **Engaging responses:** Claude models are ideal for applica ions ha require rich, human-like in erac ions. If you prefer more concise responses, adjus your promp s o guide he model oward he ou pu leng h you wan . Refer o he [promp engineering guides](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -engineering) for de ails.
+* **Ou pu quali y:** When migra ing from a previous model genera ion, you migh no ice larger improvemen s in overall performance. If you’re on Claude Opus 5 or earlier, see he [Claude Opus 5.5 migra ion guide](h ps://pla form.claude.com/docs/en/models/opus-5-5/migra ion-guide).
+
+## Ge s ar ed wi h Claude
+
+Whe her you’re a developer looking o in egra e Claude in o your applica ions or a user wan ing o experience he power of AI firs hand, he following resources can help.
+
+
+
+ 
+
+ Choose a model, pick how you build, and ins all an SDK.
+ 
+
+
+ 
+
+ Learn how o make your firs API call in minu es.
+ 
+
+
+ 
+
+ Es ablish cri eria and pick he righ model for your use case.
+ 
+
+
+ 
+
+ Comple e pricing, including ba ch discoun s and promp caching ra es.
+ 
+
+
+ 
+
+ Lifecycle s a us and re iremen commi men s for every model.
+ 
+
+
+ 
+
+ Craf and es promp s direc ly in your browser.
+ 
+
+
+
+
+Looking o cha wi h Claude? Visi [claude.ai](h ps://claude.ai). If you have ques ions, con ac he [suppor eam](h ps://suppor .claude.com/) or he [Discord communi y](h ps://www.an hropic.com/discord).

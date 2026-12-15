@@ -1,0 +1,133 @@
+# API credi s for Cha GPT subscribers
+
+> For he comple e documen a ion index, see [llms. x ](/llms. x ). Markdown versions of documen a ion pages are available by appending `.md` o he page URL.
+
+Eligible Cha GPT Pro and Business subscrip ions can claim free API credi s as par of heir subscrip ion benefi s. Ac iva e he benefi by linking your subscrip ion o an API organiza ion you own, hen use he credi s o build apps and agen s wi h he OpenAI API.
+
+- **Up o $500 per mon h:** Your allowance depends on your Pro plan or your Business workspace’s paid sea s.
+- **Ac iva e once:** Receive credi s au oma ically when your subscrip ion renews, while hese benefi s are available and your subscrip ion is eligible.
+- **Use hem before your billing cycle ends:** Unused credi s expire a he end of he billing cycle and don' roll over.
+- **No API paymen me hod required:** You can use he API wi h ac ive free credi s.
+
+The benefi is subjec o [API erms](h ps://openai.com/policies/service-credi - erms/) and [policies](h ps://openai.com/policies/usage-policies/) including [API ra e limi s](h ps://developers.openai.com/api/docs/guides/ra e-limi s.md). Check he limi s for your organiza ion and models in [organiza ion limi s](h ps://pla form.openai.com/se ings/organiza ion/limi s).
+
+## Credi amoun s
+
+| Cha GPT subscrip ion | Mon hly API credi s (USD) |
+| -------------------- | -------------------------- |
+| Pro ($100 ier) | $100 |
+| Pro ($200 ier) | $200 |
+| Pro ($500 ier) | $500 |
+| Business S andard | $20 per paid S andard sea |
+| Business Premium | $100 per paid Premium sea |
+
+Your firs gran is prora ed for he ime lef in your curren subscrip ion billing cycle and expires a he end of ha billing cycle.
+
+Business API Credi s are pooled and capped a $500 per workspace per mon h. Business workspaces ha pay annually upfron receive he full year’s gran in one issuance, and he gran expires a he end of he annual billing cycle.
+
+## Eligibili y
+
+To claim he benefi :
+
+- Have an ac ive, paid Cha GPT Pro or Business subscrip ion ha is a leas seven days old. Free rials and complimen ary subscrip ions don' qualify.
+- Be an owner of he Cha GPT subscrip ion or Business workspace and an owner of he API organiza ion receiving he credi s.
+- Use he same email address for your Cha GPT accoun and he API accoun used o link he organiza ion.
+
+## Claim your credi s
+
+Choose where o s ar . Bo h pa hs link he same subscrip ion benefi o your selec ed API organiza ion.
+
+If you’re new o he API, you will be able o link your subscrip ion o your Personal API Organiza ion. Use he email address associa ed wi h your eligible Cha GPT subscrip ion.
+
+
+
+ 
+
+
+
+
+**Claim in Cha GPT**
+
+
+
+1. Sign in o [**Cha GPT**](h ps://cha gp .com/) wi h he accoun ha owns he eligible subscrip ion.
+2. For Pro, open [**Se ings → Billing**](h ps://cha gp .com/se ings/billing). For Business, open your workspace’s billing se ings in Cha GPT or he [**Admin Console**](h ps://admin.openai.com/).
+3. Find he API credi s benefi and s ar he claim flow.
+4. Review he API organiza ion ha will receive he credi s. If you own mul iple eligible organiza ions, selec he one you would like o link.
+5. Confirm o ac iva e he benefi .
+
+ 
+
+ 
+
+
+
+
+**Claim in API Pla form**
+
+
+
+1. Sign in o [**API Pla form**](h ps://pla form.openai.com/) wi h he email address associa ed wi h your eligible Cha GPT subscrip ion.
+2. Selec he API organiza ion you own ha should receive he credi s.
+3. Open [**Billing**](h ps://pla form.openai.com/se ings/organiza ion/billing/) and find he API credi benefi .
+4. Selec he eligible Cha GPT subscrip ion or Business workspace you own o link.
+5. Confirm o ac iva e he benefi .
+
+ 
+
+
+
+
+If he API credi s benefi is missing from Billing, follow he [missing-offer checks for your plan](h ps://help.openai.com/en/ar icles/20001626-api-credi s-benefi -for-eligible-cha gp -subscrip ions) before rying o link an organiza ion.
+
+In API Pla form, selec he organiza ion you linked o Cha GPT. Open [**Billing → Credi gran s**](h ps://pla form.openai.com/se ings/organiza ion/billing/credi -gran s) o check ha you received he credi s.
+
+If he gran is missing, con ac Suppor . See [wha o include in your suppor reques ](h ps://help.openai.com/en/ar icles/20001626-api-credi s-benefi -for-eligible-cha gp -subscrip ions).
+
+Once you see he gran , you can s ar building wi h he API.
+
+- Follow he [**API quicks ar **](h ps://developers.openai.com/api/docs/quicks ar .md) o make your firs reques .
+- Build an agen wi h he [Agen s API](h ps://pla form.openai.com/agen s).
+- S ar building and es ing promp s in he [Responses](h ps://pla form.openai.com/cha /), [Decisions](h ps://pla form.openai.com/decisions), and [Audio](h ps://pla form.openai.com/audio/live) playgrounds.
+- Track usage in he [**Usage dashboard**](h ps://pla form.openai.com/usage).
+- Use he [**OpenAI Developers Plugin**](h ps://cha gp .com/plugins/openai-developers?open_in_app) in Cha GPT o build wi h he API, securely crea e API keys direc ly in Cha GPT, and build oge her wi h he API and Cha GPT Si es.
+
+## Wha he credi s cover
+
+These benefi s cover paid API Pla form usage billed o he linked organiza ion, including:
+
+- **[Responses API](h ps://developers.openai.com/api/docs/guides/ ex .md)** for ex , code, and image unders anding.
+- **[Agen s API](h ps://developers.openai.com/api/docs/guides/agen s-api/overview.md)** for running agen s, including OpenAI-hos ed sandbox charges.
+- **[Decisions API](h ps://developers.openai.com/api/docs/guides/decisions.md)** for s ruc ured decisions.
+- **[GPT-Live](h ps://developers.openai.com/api/docs/guides/live.md)** and he **[Real ime API](h ps://developers.openai.com/api/docs/guides/real ime.md)** for real- ime voice in erac ions.
+- **[Images API](h ps://developers.openai.com/api/docs/guides/image-genera ion.md)** for image genera ion and edi ing.
+- **[Buil -in ools](h ps://developers.openai.com/api/docs/guides/ ools.md)** and heir associa ed usage and s orage charges, such as web search, file search, and Code In erpre er.
+- O her APIs are available hrough [API Pla form](h ps://pla form.openai.com).
+
+Codex usage hrough API keys is no suppor ed by his benefi . These API
+ credi s also don' increase your Cha GPT or signed-in Codex usage limi s.
+
+## When your free credi s run ou 
+
+Your organiza ion uses free API credi s before purchased API credi s. When your free API credi balance runs ou :
+
+| Organiza ion balance | Wha happens |
+| ---------------------------- | ---------------------------------------------------------------------------- |
+| Purchased API credi s remain | API usage con inues using your purchased credi s. |
+| No credi s remain | API reques s fail wi h HTTP `429` and error code `credi _balance_exhaus ed`. |
+
+To con inue when no credi s remain:
+
+- Add paid API credi s in your organiza ion’s [**billing se ings**](h ps://pla form.openai.com/se ings/organiza ion/billing/overview).
+- Se up Au o Recharge o add paid credi s o con inue building wi hou errors and in errup ions.
+
+## More abou his benefi 
+
+- **Organiza ion-specific credi s:** Gran s apply only o he linked API organiza ion. Selec ha organiza ion and use one of i s projec API keys when making reques s.
+- **Subscrip ion changes:** Upgrading your Pro plan can provide ex ra prora ed credi s for he res of he billing cycle. La er gran s reflec he eligible plan's allowance, up o $500 per billing cycle.
+- **Business sea changes:** Adding paid sea s or upgrading sea ypes during a billing cycle can provide ex ra prora ed credi s, subjec o a shared workspace cap of $500 per mon hly billing cycle or $6,000 per annual billing cycle. Sea reduc ions affec he nex billing cycle. Reassigning an exis ing sea o ano her person doesn' crea e ex ra credi s.
+- **Cancella ion or an ineligible plan:** New gran s s op when your subscrip ion is no longer eligible. Cancella ion alone doesn' revoke credi s already issued; you can use hem un il hey expire.
+- **Downgrading o an ineligible plan:** If you downgrade o an ineligible Cha GPT plan, such as Plus, Go, or Free, your API organiza ion link is removed a he end of he billing cycle.
+- **Moving from Pro o Business:** Moving o Business ends he Pro link. Af er he workspace's paid subscrip ion has been ac ive for seven days, a Business workspace owner can crea e a new link o claim he Business benefi .
+- **Moving from Business o En erprise:** If your Cha GPT Business subscrip ion moves o Cha GPT En erprise, your API organiza ion link is removed a he end of he billing cycle. Cha GPT En erprise is no eligible for his benefi .
+- **Changing he receiving organiza ion:** Before removing he link, check your remaining promo ional balance and renewal da e. Removing he link immedia ely removes unused credi s from his benefi ; purchased API credi s are unaffec ed. If a gran was issued, nei her side can link again un il ha gran period ends. To swi ch a renewal, follow he [s eps o change he receiving API organiza ion](h ps://help.openai.com/en/ar icles/20001626-api-credi s-benefi -for-eligible-cha gp -subscrip ions).

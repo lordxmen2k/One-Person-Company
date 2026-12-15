@@ -1,0 +1,1457 @@
+documen .documen Elemen .classLis .add('js');
+ 
+[2306.05685] Judging LLM-as-a-Judge wi h MT-Bench and Cha bo Arena
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Skip o main con en 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Search
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Submi 
+
+ 
+Dona e
+
+ 
+
+
+
+Log in
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+Search arXiv
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Press En er o search · 
+Advanced search
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+-->
+
+
+ 
+
+ 
+
+ 
+Compu er Science > Compu a ion and Language
+
+ 
+
+
+ 
+
+ 
+arXiv:2306.05685
+ (cs)
+ 
+
+
+
+
+
+ 
+
+ 
+
+ [Submi ed on 9 Jun 2023 (
+v1
+), las revised 24 Dec 2023 ( his version, v4)]
+
+ 
+
+Ti le:
+Judging LLM-as-a-Judge wi h MT-Bench and Cha bo Arena
+
+ 
+
+Au hors:
+
+Lianmin Zheng
+, 
+Wei-Lin Chiang
+, 
+Ying Sheng
+, 
+Siyuan Zhuang
+, 
+Zhanghao Wu
+, 
+Yonghao Zhuang
+, 
+Zi Lin
+, 
+Zhuohan Li
+, 
+Dacheng Li
+, 
+Eric P. Xing
+, 
+Hao Zhang
+, 
+Joseph E. Gonzalez
+, 
+Ion S oica
+
+ 
+View a PDF of he paper i led Judging LLM-as-a-Judge wi h MT-Bench and Cha bo Arena, by Lianmin Zheng and 12 o her au hors
+
+ 
+View PDF
+
+ 
+HTML (experimen al)
+
+
+
+
+ 
+
+ 
+Abs rac :
+Evalua ing large language model (LLM) based cha assis an s is challenging due o heir broad capabili ies and he inadequacy of exis ing benchmarks in measuring human preferences. To address his, we explore using s rong LLMs as judges o evalua e hese models on more open-ended ques ions. We examine he usage and limi a ions of LLM-as-a-judge, including posi ion, verbosi y, and self-enhancemen biases, as well as limi ed reasoning abili y, and propose solu ions o mi iga e some of hem. We hen verify he agreemen be ween LLM judges and human preferences by in roducing wo benchmarks: MT-bench, a mul i- urn ques ion se ; and Cha bo Arena, a crowdsourced ba le pla form. Our resul s reveal ha s rong LLM judges like GPT-4 can ma ch bo h con rolled and crowdsourced human preferences well, achieving over 80% agreemen , he same level of agreemen be ween humans. Hence, LLM-as-a-judge is a scalable and explainable way o approxima e human preferences, which are o herwise very expensive o ob ain. Addi ionally, we show our benchmark and radi ional benchmarks complemen each o her by evalua ing several varian s of LLaMA and Vicuna. The MT-bench ques ions, 3K exper vo es, and 30K conversa ions wi h human preferences are publicly available a 
+ his h ps URL
+.
+ 
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+Commen s:
+
+ 
+NeurIPS 2023 Da ase s and Benchmarks Track
+
+ 
+
+
+
+ 
+Subjec s:
+
+ 
+
+ 
+Compu a ion and Language (cs.CL)
+; Ar ificial In elligence (cs.AI)
+
+ 
+
+
+ 
+Ci e as:
+
+ 
+
+
+arXiv:2306.05685
+ [cs.CL]
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+(or 
+
+ 
+arXiv:2306.05685v4
+ [cs.CL]
+ for his version)
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+h ps://doi.org/10.48550/arXiv.2306.05685
+
+
+ 
+
+ 
+
+
+
+
+ 
+Focus o learn more
+
+ 
+
+ 
+
+ 
+
+ 
+
+ arXiv-issued DOI via Da aCi e
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+Submission his ory
+ From: Lianmin Zheng [
+view email
+] 
+ 
+
+[v1]
+
+
+ Fri, 9 Jun 2023 05:55:52 UTC (1,667 KB)
+
+ 
+
+[v2]
+
+
+ Wed, 12 Jul 2023 01:42:26 UTC (1,708 KB)
+
+ 
+
+[v3]
+
+
+ Sun, 15 Oc 2023 06:42:51 UTC (1,914 KB)
+
+ 
+[v4]
+
+ Sun, 24 Dec 2023 02:01:34 UTC (1,711 KB)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Full- ex links:
+
+ 
+Access Paper:
+
+ 
+
+ 
+
+View a PDF of he paper i led Judging LLM-as-a-Judge wi h MT-Bench and Cha bo Arena, by Lianmin Zheng and 12 o her au hors
+
+
+View PDF
+
+
+
+HTML (experimen al)
+
+
+
+TeX Source
+ 
+
+
+
+ 
+
+view license
+
+
+ 
+
+ 
+ 
+
+ 
+Addi ional Fea ures
+
+ 
+
+ 
+
+Audio Summary
+
+
+ 
+
+ 
+
+ 
+
+ 
+Curren browse con ex :
+
+ 
+cs.CL
+
+
+ 
+
+
+
+ 
+< prev
+
+ 
+
+ 
+  |  
+ 
+
+ 
+nex  >
+
+ 
+
+
+ 
+
+
+ 
+new
+
+ 
+ | 
+
+ 
+recen 
+
+ 
+ | 
+
+2023-06
+
+ 
+
+
+ Change o browse by:
+ 
+
+ 
+cs
+
+
+ 
+cs.AI
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+References & Ci a ions
+
+ 
+
+ 
+
+SciX
+
+
+
+Google Scholar
+
+
+ 
+
+Seman ic Scholar
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+expor BibTeX ci a ion
+
+ 
+Loading...
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+BibTeX forma ed ci a ion
+
+ 
+×
+
+ 
+
+ 
+
+ 
+loading...
+
+ 
+
+ 
+
+ 
+Da a provided by: 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+Bookmark
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+Bibliographic Tools
+
+ 
+
+ 
+Bibliographic and Ci a ion Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Bibliographic Explorer Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Bibliographic Explorer
+ 
+(
+Wha is he Explorer?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Connec ed Papers Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Connec ed Papers
+ 
+(
+Wha is Connec ed Papers?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Li maps Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Li maps
+ 
+(
+Wha is Li maps?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+sci e.ai Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+sci e Smar Ci a ions
+ 
+(
+Wha are Smar Ci a ions?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Code, Da a, Media
+
+ 
+
+ 
+Code, Da a and Media Associa ed wi h his Ar icle
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+alphaXiv Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+alphaXiv
+ 
+(
+Wha is alphaXiv?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Links o Code Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Ca alyzeX Code Finder for Papers
+ 
+(
+Wha is Ca alyzeX?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+DagsHub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+DagsHub
+ 
+(
+Wha is DagsHub?
+)
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Go i Pub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Go i .pub
+ 
+(
+Wha is Go i Pub?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Huggingface Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face
+ 
+(
+Wha is Huggingface?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ScienceCas Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+ScienceCas 
+ 
+(
+Wha is ScienceCas ?
+)
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Replica e Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Replica e
+ 
+(
+Wha is Replica e?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face Spaces
+ 
+(
+Wha is Spaces?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+TXYZ.AI
+ 
+(
+Wha is TXYZ.AI?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Rela ed Papers
+
+ 
+
+ 
+Recommenders and Search Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Link o Influence Flower
+
+ 
+
+ 
+
+ 
+
+ 
+Influence Flower
+ 
+(
+Wha are Influence Flowers?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Core recommender oggle
+
+ 
+
+ 
+
+ 
+
+ 
+CORE Recommender
+ 
+(
+Wha is CORE?
+)
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+Au hor
+
+
+ 
+
+Venue
+
+
+ 
+
+Ins i u ion
+
+
+ 
+
+Topic
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Abou arXivLabs
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+arXivLabs: experimen al projec s wi h communi y collabora ors
+
+ 
+arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
+
+ 
+Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
+
+ 
+Have an idea for a projec ha will add value for arXiv's communi y? 
+
+Learn more abou arXivLabs
+
+.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+Which au hors of his paper are endorsers?
+ |
+ 
+Disable Ma hJax
+ (
+Wha is Ma hJax?
+)
+ 
+
+
+ 
+
+ 
+ma hjaxToggle();
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ We gra efully acknowledge suppor from our 
+
+major funders
+
+,
+ 
+
+member ins i u ions
+
+
+, 
+
+
+,
+ and all con ribu ors.
+ 
+
+ 
+
+ 
+Abou 
+ 
+·
+
+ 
+Help
+ 
+·
+
+ 
+Con ac 
+ 
+·
+
+ 
+Subscribe
+ 
+·
+
+ 
+Copyrigh 
+ 
+·
+
+ 
+Privacy
+ 
+·
+
+ 
+Accessibili y
+ 
+·
+
+ 
+Opera ional S a us
+ (opens in new ab)

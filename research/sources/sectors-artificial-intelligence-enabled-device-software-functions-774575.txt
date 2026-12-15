@@ -1,0 +1,2845 @@
+Federal Regis er
+ :: 
+ Ar ificial In elligence-Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions; Draf Guidance for Indus ry and Food and Drug Adminis ra ion S aff; Availabili y
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+ window.da aLayer = window.da aLayer || [];
+ func ion g ag(){da aLayer.push(argumen s);}
+ g ag('js', new Da e());
+
+ g ag('config', 'UA-17607887-1');
+ g ag('even ', 'fr_page_view', {
+ 'fr_page_pa h': window.loca ion.pa hname,
+ 'fr_page_referrer': documen .referrer
+ });
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+{
+ "impor s": {
+ "applica ion": "h ps://asse s.federalregis er.gov/asse s/applica ion-823974c713c3a3924ae85d8de70cc2e58a1e7124125f29cd3ceae1345678e684.js",
+ "@ho wired/s imulus": "h ps://asse s.federalregis er.gov/asse s/s imulus.min-716bd9ba81743f197ff9159292472d9ab8c89bdd671f80f5d8a4c0d13f8a0d2d.js",
+ "@ho wired/s imulus-loading": "h ps://asse s.federalregis er.gov/asse s/s imulus-loading-b4e8c71c6e3c1180a18517670d3626e09d2d359d5e3fb8cdc063471fb259d6c2.js",
+ "s imulus-au ocomple e": "h ps://asse s.federalregis er.gov/asse s/s imulus-au ocomple e-55ff98abce29d577d52c13ebc70c409ae1baf90178875646e57aa296d30e1c82.js",
+ "@ho wired/ urbo-rails": "h ps://asse s.federalregis er.gov/asse s/ urbo.min-9be79ded96e02d518c626742c06df53cab6e63d7e129454abd03544b67ebaaf7.js",
+ "con rollers/applica ion": "h ps://asse s.federalregis er.gov/asse s/con rollers/applica ion-3a7bc584aa712aeffe79ad21621bf15412bc6c60905abe5cd1b28605cc355294.js",
+ "con rollers/hello_con roller": "h ps://asse s.federalregis er.gov/asse s/con rollers/hello_con roller-5e545fa92cdc41ea2e6870cfbea018726fae4680ea0a8820832957dbdd46d65f.js",
+ "con rollers": "h ps://asse s.federalregis er.gov/asse s/con rollers/index-d3bed66b3a37b8fb69ca3314e202b85db13e3b837c8fb5657366f5aadec7c851.js",
+ "con rollers/modal_con roller": "h ps://asse s.federalregis er.gov/asse s/con rollers/modal_con roller-f2aa8b46e6d18351f9edad448eea6d8925d84d7e8751a4e4de1567e9458d269e.js",
+ "con rollers/pagina ion_con roller": "h ps://asse s.federalregis er.gov/asse s/con rollers/pagina ion_con roller-c8e3104fc1339fd188a1668b18b0762e5c1ef5d7cdfa55a298f5a559b5fa04b1.js",
+ "con rollers/placeholder_con roller": "h ps://asse s.federalregis er.gov/asse s/con rollers/placeholder_con roller-154980092e9132ec1eb5598b86e488ae77b4d49a5e20f069414322e9ee8bb6ab.js",
+ "con rollers/sugges ions_con roller": "h ps://asse s.federalregis er.gov/asse s/con rollers/sugges ions_con roller-048988c8ce31e76c5cc5391152470c08a8c474e5b911cbbf517476def1407009.js"
+ }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+impor "applica ion"
+
+ 
+
+ 
+
+ 
+
+ documen .ge Elemen sByTagName('body')[0].className += ' has_js'
+
+
+
+
+
+ Skip o Con en 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ Home
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Sec ions
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ Money
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ Environmen 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ World
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ Science & Technology
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ Business & Indus ry
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ Heal h & Public Welfare
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Browse
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Agencies
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Topics (CFR Indexing Terms)
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Da es
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Public Inspec ion
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Presiden ial Documen s
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Search
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ Documen Search
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ Advanced Documen Search
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ Public Inspec ion Search
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ FR Index
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Reader Aids
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+Reader Aids Home
+
+ 
+
+ 
+
+ 
+Office of he Federal Regis er Announcemen s
+
+ 
+
+ 
+
+ 
+Using FederalRegis er.Gov
+
+ 
+
+ 
+
+ 
+Unders anding he Federal Regis er
+
+ 
+
+ 
+
+ 
+Recen Si e Upda es
+
+ 
+
+ 
+
+ 
+Federal Regis er & CFR S a is ics
+
+ 
+
+ 
+
+ 
+Videos & Tu orials
+
+ 
+
+ 
+
+ 
+Developer Resources
+
+ 
+
+ 
+
+ 
+Governmen Policy and OFR Procedures
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ My FR
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+My Accoun 
+
+ 
+
+
+ 
+
+ 
+My Clipboard
+
+ 
+
+
+ 
+
+ 
+My Commen s
+
+ 
+
+
+ 
+
+ 
+My Subscrip ions
+
+ 
+
+
+ 
+
+ 
+Sign In / Sign Up
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ Si e Feedback
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Search he Federal Regis er
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+Legal S a us
+
+
+
+
+ 
+
+ This si e displays a pro o ype of a “Web 2.0” version of he daily
+ Federal Regis er. I is no an official legal edi ion of he Federal
+ Regis er, and does no replace he official prin version or he official
+ elec ronic version on GPO’s govinfo.gov.
+ 
+
+
+ 
+
+ The documen s pos ed on his si e are XML rendi ions of published Federal
+ Regis er documen s. Each documen pos ed on he si e includes a link o he
+ corresponding official PDF file on govinfo.gov. This pro o ype edi ion of he
+ daily Federal Regis er on FederalRegis er.gov will remain an unofficial
+ informa ional resource un il he Adminis ra ive Commi ee of he Federal
+ Regis er (ACFR) issues a regula ion gran ing i official legal s a us.
+ For comple e informa ion abou , and access o, our official publica ions
+ and services, go o
+ 
+
+ Abou he Federal Regis er
+ 
+
+ on NARA's archives.gov.
+ 
+
+
+ 
+
+ The OFR/GPO par nership is commi ed o presen ing accura e and reliable
+ regula ory informa ion on FederalRegis er.gov wi h he objec ive of
+ es ablishing he XML-based Federal Regis er as an ACFR-sanc ioned
+ publica ion in he fu ure. While every effor has been made o ensure ha 
+ he ma erial on FederalRegis er.gov is accura ely displayed, consis en wi h
+ he official SGML-based PDF version on govinfo.gov, hose relying on i for
+ legal research should verify heir resul s agains an official edi ion of
+ he Federal Regis er. Un il he ACFR gran s i official s a us, he XML
+ rendi ion of he daily Federal Regis er on FederalRegis er.gov does no 
+ provide legal no ice o he public or judicial no ice o he cour s.
+ 
+
+
+
+
+Legal S a us
+
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+
+ No ice
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+modal#escClose"
+ da a-sugges ions- arge ="modal">
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+modal#forceClose">
+
+ 
+
+ En er a search erm or FR ci a ion e.g. 
+ 
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">88 FR 382
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info desk op-only">30 FR 7878
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">2024-13208
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">USDA
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info desk op-only">09/05/24
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info">RULE
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info desk op-only">0503-AA39
+
+ 
+sugges ions#fillExample"
+ class="example badge badge-info desk op-only">SORN
+
+ 
+
+ 
+
+ 
+
+ Choosing an i em from
+ 
+full ex search resul s
+
+ will bring you o hose resul s. Pressing en er in he search box
+ will also bring you o search resul s.
+ Choosing an i em from
+ 
+sugges ions
+
+ will bring you direc ly o he con en . 
+ 
+
+ 
+
+ Background and more de ails are available in he
+ 
+
+ 
+Search & Naviga ion
+
+ 
+
+ guide.
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+sugges ions#goDefaul ">
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+sugges ions#modal"
+ placeholder="En er a search erm or CFR reference (eg. fishing or 1 CFR 1.1)"
+ ype=" ex "
+ da a-sugges ions- arge ="nonModalInpu "
+ name="condi ions[ erm]"
+ id="sugges ion">
+ 
+sugges ions#go">
+
+ 
+sugges ions#go">
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ Ar ificial In elligence-Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions; Draf Guidance for Indus ry and Food and Drug Adminis ra ion S aff; Availabili y
+ 
+
+
+ 
+
+ 
+
+ A No ice by 
+ he 
+Food and Drug Adminis ra ion
+
+ on 
+01/07/2025
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+ 
+
+
+
+Published Documen : 2024-31543 (90 FR 1154)
+
+
+
+This documen has been published in he 
+Federal Regis er
+. Use he PDF linked in he documen sidebar for he official elec ronic forma .
+
+
+
+
+
+
+
+
+
+Published Documen : 2024-31543 (90 FR 1154)
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+Documen De ails
+
+
+
+
+Published Con en - Documen De ails
+
+
+
+ 
+
+ 
+Agencies
+
+
+ 
+
+ 
+Depar men of Heal h and Human Services
+
+ 
+
+ 
+
+ 
+Food and Drug Adminis ra ion
+
+ 
+
+
+ 
+Agency/Docke Number
+
+ 
+
+ Docke No. FDA-2024-D-4488
+ 
+
+
+
+ 
+Documen Ci a ion
+
+ 
+
+ 90 FR 1154
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+Documen Number
+
+ 
+
+ 2024-31543
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+Documen Type
+
+ 
+No ice
+
+
+
+ 
+Pages
+
+ 
+
+ 1154-1156
+ (3 pages)
+ 
+
+
+ 
+Publica ion Da e
+
+ 
+
+ 
+01/07/2025
+
+ 
+
+
+ 
+
+
+
+
+Published Con en - Documen De ails
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+PDF
+
+
+
+
+Official Con en 
+
+
+
+ 
+
+ 
+
+ 
+View prin ed version (PDF)
+
+ 
+
+ 
+
+
+
+
+Official Con en 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Documen De ails
+
+
+
+
+Published Con en - Documen De ails
+
+
+
+ 
+
+ 
+Agencies
+
+
+ 
+
+ 
+Depar men of Heal h and Human Services
+
+ 
+
+ 
+
+ 
+Food and Drug Adminis ra ion
+
+ 
+
+
+ 
+Agency/Docke Number
+
+ 
+
+ Docke No. FDA-2024-D-4488
+ 
+
+
+
+ 
+Documen Ci a ion
+
+ 
+
+ 90 FR 1154
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+Documen Number
+
+ 
+
+ 2024-31543
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+Documen Type
+
+ 
+No ice
+
+
+
+ 
+Pages
+
+ 
+
+ 1154-1156
+ (3 pages)
+ 
+
+
+ 
+Publica ion Da e
+
+ 
+
+ 
+01/07/2025
+
+ 
+
+
+ 
+
+
+
+
+Published Con en - Documen De ails
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Documen Da es
+
+
+
+
+Published Con en - Documen Da es
+
+
+
+ 
+
+ 
+Commen s Close
+
+ 
+04/07/2025
+
+
+
+ 
+Da es Tex 
+
+ 
+Submi ei her elec ronic or wri en commen s on he draf guidance by April 7, 2025 o ensure ha he Agency considers your commen on his draf guidance before i begins work on he final version of he guidance.
+
+ 
+
+
+
+
+Published Con en - Documen Da es
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Table of Con en s
+
+
+
+
+Enhanced Con en - Table of Con en s
+
+
+
+ 
+
+ This able of con en s is a naviga ional ool, processed from he
+ headings wi hin he legal ex of Federal Regis er documen s.
+ This repe i ion of headings o form in ernal naviga ion links
+ has no subs an ive legal effec .
+ 
+
+
+ 
+
+
+
+AGENCY:
+
+
+
+
+ACTION:
+
+
+
+
+SUMMARY:
+
+
+
+
+DATES:
+
+
+
+
+ADDRESSES:
+
+
+
+
+FOR FURTHER INFORMATION CONTACT:
+
+
+
+
+SUPPLEMENTARY INFORMATION:
+
+
+
+
+I. Background
+
+
+
+
+II. O her Considera ions
+
+
+
+
+III. Elec ronic Access
+
+
+
+
+IV. Paperwork Reduc ion Ac of 1995
+
+
+
+
+
+
+
+
+Enhanced Con en - Table of Con en s
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+Public Commen s
+
+
+
+
+Enhanced Con en - Public Commen s
+
+
+
+
+ 
+
+
+
+
+ 
+
+ Commen s are no longer being accep ed.
+ See 
+DATES
+ for de ails.
+ 
+
+
+
+
+
+Enhanced Con en - Public Commen s
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Regula ions.gov Da a
+
+
+
+
+Enhanced Con en - Regula ions.gov Da a
+
+
+
+ 
+
+
+ 
+
+ FederalRegis er.gov re rieves relevan informa ion abou his documen 
+ from Regula ions.gov o provide users wi h addi ional con ex . This
+ informa ion is no par of he official Federal Regis er documen .
+ 
+
+
+ 
+
+
+ 
+Ar ificial In elligence-Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions; Draf Guidance for Indus ry and Food and Drug Adminis ra ion S aff; Availabili y
+
+ 
+
+ 
+Docke ID
+
+ 
+
+ 
+FDA-2024-D-4488
+
+ 
+
+
+ 
+Suppor ing Documen s
+
+
+ 
+No suppor ing documen s available
+
+ 
+
+
+
+
+Enhanced Con en - Regula ions.gov Da a
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Sharing
+
+
+
+
+Enhanced Con en - Sharing
+
+
+
+ 
+
+ 
+Shor er Documen URL
+
+ 
+
+ 
+h ps://www.federalregis er.gov/d/2024-31543
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+Email
+
+ 
+
+ 
+
+ Email his documen o a friend
+ 
+
+ 
+
+ 
+
+
+
+
+Enhanced Con en - Sharing
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+Prin 
+
+
+
+
+Enhanced Con en - Prin 
+
+
+
+ 
+
+ 
+
+Prin his documen 
+
+
+ 
+
+
+
+
+Enhanced Con en - Prin 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Documen S a is ics
+
+
+
+
+Enhanced Con en - Documen S a is ics
+
+
+
+
+ 
+
+ Documen page views are upda ed periodically hroughou he day and are
+ cumula ive coun s for his documen . Coun s are subjec o sampling,
+ reprocessing and revision (up or down) hroughou he day.
+ 
+
+
+ 
+
+ 
+Page views
+
+ 
+
+ 4,757
+ as of
+ 12/15/2026 a 4:15 pm EST
+ 
+
+ 
+
+
+
+
+Enhanced Con en - Documen S a is ics
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+O her Forma s
+
+
+
+
+Enhanced Con en - O her Forma s
+
+
+
+ 
+
+ This documen is also available in he following forma s:
+ 
+
+
+ 
+
+ 
+JSON
+
+ 
+
+ 
+Normalized a ribu es and me ada a
+
+ 
+
+ 
+XML
+
+ 
+
+ 
+Original full ex XML
+
+ 
+
+ 
+MODS
+
+ 
+
+ 
+Governmen Publishing Office me ada a
+
+ 
+
+ 
+
+
+ 
+
+ More informa ion and documen a ion can be found in our
+ 
+developer ools pages
+.
+ 
+
+
+
+
+Enhanced Con en - O her Forma s
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+Public Inspec ion
+
+
+
+
+Public Inspec ion
+
+
+
+ 
+
+ 
+
+ This 
+PDF
+ is FR Doc. 2024-31543 as i appeared on Public Inspec ion on
+ 01/06/2025 a 8:45 am.
+ 
+
+
+ 
+
+ I was viewed
+ 3
+ imes while on Public Inspec ion.
+ 
+
+
+ 
+
+ If you are using public inspec ion lis ings for legal research, you
+ should verify he con en s of he documen s agains a final, official
+ edi ion of he Federal Regis er. 
+Only official edi ions of he
+ Federal Regis er provide legal no ice of publica ion o he public and judicial no ice
+ o he cour s under 
+44 U.S.C. 1503 & 1507
+.
+
+ Learn more 
+here
+.
+ 
+
+ 
+
+
+
+
+Public Inspec ion
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+Published Documen : 2024-31543 (90 FR 1154)
+
+
+
+This documen has been published in he 
+Federal Regis er
+. Use he PDF linked in he documen sidebar for he official elec ronic forma .
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+Documen Headings
+
+
+
+
+
+ Documen headings vary by documen ype bu may con ain
+ he following:
+ 
+
+
+
+
+
+ he agency or agencies ha issued and signed a documen 
+ 
+
+
+
+ he number of he CFR i le and he number of each par 
+ he documen amends, proposes o amend, or is direc ly
+ rela ed o
+ 
+
+
+
+ he agency docke number / agency in ernal file number
+ 
+
+
+
+ he RIN which iden ifies each regula ory ac ion lis ed in
+ he Unified Agenda of Federal Regula ory and Deregula ory
+ Ac ions
+ 
+
+
+
+
+
+ See he
+ 
+
+ Documen Draf ing Handbook
+ 
+
+ for more de ails.
+ 
+
+
+
+
+
+
+
+
+
+
+Depar men of Heal h and Human Services
+
+
+Food and Drug Adminis ra ion
+
+
+
+[Docke No. FDA-2024-D-4488]
+
+
+
+
+
+
+
+
+
+ 
+AGENCY:
+
+ 
+Food and Drug Adminis ra ion, HHS.
+
+ 
+
+
+
+ 
+ACTION:
+
+ 
+No ice of availabili y.
+
+ 
+
+
+
+ 
+SUMMARY:
+
+ 
+The Food and Drug Adminis ra ion (FDA or Agency) is announcing he availabili y of he draf guidance en i led “Ar ificial In elligence Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions.” This draf guidance, when finalized, will provide recommenda ions regarding he con en s of marke ing submissions for devices ha include ar ificial in elligence (AI)-enabled device sof ware func ions including documen a ion and informa ion ha will suppor FDA's evalua ion of safe y and effec iveness. To suppor he developmen of appropria e documen a ion for FDA's assessmen of he device, his draf guidance also proposes recommenda ions for he design, developmen , and implemen a ion of AI-enabled devices ha sponsors may wish o consider using hroughou he o al produc lifecycle (TPLC). This draf guidance is no final nor is i for implemen a ion a his ime.
+
+ 
+
+
+
+ 
+DATES:
+
+ 
+Submi ei her elec ronic or wri en commen s on he draf guidance by April 7, 2025 o ensure ha he Agency considers your commen on his draf guidance before i begins work on he final version of he guidance.
+
+ 
+
+
+
+ 
+ADDRESSES:
+
+ 
+You may submi commen s on any guidance a any ime as follows:
+
+ 
+Elec ronic Submissions
+
+
+Submi elec ronic commen s in he following way:
+
+ 
+
+ 
+
+
+Federal eRulemaking Por al: 
+h ps://www.regula ions.gov
+.
+
+ Follow he ins ruc ions for submi ing commen s. Commen s submi ed elec ronically, including a achmen s, o 
+ 
+
+h ps://www.regula ions.gov
+
+
+ will be pos ed o he docke unchanged. Because your commen will be made public, you are solely responsible for ensuring ha your commen does no include any confiden ial informa ion ha you or a hird par y may no wish o be pos ed, such as medical informa ion, your or anyone else's Social Securi y number, or confiden ial business informa ion, such as a manufac uring process. Please no e ha if you include your name, con ac informa ion, or o her informa ion ha iden ifies you in he body of your commen s, ha informa ion will be pos ed on 
+ 
+
+h ps://www.regula ions.gov
+.
+
+
+
+
+If you wan o submi a commen wi h confiden ial informa ion ha you do no wish o be made available o he public, submi he commen as a wri en/paper submission and in he manner de ailed (see “Wri en/Paper Submissions” and “Ins ruc ions”).
+
+ 
+
+ 
+Wri en/Paper Submissions
+
+
+Submi wri en/paper submissions as follows:
+
+ 
+
+ 
+
+
+Mail/Hand Delivery/Courier (for wri en/paper submissions):
+
+ Docke s Managemen S aff (HFA-305), Food and Drug Adminis ra ion, 5630 Fishers Lane, Rm. 1061, Rockville, MD 20852.
+ 
+
+
+For wri en/paper commen s submi ed o he Docke s Managemen S aff, FDA will pos your commen , as well as any a achmen s, excep for informa ion submi ed, marked and iden ified, as confiden ial, if submi ed as de ailed in “Ins ruc ions.”
+
+ 
+
+ 
+
+ 
+Ins ruc ions:
+
+ All submissions received mus include he Docke No. FDA-2024-D-4488 for “Ar ificial In elligence-Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions.” Received commen s will be placed in he docke and, excep for hose submi ed as “Confiden ial Submissions,” publicly viewable a 
+ 
+
+h ps://www.regula ions.gov
+
+
+ or a he Docke s Managemen S aff be ween 9 a.m. and 4 p.m., Monday hrough Friday, 240-402-7500.
+ 
+
+ 
+
+ 
+Confiden ial Submissions—To submi a commen wi h confiden ial informa ion ha you do no wish o be made publicly available, submi your commen s only as a wri en/paper submission. You should submi wo copies o al. One copy will include he informa ion you claim o be confiden ial wi h a heading or cover no e ha s a es “THIS DOCUMENT CONTAINS CONFIDENTIAL INFORMATION.” The Agency will review his copy, including he claimed confiden ial informa ion, in i s considera ion of commen s. The second copy, which will have he claimed confiden ial informa ion redac ed/blacked ou , will be available for public viewing and pos ed on
+
+h ps://www.regula ions.gov
+.
+
+ Submi bo h copies o he Docke s Managemen S aff. If you do no wish your name and con ac informa ion o be made publicly available, you can provide his informa ion on he cover shee and no in he body of your commen s and you mus iden ify his informa ion as “confiden ial.” Any informa ion marked as “confiden ial” will no be disclosed excep in accordance wi h 
+21 CFR 10.20
+ and o her applicable disclosure law. For more informa ion abou FDA's pos ing of commen s o public docke s, see 
+80 FR 56469
+, Sep ember 18, 2015, or access he informa ion a : 
+ 
+
+h ps://www.govinfo.gov/​con en /​pkg/​FR-2015-09-18/​pdf/​2015-23389.pdf
+.
+
+
+
+ 
+
+ 
+
+ 
+Docke :
+
+ For access o he docke o read background documen s or he elec ronic and wri en/paper commen s received, go o 
+ 
+
+h ps://www.regula ions.gov
+
+
+ and inser he docke number, found in bracke s in he heading of his documen , in o he “Search” box and follow he promp s and/or go o he Docke s Managemen S aff, 5630 Fishers Lane, Rm. 1061, Rockville, MD 20852, 240-402-7500.
+ 
+
+
+You may submi commen s on any guidance a any ime (see 
+21 CFR 10.115(g)(5)
+).
+
+
+
+ An elec ronic copy of he guidance documen is available for download from he in erne . See he 
+ 
+SUPPLEMENTARY INFORMATION
+
+ sec ion for informa ion on elec ronic access o he guidance. Submi wri en reques s for a single hard copy of he draf guidance documen en i led “Ar ificial In elligence-Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions” o he Office of Policy, Cen er for Devices and Radiological Heal h, Food and Drug Adminis ra ion, 10903 New Hampshire Ave., Bldg. 66, Rm. 5431, Silver Spring, MD 20993-0002. Send one self-addressed adhesive label o assis ha office in processing your reques .
+ 
+
+
+
+
+
+ 
+FOR FURTHER INFORMATION CONTACT:
+
+ 
+
+ Sonja Fulmer, Cen er for Devices and Radiological Heal h, Food and Drug Adminis ra ion, 10903 New Hampshire Ave., Bldg. 66, Rm. 5536, Silver Spring, MD 20993-0002, 240-402-5979; or James Myers, Cen er for Biologics Evalua ion and Research, Food and Drug Adminis ra ion, 10903 New Hampshire Ave., Bldg. 71, Rm. 7301, Silver Spring, MD 20993, 240-402-7911; or Cen er for Drug Evalua ion and Research, Food and Drug Adminis ra ion, 10903 New Hampshire 
+ 
+
+
+ (
+
+
+
+ prin ed page 1155)
+ 
+
+
+
+
+
+
+
+ Ave., Hillandale Bldg., 4 h Floor, Silver Spring, MD 20993-0002, 301-796-3400.
+ 
+
+ 
+
+
+
+ 
+
+ 
+SUPPLEMENTARY INFORMATION:
+
+ 
+I. Background
+
+ 
+
+ FDA has long promo ed a TPLC approach o oversigh of medical devices, including AI-enabled devices, and has commi ed o developing guidances and resources for such an approach. Some recen effor s include developing guiding principles for good machine learning prac ice (GMLP) and ransparency for machine learning-enabled devices o help promo e safe, effec ive, and high-quali y machine learning models; and a public workshop on fos ering a pa ien -cen ered approach o AI-enabled devices, including discussion of device ransparency for users. This draf guidance in ends o con inue hese effor s, by proposing recommenda ions ailored o a TPLC approach for AI-enabled devices. This draf guidance, when finalized, will provide recommenda ions regarding he con en s of marke ing submissions for devices ha include AI-enabled device sof ware func ions including documen a ion and informa ion ha will suppor FDA's evalua ion of safe y and effec iveness. The recommenda ions reflec a comprehensive approach o he managemen of risk hroughou he device TPLC. To suppor he developmen of appropria e documen a ion for FDA's assessmen of he device, his draf guidance also proposes recommenda ions for he design, developmen , and implemen a ion of AI-enabled devices ha manufac urers may wish o consider using hroughou he TPLC. This draf guidance, when finalized, also will include FDA's curren hinking on s ra egies o address ransparency and bias hroughou he TPLC of AI-enabled devices, including by collec ing evidence o evalua e whe her a device benefi s all relevan demographic groups (
+ 
+e.g.,
+
+ race, e hnici y, sex, and age) similarly, o help ensure ha hese devices remain safe and effec ive for heir in ended use. These in erconnec ed considera ions are impor an hroughou he TPLC and should be incorpora ed from he earlies s ages of device developmen hrough decommission o help design ransparency in o he device. Finally, his draf guidance proposes recommenda ions ha address he performance of AI-enabled devices in he pos marke se ing.
+ 
+
+ 
+This draf guidance is being issued consis en wi h FDA's good guidance prac ices regula ion (
+21 CFR 10.115
+). The draf guidance, when finalized, will represen he curren hinking of FDA on “Ar ificial In elligence Enabled Device Sof ware Func ions: Lifecycle Managemen and Marke ing Submission Recommenda ions.” I does no es ablish any righ s for any person and is no binding on FDA or he public. You can use an al erna ive approach if i sa isfies he requiremen s of he applicable s a u es and regula ions.
+
+ 
+II. O her Considera ions
+
+ 
+The recommenda ions discussed wi hin he documen are based upon FDA's experience wi h reviewing a diversi y of AI-enabled devices and curren regula ory science research. However, FDA unders ands ha he developmen of AI is an evolving field, wi h exper s from many differen sec ors ha can con ribu e o he developmen of AI-enabled devices. FDA reques s public commen from all in eres ed s akeholders on he following i ems:
+
+ 
+ 
+
+ 
+How well he proposed recommenda ions align wi h he AI lifecycle.
+
+ 
+The adequacy of he recommended documen a ion o be included in a marke ing submission o address concerns ha may be raised wi h AI-enabled devices ha use emerging echnology, such as genera ive AI.
+
+ 
+The proposed approach o performance moni oring, including use of a performance moni oring plan as a means of risk mi iga ion for AI-enabled devices.
+
+ 
+The proposed approach o he ype of informa ion ha should be conveyed o users abou AI-enabled devices, including he example model card.
+
+ 
+
+ 
+ 
+III. Elec ronic Access
+
+ 
+
+ Persons in eres ed in ob aining a copy of he draf guidance may do so by downloading an elec ronic copy from he in erne . A search capabili y for all Cen er for Devices and Radiological Heal h guidance documen s is available a 
+ 
+
+h ps://www.fda.gov/​medical-devices/​device-advice-comprehensive-regula ory-assis ance/​guidance-documen s-medical-devices-and-radia ion-emi ing-produc s
+.
+
+ This guidance documen is also available a 
+ 
+
+h ps://www.regula ions.gov
+, 
+h ps://www.fda.gov/​regula ory-informa ion/​search-fda-guidance-documen s
+
+, or 
+ 
+
+h ps://www.fda.gov/​vaccines-blood-biologics/​guidance-compliance-regula ory-informa ion-biologics
+.
+
+ Persons unable o download an elec ronic copy of “Ar ificial In elligence Enabled Device Sof ware Func ions: Lifecycle Managemen and Premarke Submission Recommenda ions” may send an email reques o 
+ 
+
+CDRH-Guidance@fda.hhs.gov
+
+
+ o receive an elec ronic copy of he documen . Please use he documen number GUI00007028 and comple e i le o iden ify he guidance you are reques ing.
+ 
+
+ 
+IV. Paperwork Reduc ion Ac of 1995
+
+ 
+While his guidance con ains no new collec ion of informa ion, i does refer o previously approved FDA collec ions of informa ion. The previously approved collec ions of informa ion are subjec o review by he Office of Managemen and Budge (OMB) under he Paperwork Reduc ion Ac of 1995 (
+44 U.S.C. 3501-3521
+). The collec ions of informa ion in he following able have been approved by OMB:
+
+ 
+
+
+
+
+
+
+
+
+21 CFR par ; guidance; or FDA form
+
+
+Topic
+
+
+OMB con rol No.
+
+
+
+
+
+
+
+
+
+807, subpar E
+
+
+Premarke no ifica ion
+
+
+0910-0120
+
+
+
+
+
+
+814, subpar s A hrough E
+
+
+Premarke approval
+
+
+0910-0231
+
+
+
+
+
+
+814, subpar H
+
+
+Humani arian Use Devices; Humani arian Device Exemp ion
+
+
+0910-0332
+
+
+
+
+
+
+812
+
+
+Inves iga ional Device Exemp ion
+
+
+0910-0078
+
+
+
+
+
+
+860, subpar D
+
+
+De Novo classifica ion process
+
+
+0910-0844
+
+
+
+
+
+
+“Reques s for Feedback and Mee ings for Medical Device Submissions: The Q-Submission Program”
+
+
+Q-submissions and Early Payor Feedback Reques Programs for Medical Devices
+
+
+0910-0756
+
+
+
+
+
+
+820
+
+
+Curren Good Manufac uring Prac ice (CGMP); Quali y Sys em (QS) Regula ion
+
+
+0910-0073
+
+
+
+
+
+
+800, 801, 809, and 830
+
+
+Medical Device Labeling Regula ions; Unique Device Iden ifica ion
+
+
+0910-0485
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ (
+
+
+
+ prin ed page 1156)
+ 
+
+
+
+
+
+
+
+ 
+Da ed: December 27, 2024.
+
+ 
+Kimberlee Trzeciak,
+
+ 
+Depu y Commissioner for Policy, Legisla ion, and In erna ional Affairs.
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+
+[
+FR Doc. 2024-31543
+ Filed 1-6-25; 8:45 am]
+
+
+BILLING CODE 4164-01-P
+
+
+
+
+ 
+
+
+
+
+Published Documen : 2024-31543 (90 FR 1154)
+
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+Home
+
+ 
+
+ 
+
+Home
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Sec ions
+
+ 
+
+ 
+
+Money
+
+
+ 
+
+Environmen 
+
+
+ 
+
+World
+
+
+ 
+
+Science & Technology
+
+
+ 
+
+Business & Indus ry
+
+
+ 
+
+Heal h & Public Welfare
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Browse
+
+ 
+
+ 
+
+Agencies
+
+
+ 
+
+Topics (CFR Indexing Terms)
+
+
+ 
+
+Da es
+
+
+ 
+
+Public Inspec ion
+
+
+ 
+
+Execu ive Orders
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Search
+
+ 
+
+ 
+
+Documen Search
+
+
+ 
+
+Advanced Documen Search
+
+
+ 
+
+Public Inspec ion Search
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Reader Aids
+
+ 
+
+ 
+
+Office of he Federal Regis er Announcemen s
+
+
+ 
+
+Using FederalRegis er.Gov
+
+
+ 
+
+Unders anding he Federal Regis er
+
+
+ 
+
+Recen Si e Upda es
+
+
+ 
+
+Federal Regis er & CFR S a is ics
+
+
+ 
+
+Videos & Tu orials
+
+
+ 
+
+Developer Resources
+
+
+ 
+
+Governmen Policy and OFR Procedures
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+My FR
+
+ 
+
+ 
+
+My Clipboard
+
+
+ 
+
+My Subscrip ions
+
+
+ 
+
+My Commen s
+
+
+ 
+
+Sign In
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Informa ion
+
+ 
+
+ 
+
+Abou This Si e
+
+
+ 
+
+Legal S a us
+
+
+ 
+
+Con ac Us
+
+
+ 
+
+Privacy
+
+
+ 
+
+Accessibili y
+
+
+ 
+
+FOIA
+
+
+ 
+
+No Fear Ac 
+
+
+ 
+
+Con inui y Informa ion
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+Si e Feedback

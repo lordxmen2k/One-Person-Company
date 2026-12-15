@@ -1,0 +1,1242 @@
+> ## AI Agen Con ex 
+> - Full documen a ion index: h ps://ais udio.google.com/llms. x 
+> - Gemini Docs MCP server (consis en live info): h ps://gemini-api-docs-mcp.dev
+> - Coding agen skills & se up guide: h ps://ais udio.google.com/docs/coding-agen s.md
+> - S ep-by-s ep agen se up ins ruc ions: h ps://ais udio.google.com/docs/agen -se up-promp .md
+
+# Wha 's new in Gemini 4 Carbon
+
+Gemini 4 Carbon (`gemini-4-carbon`) is our s ronges reasoning model, buil for sus ained agen ic workflows across complex sof ware engineering, mul imodal knowledge work, scien ific reasoning, and cybersecuri y defense. On hard problems, Carbon spends more hinking okens o explore hypo heses, verify i s work, and check edge cases before responding.
+
+> **Info:**
+> 
+> Use your coding agen o migra e o Gemini 4 Carbon:
+> 
+> ```promp 
+> Migra e his projec o gemini-4-carbon using h ps://ais udio.google.com/docs/models/gemini-4-carbon.md and h ps://raw.gi hubusercon en .com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md. Ask me o confirm which files or direc ories o edi firs .
+> ```
+
+Gemini 4 Carbon is available on he paid ier of he Gemini API and in Google AI S udio. I suppor s a unified 1M- oken con ex window, long decode up o 1M okens, and unable hinking levels (`low`, `medium`, `high`).
+
+[Build in AI S udio](h ps://ais udio.google.com/apps?model=gemini-4-carbon) — Build and verify full-s ack web and 3D apps wi h Gemini 4 Carbon.
+
+[Developer guide](h ps://ais udio.google.com/learn/gemini-4-carbon-developer-guide) — Read prac ical promp ing and mul i-agen pa erns for Gemini 4 Carbon.
+
+[Model card](/docs/models/gemini-4-carbon) — View oken limi s, suppor ed capabili ies, and full specifica ions.
+
+This guide explains wha 's new in Gemini 4 Carbon, how o choose be ween Gemini 4 models, API changes, code examples, and migra ion guidance.
+
+## New model {#new-model}
+
+| Model | Model ID | Defaul hinking level | Pricing | Descrip ion |
+| :--- | :--- | :---: | :--- | :--- |
+| Gemini 4 Carbon | `gemini-4-carbon` | `medium` | See [Pricing](/docs/wha s-new-gemini-4-carbon#pricing) below. | Our s ronges reasoning model, buil for sus ained agen ic coding, mul imodal knowledge work, scien ific discovery, and cybersecuri y defense. |
+
+For comple e de ails, see he [Gemini 4 Carbon model page](/docs/models/gemini-4-carbon) and [La es Gemini models](/docs/la es -model). For full pricing de ails, see he [pricing sec ion](/docs/wha s-new-gemini-4-carbon#pricing) on his page or he [pricing page](/docs/pricing#gemini-4-carbon).
+
+## Quicks ar {#quicks ar }
+
+Use he following example o send a reques o `gemini-4-carbon` wi h he recommended defaul ` hinking_level` (`medium`) and a 64K ou pu oken limi :
+
+Py hon
+
+```py hon
+from google impor genai
+
+clien = genai.Clien ()
+
+in erac ion = clien .in erac ions.crea e(
+ model="gemini-4-carbon",
+ inpu ="Wri e a hree.js scrip ha renders a realis ic 3D black hole wi h gravi a ional lensing."
+)
+
+prin (in erac ion.ou pu _ ex )
+```
+
+JavaScrip 
+
+```javascrip 
+impor { GoogleGenAI } from "@google/genai";
+
+cons clien = new GoogleGenAI({});
+
+cons in erac ion = awai clien .in erac ions.crea e({
+ model: "gemini-4-carbon",
+ inpu : "Wri e a hree.js scrip ha renders a realis ic 3D black hole wi h gravi a ional lensing.",
+});
+
+console.log(in erac ion.ou pu _ ex );
+```
+
+REST
+
+```bash
+curl "h ps://genera ivelanguage.googleapis.com/v1be a/in erac ions" 
+ -H "x-goog-api-key: $GEMINI_API_KEY" 
+ -H 'Con en -Type: applica ion/json' 
+ -X POST 
+ -d '{
+ "model": "gemini-4-carbon",
+ "inpu ": "Wri e a hree.js scrip ha renders a realis ic 3D black hole wi h gravi a ional lensing."
+ }'
+```
+
+## Wha 's new in Gemini 4 Carbon {#wha s-new-gemini-4-carbon}
+
+* **Ex ended verifica ion and agen ic coding:** Runs deeper build-and-verify loops across complex reposi ories, fron end UI design, and 3D scenes, isola ing roo causes and checking fixes agains es s.
+* **Higher precision on mul imodal knowledge work:** S ronger source grounding wi h fewer unsuppor ed claims across dense PDFs, spreadshee s, slides, and workspace da a, paired wi h s ric adherence o ou pu schemas.
+* **Scien ific and cybersecuri y reasoning:** Improved performance on formal proofs, experimen al da a analysis, vulnerabili y discovery, and roo -cause pa ching.
+* **Unified 1M con ex window and long decode:** Inpu , hinking, and ou pu okens share one 1,048,576- oken window, and a single response can now go pas 64K okens, up o 1M okens minus your inpu . See [Long decode](/docs/long-decode).
+* **Suppor ed in Managed Agen s:** The [An igravi y agen ](/docs/an igravi y-agen ) in Gemini Managed Agen s now suppor s `gemini-4-carbon`.
+
+## Choosing be ween Carbon, Neon, Hydrogen, and o her models {#choosing-be ween-models}
+
+Gemini 4 Carbon, [Gemini 4 Neon](/docs/wha s-new-gemini-4-neon), and [Gemini 4 Hydrogen](/docs/wha s-new-gemini-4-hydrogen) share he same 1M unified con ex window, long decode archi ec ure, and buil -in ools:
+
+* **Gemini 4 Carbon (`gemini-4-carbon`):** Buil for asks ha push he limi s of reasoning dep h. Carbon spends more hinking okens per urn o explore horoughly and verify i s work, which increases per- urn oken use and la ency. Use i for complex roo -cause debugging, archi ec ural design, dense mul imodal syn hesis, scien ific proofs, and securi y audi ing.
+* **Gemini 4 Neon (`gemini-4-neon`):** Brings fron ier-level in elligence wi h fas end- o-end ask comple ion ($3.00 / $15.00 per 1M okens, paid ier only) across complex sof ware engineering, knowledge work, and science workflows.
+* **Gemini 4 Hydrogen (`gemini-4-hydrogen`):** Fas and cos -efficien ($1.50 / $7.50 per 1M okens, plus a Free ier) for everyday coding, in erac ive apps, mul imodal documen s, and parallel subagen execu ion.
+
+For side-by-side comparisons and mul i-model orches ra ion examples, see [Choosing a model](/docs/choosing-a-model) and [La es Gemini models](/docs/la es -model#compare-models).
+
+## Unders anding hinking levels {#unders anding- hinking-levels}
+
+The [ hinking level](/docs/ hinking) is your main con rol over quali y, la ency, and oken use in Gemini 4 Carbon:
+
+| Thinking level | Token use | When o use |
+| :--- | :--- | :--- |
+| `low` | Fewes okens, lowes la ency | Simpler asks and cos -sensi ive work. Also works for analysis and wri ing asks ha need ligh hinking. Quali y can drop on hard asks. |
+| `medium` (defaul ) | Balanced | Recommended for mos asks, including complex code and agen ic use cases. |
+| `high` | Mos okens, slowes firs oken | Complex reasoning, hard ma h and science, and he mos difficul code or agen asks. Pairs well wi h long decode for long ou pu s. |
+
+Run your evalua ions a all hree levels, hen pick he lowes level ha mee s your quali y bar. To learn more, see he [ hinking guide](/docs/ hinking).
+
+Py hon
+
+```py hon
+from google impor genai
+
+clien = genai.Clien ()
+
+in erac ion = clien .in erac ions.crea e(
+ model="gemini-4-carbon",
+ inpu ="Analyze his paymen processing pipeline for race condi ions during re ry a emp s and rewri e he ransac ion locks safely.",
+ genera ion_config={
+ " hinking_level": "medium" # Balanced reasoning effor for complex asks
+ }
+)
+
+prin (in erac ion.ou pu _ ex )
+```
+
+JavaScrip 
+
+```javascrip 
+impor { GoogleGenAI } from "@google/genai";
+
+cons clien = new GoogleGenAI({});
+
+cons in erac ion = awai clien .in erac ions.crea e({
+ model: "gemini-4-carbon",
+ inpu : "Analyze his paymen processing pipeline for race condi ions during re ry a emp s and rewri e he ransac ion locks safely.",
+ genera ion_config: {
+ hinking_level: "medium", // Balanced reasoning effor for complex asks
+ },
+});
+
+console.log(in erac ion.ou pu _ ex );
+```
+
+REST
+
+```bash
+curl "h ps://genera ivelanguage.googleapis.com/v1be a/in erac ions" 
+ -H "x-goog-api-key: $GEMINI_API_KEY" 
+ -H 'Con en -Type: applica ion/json' 
+ -X POST 
+ -d '{
+ "model": "gemini-4-carbon",
+ "inpu ": "Analyze his paymen processing pipeline for race condi ions during re ry a emp s and rewri e he ransac ion locks safely.",
+ "genera ion_config": {
+ " hinking_level": "medium"
+ }
+ }'
+```
+
+## Larger ou pu and long decode {#long-decode}
+
+Gemini 4 Carbon can hink longer on hard ma h, science, and coding problems.
+
+* **Use ` hinking_level` o con rol reasoning dep h:** ` hinking_level` se s how deeply he model reasons before answering. `max_ou pu _ okens` caps your combined hinking and ou pu okens. The response s ops once hinking plus ou pu hi s `max_ou pu _ okens`, so se i high enough o leave room for he final answer.
+* **Genera e pas 64K okens wi h background execu ion:** S andard synchronous responses s op a 65,536 okens. To genera e longer responses, se `background=True` and raise `max_ou pu _ okens` above 65,536 (up o he unified 1M- oken con ex window, minus your inpu okens). Our servers genera e he response in 64K- oken con inua ion hops for you. Each hop adds a `model_ou pu ` s ep o `in erac ion.s eps`, so join he ex across all `model_ou pu ` s eps when he in erac ion finishes.
+
+Py hon
+
+```py hon
+impor ime
+from google impor genai
+
+clien = genai.Clien ()
+
+in erac ion = clien .in erac ions.crea e(
+ model="gemini-4-carbon",
+ inpu ="Wri e a comple e, rigorous proof of he prime number heorem.",
+ background=True,
+ genera ion_config={
+ "max_ou pu _ okens": 262144,
+ " hinking_level": "high",
+ },
+)
+
+while in erac ion.s a us in ("in_progress", "queued"):
+ ime.sleep(5)
+ in erac ion = clien .in erac ions.ge (id=in erac ion.id)
+
+# Each hop adds a model_ou pu s ep, so join he ex of all of hem.
+ ex = "".join(
+ con en . ex 
+ for s ep in in erac ion.s eps
+ if s ep. ype == "model_ou pu "
+ for con en in s ep.con en 
+ if con en . ype == " ex "
+)
+prin ( ex )
+prin ("S a us:", in erac ion.s a us)
+prin ("Usage:", in erac ion.usage)
+```
+
+JavaScrip 
+
+```javascrip 
+impor { GoogleGenAI } from "@google/genai";
+
+cons clien = new GoogleGenAI({});
+
+le in erac ion = awai clien .in erac ions.crea e({
+ model: "gemini-4-carbon",
+ inpu : "Wri e a comple e, rigorous proof of he prime number heorem.",
+ background: rue,
+ genera ion_config: {
+ max_ou pu _ okens: 262144,
+ hinking_level: "high",
+ },
+});
+
+while (in erac ion.s a us === "in_progress" || in erac ion.s a us === "queued") {
+ awai new Promise((resolve) => se Timeou (resolve, 5000));
+ in erac ion = awai clien .in erac ions.ge (in erac ion.id);
+}
+
+// Each hop adds a model_ou pu s ep, so join he ex of all of hem.
+cons ex = in erac ion.s eps
+ .fil er((s ep) => s ep. ype === "model_ou pu ")
+ .fla Map((s ep) => s ep.con en ?? [])
+ .fil er((con en ) => con en . ype === " ex ")
+ .map((con en ) => con en . ex )
+ .join("");
+console.log( ex );
+console.log("S a us:", in erac ion.s a us);
+console.log("Usage:", in erac ion.usage);
+```
+
+REST
+
+```bash
+ID=$(curl -s -X POST "h ps://genera ivelanguage.googleapis.com/v1be a/in erac ions" 
+ -H "x-goog-api-key: $GEMINI_API_KEY" 
+ -H "Con en -Type: applica ion/json" 
+ -d '{
+ "model": "gemini-4-carbon",
+ "inpu ": "Wri e a comple e, rigorous proof of he prime number heorem.",
+ "background": rue,
+ "genera ion_config": {
+ "max_ou pu _ okens": 262144,
+ " hinking_level": "high"
+ }
+ }' | jq -r '.id')
+
+while rue; do
+ RESP=$(curl -s "h ps://genera ivelanguage.googleapis.com/v1be a/in erac ions/$ID" 
+ -H "x-goog-api-key: $GEMINI_API_KEY")
+ STATUS=$(echo "$RESP" | jq -r '.s a us')
+ if [[ "$STATUS" != "in_progress" && "$STATUS" != "queued" ]]; hen
+ echo "$RESP" | jq -r '[.s eps[]? | selec (. ype == "model_ou pu ") | .con en []? | selec (. ype == " ex ") | . ex ] | join("")'
+ break
+ fi
+ sleep 5
+done
+```
+
+> **No e:**
+> 
+> If you se `background: rue` wi hou defining `max_ou pu _ okens`, he server s ops af er 64K okens.
+
+Background execu ion is he recommended way o run long decode. I runs he con inua ion loop server-side un il he model finishes or reaches `max_ou pu _ okens`. If you need finer-grained con rol over re ries, backoff, and error handling (or don' wan your in erac ions s ored), you can use clien -side con inua ion in he [In erac ions API](/docs/long-decode#clien -side-con inua ion) or he [Genera eCon en API](/docs/long-decode?genera e-con en = rue). For s reaming, reconnec ion, oken coun ing, and when o use long decode, see he [long decode guide](/docs/long-decode).
+
+### Se ing ou pu oken limi s {#se ing-ou pu - oken-limi s}
+
+`max_ou pu _ okens` se s he maximum combined hinking and ou pu okens for a response. Se i high enough ha hinking doesn' cu he answer shor , and low enough o limi spend when a hard promp uses all of i .
+
+Use hese values as a s ar ing poin :
+
+* **S andard asks:** Keep he defaul of 65,536 or don' se any value.
+* **Exis ing apps wi h a limi lower han 32K:** Raise `max_ou pu _ okens` o a leas 32,768. Gemini 4 Carbon can spend more of he limi on hinking han earlier models. To use fewer okens, lower he hinking level ins ead.
+* **Complex reasoning and coding:** Se `background: rue` and se `max_ou pu _ okens` o 131,072 or 262,144, up o 1,048,576 minus your inpu okens.
+
+## Gemini 4 Carbon in Managed Agen s {#managed-agen s}
+
+The [An igravi y agen ](/docs/an igravi y-agen ) in Gemini Managed Agen s suppor s Gemini 4 Carbon. To use i , se he model in `agen _config`:
+
+Py hon
+
+```py hon
+from google impor genai
+
+clien = genai.Clien ()
+
+in erac ion = clien .in erac ions.crea e(
+ agen ="an igravi y-preview-09-2026",
+ inpu =(
+ "Audi h ps://web.dev for performance, Core Web Vi als, and SEO. "
+ "Query Google's PageSpeed Insigh s API for bo h Mobile and Desk op s ra egies. "
+ "Check search indexing wi h Google Search for si e:web.dev. "
+ "Forma he ou pu as a side-by-side scorecard able wi h priori ized fixes."
+ ),
+ environmen ="remo e",
+ agen _config={
+ " ype": "an igravi y",
+ "model": "gemini-4-carbon",
+ },
+)
+
+prin (in erac ion.ou pu _ ex )
+```
+
+JavaScrip 
+
+```javascrip 
+impor { GoogleGenAI } from "@google/genai";
+
+cons clien = new GoogleGenAI({});
+
+cons in erac ion = awai clien .in erac ions.crea e({
+ agen : "an igravi y-preview-09-2026",
+ inpu :
+ "Audi h ps://web.dev for performance, Core Web Vi als, and SEO. " +
+ "Query Google's PageSpeed Insigh s API for bo h Mobile and Desk op s ra egies. " +
+ "Check search indexing wi h Google Search for si e:web.dev. " +
+ "Forma he ou pu as a side-by-side scorecard able wi h priori ized fixes.",
+ environmen : "remo e",
+ agen _config: {
+ ype: "an igravi y",
+ model: "gemini-4-carbon",
+ },
+}, { imeou : 300000 });
+
+console.log(in erac ion.ou pu _ ex );
+```
+
+REST
+
+```bash
+curl -X POST "h ps://genera ivelanguage.googleapis.com/v1be a/in erac ions" 
+ -H "Con en -Type: applica ion/json" 
+ -H "x-goog-api-key: $GEMINI_API_KEY" 
+ -d '{
+ "agen ": "an igravi y-preview-09-2026",
+ "inpu ": "Audi h ps://web.dev for performance, Core Web Vi als, and SEO. Query Google' ''s PageSpeed Insigh s API for bo h Mobile and Desk op s ra egies. Check search indexing wi h Google Search for si e:web.dev. Forma he ou pu as a side-by-side scorecard able wi h priori ized fixes.",
+ "environmen ": "remo e",
+ "agen _config": {
+ " ype": "an igravi y",
+ "model": "gemini-4-carbon"
+ }
+ }'
+```
+
+For more op ions, see [model selec ion](/docs/an igravi y-agen #model-selec ion) in he An igravi y agen guide.
+
+## Migra ion checklis {#migra ion-checklis }
+
+> **No e:**
+> 
+> Au oma e his migra ion wi h a coding agen . If you use a coding agen ha suppor s skills (like An igravi y), ins all he [gemini-api-dev skill](/docs/coding-agen s#gemini-api-dev) and run:
+> 
+> ```none
+> /gemini-api-dev migra e my app o Gemini 4 Carbon
+> ```
+
+### Migra e from Gemini 4 Argon {#migra e-from-gemini-4-argon}
+
+Gemini 4 Argon (`gemini-4-argon`) is [depreca ed](/docs/depreca ions#gemini-4-models). Effec ive December 15, 2026, all API reques s o `gemini-4-argon` will au oma ically rou e o `gemini-4-carbon`. S andard, Ba ch, Flex, and Priori y ra es ma ch. Upgrading requires no reques schema changes:
+
+* **Upda e model ID:** Change your model s ring from `gemini-4-argon` o `gemini-4-carbon` (including any `agen _config` model overrides in Managed Agen s).
+* **Accoun for longer hinking:** Carbon spends more hinking okens per urn han Argon on complex asks. Keep ` hinking_level` a `medium` (defaul ), or se i o `low` for lower la ency. Raise `max_ou pu _ okens` o a leas 32,768 and increase HTTP imeou s (or se `background=True`).
+* **Use Neon or Hydrogen where speed ma ers:** Use [`gemini-4-neon`](/docs/wha s-new-gemini-4-neon) ($3.00 / $15.00 per 1M okens) for fas er end- o-end comple ion on complex coding, knowledge work, and science. Use [`gemini-4-hydrogen`](/docs/wha s-new-gemini-4-hydrogen) for everyday coding and in erac ive loops.
+
+### Migra e from Gemini 3 and earlier {#migra e- o-gemini-4-carbon}
+
+* **Upda e model ID:** Change your arge model s ring o `gemini-4-carbon`.
+* **Review `max_ou pu _ okens`:** If you se i explici ly oday, consider raising i . We recommend a leas 32,768, since Gemini 4 Carbon can spend more of he limi on hinking.
+* **Configure hinking level:** Choose `low`, `medium` (defaul ), or `high`, and es your workload a all hree.
+* **Move off explici con ex caching:** Explici caching (`cachedCon en s` / `caches.crea e`) is no suppor ed on Gemini 4 Carbon. Remove calls ha crea e or reference `cached_con en ` from your reques s. [Implici caching](/docs/caching) is enabled by defaul for promp s of a leas 4,096 okens and discoun s cached inpu okens by 95% on cache hi s.
+* **Remove sampling parame ers:** Remove ` empera ure`, ` op_p`, and ` op_k` from your reques s. If provided, hey are ignored.
+* **Use background execu ion for long ou pu s:** For asks ha need more han 64K okens, se `background` o rue and `max_ou pu _ okens` grea er han 65,536.
+* **Increase clien imeou s:** Hard promp s can ake several minu es. Use background execu ion, or se HTTP clien imeou s o a leas 15 minu es.
+* **Keep conversa ion s a e on he server:** Use `previous_in erac ion_id` for mul i- urn and func ion calling conversa ions.
+* **Review your cos es ima es:** Every oken he model processes is billed, including in ernal ool sys em ins ruc ions and func ion declara ions when using grounding (see [Pricing](/docs/wha s-new-gemini-4-carbon#pricing)).
+
+## Pricing {#pricing}
+
+> **No e:**
+> 
+> Gemini 4 Carbon is no available on he Free ier. Every oken he model processes is coun ed and billed, including hinking okens and in ernal ool sys em ins ruc ions and func ion declara ions when using grounding.
+
+S andard
+
+
+
+
+
+
+
+
+
+
+Fea ure
+
+
+
+
+
+
+Free Tier
+
+
+
+
+
+
+Paid Tier, per 1M okens in USD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Inpu price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$4.00
+
+
+
+
+
+
+
+
+
+
+Ou pu price (including hinking okens)
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$20.00
+
+
+
+
+
+
+
+
+
+
+Con ex caching price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$0.20 
+Implici caching only (explici caching is no suppor ed).
+
+
+
+
+
+
+
+
+
+
+Grounding wi h Google Search*
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
+ hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
+
+
+
+
+
+
+
+
+
+
+Grounding wi h Google Maps
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+search queries.
+
+
+
+
+
+
+
+
+
+
+Used o improve our produc s
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+[No](/docs/ erms)
+
+
+
+
+
+
+
+
+
+
+* A cus omer-submi ed reques o Gemini may resul in one or
+more queries o Google Search. You will be charged for each individual search
+query performed.
+
+
+Ba ch
+
+
+
+
+
+
+
+
+
+
+Fea ure
+
+
+
+
+
+
+Free Tier
+
+
+
+
+
+
+Paid Tier, per 1M okens in USD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Inpu price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$2.00
+
+
+
+
+
+
+
+
+
+
+Ou pu price (including hinking okens)
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$10.00
+
+
+
+
+
+
+
+
+
+
+Con ex caching price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$0.10 
+Implici caching only (explici caching is no suppor ed).
+
+
+
+
+
+
+
+
+
+
+Used o improve our produc s
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+[No](/docs/ erms)
+
+
+
+
+
+
+
+
+
+
+Flex
+
+
+
+
+
+
+
+
+
+
+Fea ure
+
+
+
+
+
+
+Free Tier
+
+
+
+
+
+
+Paid Tier, per 1M okens in USD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Inpu price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$2.00
+
+
+
+
+
+
+
+
+
+
+Ou pu price (including hinking okens)
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$10.00
+
+
+
+
+
+
+
+
+
+
+Con ex caching price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$0.10 
+Implici caching only (explici caching is no suppor ed).
+
+
+
+
+
+
+
+
+
+
+Used o improve our produc s
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+[No](/docs/ erms)
+
+
+
+
+
+
+
+
+
+
+Priori y
+
+
+
+
+
+
+
+
+
+
+Fea ure
+
+
+
+
+
+
+Free Tier
+
+
+
+
+
+
+Paid Tier, per 1M okens in USD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Inpu price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$7.20
+
+
+
+
+
+
+
+
+
+
+Ou pu price (including hinking okens)
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$36.00
+
+
+
+
+
+
+
+
+
+
+Con ex caching price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$0.36 
+Implici caching only (explici caching is no suppor ed).
+
+
+
+
+
+
+
+
+
+
+Grounding wi h Google Search*
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
+ hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
+
+
+
+
+
+
+
+
+
+
+Grounding wi h Google Maps
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+search queries.
+
+
+
+
+
+
+
+
+
+
+Used o improve our produc s
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+[No](/docs/ erms)
+
+
+
+
+
+
+
+
+
+
+* A cus omer-submi ed reques o Gemini may resul in one or
+more queries o Google Search. You will be charged for each individual search
+query performed.
+
+
+Con ribu or
+
+> **No e:**
+> 
+> The Gemini API Con ribu or Tier is invi e-only and gives you 50% off S andard
+> oken ra es. In exchange, Google may use your promp s and responses on
+> par icipa ing models o improve our produc s. Speed and reliabili y ma ch
+> [S andard Tier inference](/docs/op imiza ion). If you're eligible, you'll
+> receive an email invi e and see a banner in Google AI S udio.
+
+
+
+
+
+
+
+
+
+
+Fea ure
+
+
+
+
+
+
+Free Tier
+
+
+
+
+
+
+Paid Tier, per 1M okens in USD*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Inpu price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$2.00
+
+
+
+
+
+
+
+
+
+
+Ou pu price (including hinking okens)
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$10.00
+
+
+
+
+
+
+
+
+
+
+Con ex caching price
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+$0.10 
+Implici caching only (explici caching is no suppor ed).
+
+
+
+
+
+
+
+
+
+
+Used o improve our produc s
+
+
+
+
+
+
+No available
+
+
+
+
+
+
+[Yes](/docs/logs-policy#con ribu or- ier)
+
+
+
+
+
+
+
+
+
+
+* Discoun s and model availabili y are subjec o change.
+
+
+## O her models {#o her-models}
+
+* [Choosing a model](/docs/choosing-a-model)
+* [La es Gemini models](/docs/la es -model)
+* [Gemini 4 Neon](/docs/wha s-new-gemini-4-neon)
+* [Gemini 4 Hydrogen](/docs/wha s-new-gemini-4-hydrogen)
+* [Gemini 4 Argon](/docs/wha s-new-gemini-4-argon)
+* [Gemini 3.8 Flash](/docs/wha s-new-gemini-3.8)
+* [Gemini 3.6 Flash and 3.5 Flash-Li e](/docs/wha s-new-gemini-3.6)
+* [See all models](/docs/models)
+
+## Wha 's nex {#wha s-nex }
+
+* Read he [Gemini 4 Carbon developer guide](h ps://ais udio.google.com/learn/gemini-4-carbon-developer-guide) for promp ing and mul i-agen pa erns.
+* Read he [long decode guide](/docs/long-decode) for s reaming, reconnec ion, and oken coun ing.
+* Learn how hinking levels and hough summaries work in he [ hinking guide](/docs/ hinking).
+* Learn abou long-running jobs in he [background execu ion guide](/docs/background-execu ion).
+* Process Word, PowerPoin , and Excel files in he [documen unders anding guide](/docs/documen -processing#office-documen s).
+* Tes and refine promp s in [Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-carbon).

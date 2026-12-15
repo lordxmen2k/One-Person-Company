@@ -1,0 +1,792 @@
+> ## AI Agen Con ex 
+> - Full documen a ion index: h ps://ais udio.google.com/llms. x 
+> - Gemini Docs MCP server (consis en live info): h ps://gemini-api-docs-mcp.dev
+> - Coding agen skills & se up guide: h ps://ais udio.google.com/docs/coding-agen s.md
+> - S ep-by-s ep agen se up ins ruc ions: h ps://ais udio.google.com/docs/agen -se up-promp .md
+
+# Billing
+
+This guide provides an overview of differen Gemini API billing op ions,
+explains how o enable billing and moni or usage, and provides answers o
+frequen ly asked ques ions (FAQs) abou billing.
+
+## Abou billing and iers {#abou -billing}
+
+Billing for he Gemini API is based on your paymen his ory.
+
+| Usage ier | [Prepay](/docs/billing#prepay) qualifica ion | [Pos pay](/docs/billing#pos pay) qualifica ion | [Billing ier cap](/docs/billing#spend-caps) |
+| :--- | :--- | :--- | :--- |
+| **Free** | [Ac ive projec ](/docs/api-key#google-cloud-projec s) or free rial; some projec s need [verifica ion](/docs/verifica ion) | Same as Prepay | N/A |
+| **Tier 1** | [Se up billing](/docs/billing#se up-billing) and add a leas $5 o your Prepay balance | [Se up and link an ac ive billing accoun ](/docs/billing#se up-billing) | $250 |
+| **Tier 2** | Add $100 o al o your Prepay balance (no wai ing period) | Paid $100 + 3 days from firs successful paymen | $2,000 |
+| **Tier 3** | Add $1,000 o al o your Prepay balance (no wai ing period) | Paid $1,000 + 30 days from firs successful paymen | $20,000 - $100,000+ |
+
+New accoun s begin on he Free Tier, which allows access o
+[cer ain models](/docs/pricing) in he Gemini API and AI S udio,
+up o he models' free ier [ra e limi s](h ps://ais udio.google.com/ra e-limi ).
+
+To publish your apps direc ly from Build mode, eligible accoun s can use
+ he **Google Cloud S ar er Tier**. This ier le s you publish up o 10
+full-s ack apps wi hou se ing up a Google Cloud projec or billing accoun .
+See [Publish your app in Google AI S udio](/docs/ais udio-deploying#s ar er- ier-eligibili y) for
+eligibili y de ails and refer o he [Google Cloud S ar er Tier documen a ion](h ps://docs.cloud.google.com/docs/s ar er- ier) for more informa ion.
+
+To access higher ra e limi s, use advanced models, and ensure your promp s and
+responses are **no ** used o improve Google produc s*,
+you can
+[link a billing accoun ](/docs/billing#se up-billing) and [Prepay](/docs/billing#prepay) o move o he
+Paid Tiers.
+On Prepay, upgrades o Tiers 2 and 3 are based on o al credi s added o your
+Prepay balance (manual purchases and au o-reloads, minus any chargebacks or
+reversals). Credi s coun as soon as he paymen clears. You don' need o spend
+ hem firs , and here is no wai ing period. On Pos pay, you move o higher iers
+based on cumula ive Google Cloud paymen s and ime since your firs successful
+paymen . To reques an unlimi ed or cus om ier wi h higher limi s,
+[submi a reques ](h ps://docs.google.com/forms/d/e/1FAIpQLSdiP6BWJyNNN65lnwnlOr-5Kv0MOFp0jLQyqi_ixVCfddqWBw/viewform).
+
+Tiers, ra e limi s, and billing accoun caps are all de ermined a he [billing
+accoun ](/docs/billing#cloud-billing) level.
+
+* *En erprise-grade da a privacy: For more informa ion on
+da a use
+for paid services, see he [Terms of Service](/docs/ erms#da a-use-paid).*
+
+## Se up billing o access he Paid Tier {#se up-billing}
+
+You can crea e a projec and se up billing, or impor an exis ing projec , o
+upgrade o he Paid Tier in [Google AI S udio](h ps://ais udio.google.com/projec s).
+Upgrading from he Free Tier o he Paid Tier means linking a billing accoun 
+and [prepaying](/docs/billing#prepay) o add a minimum of $5 (or equivalen in o her
+currencies) of credi s o your accoun .
+
+1. Go o he AI S udio [API keys](h ps://ais udio.google.com/api-keys) page,
+ [Projec s](h ps://ais udio.google.com/projec s) page, or anywhere you see
+ **Se up billing** bu on in AI S udio.
+
+ * New users will have a [projec and API key](/docs/api-key#google-cloud-projec s) crea ed for hem by defaul .
+
+ * If you need a new key, click [**Crea e API key**](h ps://ais udio.google.com/api-keys)
+ and follow he dialog o add a key-projec pair o he able.
+
+
+2. Find he Free Tier projec you wan o upgrade o he Paid Tier, and click
+ **Se up billing** under he *Billing Tier* column.
+
+3. If you've never se up a Google billing accoun before:
+
+ * You'll be asked o selec your coun ry o agree o he Terms of Service.
+ * Then, fill in or confirm your con ac informa ion and paymen me hod o con inue.
+
+4. If you have se up Google billing accoun s in he pas :
+
+ * You'll be asked o choose from your exis ing billing accoun s.
+ * If you don' wan o use any of your exis ing accoun s, click **Add new
+ billing accoun ** and fill in or confirm your con ac informa ion and
+ paymen me hod o con inue.
+
+5. Nex , you will ei her be:
+
+ * Asked o prepay a minimum of $5 o comple e billing
+ se up (meaning your accoun is au o-assigned o he [Prepay](/docs/billing#prepay)
+ billing plan),
+
+ * Given he choice be ween [Prepay](/docs/billing#prepay) and [Pos pay](/docs/billing#pos pay)
+ billing plans for your accoun .
+
+ * Assigned o a [Pos pay](/docs/billing#pos pay) billing plan for an in ermediary period
+ un il he new Prepay sys em propaga es o all users (s ar ing March 23,
+ 2026).
+
+
+6. Af er prepaying or selec ing Pos pay, your accoun se up is comple e.
+
+
+### Upgrade o he nex paid ier {#reques -an-upgrade}
+
+If you're already on a paid ier and mee he [cri eria](/docs/billing#abou -billing)
+for he nex ier, your accoun upgrades au oma ically (subjec o
+[processing imes](/docs/billing#processing- imes)). On [Prepay](/docs/billing#prepay),
+upgrades o Tiers 2 and 3 happen wi h no wai ing period once your o al Prepay
+credi purchases reach $100 or $1,000 and he paymen clears, even before you
+spend he credi s. To reques an unlimi ed or cus om ier wi h higher limi s,
+[submi a reques ](h ps://docs.google.com/forms/d/e/1FAIpQLSdiP6BWJyNNN65lnwnlOr-5Kv0MOFp0jLQyqi_ixVCfddqWBw/viewform).
+
+## Verify billing s a us {#verify-billing}
+
+Af er you have [linked a billing accoun ](/docs/billing#se up-billing) o your projec , you
+can moni or i s s a us on he
+[AI S udio Billing page](h ps://ais udio.google.com/billing). Unlike he free
+ ier, paid ier s a us is dynamic; while your usage ier is de ermined by your
+accoun his ory, he Gemini API will only serve reques s if you have a
+posi ive [Prepay](/docs/billing#prepay) credi balance.
+
+On he [Projec s](h ps://ais udio.google.com/projec s) page, you'll be able o
+see your projec 's ier and billing plan under he *Billing Tier* column. Any
+billing s a us ac ions you may need o ake for a projec display in he
+*Billing Tier* or *S a us* columns:
+
+* "***Se up billing***" if he projec doesn' have a billing accoun a ached.
+
+* "***Se up Prepay***" if he projec does have a billing accoun a ached, bu 
+ is required o use a [Prepay](/docs/billing#prepay) billing plan ha needs o be se up.
+
+* "***No credi s***" if he billing accoun is required o purchase
+ credi s bu he Prepay paymen s accoun isn' se up or he available credi 
+ balance is deple ed.
+
+
+Click any of he messages o proceed wi h he necessary ac ions.
+
+## Moni or usage {#moni or-usage}
+
+You can moni or your usage of he Gemini API in
+[Google AI S udio](h ps://ais udio.google.com/usage) in **Dashboard** >
+**Usage**.
+
+## Billing plans {#billing-plans}
+
+Billing plans for he Gemini API and AI S udio fall in o wo ca egories ha 
+de ermine when you pay for usage: Prepay and Pos pay. You can check your
+assigned billing plan and manage paymen me hods on he
+[AI S udio Billing](h ps://ais udio.google.com/billing) page.
+
+Impor an : Prepay and Pos pay billing plans s ar aking effec 
+**March 23, 2026**.
+
+* Accoun s ha preda e he in roduc ion of Prepay and Pos pay billing plans
+ will be evalua ed and assigned a plan or offered he choice be ween plans.
+
+* Accoun s crea ed af er he effec ive da e migh no be immedia ely affec ed;
+ you may be assigned a Pos pay accoun ini ially, and be swi ched o Prepay
+ once he new billing plan sys em is fully released. See
+ [Migra e o prepay](/docs/billing#migra e- o-prepay) for de ails.
+
+* If you have a prepay billing accoun , you mus add funds o your accoun 
+ before you can use promo ional Cloud Credi s. Af er adding funds, your
+ promo ional credi s will be consumed firs before your prepaid funds.
+
+
+### Prepay {#prepay}
+
+In he Prepay billing plan, you purchase credi s owards your prepay balance in
+advance of your Gemini API usage, and your API usage cos s are deduc ed from
+your Prepay credi balance in [near real- ime](/docs/billing#processing- imes).
+You can prepay by [adding credi s](/docs/billing#buy-credi s) in o your accoun , or se ing
+up [au o-reload](/docs/billing#au o-reload). Af er credi s are purchased, unused credi s
+expire af er 12 mon hs and are [non-refundable](/docs/billing#refunds), excep af er
+[swi ching o a Pos pay accoun ](/docs/billing#pos pay).
+
+When your Prepay credi balance on he billing accoun hi s $0, all API keys in
+all projec s linked o ha billing accoun will s op working simul aneously.
+Reques s hen fail wi h an [HTTP 402 Paymen 
+Required](/docs/api-errors) error un il you add credi s.
+Prepay credi s apply only o Gemini API usage cos s; you can' use
+ hem o pay for o her Google Cloud services.
+
+> No e: Prepay billing is subjec o overages during he approxima ely 10 minu e
+> billing pipeline la ency. Long-running asks like
+> [ba ch mode](/docs/ba ch-api) and agen s may con inue o consume
+> credi s beyond your balance before he sys em can process and hal usage.
+
+New users defaul o he Prepay billing plan. Projec s ha pre-da e he
+in roduc ion of Prepay and Pos pay billing plans may need o [upda e heir
+projec 's billing de ails](/docs/billing#verify-billing) before con inuing o use he Gemini
+API.
+
+*No e ha Prepay is no available for [Invoiced (or Offline)](h ps://docs.cloud.google.com/billing/docs/concep s#billing_accoun _ ypes)
+accoun s.*
+
+#### Add Prepay o an exis ing Pos pay accoun {#adding-prepay- o-pos pay}
+
+If your exis ing Cloud Billing accoun uses a **Pos pay** plan, you can add **Prepay**
+capabili ies o purchase credi s in advance. These prepay credi s le you use
+ he Gemini API wi hou crea ing a new Cloud Billing accoun .
+
+During he se up o add **Prepay** o an exis ing accoun , you are
+presen ed wi h a manda ory confirma ion screen explaining ha your selec ed
+Cloud Billing accoun will be modified.
+
+The sys em mus modify your accoun s a e *before* you submi your prepaymen .
+Therefore, canceling he process af er confirming he modifica ion bu before
+comple ing he prepaymen se up migh resul in emporary service disrup ions
+for projec s already linked o ha Cloud Billing accoun . Ensure you are ready
+ o comple e he prepaymen process before confirming he ransi ion. If you
+encoun er issues, see [Services disrup ed af er canceling a **Prepay**
+se up](h ps://docs.cloud.google.com/billing/docs/in-produc -billing-se up#prepay-issue).
+
+If you are eligible and manually swi ch from a **Prepay** cycle o a **Pos pay**
+cycle, any remaining prepay credi balance is au oma ically refunded o he
+original paymen me hod used for he prepaymen . However, if you close your
+Cloud Billing accoun for any o her reason, any remaining prepay
+credi s are forfei ed and aren' refunded.
+
+#### Buy credi s {#buy-credi s}
+
+You can manually purchase credi s in advance of your Gemini API usage o load
+ hem in o your Prepay accoun credi balance.
+
+To purchase credi s, go o he [AI S udio Billing](h ps://ais udio.google.com/billing) page and selec **Buy credi s**.
+The minimum purchase is $5. The maximum amoun of credi s you can prepay for is
+$5,000.
+
+> No e: Prepay users mus [purchase Prepaid credi s](/docs/billing#buy-credi s) before hey can
+> use any Google Cloud credi s ha are eligible for he Gemini API. Once you have
+> an ac ive Prepay credi balance, eligible Google Cloud credi s are consumed
+> before your Prepay credi balance. When your Prepay credi balance on he
+> billing accoun hi s $0, Google Cloud credi s will no longer be consumed.
+
+#### Au o reload {#au o-reload}
+
+Au o-reload is an op ional fea ure ha au oma ically ops up your Prepay credi 
+balance when i 's running low. This is useful o preven service in errup ions.
+
+You can se up au o reload and see your au o-reload s a us in he *Available
+credi s* card on he [AI S udio Billing](h ps://ais udio.google.com/billing)
+page. Click **Se up au o-reload** or
+**Manage au o-reload** o se your paymen me hod, reload amoun , and he
+minimum balance ha riggers a reload paymen .
+
+#### Mon hly au o-charge limi {#mon hly-au o-charge-limi }
+
+The mon hly au o-charge limi is available o Prepay users
+and helps preven unexpec ed cos s from frequen au oma ic credi reloads.
+Use his fea ure o se a maximum limi for au oma ic credi reloads wi hin
+a single billing cycle. Once he o al amoun of au oma ic reloads in a billing
+cycle reaches his limi , he sys em disables au o-reload un il he s ar of he
+nex mon h. One- ime paymen s you ini ia e manually don' coun agains his
+limi .
+
+To se he mon hly au o-charge limi when au o-reload is enabled:
+
+1. Go o he [AI S udio Billing](h ps://ais udio.google.com/billing) page.
+2. Click **Manage au o-reload**.
+3. Expand he **Mon hly Limi ** sec ion and en er he maximum mon hly limi for au o-reloads.
+4. Click **Save**.
+
+### Pos pay {#pos pay}
+
+In he Pos pay billing plan, your Cloud Billing accoun accrues cos s and you
+are au oma ically charged a he end of he mon h, or when your cos s reach an
+[au oma ically assigned spend cap](/docs/billing# ier-spend-caps) based on your accoun ier.
+The paymen is charged o he paymen me hod a ached o your Pos pay paymen s
+accoun , which you can manage on he [AI S udio Billing](h ps://ais udio.google.com/billing) page.
+On he **Billing** page you'll be able o view your balance, due da es,
+and pas paymen s, as well as make paymen s and manage paymen me hods.
+
+When [se ing up billing](/docs/billing#se up-billing) for a new projec , if you are eligible
+for Pos pay, you will have he op ion o choose be ween Prepay and Pos pay in
+ he [billing se up](/docs/billing#se up-billing) dialogue.
+
+Af er you swi ch a Cloud Billing accoun o use he Pos pay billing plan, all
+projec s linked o ha billing accoun are swi ched o he Pos pay plan. You
+can move an eligible accoun o Prepay by following he s eps in [Migra e o prepay](/docs/billing#migra e- o-prepay). You can also
+move a projec o a billing accoun wi h a differen billing plan o change
+ he charging cycle for ha projec ; visi he Cloud documen a ion on [managing
+billing for projec s](h ps://docs.cloud.google.com/billing/docs/how- o/modify-projec ).
+
+You can learn more abou he Pos pay charging cycle in he [Cloud Billing guide](h ps://docs.cloud.google.com/billing/docs/how- o/billing-cycle).
+
+### Migra e o prepay {#migra e- o-prepay}
+
+Google AI S udio is ransi ioning developer accoun s from Pos pay o Prepay billing for Gemini API usage. This change applies only o he Gemini API; o her Google Cloud services linked o your billing accoun remain on Pos pay.
+
+Swi ch o Prepay and add credi s before he cu over da e in your accoun no ice o avoid service in errup ions. Accoun s ha use only Free Tier fea ures do no need o ake ac ion.
+
+To swi ch an exis ing Pos pay accoun o Prepay:
+
+1. Go o he [AI S udio Billing](h ps://ais udio.google.com/billing) page.
+
+2. Selec **Swi ch o Prepay** for your billing accoun .
+
+3. [Purchase credi s](/docs/billing#buy-credi s) (minimum $5) o load your s ar ing balance.
+
+
+To preven service in errup ions af er swi ching, configure [au o-reload](/docs/billing#au o-reload) o op up your credi balance when i runs low.
+
+## Spend caps {#spend-caps}
+
+The Gemini API suppor s mon hly spend caps a bo h he billing accoun ier and
+projec levels. These con rols are designed o pro ec your accoun from
+unexpec ed overages, and he ecosys em o ensure service availabili y.
+
+*No e ha spend caps are no available for [Invoiced (or Offline)](h ps://docs.cloud.google.com/billing/docs/concep s#billing_accoun _ ypes)
+accoun s.*
+
+### Projec spend caps {#projec -spend-caps}
+
+Experimen al: The fea ure is experimen al and limi ed in scope. You are subjec 
+ o overages for around a 10 minu e la ency period.
+
+You can se your own [projec -level](/docs/api-key#google-cloud-projec s) spend caps in AI S udio.
+This is useful if you have mul iple projec s under he same billing
+accoun and wan o ensure each has access o enough of he cumula ive spending
+limi .
+
+Accoun s wi h he projec edi or, owner, or admin [roles](h ps://docs.cloud.google.com/iam/docs/roles-overview) can se spend caps per
+projec in AI S udio on he [Spend](h ps://ais udio.google.com/spend) page
+under **Mon hly spend cap** > **Edi spend cap**.
+
+For de ails on he specific Google Cloud IAM permissions required o view or edi spend caps and billing informa ion in AI S udio, see he [AI S udio roubleshoo ing guide](/docs/ roubleshoo -ai-s udio#iam-permissions).
+
+If you [move a projec o a differen billing accoun ](h ps://docs.cloud.google.com/billing/docs/how- o/modify-projec #change_ he_billing_accoun _for_a_projec ),
+any spend cap you already se for ha projec will persis , bu any accumula ed
+spend will rese o $0 for he new billing cycle.
+
+Long-running asks like [ba ch mode](/docs/ba ch-api) comple ions and
+agen sessions may incur overages beyond your projec spend cap.
+
+Billing da a processing imes can be delayed in AI S udio, up o around 10
+minu es. You may experience overages beyond your projec cap if billing da a
+hasn' processed before more charges are accrued.
+
+### Billing accoun ier spend caps {# ier-spend-caps}
+
+Each [ ier](/docs/billing#abou -billing) has a maximum mon hly spend limi :
+
+| Usage ier | Spend cap |
+| :--- | :--- |
+| **Free** | N/A |
+| **Tier 1** | $250 |
+| **Tier 2** | $2,000 |
+| **Tier 3** | $20,000 - $100,000 |
+
+Mon hly usage caps are enforced for he Gemini API a he [billing accoun ](/docs/billing#cloud-billing) level. While defaul limi s are prese , you can [submi a
+reques ](h ps://docs.google.com/forms/d/e/1FAIpQLSdiP6BWJyNNN65lnwnlOr-5Kv0MOFp0jLQyqi_ixVCfddqWBw/viewform)
+for an unlimi ed ier cap or cus om higher limi s. To al spend is aggrega ed across all linked
+projec s ha have he Gemini API service enabled. Af er he cumula ive accoun 
+ o al reaches he ier limi , service is paused for all projec s linked o ha 
+billing accoun un il he s ar of he nex billing cycle ( he 1s of each
+mon h).
+
+#### Evalua e your billing accoun spend {#evalua e-spend}
+
+To evalua e your his orical mon hly spending o de ermine if he new [Billing
+Accoun ier spend caps](/docs/billing# ier-spend-caps) will impac your ongoing projec s,
+follow hese s eps:
+
+1. In he Google Cloud console, view your [Cloud Billing accoun Repor s](h ps://console.cloud.google.com/billing/repor s) page.
+
+ * If you have more han one billing accoun , a he promp , choose he Cloud
+ Billing accoun for which you'd like o view cos repor s.
+
+2. The repor defaul s o "Group by Service" in he "Curren mon h". You will
+ see **Gemini API** in he **Service** column and o al spend in he **Usage
+ cos ** column of he able.
+
+3. To see granular cos s limi ed o Gemini API usage, se he **Group by**
+ fil er o group by **SKU**, and he **Services** fil er o **Gemini API**.
+
+4. Adjus he **Time range by usage da e** fil er o your desired range o
+ evalua e your his orical spend in a period.
+
+
+## Processing imes {#processing- imes}
+
+Billing signals and upda es don' always happen in real ime.
+
+* **Credi usage**: Usage cos s are ypically drawn down from your balance
+ wi hin minu es.
+
+* **Paymen confirma ion**: While mos card paymen s are ins an , some forms
+ of paymen (like bank ransfers) may ake several days o clear. Services
+ only resume or upgrade af er he purchase of credi s is officially
+ confirmed.
+
+* **Tier upgrades**: Af er a qualifying Prepay credi purchase clears (on
+ Prepay) or once you mee he [upgrade cri eria](/docs/billing#abou -billing)
+ (on Pos pay), ier upgrades usually reflec wi hin 10 minu es. Chargebacks
+ or reversed paymen s reduce your qualifying Prepay o al and can rever your
+ accoun o a lower ier.
+
+* **To al Cos breakdown graphs**: The graphs showing your o al cos 
+ breakdown on bo h he [Billing](h ps://ais udio.google.com/billing) page
+ and he [Spend](h ps://ais udio.google.com/spend) page can ake up o 24
+ hours o upda e.
+
+
+Read he Cloud Billing guides on [charging cycle](h ps://docs.cloud.google.com/billing/docs/how- o/billing-cycle#delayed-billing)
+and [ ransac ion](h ps://docs.cloud.google.com/billing/docs/how- o/view-his ory#missing- ransac ions)
+la encies o learn more abou po en ial billing delays.
+
+## Refunds {#refunds}
+
+Refunds aren' allowed for **Prepay** billing accoun s, excep when swi ching
+accoun ypes.
+
+**When a Prepay accoun swi ches o he Pos pay accoun ype** (af er you
+mee he [cri eria](/docs/billing#abou -billing) and [manually upgrade](/docs/billing#pos pay)
+your accoun ), he Prepay accoun is closed and any remaining prepaid credi s
+are au oma ically refunded o he paymen me hod on file.
+
+If you [close](h ps://docs.cloud.google.com/billing/docs/how- o/close-or-reopen-billing-accoun #close-a-billing-accoun )
+your Prepay accoun for any reason o her han upgrading o Pos pay, any
+remaining prepaid credi s are forfei ed.
+
+Purchased credi s expire af er 1 year. Af er expira ion, credi s are forfei ed
+and can' be re rieved.
+
+**Pos pay** accoun s follow he [Google Cloud refund policy](h ps://docs.cloud.google.com/billing/docs/how- o/resolve-issues#reques _a_refund).
+
+## Cloud Billing accoun s {#cloud-billing}
+
+The Gemini API uses [Cloud Billing accoun s](h ps://cloud.google.com/billing/docs/concep s) for billing services, which you
+can [se up direc ly in AI S udio](/docs/billing#se up-billing).
+You can use AI S udio o rack spending, unders and cos s, and make paymen s.
+
+> No e: New users migh be gran ed a [$300 Welcome credi ](h ps://docs.cloud.google.com/billing/docs/in-produc -billing-se up#welcome-credi s)
+> in heir new Google Cloud Billing accoun s. If you opened your accoun 
+> **af er March 2, 2026**, you can' use hese credi s o pay for Gemini API and
+> AI S udio usage, bu you can use hem on [o her Google Cloud produc s](h ps://docs.cloud.google.com/free/docs/free-cloud-fea ures) in he
+> [Google Cloud console](h ps://console.cloud.google.com/).
+
+Tiers, ra e limi s, and billing accoun caps are all de ermined a he billing
+accoun level.
+
+### Projec s and API keys {#projec s-api-keys}
+
+All [projec s](/docs/api-key#google-cloud-projec s) linked o a Cloud
+Billing accoun inheri he billing accoun 's usage ier and associa ed ra e
+limi s and accoun caps. If you [change a projec ](h ps://docs.cloud.google.com/billing/docs/how- o/modify-projec #change_ he_billing_accoun _for_a_projec )
+from one billing accoun o ano her, i s ier, and subsequen ly ra e limi s and
+accoun caps, will swi ch o he ier of he new billing accoun .
+
+For Prepay accoun s, o al Prepay credi s added o he billing accoun (manual
+purchases and au o-reloads, minus any chargebacks or reversals) coun oward
+[ ier qualifica ions](/docs/billing#abou -billing) as soon as he paymen 
+clears, even before you spend he credi s. For Pos pay accoun s, cumula ive
+paymen s oward all Google Cloud produc s and ime since he firs successful
+paymen across all linked projec s coun oward ha billing accoun 's
+[ ier qualifica ions](/docs/billing#abou -billing).
+
+You can [unlink a projec ](h ps://docs.cloud.google.com/billing/docs/how- o/modify-projec #disable_billing_for_a_projec )
+from i s billing accoun o re urn o he free ier.
+
+[API keys](/docs/api-key) are creden ials genera ed inside a projec .
+They have no independen billing se ings; hey inheri he ier limi s and
+billing s a us of he projec . The cumula ive usage from all keys wi hin a
+projec coun s oward ha projec 's spend cap and he billing accoun 's o al
+spend.
+
+## Frequen ly asked ques ions {#faq}
+
+The following sec ions provide answers o frequen ly asked ques ions.
+
+### Wha am I billed for? {#wha -am-i-billed-for .hide-from- oc}
+
+Gemini API pricing is based on he following:
+
+- Inpu oken coun 
+- Ou pu oken coun 
+- Cached oken coun 
+- Cached oken s orage dura ion
+
+For pricing informa ion, see he [Pricing page](/docs/pricing).
+
+### Where can I view my quo a? {#where-can-i-view-my-quo a .hide-from- oc}
+
+You can view your quo a and sys em limi s in
+[AI S udio](h ps://ais udio.google.com/usage).
+
+### How do I move o a higher ra e limi ier, or reques more quo a? {#how-do-i-reques -more-quo a .hide-from- oc}
+
+You will au oma ically be gran ed more quo a when your accoun reaches he nex 
+[ ier requiremen s](/docs/ra e-limi s#usage- iers). Prepay accoun s upgrade o
+Tiers 2 and 3 au oma ically wi h no wai ing period once your o al Prepay credi 
+purchases reach $100 or $1,000 and he paymen clears, before you spend he
+credi s. For an unlimi ed ier or cus om higher limi s,
+[submi a reques ](h ps://docs.google.com/forms/d/e/1FAIpQLSdiP6BWJyNNN65lnwnlOr-5Kv0MOFp0jLQyqi_ixVCfddqWBw/viewform).
+
+### Can I use he Gemini API for free in EEA (including EU), he UK, and CH? {#is-Gemini-free-in-EEA-UK-CH .hide-from- oc}
+
+Yes, we make he free ier and paid ier available in [many regions](/docs/available-regions).
+
+### If I se up billing wi h he Gemini API, will I be charged for my Google AI S udio usage? {#is-AI-S udio-free .hide-from- oc}
+
+AI S udio usage remains free of charge unless users link a paid API key for
+access o paid fea ures.
+Once you link a paid API key as par of a paid projec in AI S udio, you will be
+charged for AI S udio usage for ha key. You can swi ch be ween Paid Tier
+projec s and Free Tier projec s as needed by using he respec ive API keys
+linked o each ype.
+
+### If I'm on he Free Tier, how do I upgrade o higher iers? {#how-do-i-upgrade .hide-from- oc}
+
+To access higher iers, you mus se up billing on your projec . Click [**Se up
+billing**](/docs/billing#se up-billing) in Google AI S udio. This will walk you hrough
+selec ing or crea ing a Cloud Billing accoun . If you are required o be on he
+prepaid billing model, he **Se up billing** process will guide you hrough he
+process o crea e your Prepay accoun ha is linked o your Cloud Billing
+accoun .
+
+### Can I use 1M okens in he free ier? {#can-i-use-1m- okens-for-free .hide-from- oc}
+
+The free ier for Gemini API differs based on he model selec ed. For now, you
+can ry he 1M oken con ex window in he following ways:
+
+- In Google AI S udio
+- Wi h free-of-charge plans for selec models
+- Wi h pos paid plans
+
+### Can I rever back o Free Tier af er I've upgraded o higher (paid) iers? {#rever - o-free .hide-from- oc}
+
+To downgrade o he Free Tier, you can [disable billing](h ps://docs.cloud.google.com/billing/docs/how- o/modify-projec #disable_billing_for_a_projec )
+on each of your projec s ha you wan o downgrade. Some projec s may need
+[projec verifica ion](/docs/verifica ion) before hey can use he Free Tier.
+
+### How can I calcula e he number of okens I'm using? {#coun - okens .hide-from- oc}
+
+Use he [`coun Tokens`](/api-reference/ okens/coun - okens)
+me hod o coun he number of okens. Refer o he [Tokens guide](/docs/ okens) o learn more abou okens.
+
+### If I sign up for my firs Cloud Billing accoun hrough AI S udio, will I s ill ge a Google Cloud Free Trial? {#free- rial- hrough-ais .hide-from- oc}
+
+When you sign up for your firs ever Cloud Billing accoun , your [Google Cloud
+Free Trial](h ps://docs.cloud.google.com/free/docs/free-cloud-fea ures#free- rial) s ar s
+and you are gran ed a $300 [Welcome credi ](h ps://docs.cloud.google.com/billing/docs/in-produc -billing-se up#welcome-credi s).
+However, hose credi s can' be used o pay for AI S udio usage. You can use he
+Welcome credi o pay for o her eligible services wi hin Google Cloud (no e ha 
+once hose credi s are consumed or expire (wi hin 90 days), any addi ional usage
+cos s are au oma ically billed o your es ablished form of paymen ).
+
+### Can I use my Google Cloud Welcome credi wi h he Gemini API? {#cloud-credi s .hide-from- oc}
+
+No, he Google Cloud [Welcome credi ](h ps://docs.cloud.google.com/billing/docs/in-produc -billing-se up#welcome-credi s)
+or free rial credi can' be used owards he Gemini API or AI S udio.
+
+If you were gran ed a Google Cloud welcome credi before hey became
+ineligible, you are allowed o spend your remaining credi s on he Gemini API
+and AI S udio up un il he credi s expire (af er 90 days).
+
+### Does he Google Cloud Free Trial apply o Gemini API usage? {#cloud-free- rial .hide-from- oc}
+
+No, s ar ing March 2026, Gemini API usage cos s are specifically excluded from
+ he [$300 Google Cloud Free Trial](h ps://docs.cloud.google.com/free/docs/free-cloud-fea ures#free- rial)
+program.
+
+### How do Google Cloud credi s work wi h Prepay? {#cloud-credi s-prepay .hide-from- oc}
+
+Prepay users mus firs [purchase Prepaid credi s](/docs/billing#buy-credi s) before any
+eligible Google Cloud credi s can be applied o Gemini API usage. Once you have
+an ac ive Prepay credi balance, Google Cloud credi s ha are eligible for he
+Gemini API are consumed before your Prepay credi balance. When your Prepay
+credi balance on he billing accoun hi s $0, Google Cloud credi s will no
+longer be consumed.
+
+No all Google Cloud credi s, such as he
+[Google Cloud Welcome credi ](/docs/billing#cloud-credi s), can be used owards Gemini API
+and AI S udio.
+
+### How is billing handled? {#how-is-billing-handled .hide-from- oc}
+
+Billing for he Gemini API is handled by he [Cloud billing](h ps://cloud.google.com/billing/docs/concep s) sys em. Learn abou he
+in-produc Cloud Billing se up in he [Cloud Billing documen a ion](h ps://docs.cloud.google.com/billing/docs/in-produc -billing-se up).
+
+### Am I charged for failed, blocked, or canceled reques s? {#am-i-charged-for-failed-reques s .hide-from- oc}
+
+Charges depend on how he reques ends.
+
+| Scenario | Inpu okens | Ou pu and hinking okens |
+| :--- | :--- | :--- |
+| HTTP 4xx or 5xx error (reques s ill coun s agains quo a) | No billed | No billed |
+| HTTP 200 wi h promp blocked (`promp Feedback.blockReason`, no candida es) | No billed | No billed |
+| HTTP 200 wi h `finishReason: SAFETY` | Billed (cached okens use he cached ra e) | No billed (or only earlier s reamed chunks) |
+| HTTP 200 wi h ano her non-s andard `finishReason` (unary or firs s reamed chunk) | No billed | No billed |
+| HTTP 200 wi h ano her non-s andard `finishReason` (af er earlier s reamed chunks) | Billed (cached okens use he cached ra e) | Only okens from earlier s reamed chunks |
+| Canceled s ream before he firs chunk | No billed | No billed |
+| Canceled s ream af er one or more chunks | May be billed | May be billed up o he las delivered chunk |
+
+Any `finishReason` o her han `STOP`, `MAX_TOKENS`, `CONTINUATION`, or `SAFETY` follows he non-s andard rows above. Examples include `PROHIBITED_CONTENT`, `RECITATION`, `MALFORMED_FUNCTION_CALL`, `MALFORMED_RESPONSE`, and `OTHER`.
+
+On a s opped s ream, you pay for `candida esTokenCoun ` and ` hough sTokenCoun ` from chunks delivered before he cu off. You don' pay for okens in he final s opped chunk. When you pay for inpu okens, `cachedCon en TokenCoun ` keeps he cached inpu ra e.
+
+> No e: On HTTP 200 responses wi h unbilled inpu , he API can s ill popula e `usageMe ada a`, including `promp TokenCoun `. The response does no include a field showing ha inpu okens had no charge.
+
+### Is `Ge Tokens` billed? {#is-ge okens-billed .hide-from- oc}
+
+Reques s o he `Ge Tokens` API are no billed, and hey don' coun agains 
+inference quo a.
+
+### How is my Google AI S udio da a handled if I have a paid API accoun ? {#paid-api-ai-s udio .hide-from- oc}
+
+Refer o he [Terms of service](/docs/ erms#paid-services) for de ails on
+how da a is handled when Cloud billing is enabled (see "How Google Uses Your
+Da a" under "Paid Services"). No e ha your Google AI S udio promp s are
+ rea ed under he same "Paid Services" erms so long as a leas 1 API projec 
+has billing enabled, which you can valida e on he
+[Gemini API key page](h ps://ais udio.google.com/api-keys) if you see any
+projec s marked as "Paid" under "Plan".
+
+### Wha is Prepaid billing and who is required o use he prepaid billing model? {#wha -is-prepaid .hide-from- oc}
+
+Prepaid billing allows users of Gemini API in AI S udio o pre-purchase credi s.
+S ar ing Mar 23, 2026, new users o AI S udio migh be required o be on he
+Prepaid billing plan. During he AI S udio [Se up Billing](/docs/billing#se up-billing)
+process, he UI will guide you hrough he billing se up flow and will indica e
+if you are required o prepay.
+
+### How do I purchase Prepay credi s, and is here a minimum amoun or maximum? {#purchase-prepay .hide-from- oc}
+
+You can [purchase credi s](/docs/billing#buy-credi s) on he AI S udio Billing page. During
+ he purchase process, he UI will provide he minimum pre-purchase amoun ha 
+is required for your region and ier level, as well as a maximum amoun ha can
+be in your accoun a one ime.
+
+### Can I configure my Prepay accoun o au oma ically purchase more credi s as needed? {#configure-au o-purchase .hide-from- oc}
+
+Yes, we recommend ha you configure [au o-reload](/docs/billing#au o-reload) in he AI
+S udio Billing se ings. You specify a " rigger" credi balance (e.g., "when my
+balance falls below $30") and a "reload value" (e.g., "add $100").
+
+### Can I limi he amoun of au oma ic reload charges? {#limi -au o-reload-charges .hide-from- oc}
+
+Yes, Prepay users can se a [Mon hly Au o-Charge Limi ](/docs/billing#mon hly-au o-charge-limi )
+wi hin he **Au o-Reload** widge . When he o al amoun of au oma ic reloads in
+a billing cycle reaches his limi , he sys em disables au o-reload un il he
+nex mon h. Manual credi purchases do no coun oward his limi .
+
+### Can I ge a refund for my unused credi s? {#refund-unused-credi s .hide-from- oc}
+
+All Prepaid API credi s expire af er 1 year and canno be refunded. Read he
+[refund policy for Prepay accoun s](/docs/billing#refunds).
+
+### Do my prepaid credi s expire? {#prepay-credi s-expire .hide-from- oc}
+
+Yes, credi s expire 12 mon hs af er heir purchase da e.
+
+### Wha happens when my prepaid credi balance hi s $0? {#zero-balance .hide-from- oc}
+
+All Gemini API services in all projec s paid for by ha Cloud Billing Prepay
+accoun will s op immedia ely o preven incurring more charges. Your projec s
+aren' au oma ically downgraded o he Free Tier.
+
+To res ore service a your curren Paid Tier level, you mus [purchase
+addi ional credi s](/docs/billing#buy-credi s). Af er you've purchased credi s, you should be
+able o use he Gemini API. No e ha here migh be a [delay](/docs/billing#processing- imes) while our sys ems upda e o reflec your credi balance.
+
+Op ionally, o downgrade o he Free Tier, you can [disable billing](h ps://docs.cloud.google.com/billing/docs/how- o/modify-projec #disable_billing_for_a_projec )
+on he projec s you wan o downgrade.
+
+### Why did my usage s op even hough my Prepay credi balance is grea er han $0? {#usage-s op .hide-from- oc}
+
+You may have hi he [usage limi ](/docs/billing# ier-spend-caps) for your curren ier.
+Usage limi s will increase au oma ically as you progress o higher iers. Your
+Gemini API AI S udio usage can also be impac ed due o [ he s a us of your
+Cloud Billing accoun ](/docs/billing#missed-paymen ).
+
+### Why is my Prepay accoun credi balance nega ive? {#nega ive-balance .hide-from- oc}
+
+Due o he complexi y of our billing and processing sys ems, here migh be
+[delays](/docs/billing#processing- imes) in our abili y o cu off usage af er you consume
+all of your credi s. This excess usage migh appear as a nega ive credi balance
+in your AI S udio billing dashboard. If his happens, your service is paused,
+and your nega ive balance will be deduc ed from your nex credi purchase.
+
+To avoid a pause in your Gemini API service, we recommend se ing up
+[au o-reload](/docs/billing#au o-reload) o au oma ically purchase more credi s when your
+credi balance falls below a value you specify.
+
+### Can I use my Prepay credi s for o her Google Cloud services, like Gemini En erprise Agen Pla form? {#o her-prepay .hide-from- oc}
+
+No, Prepay credi s are s ric ly locked o Gemini API usage. Any o her Google
+Cloud services you use (Compu e, S orage, Gemini En erprise Agen Pla form) are
+billed using he s andard
+[Cloud charging cycle](h ps://docs.cloud.google.com/billing/docs/how- o/billing-cycle).
+
+### Can I swi ch from Prepay o Pos pay billing? {#swi ch- o-pos paid .hide-from- oc}
+
+No, swi ching from a Prepay billing plan o a Pos pay billing plan is no suppor ed.
+
+### Can I swi ch from Pos pay o Prepay billing? {#swi ch- o-prepay .hide-from- oc}
+
+Yes, you can ransi ion an exis ing Pos pay accoun on he [AI S udio Billing](h ps://ais udio.google.com/billing) page. See [Migra e o prepay](/docs/billing#migra e- o-prepay) for ins ruc ions.
+
+### Wha happens o my Prepaid credi s if I swi ch o Pos pay? {#credi s-in-pos paid .hide-from- oc}
+
+When you upgrade o [Pos pay](/docs/billing#pos pay), Cloud Billing closes your Prepay
+paymen s accoun , urns off [au o-reload](/docs/billing#au o-reload), and au oma ically
+refunds any unused Prepay credi s o you (subjec o s andard refund processing
+ ime).
+
+### Where can I see my curren Prepay credi balance and ransac ion his ory? {#balance-his ory .hide-from- oc}
+
+All balance managemen and ransac ion his ory for he Gemini API mus be
+done direc ly wi hin he Google AI S udio Billing ab.
+
+### Why am I seeing "The billing accoun ype is inac ive or unsuppor ed"? {#eligible-accoun s .hide-from- oc}
+
+Paymen s in erac ions on he [AI S udio Billing page](h ps://ais udio.google.com/billing) may be blocked and replaced wi h he
+message "The billing accoun ype is inac ive or unsuppor ed" if your
+selec ed billing accoun ype or billing accoun s a us is no eligible for
+ he Paid Tier in AI S udio.
+
+Check he [Cloud Console](h ps://console.cloud.google.com/billing/) o see your
+billing accoun 's s a us. One ineligible ype could be *Free rial accoun *, in
+which case you can [ac iva e billing](/docs/billing#se up-billing) in AI S udio o become
+eligible. One inac ive s a e could be *Closed*, in which case you can [reopen
+ he accoun ](h ps://docs.cloud.google.com/billing/docs/how- o/close-or-reopen-billing-accoun ).
+
+### Will my Gemini API usage cos s show up in he Google Cloud console? {#cloud-console .hide-from- oc}
+
+Yes, Gemini API cos s, alongside cos s associa ed wi h any o her Google Cloud
+services ha are paid for by your Cloud Billing accoun , are viewable on he
+[Cos managemen pages](h ps://docs.cloud.google.com/billing/docs/how- o/spli -charging-cycle#cos -repor s)
+in he [Cloud Billing console](h ps://console.cloud.google.com/billing). No e
+ ha you can only manage your Prepay credi balance in AI S udio.
+
+### Why isn' my Gemini API Usage showing up in he Cloud Billing Console, when I can see i in AI S udio Billing, along wi h he consump ion of my credi s? {#delayed-billing .hide-from- oc}
+
+Google Cloud and AI S udio repor usage da a o Cloud Billing a varying
+in ervals. Due o he complexi y of our billing and processing sys ems, you
+migh see a delay be ween your use of services, and he usage and cos s being
+available o view in Cloud Billing. Typically, your cos de ails are available
+wi hin a day, bu can some imes ake more han 24 hours.
+Learn more abou delayed billing in he [Cloud Billing documen a ion](h ps://docs.cloud.google.com/billing/docs/how- o/billing-cycle#delayed-billing).
+
+### If I use o her Google Cloud services wi h cos s ha are subjec o a Pos pay charging cycle, wha happens if I miss a paymen ? {#missed-paymen .hide-from- oc}
+
+Missing a paymen for o her Google Cloud services can suspend your Gemini API
+access in AI S udio, **regardless of how many Prepaid credi s you have
+available**. AI S udio usage is powered by a Google Cloud Billing accoun , which
+can share bo h Prepay billing for AI S udio and Pos pay billing for o her Cloud
+services. An issue wi h your Pos pay balance hal s all services ied o ha 
+accoun . Your Gemini API usage will be suspended if your Cloud Billing accoun 
+is flagged for issues such as:
+
+* A delinquen or overdue balance
+* A declined paymen 
+* An invalid or expired paymen me hod
+
+To res ore service, you mus [resolve he Pos pay accoun issue](h ps://docs.cloud.google.com/billing/docs/how- o/resolve-issues#resolving-declined-paymen s)
+in he Google Cloud Billing console. Once you resolve he issue, you will regain
+access o your Prepaid Gemini API credi s and services.
+
+### Why are my projec s disrup ed af er I canceled a Prepay se up? {#prepay-issue .hide-from- oc}
+
+**Issue:** You s ar ed he flow o add Prepay capabili ies o an exis ing
+Pos pay billing accoun , bu closed he window or canceled he process before
+comple ing he prepaymen se up. O her projec s linked o ha billing accoun 
+los access o he Gemini API.
+
+**Cause:** During he ransi ion flow, he infras ruc ure o suppor Prepay is
+crea ed on your billing accoun immedia ely af er you accep he confirma ion
+dialog. If you don' comple e he prepaymen s eps, he configura ion remains
+in an unchargeable s a e. Because his s a e applies a he billing accoun 
+level, i res ric s access for all projec s linked o ha billing accoun ha 
+rely on Prepay services.
+
+**Resolu ion:** Because he accoun s a e has already changed, here is no
+au oma ic way o rever he s a e if you abandon he paymen flow. To res ore
+service o your linked projec s, do one of he following:
+
+* **Comple e he se up:** Re urn o Google AI S udio, res ar he billing
+ se up flow, and comple e he prepaymen process. Af er he paymen is
+ processed, he Prepay billing plan becomes ac ive and he service is res ored.
+* **Con ac Suppor :** If you don' wan o use he Prepay billing plan and
+ wan o rever your billing accoun back o Pos pay,
+ [con ac Cloud Billing Suppor ](h ps://cloud.google.com/suppor /billing) o
+ manually rese your accoun s a e.
+
+### Where can I ge help wi h billing? {#ge -help .hide-from- oc}
+
+To ge help wi h billing, see
+[Ge Cloud billing suppor ](h ps://cloud.google.com/suppor /billing).

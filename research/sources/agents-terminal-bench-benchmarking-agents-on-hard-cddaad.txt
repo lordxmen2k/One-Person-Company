@@ -1,0 +1,1646 @@
+documen .documen Elemen .classLis .add('js');
+ 
+[2601.11868] Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Skip o main con en 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Search
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Submi 
+
+ 
+Dona e
+
+ 
+
+
+
+Log in
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+Search arXiv
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Press En er o search · 
+Advanced search
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+-->
+
+
+ 
+
+ 
+
+ 
+Compu er Science > Sof ware Engineering
+
+ 
+
+
+ 
+
+ 
+arXiv:2601.11868
+ (cs)
+ 
+
+
+
+
+
+ 
+
+ 
+
+ [Submi ed on 17 Jan 2026]
+
+ 
+
+Ti le:
+Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces
+
+ 
+
+Au hors:
+
+Mike A. Merrill
+, 
+Alexander G. Shaw
+, 
+Nicholas Carlini
+, 
+Boxuan Li
+, 
+Harsh Raj
+, 
+Ivan Bercovich
+, 
+Lin Shi
+, 
+Jeong Yeon Shin
+, 
+Thomas Walshe
+, 
+E. Kelly Buchanan
+, 
+Junhong Shen
+, 
+Guanghao Ye
+, 
+Haowei Lin
+, 
+Jason Poulos
+, 
+Maoyu Wang
+, 
+Marianna Nezhurina
+, 
+Jenia Ji sev
+, 
+Di Lu
+, 
+Orfeas Menis Mas romichalakis
+, 
+Zhiwei Xu
+, 
+Zizhao Chen
+, 
+Yue Liu
+, 
+Rober Zhang
+, 
+Leon Liangyu Chen
+, 
+Anurag Kashyap
+, 
+Jan-Lucas Uslu
+, 
+Jeffrey Li
+, 
+Jianbo Wu
+, 
+Minghao Yan
+, 
+Song Bian
+, 
+Vedang Sharma
+, 
+Ke Sun
+, 
+S even Dillmann
+, 
+Akshay Anand
+, 
+Andrew Lanpou hakoun
+, 
+Bardia Koopah
+, 
+Changran Hu
+, 
+E ash Guha
+, 
+Gabriel H. S. Dreiman
+, 
+Jiacheng Zhu
+, 
+Karl Krau h
+, 
+Li Zhong
+, 
+Niklas Muennighoff
+, 
+Rober Amanfu
+, 
+Shangyin Tan
+, 
+Shreyas Pimpalgaonkar
+, 
+Tushar Aggarwal
+, 
+Xiangning Lin
+, 
+Xin Lan
+, 
+Xuandong Zhao
+, 
+Yiqing Liang
+, 
+Yuanli Wang
+, 
+Zilong Wang
+, 
+Changzhi Zhou
+, 
+David Heineman
+, 
+Hange Liu
+, 
+Harsh Trivedi
+, 
+John Yang
+, 
+Junhong Lin
+, 
+Manish She y
+, 
+Michael Yang
+, 
+Nabil Omi
+, 
+Negin Raoof
+, 
+Shanda Li
+, 
+Terry Yue Zhuo
+, 
+Wuwei Lin
+, 
+Yiwei Dai
+, 
+Yuxin Wang
+, 
+Wenhao Chai
+, 
+Shang Zhou
+, 
+Dariush Wahdany
+, 
+Ziyu She
+, 
+Jiaming Hu
+, 
+Zhikang Dong
+, 
+Yuxuan Zhu
+, 
+Sasha Cui
+, 
+Ahson Saiyed
+, 
+Arinbjörn Kolbeinsson
+, 
+Jesse Hu
+, 
+Chris opher Michael Ry ing
+, 
+Ryan Mar en
+, 
+Yixin Wang
+, 
+Alex Dimakis
+, 
+Andy Konwinski
+, 
+Ludwig Schmid 
+
+ 
+View a PDF of he paper i led Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces, by Mike A. Merrill and 84 o her au hors
+
+ 
+View PDF
+
+ 
+HTML (experimen al)
+
+
+
+
+ 
+
+ 
+Abs rac :
+AI agen s may soon become capable of au onomously comple ing valuable, long-horizon asks in diverse domains. Curren benchmarks ei her do no measure real-world asks, or are no sufficien ly difficul o meaningfully measure fron ier models. To his end, we presen Terminal-Bench 2.0: a carefully cura ed hard benchmark composed of 89 asks in compu er erminal environmen s inspired by problems from real workflows. Each ask fea ures a unique environmen , human-wri en solu ion, and comprehensive es s for verifica ion. We show ha fron ier models and agen s score less han 65 % on he benchmark and conduc an error analysis o iden ify areas for model and agen improvemen . We publish he da ase and evalua ion harness o assis developers and researchers in fu ure work a 
+ his h ps URL
+ .
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+Subjec s:
+
+ 
+
+ 
+Sof ware Engineering (cs.SE)
+; Ar ificial In elligence (cs.AI)
+
+ 
+
+
+ 
+Ci e as:
+
+ 
+
+
+arXiv:2601.11868
+ [cs.SE]
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+(or 
+
+ 
+arXiv:2601.11868v1
+ [cs.SE]
+ for his version)
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+h ps://doi.org/10.48550/arXiv.2601.11868
+
+
+ 
+
+ 
+
+
+
+
+ 
+Focus o learn more
+
+ 
+
+ 
+
+ 
+
+ 
+
+ arXiv-issued DOI via Da aCi e
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+Submission his ory
+ From: Mike A. Merrill [
+view email
+] 
+ 
+[v1]
+
+ Sa , 17 Jan 2026 01:29:30 UTC (17,342 KB)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Full- ex links:
+
+ 
+Access Paper:
+
+ 
+
+ 
+
+View a PDF of he paper i led Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces, by Mike A. Merrill and 84 o her au hors
+
+
+View PDF
+
+
+
+HTML (experimen al)
+
+
+
+TeX Source
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+view license
+
+ 
+
+
+ 
+
+ 
+ 
+
+ 
+Addi ional Fea ures
+
+ 
+
+ 
+
+Audio Summary
+
+
+ 
+
+ 
+
+ 
+
+ 
+Curren browse con ex :
+
+ 
+cs.SE
+
+
+ 
+
+
+
+ 
+< prev
+
+ 
+
+ 
+  |  
+ 
+
+ 
+nex  >
+
+ 
+
+
+ 
+
+
+ 
+new
+
+ 
+ | 
+
+ 
+recen 
+
+ 
+ | 
+
+2026-01
+
+ 
+
+
+ Change o browse by:
+ 
+
+ 
+cs
+
+
+ 
+cs.AI
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+References & Ci a ions
+
+ 
+
+ 
+
+SciX
+
+
+
+Google Scholar
+
+
+ 
+
+Seman ic Scholar
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+expor BibTeX ci a ion
+
+ 
+Loading...
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+BibTeX forma ed ci a ion
+
+ 
+×
+
+ 
+
+ 
+
+ 
+loading...
+
+ 
+
+ 
+
+ 
+Da a provided by: 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+Bookmark
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+Bibliographic Tools
+
+ 
+
+ 
+Bibliographic and Ci a ion Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Bibliographic Explorer Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Bibliographic Explorer
+ 
+(
+Wha is he Explorer?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Connec ed Papers Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Connec ed Papers
+ 
+(
+Wha is Connec ed Papers?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Li maps Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Li maps
+ 
+(
+Wha is Li maps?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+sci e.ai Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+sci e Smar Ci a ions
+ 
+(
+Wha are Smar Ci a ions?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Code, Da a, Media
+
+ 
+
+ 
+Code, Da a and Media Associa ed wi h his Ar icle
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+alphaXiv Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+alphaXiv
+ 
+(
+Wha is alphaXiv?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Links o Code Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Ca alyzeX Code Finder for Papers
+ 
+(
+Wha is Ca alyzeX?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+DagsHub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+DagsHub
+ 
+(
+Wha is DagsHub?
+)
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Go i Pub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Go i .pub
+ 
+(
+Wha is Go i Pub?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Huggingface Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face
+ 
+(
+Wha is Huggingface?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ScienceCas Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+ScienceCas 
+ 
+(
+Wha is ScienceCas ?
+)
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Replica e Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Replica e
+ 
+(
+Wha is Replica e?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face Spaces
+ 
+(
+Wha is Spaces?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+TXYZ.AI
+ 
+(
+Wha is TXYZ.AI?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Rela ed Papers
+
+ 
+
+ 
+Recommenders and Search Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Link o Influence Flower
+
+ 
+
+ 
+
+ 
+
+ 
+Influence Flower
+ 
+(
+Wha are Influence Flowers?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Core recommender oggle
+
+ 
+
+ 
+
+ 
+
+ 
+CORE Recommender
+ 
+(
+Wha is CORE?
+)
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+Au hor
+
+
+ 
+
+Venue
+
+
+ 
+
+Ins i u ion
+
+
+ 
+
+Topic
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Abou arXivLabs
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+arXivLabs: experimen al projec s wi h communi y collabora ors
+
+ 
+arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
+
+ 
+Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
+
+ 
+Have an idea for a projec ha will add value for arXiv's communi y? 
+
+Learn more abou arXivLabs
+
+.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+Which au hors of his paper are endorsers?
+ |
+ 
+Disable Ma hJax
+ (
+Wha is Ma hJax?
+)
+ 
+
+
+ 
+
+ 
+ma hjaxToggle();
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ We gra efully acknowledge suppor from our 
+
+major funders
+
+,
+ 
+
+member ins i u ions
+
+
+, 
+
+
+,
+ and all con ribu ors.
+ 
+
+ 
+
+ 
+Abou 
+ 
+·
+
+ 
+Help
+ 
+·
+
+ 
+Con ac 
+ 
+·
+
+ 
+Subscribe
+ 
+·
+
+ 
+Copyrigh 
+ 
+·
+
+ 
+Privacy
+ 
+·
+
+ 
+Accessibili y
+ 
+·
+
+ 
+Opera ional S a us
+ (opens in new ab)

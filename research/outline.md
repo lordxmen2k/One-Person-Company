@@ -30,11 +30,18 @@ reason, and are argued in the front matter where they are needed.
    staff is one person and the tools are agents, and what is not.
    Rests on: measured productivity effects, the task-level exposure data,
    and the evidence that augmentation and automation are different things.
+   Opens on the uncomfortable measurement: EU enterprises with zero
+   employees churn at 23.98% against 18.57% for all enterprises, and
+   survive 78.9% at one year and 64.44% at two, so the first question is
+   not what agents can do but whether the firm survives.
 2. **What you are buying.** Tokens, tools and time: the cost of a unit of
    agent work, how it moves, and what it is cheapest to buy and most
    expensive to buy.
    Rests on: published inference prices, cost-per-task estimates, and the
-   cost of long-horizon work with retries.
+   cost of long-horizon work with retries. Holds the one published
+   cost-per-task figure there is — 32.00% of real GitHub issues resolved
+   at $0.70 a task — and states plainly that no published cost exists for
+   a long-horizon task.
 3. **The ledger.** One person's attention, spent across the business, and
    the arithmetic of where it goes.
    Rests on: the measured capacity of a working day, the evidence on what
@@ -66,6 +73,11 @@ reason, and are argued in the front matter where they are needed.
 14. **Delivery and handover.**
 15. **Getting paid: the cash cycle of a one-person firm.**
 16. **Keeping the client after the agent did the work.**
+   Rests on: the measured finding that recorded billable time did not fall
+   among AI adopters and that solo and small firms gained most, that
+   buyers paid more for AI-designed work, and that fixed-price budgets for
+   AI-related freelance work ran about 52% higher with about 41% more
+   hours bought.
 17. **The agent workforce: building, versioning and retiring your agents.**
 
 ---
@@ -102,6 +114,9 @@ they hold and where the trade's own rules break them.
 ## Part V — The Limits
 
 34. **When the recipe fails: the measured capability frontier.**
+   Rests on: the 40-hour, 50%-reliability frontier and the 98% threshold
+   at which a task can actually be delegated, and on the revision that
+   replaced the 110-minute, seven-month figure still in circulation.
 35. **The single point of failure.**
 36. **The agent fleet is not a team.**
 37. **What the author would do differently.**

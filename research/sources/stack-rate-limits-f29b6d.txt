@@ -1,0 +1,386 @@
+---
+ i le: Ra e limi s
+url: h ps://pla form.claude.com/docs/en/api/ra e-limi s
+descrip ion: To mi iga e misuse and manage capaci y on he API, limi s are in place on how much an organiza ion can use he Claude API.
+---
+
+
+
+ **[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws):** The ra e limi s on his page apply o Claude Pla form on AWS, bu billing and limi managemen differ. Billing is hrough AWS Marke place (no An hropic credi purchases). New organiza ions on Claude Pla form on AWS are placed on he S ar ier. They can move o a higher ier au oma ically as hey build a his ory of paid AWS Marke place invoices. Per-workspace ra e limi configura ion and [fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) are no available on Claude Pla form on AWS. For de ails, see [Ra e limi s and quo as on Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#ra e-limi s-and-quo as).
+
+
+
+There are wo ypes of limi s:
+
+1. **Spend limi s** se a maximum mon hly cos an organiza ion can incur for API usage.
+2. **Ra e limi s** se he maximum number of API reques s an organiza ion can make over a defined period of ime.
+
+The API enforces service-configured limi s a he organiza ion level, bu you can also se user-configurable limi s for your organiza ion’s workspaces.
+
+## Abou ra e limi s
+
+* Limi s are designed o preven API abuse, while minimizing impac on common cus omer usage pa erns.
+* Limi s are defined by **usage ier**. Organiza ions are placed on a ier au oma ically based on usage his ory and accoun s anding and can move o a higher ier over ime as hey use he API.
+* New organiza ions and organiza ions wi h limi ed usage his ory may s ar in he Evalua ion ier, wi h limi s below he s andard limi s shown on his page while accoun his ory is es ablished. These s ar ing limi s are par of how An hropic preven s fraud and abuse, and hey increase au oma ically as your organiza ion builds usage his ory.
+* Limi s are se a he organiza ion level. You can see your organiza ion’s ier and curren limi s on he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page (`pla form.claude.com/spending/ra e-limi s`) in he [Claude Console](h ps://pla form.claude.com/). On Claude Models on Google Cloud (An hropic managed) and Claude Pla form on AWS, ha page shows **Cus om ier** for every organiza ion, wha ever i s usage ier.
+* You migh hi ra e limi s over shor er ime in ervals. For ins ance, a ra e of 60 reques s per minu e (RPM) migh be enforced as 1 reques per second. Shor burs s of reques s can exceed he limi and rigger ra e limi errors.
+* The following limi s are he s andard limi s for each ier. If you need higher limi s, see [Reques ing higher limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s#reques ing-higher-limi s).
+* The API uses he [ oken bucke algori hm](h ps://en.wikipedia.org/wiki/Token_bucke ) o do ra e limi ing. This means ha your capaci y is con inuously replenished up o your maximum limi , ra her han being rese a fixed in ervals.
+* All limi s described here represen maximum allowed usage, no guaran eed minimums. These limi s are in ended o reduce unin en ional overspend and ensure fair dis ribu ion of resources among users.
+
+## Spend limi s
+
+
+
+ **[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws):** The same mon hly spend caps apply, and reques s s op a he cap in he same way. Billing and ier increases work differen ly; see [Spend limi s on Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#spend-limi s).
+
+
+
+Each of he S ar , Build, and Scale iers carries a mon hly spend cap. The cap is he maximum your organiza ion can spend on he API each calendar mon h. You can view your organiza ion’s mon hly spend cap and se your own limi under [Spend limi s in he Claude Console](h ps://pla form.claude.com/spending/spend-limi s) (`pla form.claude.com/spending/spend-limi s`).
+
+| Usage ier | Mon hly spend cap |
+| ----- | ----- |
+| S ar | $500 USD |
+| Build | $1,000 USD |
+| Scale | $200,000 USD |
+
+Organiza ions on he Cus om ier have no mon hly spend cap; limi s are arranged wi h heir accoun eam.
+
+### Reaching your spend cap
+
+Once you reach your ier’s spend cap, API usage pauses un il 00:00 UTC on he firs day of he nex mon h, unless you reques a higher limi sooner. While usage is paused, API reques s re urn HTTP 429:
+
+```json
+{
+ " ype": "error",
+ "error": {
+ " ype": "ra e_limi _error",
+ "message": "You have reached your API usage limi s: your organiza ion has crossed i s mon hly API usage hreshold, se based on your organiza ion's API ier. You will regain access on 2026-09-01 a 00:00 UTC.",
+ "de ails": { "error_code": "enforced_spend_limi _reached" }
+ },
+ "reques _id": "req_018EeWyXxfu5pfWkrYcMdjWG"
+}
+```
+
+* The error ype is `ra e_limi _error`, he same as for a ra e limi , bu he response has no `re ry-af er` header. Re rying, including he SDK’s au oma ic re ries, fails un il access resumes.
+* On he Messages API, `error.de ails.error_code` is `enforced_spend_limi _reached`. Use i o ell his response apar from a ra e limi .
+* Moving o a higher ier res ores access; see [Reques ing higher limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s#reques ing-higher-limi s).
+
+### Se ing your own spend limi 
+
+You can also se your own spend limi below your ier’s cap o con rol cos s:
+
+
+
+ 
+
+ Go o [Spend limi s in he Claude Console](h ps://pla form.claude.com/spending/spend-limi s) (`pla form.claude.com/spending/spend-limi s`).
+ 
+
+
+ 
+
+ Nex o your organiza ion’s **Mon hly spend limi **, click **Adjus limi ** or **Se limi **.
+ 
+
+
+ 
+
+ En er a new value. Your spend limi canno exceed your curren ier’s cap.
+ 
+
+
+
+
+When usage reaches a spend limi you se , reques s re urn HTTP 400 wi h error ype `invalid_reques _error`. The message s ar s wi h `You have reached your specified API usage limi s`, or `You have reached your specified workspace API usage limi s` for a workspace limi , and s a es when access resumes. Raise or remove he limi o res ore access sooner.
+
+Limi s on he [Claude Code workspace](h ps://pla form.claude.com/docs/en/manage-claude/workspaces#claude-code-workspace) are checked separa ely: Claude Code reques s over ha workspace’s limi can ins ead receive a 429 ha carries a `re ry-af er` header.
+
+## Ra e limi s
+
+The ra e limi s for he Messages API are measured in reques s per minu e (RPM), inpu okens per minu e (ITPM), and ou pu okens per minu e (OTPM) for each model class. If you exceed any of he ra e limi s, you ge a [429 error](h ps://pla form.claude.com/docs/en/api/errors) describing which ra e limi was exceeded. When he response has a `re ry-af er` header, wai ha many seconds before re rying.
+
+
+
+ A sharp increase in usage can also cause 429 errors. See [Ramp limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s#ramp-limi s).
+
+
+
+### Cache-aware ITPM
+
+**The API’s defaul ITPM ra e limi s coun only uncached inpu okens.** This makes he ra e limi s effec ively higher han hey migh ini ially appear.
+
+ITPM ra e limi s are es ima ed a he beginning of each reques , and he es ima e is adjus ed during he reques o reflec he ac ual number of inpu okens used.
+
+Here’s wha coun s oward ITPM:
+
+* `inpu _ okens` ( okens af er he las cache breakpoin ) ✓ **Coun oward ITPM**
+* `cache_crea ion_inpu _ okens` ( okens being wri en o cache) ✓ **Coun oward ITPM**
+* `cache_read_inpu _ okens` ( okens read from cache) ✗ **Do NOT coun oward ITPM**
+
+
+
+ The `inpu _ okens` field only represen s okens ha appear **af er your las cache breakpoin **, no all inpu okens in your reques . To calcula e o al inpu okens:
+
+ ``` ex wrap
+ o al_inpu _ okens = cache_read_inpu _ okens + cache_crea ion_inpu _ okens + inpu _ okens
+ ```
+
+ This means when you have cached con en , `inpu _ okens` is ypically much smaller han your o al inpu . For example, wi h a 200k- oken cached documen and a 50- oken user ques ion, you’d see `inpu _ okens: 50` even hough he o al inpu is 200,050 okens.
+
+ For ra e limi purposes, only `inpu _ okens` + `cache_crea ion_inpu _ okens` coun oward your ITPM limi , making [promp caching](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching) an effec ive way o increase your hroughpu .
+
+
+
+**Example:** Wi h a 2,000,000 ITPM limi and an 80 percen cache hi ra e, you could effec ively process 10,000,000 o al inpu okens per minu e (2M uncached + 8M cached), because cached okens don’ coun oward your ra e limi . Those cached okens are billed a he [cache read ra e](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching#pricing), a frac ion of he base inpu price.
+
+To ge he highes hroughpu wi hin your ra e limi s, cache repea ed con en such as sys em ins ruc ions and promp s, large con ex documen s, ool defini ions, and conversa ion his ory; see [Promp caching](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching) for guidance. Wi h effec ive caching, you can subs an ially increase your ac ual hroughpu wi hou raising your ra e limi s. Moni or your cache hi ra e on he [Usage](h ps://pla form.claude.com/spending/api-usage) page in he Claude Console o une your caching s ra egy.
+
+OTPM ra e limi s are evalua ed in real ime as ou pu okens are produced, coun ing only he ac ual okens genera ed. The `max_ okens` parame er does no fac or in o OTPM ra e limi calcula ions, so here is no ra e limi downside o se ing a higher `max_ okens` value.
+
+Each row in he following ables has i s own RPM, ITPM, and OTPM limi s. Some rows cover several models ha share one limi ; see he no es ha follow he ables. You can check your curren ra e limi s and behavior on he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console, or read he configured limi s and se workspace limi s programma ically wi h he [Ra e Limi s API](h ps://pla form.claude.com/docs/en/manage-claude/ra e-limi s-api).
+
+
+
+ Ra e limi s are shared across all `inference_geo` values. Reques s wi h `inference_geo: "us"` and `inference_geo: "global"` draw from he same ra e limi pool.
+
+
+
+
+
+ 
+
+ | Model | Maximum reques s per minu e (RPM) | Maximum inpu okens per minu e (ITPM) | Maximum ou pu okens per minu e (OTPM) |
+ | ----- | ----- | ----- | ----- |
+ | Claude Fable 5.2 | 4,000 | 500,000 | 100,000 |
+ | Claude Fable 5.1 and Claude Fable 5
+1
+ | 4,000 | 500,000 | 100,000 |
+ | Claude Opus 5.5 | 4,000 | 2,000,000 | 400,000 |
+ | Claude Opus 5 | 1,000 | 2,000,000 | 400,000 |
+ | Claude Opus 4.x
+2
+ | 1,000 | 2,000,000 | 400,000 |
+ | Claude Sonne 5.5 | 4,000 | 2,000,000 | 400,000 |
+ | Claude Sonne 5 | 1,000 | 2,000,000 | 400,000 |
+ | Claude Sonne 4.6 | 1,000 | 2,000,000 | 400,000 |
+ | Claude Haiku 5.5 | 4,000 | 2,000,000 | 400,000 |
+ | Claude Haiku 4.5 | 1,000 | 2,000,000 | 400,000 |
+ 
+
+
+ 
+
+ | Model | Maximum reques s per minu e (RPM) | Maximum inpu okens per minu e (ITPM) | Maximum ou pu okens per minu e (OTPM) |
+ | ----- | ----- | ----- | ----- |
+ | Claude Fable 5.2 | 10,000 | 1,500,000 | 300,000 |
+ | Claude Fable 5.1 and Claude Fable 5
+1
+ | 10,000 | 1,500,000 | 300,000 |
+ | Claude Opus 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+ | Claude Opus 5 | 5,000 | 5,000,000 | 1,000,000 |
+ | Claude Opus 4.x
+2
+ | 5,000 | 5,000,000 | 1,000,000 |
+ | Claude Sonne 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+ | Claude Sonne 5 | 5,000 | 5,000,000 | 1,000,000 |
+ | Claude Sonne 4.6 | 5,000 | 5,000,000 | 1,000,000 |
+ | Claude Haiku 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+ | Claude Haiku 4.5 | 5,000 | 5,000,000 | 1,000,000 |
+ 
+
+
+ 
+
+ | Model | Maximum reques s per minu e (RPM) | Maximum inpu okens per minu e (ITPM) | Maximum ou pu okens per minu e (OTPM) |
+ | ----- | ----- | ----- | ----- |
+ | Claude Fable 5.2 | 13,000 | 4,000,000 | 800,000 |
+ | Claude Fable 5.1 and Claude Fable 5
+1
+ | 13,000 | 4,000,000 | 800,000 |
+ | Claude Opus 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+ | Claude Opus 5 | 10,000 | 10,000,000 | 2,000,000 |
+ | Claude Opus 4.x
+2
+ | 10,000 | 10,000,000 | 2,000,000 |
+ | Claude Sonne 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+ | Claude Sonne 5 | 10,000 | 10,000,000 | 2,000,000 |
+ | Claude Sonne 4.6 | 10,000 | 10,000,000 | 2,000,000 |
+ | Claude Haiku 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+ | Claude Haiku 4.5 | 10,000 | 10,000,000 | 2,000,000 |
+ 
+
+
+ 
+
+ If you need limi s higher han he Scale ier, con ac sales hrough he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. On Claude Models on Google Cloud (An hropic managed) and Claude Pla form on AWS, use **Reques higher limi s** on ha page if you see i .
+ 
+
+
+
+
+*
+1 Fable ra e limi is a o al limi ha applies o combined raffic across Claude Fable 5.1 and Claude Fable 5. Claude Fable 5.2 has a separa e ra e limi and is no par of his combined bucke . Claude My hos 5.2, Claude My hos 5.1, and Claude My hos 5 share a separa e combined limi .
+*
+
+*
+2 Opus ra e limi is a o al limi ha applies o combined raffic across Claude Opus 4.8, Opus 4.7, Opus 4.6, and Opus 4.5. Claude Opus 4.5 is depreca ed on he Claude API. For o her pla forms, see [Model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions). Claude Opus 5.5 and Claude Opus 5 each have a separa e ra e limi and are no par of his combined bucke .
+*
+
+### Ramp limi s
+
+A ramp limi caps how fas your organiza ion’s oken usage on a model can grow. Af er a sharp increase in usage, reques s can re urn a 429 error even while you’re under your ITPM and OTPM ra e limi s. A burs of reques s wi hin a few seconds can also coun as a sharp increase.
+
+Your ramp limi is your organiza ion’s highes per-minu e usage of he model in he recen pas , plus a s ep. Each minu e you can go up o a s ep above ha peak, so he limi rises as your successful usage grows. I s ops rising a your ra e limi . Af er a period of lower usage, he ramp limi comes back down. The limi never drops below a s ar ing amoun , even if you haven’ used he model recen ly.
+
+* Ramp limi s can apply o any model.
+* Inpu okens and ou pu okens are coun ed separa ely.
+* [Fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) usage has i s own ramp limi s, separa e from he ramp limi s for s andard-speed usage of he same model.
+* As wi h [cache-aware ITPM](h ps://pla form.claude.com/docs/en/api/ra e-limi s#cache-aware-i pm), okens read from he cache don’ coun oward a ramp limi . Uncached inpu okens and okens wri en o he cache do.
+* The s ep and he s ar ing amoun vary by model and can change. The error message usually s a es your curren ramp limi , he s ep, and your ra e limi .
+* The error ype is `ra e_limi _error`, he same as for a ra e limi . On he Messages API, `error.de ails.error_code` is `ramp_limi _exceeded`. Use i o ell his response apar from a ra e limi .
+* The [Message Ba ches API](h ps://pla form.claude.com/docs/en/api/ra e-limi s#message-ba ches-api) isn’ subjec o ramp limi s.
+
+If you ge a 429 from a ramp limi :
+
+* Wai a leas he number of seconds in he `re ry-af er` header before re rying.
+* Hold your raffic a a level where reques s succeed, hen increase i by a mos one s ep per minu e.
+* S ar scheduled or bulk jobs a a low ra e and spread reques s evenly, ra her han sending every hing a once.
+
+### Message Ba ches API
+
+The Message Ba ches API has i s own se of ra e limi s, which are shared across all models. These include a reques s per minu e (RPM) limi o all API endpoin s and a limi on he number of ba ch reques s ha can be in he processing queue a he same ime. A “ba ch reques ” here refers o par of a Message Ba ch. You can crea e a Message Ba ch con aining housands of ba ch reques s, each of which coun s oward his limi . A ba ch reques s ays in he processing queue un il he model has successfully processed i .
+
+
+
+ 
+
+ | Maximum reques s per minu e (RPM) | Maximum ba ch reques s in processing queue | Maximum ba ch reques s per ba ch |
+ | ----- | ----- | ----- |
+ | 1,000 | 200,000 | 100,000 |
+ 
+
+
+ 
+
+ | Maximum reques s per minu e (RPM) | Maximum ba ch reques s in processing queue | Maximum ba ch reques s per ba ch |
+ | ----- | ----- | ----- |
+ | 2,000 | 300,000 | 100,000 |
+ 
+
+
+ 
+
+ | Maximum reques s per minu e (RPM) | Maximum ba ch reques s in processing queue | Maximum ba ch reques s per ba ch |
+ | ----- | ----- | ----- |
+ | 4,000 | 500,000 | 100,000 |
+ 
+
+
+ 
+
+ If you need limi s higher han he Scale ier, con ac sales hrough he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. On Claude Models on Google Cloud (An hropic managed) and Claude Pla form on AWS, use **Reques higher limi s** on ha page if you see i .
+ 
+
+
+
+
+### Managed Agen s
+
+[Claude Managed Agen s](h ps://pla form.claude.com/docs/en/managed-agen s/overview) endpoin s are ra e-limi ed for each organiza ion. These limi s are separa e from he Messages API ra e limi s described earlier on his page.
+
+| Opera ion | Limi |
+| ----- | ----- |
+| Crea e endpoin s (for example, agen s, sessions, and environmen s) | 300 reques s per minu e |
+| Read endpoin s (for example, re rieve, lis , and s ream) | 1,200 reques s per minu e |
+
+### Files API
+
+[Files API](h ps://pla form.claude.com/docs/en/build-wi h-claude/files) reques s have heir own per-organiza ion limi , shared across upload, lis , re rieve, download, and dele e opera ions and separa e from he Messages API limi s described earlier on his page. See [Files API ra e limi s](h ps://pla form.claude.com/docs/en/build-wi h-claude/files#ra e-limi s) for he curren value.
+
+### Fas mode ra e limi s
+
+When you use [fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) wi h `speed: "fas "`, dedica ed ra e limi s apply. These limi s are separa e from s andard ra e limi s. They apply o Claude Fable 5.2, Claude My hos 5.2, Claude Opus 5.5, and Claude Opus 5. Fas mode is in research preview for Claude Opus 5.
+
+Claude Fable 5.2, Claude My hos 5.2, and Claude Opus 5.5 have a defaul fas mode ra e limi . The defaul limi applies in he S ar , Build, and Scale iers. You don’ need o reques fas mode access for hese models. Organiza ions in he Evalua ion ier can use fas mode wi h hese models once hey move o he S ar , Build, or Scale ier.
+
+To see your fas mode ra e limi s, go o he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. When you exceed your fas mode ra e limi s, he API re urns a `429` error wi h a `re ry-af er` header.
+
+The response includes `an hropic-fas -*` headers ha indica e your fas mode ra e limi s a us. See [Fas mode ra e limi s](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode#ra e-limi s) for de ails on hese headers.
+
+### Moni oring your ra e limi s in he Console
+
+You can moni or your ra e limi usage on he [Usage](h ps://pla form.claude.com/spending/api-usage) page of he [Claude Console](h ps://pla form.claude.com/).
+
+In addi ion o providing oken and reques char s, he **Usage** page provides wo separa e ra e limi char s. Use hese char s o see wha headroom you have o grow, iden ify when you migh be hi ing peak use, unders and wha ra e limi s o reques , and learn how o improve your caching ra es. The char s visualize a number of me rics for a given ra e limi (for example, for each model):
+
+* The **Ra e Limi - Inpu Tokens** char includes:
+
+ * Hourly maximum uncached inpu okens per minu e
+ * Your curren inpu okens per minu e ra e limi 
+ * The cache ra e for your inpu okens ( ha is, he percen age of inpu okens read from he cache)
+
+* The **Ra e Limi - Ou pu Tokens** char includes:
+
+ * Hourly maximum ou pu okens per minu e
+ * Your curren ou pu okens per minu e ra e limi 
+
+## Reques ing higher limi s
+
+To reques higher ra e limi s or a higher mon hly spend cap, use **Reques ier increase** on he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. An hropic suppor can also raise limi s; for urgen needs, con ac [An hropic suppor ](h ps://suppor .claude.com).
+
+
+
+ **[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws):** On he **Ra e limi s** page, he bu on for ra e limi s and he spend cap is **Reques higher limi s**. To use i , you need he [Admin role](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#signing-in) in he Claude Console and he `Lis Accoun Ra eLimi IncreaseReques s` and `Crea eAccoun Ra eLimi IncreaseReques ` IAM ac ions. For wha o include, who can’ use he bu on, and o her ways o ask, see [Ra e limi s and quo as on Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#ra e-limi s-and-quo as).
+
+
+
+To reques higher limi s on Claude Models on Google Cloud (An hropic managed), see [Ra e limi s on Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed#ra e-limi s).
+
+## Se ing lower limi s for workspaces
+
+For more abou workspaces, see [Workspaces](h ps://pla form.claude.com/docs/en/manage-claude/workspaces).
+
+To pro ec workspaces in your organiza ion from po en ial overuse, you can se cus om spend and ra e limi s for each workspace.
+
+Example: If your organiza ion’s limi is 40,000 inpu okens per minu e and 8,000 ou pu okens per minu e, you migh limi one workspace o 30,000 inpu okens per minu e. This pro ec s o her workspaces from po en ial overuse and shares resources more evenly across your organiza ion. The o her 10,000 inpu okens per minu e, plus any of he 30,000 ha workspace doesn’ use, s ay available o o her workspaces.
+
+No e:
+
+* A spend limi on he defaul workspace is no available on [Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed) or [Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws).
+* A spend limi on he defaul workspace migh no coun or s op some usage in ha workspace. This includes usage from he Claude Console (such as playground) and from Claude Managed Agen s sessions. I also includes Claude Code or Claude Desk op usage when a member signs in wi h a Claude Console accoun and uses he defaul workspace. Your organiza ion’s [spend limi ](h ps://pla form.claude.com/docs/en/api/ra e-limi s#se ing-your-own-spend-limi ) applies o all of his usage.
+* If no se , workspace limi s ma ch he organiza ion’s limi .
+* Workspace limi s are se for each limi er ype (such as reques s per minu e, inpu okens per minu e, or ou pu okens per minu e).
+* Organiza ion-wide limi s always apply, even if workspace limi s add up o more.
+
+To read your curren organiza ion and workspace ra e limi s or se workspace ra e limi s programma ically, use he [Ra e Limi s API](h ps://pla form.claude.com/docs/en/manage-claude/ra e-limi s-api).
+
+## Response headers
+
+The API response includes headers ha show you he ra e limi enforced, curren usage, and when he limi rese s.
+
+The following headers are re urned:
+
+| Header | Descrip ion |
+| ----- | ----- |
+| `re ry-af er` | The number of seconds o wai un il you can re ry he reques . Earlier re ries migh fail. No every 429 carries i ; he spend-cap 429 never does (see [Reaching your spend cap](h ps://pla form.claude.com/docs/en/api/ra e-limi s#reaching-your-spend-cap)). |
+| `an hropic-ra elimi -reques s-limi ` | The maximum number of reques s allowed wi hin any ra e limi period. |
+| `an hropic-ra elimi -reques s-remaining` | The number of reques s remaining before being ra e limi ed. |
+| `an hropic-ra elimi -reques s-rese ` | The ime when he reques ra e limi is fully replenished, provided in RFC 3339 forma . |
+| `an hropic-ra elimi - okens-limi ` | The maximum number of okens allowed wi hin any ra e limi period. |
+| `an hropic-ra elimi - okens-remaining` | The number of okens remaining (rounded o he neares housand) before being ra e limi ed. |
+| `an hropic-ra elimi - okens-rese ` | The ime when he oken ra e limi is fully replenished, provided in RFC 3339 forma . |
+| `an hropic-ra elimi -inpu - okens-limi ` | The maximum number of inpu okens allowed wi hin any ra e limi period. |
+| `an hropic-ra elimi -inpu - okens-remaining` | The number of inpu okens remaining (rounded o he neares housand) before being ra e limi ed. |
+| `an hropic-ra elimi -inpu - okens-rese ` | The ime when he inpu oken ra e limi is fully replenished, provided in RFC 3339 forma . |
+| `an hropic-ra elimi -ou pu - okens-limi ` | The maximum number of ou pu okens allowed wi hin any ra e limi period. |
+| `an hropic-ra elimi -ou pu - okens-remaining` | The number of ou pu okens remaining (rounded o he neares housand) before being ra e limi ed. |
+| `an hropic-ra elimi -ou pu - okens-rese ` | The ime when he ou pu oken ra e limi is fully replenished, provided in RFC 3339 forma . |
+| `an hropic-priori y-inpu - okens-limi ` | The maximum number of Priori y Tier inpu okens allowed wi hin any ra e limi period. (Priori y Tier only) |
+| `an hropic-priori y-inpu - okens-remaining` | The number of Priori y Tier inpu okens remaining (rounded o he neares housand) before being ra e limi ed. (Priori y Tier only) |
+| `an hropic-priori y-inpu - okens-rese ` | The ime when he Priori y Tier inpu oken ra e limi is fully replenished, provided in RFC 3339 forma . (Priori y Tier only) |
+| `an hropic-priori y-ou pu - okens-limi ` | The maximum number of Priori y Tier ou pu okens allowed wi hin any ra e limi period. (Priori y Tier only) |
+| `an hropic-priori y-ou pu - okens-remaining` | The number of Priori y Tier ou pu okens remaining (rounded o he neares housand) before being ra e limi ed. (Priori y Tier only) |
+| `an hropic-priori y-ou pu - okens-rese ` | The ime when he Priori y Tier ou pu oken ra e limi is fully replenished, provided in RFC 3339 forma . (Priori y Tier only) |
+
+The `an hropic-ra elimi - okens-*` headers display he values for he mos res ric ive limi curren ly in effec . For ins ance, if you have exceeded he workspace per-minu e oken limi , he headers con ain he workspace per-minu e oken ra e limi values. If workspace limi s do no apply, he headers re urn he o al okens remaining, where o al is he sum of inpu and ou pu okens. To see which workspace a reques coun ed agains , read he `an hropic-workspace-id` [response header](h ps://pla form.claude.com/docs/en/api/overview#response-headers), which carries he ID of he workspace ha your API key or access oken resolved o.

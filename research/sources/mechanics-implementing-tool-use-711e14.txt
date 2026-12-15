@@ -1,0 +1,799 @@
+---
+ i le: Define ools
+url: h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/define- ools
+descrip ion: Specify ool schemas, wri e effec ive descrip ions, and con rol when Claude calls your ools.
+fea ureMe ada a:
+ s a us: s able
+ suppor edModels:
+ - claude-fable-5-2
+ - claude-my hos-5-2
+ - claude-fable-5-1
+ - claude-my hos-5-1
+ - claude-fable-5
+ - claude-my hos-5
+ - claude-my hos-preview
+ - claude-opus-5-5
+ - claude-opus-5
+ - claude-sonne -5-5
+ - claude-sonne -5
+ - claude-haiku-5-5
+ - claude-haiku-4-5-20251001
+ - claude-opus-4-8
+ - claude-opus-4-7
+ - claude-opus-4-6
+ - claude-sonne -4-6
+ - claude-opus-4-5-20251101
+ suppor edPla forms:
+ Claude API: s able
+ Amazon Bedrock: s able
+ Amazon Bedrock (bedrock-run ime): s able
+ Claude Pla form on AWS: s able
+ Claude Models on Google Cloud (An hropic managed): s able
+ Claude Models on Google Cloud (Google managed): s able
+ Microsof Foundry: s able
+---
+
+**API suppor **: Usage differs by produc .
+
+* **Messages API**: Define hem in he reques ’s ` ools`, and send he resul s as ` ool_resul ` blocks.
+* **Managed Agen s**: Declare hem on he agen wi h ` ype` `"cus om"`; calls arrive as `agen .cus om_ ool_use` even s.
+
+## Prerequisi es
+
+* Familiari y wi h he [ ool use overview](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/overview)
+* A Claude API key and a working SDK or cURL se up
+
+
+
+ If using Claude wi h ool use and hinking, see [Thinking](h ps://pla form.claude.com/docs/en/build-wi h-claude/ hinking) for more informa ion.
+
+
+
+## Specifying clien ools
+
+Clien ools are specified in he ` ools` op-level parame er of he API reques . An hropic-schema clien ools, such as he bash and ex edi or ools, are declared by a da e-versioned ` ype`; see each ool’s page, linked from he [Tool reference](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/ ool-reference), for he fields i accep s. The compu er use and browser use ools are [clien oolse s](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/ ool-reference#clien - oolse s): a single en ry wi h no `name` ha declares a fixed se of member ools. A user-defined ool defini ion includes:
+
+| Parame er | Descrip ion |
+| ----- | ----- |
+| `name` | The name of he ool. Mus ma ch he regex `^[a-zA-Z0-9_-]{1,128}$`. |
+| `descrip ion` | A de ailed plain ex descrip ion of wha he ool does, when i should be used, and how i behaves. |
+| `inpu _schema` | A [JSON Schema](h ps://json-schema.org/) objec defining he expec ed parame ers for he ool. |
+| `inpu _examples` | (Op ional) An array of example inpu objec s ha show Claude how o use he ool. See [Providing ool use examples](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/define- ools#providing- ool-use-examples). |
+
+For he full se of op ional proper ies available on any single ool defini ion, including `cache_con rol`, `s ric `, `defer_loading`, and `allowed_callers`, see [Tool defini ion proper ies](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/ ool-reference# ool-defini ion-proper ies). A clien oolse en ry accep s `cache_con rol` and `allowed_callers` on he en ry and se s `defer_loading` for each member; see [Clien oolse s](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/ ool-reference#clien - oolse s).
+
+
+
+ ```json JSON
+ {
+ "name": "ge _wea her",
+ "descrip ion": "Ge he curren wea her in a given loca ion",
+ "inpu _schema": {
+ " ype": "objec ",
+ "proper ies": {
+ "loca ion": {
+ " ype": "s ring",
+ "descrip ion": "The ci y and s a e, e.g. San Francisco, CA"
+ },
+ "uni ": {
+ " ype": "s ring",
+ "enum": ["celsius", "fahrenhei "],
+ "descrip ion": "The uni of empera ure, ei her 'celsius' or 'fahrenhei '"
+ }
+ },
+ "required": ["loca ion"]
+ }
+ }
+ ```
+
+ This ool, named `ge _wea her`, expec s an inpu objec wi h a required `loca ion` s ring and an op ional `uni ` s ring ha mus be ei her `celsius` or `fahrenhei `.
+
+
+
+### Tool use sys em promp 
+
+When you call he Claude API wi h he ` ools` parame er, he API cons ruc s a special sys em promp from he ool defini ions, ool configura ion, and any user-specified sys em promp . The cons ruc ed promp is designed o ins ruc he model o use he specified ool(s) and provide he necessary con ex for he ool o opera e properly:
+
+``` ex wrap
+In his environmen you have access o a se of ools you can use o answer he user's ques ion.
+{{ FORMATTING INSTRUCTIONS }}
+S ring and scalar parame ers should be specified as is, while lis s and objec s should use JSON forma . No e ha spaces for s ring values are no s ripped. The ou pu is no expec ed o be valid XML and is parsed wi h regular expressions.
+Here are he func ions available in JSONSchema forma :
+{{ TOOL DEFINITIONS IN JSON SCHEMA }}
+{{ USER SYSTEM PROMPT }}
+{{ TOOL CONFIGURATION }}
+```
+
+### Bes prac ices for ool defini ions
+
+To ge he bes performance ou of Claude when using ools, follow hese guidelines:
+
+* **Provide ex remely de ailed descrip ions.** This is by far he mos impor an fac or in ool performance. Your descrip ions should explain every de ail abou he ool, including:
+
+ * Wha he ool does
+ * When i should be used (and when i shouldn’ )
+ * Wha each parame er means and how i affec s he ool’s behavior
+ * Any impor an cavea s or limi a ions, such as wha informa ion he ool does no re urn if he ool name is unclear. The more con ex you can give Claude abou your ools, he be er i will be a de ermining when and how o use hem. Aim for a leas 3–4 sen ences for each ool descrip ion, more if he ool is complex.
+
+* **Priori ize descrip ions, bu consider using `inpu _examples` for complex ools.** Clear descrip ions are mos impor an , bu for ools wi h complex inpu s, nes ed objec s, or forma -sensi ive parame ers, you can use he `inpu _examples` field o provide schema-valida ed examples. See [Providing ool use examples](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/define- ools#providing- ool-use-examples) for de ails.
+
+* **Consolida e rela ed opera ions in o fewer ools.** Ra her han crea ing a separa e ool for every ac ion (`crea e_pr`, `review_pr`, `merge_pr`), group hem in o a single ool wi h an `ac ion` parame er. Fewer, more capable ools reduce selec ion ambigui y and make your ool surface easier for Claude o naviga e.
+
+* **Use meaningful namespacing in ool names.** When your ools span mul iple services or resources, prefix names wi h he service (for example, `gi hub_lis _prs`, `slack_send_message`). This makes ool selec ion unambiguous as your library grows, and is especially impor an when using [ ool search](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/ ool-search- ool).
+
+* **Design ool responses o re urn only high-signal informa ion.** Re urn seman ic, s able iden ifiers (for example, slugs or UUIDs) ra her han opaque in ernal references, and include only he fields Claude needs o reason abou i s nex s ep. Bloa ed responses was e con ex and make i harder for Claude o ex rac wha ma ers.
+
+* **Ask for an explana ion, no reasoning.** If a parame er asks Claude why i is making he call, ask for a shor explana ion or he suppor ing evidence. A parame er ha asks for he model’s hinking or s ep-by-s ep reasoning migh lead o a `reasoning_ex rac ion` refusal. See [Keep reasoning in hinking blocks](h ps://pla form.claude.com/docs/en/build-wi h-claude/refusals-and-fallback#keep-reasoning-in- hinking-blocks).
+
+
+
+ 
+
+ ```json JSON
+ {
+ "name": "ge _s ock_price",
+ "descrip ion": "Re rieves he curren s ock price for a given icker symbol. The icker symbol mus be a valid symbol for a publicly raded company on a major US s ock exchange like NYSE or NASDAQ. The ool will re urn he la es rade price in USD. I should be used when he user asks abou he curren or mos recen price of a specific s ock. I will no provide any o her informa ion abou he s ock or company.",
+ "inpu _schema": {
+ " ype": "objec ",
+ "proper ies": {
+ " icker": {
+ " ype": "s ring",
+ "descrip ion": "The s ock icker symbol, e.g. AAPL for Apple Inc."
+ }
+ },
+ "required": [" icker"]
+ }
+ }
+ ```
+ 
+
+
+ 
+
+ ```json JSON
+ {
+ "name": "ge _s ock_price",
+ "descrip ion": "Ge s he s ock price for a icker.",
+ "inpu _schema": {
+ " ype": "objec ",
+ "proper ies": {
+ " icker": {
+ " ype": "s ring"
+ }
+ },
+ "required": [" icker"]
+ }
+ }
+ ```
+ 
+
+
+
+
+The good descrip ion clearly explains wha he ool does, when o use i , wha da a i re urns, and wha he ` icker` parame er means. The poor descrip ion is oo brief and leaves Claude wi h many open ques ions abou he ool’s behavior and usage.
+
+
+
+ For deeper guidance on ool design (consolida ion, naming, and response shaping), see [Wri ing ools for agen s](h ps://www.an hropic.com/engineering/wri ing- ools-for-agen s).
+
+
+
+## Providing ool use examples
+
+You can provide concre e examples of valid ool inpu s o show Claude how o use your ools more effec ively. This is par icularly useful for complex ools wi h nes ed objec s, op ional parame ers, or forma -sensi ive inpu s.
+
+### Basic usage
+
+Add an op ional `inpu _examples` field o your ool defini ion wi h an array of example inpu objec s. Each example mus be valid according o he ool’s `inpu _schema`:
+
+
+
+ ```bash cURL
+ curl -sS h ps://api.an hropic.com/v1/messages 
+ -H "con en - ype: applica ion/json" 
+ -H "x-api-key: $ANTHROPIC_API_KEY" 
+ -H "an hropic-version: 2026-10-21" 
+ -d '{
+ "model": "claude-opus-5-5",
+ "max_ okens": 1024,
+ " ools": [
+ {
+ "name": "ge _wea her",
+ "descrip ion": "Ge he curren wea her in a given loca ion",
+ "inpu _schema": {
+ " ype": "objec ",
+ "proper ies": {
+ "loca ion": {
+ " ype": "s ring",
+ "descrip ion": "The ci y and s a e, e.g. San Francisco, CA"
+ },
+ "uni ": {
+ " ype": "s ring",
+ "enum": ["celsius", "fahrenhei "],
+ "descrip ion": "The uni of empera ure"
+ }
+ },
+ "required": ["loca ion"]
+ },
+ "inpu _examples": [
+ {"loca ion": "San Francisco, CA", "uni ": "fahrenhei "},
+ {"loca ion": "Tokyo, Japan", "uni ": "celsius"},
+ {"loca ion": "New York, NY"}
+ ]
+ }
+ ],
+ "messages": [
+ {"role": "user", "con en ": "Wha is he wea her like in San Francisco?"}
+ ]
+ }'
+ ```
+
+ ```bash CLI
+ an messages crea e 
+
+ {
+ ["loca ion"] = JsonSerializer.SerializeToElemen (new { ype = "s ring", descrip ion = "The ci y and s a e, e.g. San Francisco, CA" }),
+ ["uni "] = JsonSerializer.SerializeToElemen (new { ype = "s ring", @enum = new[] { "celsius", "fahrenhei " }, descrip ion = "The uni of empera ure" }),
+ },
+ Required = ["loca ion"],
+ },
+ Inpu Examples =
+ [
+ new Dic ionary
+()
+ {
+ { "loca ion", JsonSerializer.SerializeToElemen ("San Francisco, CA") },
+ { "uni ", JsonSerializer.SerializeToElemen ("fahrenhei ") },
+ },
+ new Dic ionary
+()
+ {
+ { "loca ion", JsonSerializer.SerializeToElemen ("Tokyo, Japan") },
+ { "uni ", JsonSerializer.SerializeToElemen ("celsius") },
+ },
+ new Dic ionary
+()
+ {
+ { "loca ion", JsonSerializer.SerializeToElemen ("New York, NY") },
+ },
+ ],
+ }),
+ ],
+ Messages = [new UserMessageParam { Con en = "Wha 's he wea her like in San Francisco?" }]
+ };
+
+ var message = awai clien .Messages.Crea e(parame ers);
+ Console.Wri eLine(message);
+ ```
+
+ ```go Go
+ clien := an hropic.NewClien ()
+
+ response, err := clien .Messages.New(con ex .TODO(), an hropic.MessageNewParams{
+ 	Model: an hropic.ModelClaudeOpus5_5,
+ 	MaxTokens: 1024,
+ 	Tools: []an hropic.ToolUnionParam{
+ 		{OfTool: &an hropic.ToolParam{
+ 			Name: "ge _wea her",
+ 			Descrip ion: an hropic.S ring("Ge he curren wea her in a given loca ion"),
+ 			Inpu Schema: an hropic.ToolInpu SchemaParam{
+ 				Proper ies: map[s ring]any{
+ 					"loca ion": map[s ring]any{
+ 						" ype": "s ring",
+ 						"descrip ion": "The ci y and s a e, e.g. San Francisco, CA",
+ 					},
+ 					"uni ": map[s ring]any{
+ 						" ype": "s ring",
+ 						"enum": []s ring{"celsius", "fahrenhei "},
+ 						"descrip ion": "The uni of empera ure",
+ 					},
+ 				},
+ 				Required: []s ring{"loca ion"},
+ 			},
+ 			Inpu Examples: []map[s ring]any{
+ 				{
+ 					"loca ion": "San Francisco, CA",
+ 					"uni ": "fahrenhei ",
+ 				},
+ 				{
+ 					"loca ion": "Tokyo, Japan",
+ 					"uni ": "celsius",
+ 				},
+ 				{
+ 					"loca ion": "New York, NY",
+ 					// Demons ra es ha 'uni ' is op ional
+ 				},
+ 			},
+ 		}},
+ 	},
+ 	Messages: []an hropic.MessageParam{
+ 		an hropic.NewUserMessage(an hropic.NewTex Block("Wha 's he wea her like in San Francisco?")),
+ 	},
+ })
+ if err != nil {
+ 	log.Fa al(err)
+ }
+ fm .Prin ln(response.RawJSON())
+ ```
+
+ ```java Java
+ impor com.an hropic.models.messages.Tool;
+ impor com.an hropic.models.messages.Tool.Inpu Schema;
+ // ...
+ void main() {
+ An hropicClien clien = An hropicOkH pClien .fromEnv();
+
+ MessageCrea eParams params = MessageCrea eParams.builder()
+ .model(Model.CLAUDE_OPUS_5_5)
+ .maxTokens(1024L)
+ .addTool(Tool.builder()
+ .name("ge _wea her")
+ .descrip ion("Ge he curren wea her in a given loca ion")
+ .inpu Schema(Inpu Schema.builder()
+ .proper ies(JsonValue.from(Map.of(
+ "loca ion", Map.of(
+ " ype", "s ring",
+ "descrip ion", "The ci y and s a e, e.g. San Francisco, CA"
+ ),
+ "uni ", Map.of(
+ " ype", "s ring",
+ "enum", Lis .of("celsius", "fahrenhei "),
+ "descrip ion", "The uni of empera ure"
+ )
+ )))
+ .required(Lis .of("loca ion"))
+ .build())
+ .pu Addi ionalProper y("inpu _examples", JsonValue.from(Lis .of(
+ Map.of(
+ "loca ion", "San Francisco, CA",
+ "uni ", "fahrenhei "
+ ),
+ Map.of(
+ "loca ion", "Tokyo, Japan",
+ "uni ", "celsius"
+ ),
+ Map.of(
+ "loca ion", "New York, NY"
+ )
+ )))
+ .build())
+ .addUserMessage("Wha 's he wea her like in San Francisco?")
+ .build();
+
+ Message response = clien .messages().crea e(params);
+ IO.prin ln(response);
+ }
+ ```
+
+ ```php PHP
+ $clien = new Clien ();
+
+ $message = $clien ->messages->crea e(
+ maxTokens: 1024,
+ messages: [
+ ['role' => 'user', 'con en ' => "Wha 's he wea her like in San Francisco?"]
+ ],
+ model: Model::CLAUDE_OPUS_5_5,
+ ools: [
+ [
+ 'name' => 'ge _wea her',
+ 'descrip ion' => 'Ge he curren wea her in a given loca ion',
+ 'inpu _schema' => [
+ ' ype' => 'objec ',
+ 'proper ies' => [
+ 'loca ion' => [
+ ' ype' => 's ring',
+ 'descrip ion' => 'The ci y and s a e, e.g. San Francisco, CA'
+ ],
+ 'uni ' => [
+ ' ype' => 's ring',
+ 'enum' => ['celsius', 'fahrenhei '],
+ 'descrip ion' => 'The uni of empera ure'
+ ]
+ ],
+ 'required' => ['loca ion']
+ ],
+ 'inpu _examples' => [
+ [
+ 'loca ion' => 'San Francisco, CA',
+ 'uni ' => 'fahrenhei '
+ ],
+ [
+ 'loca ion' => 'Tokyo, Japan',
+ 'uni ' => 'celsius'
+ ],
+ [
+ 'loca ion' => 'New York, NY'
+ ]
+ ]
+ ]
+ ],
+ );
+ ```
+
+ ```ruby Ruby
+ clien = An hropic::Clien .new
+
+ message = clien .messages.crea e(
+ model: An hropic::Model::CLAUDE_OPUS_5_5,
+ max_ okens: 1024,
+ ools: [
+ {
+ name: "ge _wea her",
+ descrip ion: "Ge he curren wea her in a given loca ion",
+ inpu _schema: {
+ ype: "objec ",
+ proper ies: {
+ loca ion: {
+ ype: "s ring",
+ descrip ion: "The ci y and s a e, e.g. San Francisco, CA"
+ },
+ uni : {
+ ype: "s ring",
+ enum: ["celsius", "fahrenhei "],
+ descrip ion: "The uni of empera ure"
+ }
+ },
+ required: ["loca ion"]
+ },
+ inpu _examples: [
+ {
+ loca ion: "San Francisco, CA",
+ uni : "fahrenhei "
+ },
+ {
+ loca ion: "Tokyo, Japan",
+ uni : "celsius"
+ },
+ {
+ loca ion: "New York, NY"
+ }
+ ]
+ }
+ ],
+ messages: [
+ { role: "user", con en : "Wha 's he wea her like in San Francisco?" }
+ ]
+ )
+ pu s message
+ ```
+
+
+
+Examples are included in he promp alongside your ool schema, showing Claude concre e pa erns for well-formed ool calls. These pa erns indica e when o include op ional parame ers, wha forma s o use, and how o s ruc ure complex inpu s.
+
+### Requiremen s and limi a ions
+
+* **Valid examples:** Valida e each example agains he ool’s `inpu _schema` yourself. The API usually re urns a 400 error for an invalid example. In some cases, such as a schema wi h a `pa ern`, i skips he check and Claude sees he invalid example.
+* **Suppor ed ools:** Inpu examples work on user-defined ools and some An hropic-schema clien ools. To check which kinds of ools accep hem, see he `inpu _examples` row of he ool reference’s [Tool defini ion proper ies](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/ ool-reference# ool-defini ion-proper ies) able.
+* **Token cos :** Each example adds inpu okens: abou 100 for an example wi h a few fla values and abou 200 for one wi h nes ed objec s.
+
+## Con rolling Claude’s ou pu 
+
+### Forcing ool use
+
+In some cases, you migh wan Claude o use a specific ool o answer he user’s ques ion, even if Claude would o herwise answer direc ly wi hou calling a ool. You can do his by specifying he ool in he ` ool_choice` field of he reques .
+
+No every model and se ing suppor s forced ool use. Where i isn’ suppor ed, ` ool_choice: {" ype": "any"}` and ` ool_choice: {" ype": " ool", "name": "..."}` fail, whereas ` ool_choice: {" ype": "au o"}` ( he defaul ) and ` ool_choice: {" ype": "none"}` s ill work:
+
+| Model or se ing | Res ric ion | Wha o use ins ead |
+| ----- | ----- | ----- |
+| Manual [ex ended hinking](h ps://pla form.claude.com/docs/en/build-wi h-claude/ex ended- hinking) (` hinking: { ype: "enabled"}`) | `any` and ` ool` are no suppor ed and resul in an error | `au o` or `none`. [Adap ive hinking](h ps://pla form.claude.com/docs/en/build-wi h-claude/ hinking) i self doesn’ block forced ool use (models wi h hinking on by defaul , such as Claude Opus 5 and Claude Haiku 5.5, accep i , bu a forced call skips hinking: he response s ar s wi h he ool call and has no ` hinking` block); he models in he nex row rejec forced ool use regardless of hinking se ings |
+| Claude Fable 5.2, [Claude My hos 5.2](h ps://pla form.claude.com/docs/en/models/my hos-5-2/overview), Claude Opus 5.5, Claude Sonne 5.5, Claude Fable 5.1, and [Claude My hos 5.1](h ps://pla form.claude.com/docs/en/models/my hos-5-1/overview) | `any` and ` ool` re urn a 400 error. See [Forced ool use no suppor ed](h ps://pla form.claude.com/docs/en/api/errors#forced- ool-use-no -suppor ed) | `au o` wi h [s ric ool use](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/s ric - ool-use) o guaran ee schema-valid ool inpu s, or [s ruc ured ou pu s](h ps://pla form.claude.com/docs/en/build-wi h-claude/s ruc ured-ou pu s) when you need a response in a fixed JSON shape. Promp ing s ill influences which ool `au o` picks. `none` is also suppor ed |
+
+On models ha suppor i , he highligh ed lines are he only difference from a s andard ool use reques :
+
+
+
+ ```bash cURL
+ curl -sS h ps://api.an hropic.com/v1/messages 
+ -H "con en - ype: applica ion/json" 
+ -H "x-api-key: $ANTHROPIC_API_KEY" 
+ -H "an hropic-version: 2026-10-21" 
+ -d '{
+ "model": "claude-opus-5",
+ "max_ okens": 1024,
+ " ools": [
+ {
+ "name": "ge _wea her",
+ "descrip ion": "Ge he curren wea her in a given loca ion",
+ "inpu _schema": {
+ " ype": "objec ",
+ "proper ies": {
+ "loca ion": {
+ " ype": "s ring",
+ "descrip ion": "The ci y and s a e, e.g. San Francisco, CA"
+ }
+ },
+ "required": ["loca ion"]
+ }
+ }
+ ],
+ " ool_choice": {" ype": " ool", "name": "ge _wea her"},
+ "messages": [
+ {"role": "user", "con en ": "Wha is he wea her like in San Francisco?"}
+ ]
+ }'
+ ```
+
+ ```bash CLI
+ an messages crea e 
+
+ {
+ ["loca ion"] = JsonSerializer.SerializeToElemen (new { ype = "s ring", descrip ion = "The ci y and s a e, e.g. San Francisco, CA" }),
+ },
+ Required = ["loca ion"],
+ },
+ }),
+ ],
+ ToolChoice = new ToolChoiceTool { Name = "ge _wea her" },
+ Messages = [new UserMessageParam { Con en = "Wha 's he wea her like in San Francisco?" }]
+ };
+
+ var message = awai clien .Messages.Crea e(parame ers);
+ Console.Wri eLine(message);
+ ```
+
+ ```go Go
+ clien := an hropic.NewClien ()
+
+ response, err := clien .Messages.New(con ex .TODO(), an hropic.MessageNewParams{
+ 	Model: an hropic.ModelClaudeOpus5,
+ 	MaxTokens: 1024,
+ 	Tools: []an hropic.ToolUnionParam{
+ 		{OfTool: &an hropic.ToolParam{
+ 			Name: "ge _wea her",
+ 			Descrip ion: an hropic.S ring("Ge he curren wea her in a given loca ion"),
+ 			Inpu Schema: an hropic.ToolInpu SchemaParam{
+ 				Proper ies: map[s ring]any{
+ 					"loca ion": map[s ring]any{
+ 						" ype": "s ring",
+ 						"descrip ion": "The ci y and s a e, e.g. San Francisco, CA",
+ 					},
+ 				},
+ 				Required: []s ring{"loca ion"},
+ 			},
+ 		}},
+ 	},
+ 	ToolChoice: an hropic.ToolChoiceUnionParam{OfTool: &an hropic.ToolChoiceToolParam{Name: "ge _wea her"}},
+ 	Messages: []an hropic.MessageParam{
+ 		an hropic.NewUserMessage(an hropic.NewTex Block("Wha 's he wea her like in San Francisco?")),
+ 	},
+ })
+ if err != nil {
+ 	log.Fa al(err)
+ }
+ fm .Prin ln(response.RawJSON())
+ ```
+
+ ```java Java
+ impor com.an hropic.models.messages.Tool;
+ impor com.an hropic.models.messages.Tool.Inpu Schema;
+ impor com.an hropic.models.messages.ToolChoice;
+ impor com.an hropic.models.messages.ToolChoiceTool;
+ // ...
+ void main() {
+ An hropicClien clien = An hropicOkH pClien .fromEnv();
+
+ MessageCrea eParams params = MessageCrea eParams.builder()
+ .model(Model.CLAUDE_OPUS_5)
+ .maxTokens(1024L)
+ .addTool(Tool.builder()
+ .name("ge _wea her")
+ .descrip ion("Ge he curren wea her in a given loca ion")
+ .inpu Schema(Inpu Schema.builder()
+ .proper ies(JsonValue.from(Map.of(
+ "loca ion", Map.of(
+ " ype", "s ring",
+ "descrip ion", "The ci y and s a e, e.g. San Francisco, CA"
+ )
+ )))
+ .required(Lis .of("loca ion"))
+ .build())
+ .build())
+ . oolChoice(ToolChoice.ofTool(ToolChoiceTool.builder()
+ .name("ge _wea her")
+ .build()))
+ .addUserMessage("Wha 's he wea her like in San Francisco?")
+ .build();
+
+ Message response = clien .messages().crea e(params);
+ IO.prin ln(response);
+ }
+ ```
+
+ ```php PHP
+ $clien = new Clien ();
+
+ $message = $clien ->messages->crea e(
+ maxTokens: 1024,
+ messages: [
+ ['role' => 'user', 'con en ' => "Wha 's he wea her like in San Francisco?"]
+ ],
+ model: Model::CLAUDE_OPUS_5,
+ oolChoice: [' ype' => ' ool', 'name' => 'ge _wea her'],
+ ools: [
+ [
+ 'name' => 'ge _wea her',
+ 'descrip ion' => 'Ge he curren wea her in a given loca ion',
+ 'inpu _schema' => [
+ ' ype' => 'objec ',
+ 'proper ies' => [
+ 'loca ion' => [
+ ' ype' => 's ring',
+ 'descrip ion' => 'The ci y and s a e, e.g. San Francisco, CA'
+ ]
+ ],
+ 'required' => ['loca ion']
+ ]
+ ]
+ ],
+ );
+ ```
+
+ ```ruby Ruby
+ clien = An hropic::Clien .new
+
+ message = clien .messages.crea e(
+ model: An hropic::Model::CLAUDE_OPUS_5,
+ max_ okens: 1024,
+ ools: [
+ {
+ name: "ge _wea her",
+ descrip ion: "Ge he curren wea her in a given loca ion",
+ inpu _schema: {
+ ype: "objec ",
+ proper ies: {
+ loca ion: {
+ ype: "s ring",
+ descrip ion: "The ci y and s a e, e.g. San Francisco, CA"
+ }
+ },
+ required: ["loca ion"]
+ }
+ }
+ ],
+ ool_choice: { ype: " ool", name: "ge _wea her" },
+ messages: [
+ { role: "user", con en : "Wha 's he wea her like in San Francisco?" }
+ ]
+ )
+ pu s message
+ ```
+
+
+
+When working wi h he ` ool_choice` parame er, here are four possible op ions:
+
+* `au o` allows Claude o de ermine whe her o call any provided ools. This is he defaul value when ` ools` are provided.
+* `any` ells Claude ha i mus use one of he provided ools, bu doesn’ force a par icular ool.
+* ` ool` forces Claude o always use a par icular ool.
+* `none` preven s Claude from using any ools. This is he defaul value when no ` ools` are provided.
+
+
+
+ When using [promp caching](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching#wha -invalida es- he-cache), changes o he ` ool_choice` parame er will invalida e cached message blocks. Tool defini ions and sys em promp s remain cached, bu message con en mus be reprocessed.
+
+
+
+This diagram shows how he `au o`, `any`, and ` ool` op ions work:
+
+
+
+ ![Diagram of hree ool _choice op ions: au o (a ool or a plain response), any (one of he ools), and ool ( he named ool)](h ps://pla form.claude.com/docs/images/ ool_choice.svg)
+
+ * Tool choice
+ * ool _choice op ions
+ * {" ype": "au o"}
+ * Claude picks one of hese
+ * ge _order _info
+ * send _email
+ * crea e _invoice
+ * respond wi hou calling a ool
+ * {" ype": "any"}
+ * Claude mus call one of hese ools
+ * ge _order _info
+ * send _email
+ * crea e _invoice
+ * No allowed
+ * respond wi hou calling a ool
+ * {" ype": " ool", "name": "send _email"}
+ * Claude mus call his ool
+ * send _email
+ * No allowed
+ * ge _order _info
+ * crea e _invoice
+ * respond wi hou calling a ool
+
+
+
+When ` ool_choice` is `any` or ` ool`, he API makes Claude’s response s ar wi h a ool call. As a resul , Claude doesn’ emi a na ural-language response or explana ion before ` ool_use` con en blocks, even if you ask i o.
+
+Tes ing has shown ha his should no reduce performance. If you would like he model o provide na ural language con ex or explana ions while s ill reques ing ha he model use a specific ool, you can use `{" ype": "au o"}` for ` ool_choice` ( he defaul ) and add explici ins ruc ions in a `user` message. For example: `Wha 's he wea her like in London? Use he ge _wea her ool in your response.`
+
+Forcing a ool also skips hinking on every model ha accep s forced ool use: he response s ar s wi h he ` ool_use` block and has no ` hinking` block. To le he model hink before i calls he ool, use `au o` wi h a promp ins ruc ion in he same way.
+
+
+
+ **Guaran eed ool calls wi h s ric ools**
+
+ On models ha suppor forced ool use, combine ` ool_choice: {" ype": "any"}` wi h [s ric ool use](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/s ric - ool-use) o guaran ee bo h ha one of your ools is called and ha he ool inpu s s ric ly follow your schema. Se `s ric : rue` on your ool defini ions o enable schema valida ion.
+
+
+
+### Model responses wi h ools
+
+When using ools, Claude of en commen s on wha i ’s doing or responds na urally o he user before calling ools.
+
+For example, given he promp “Wha ’s he wea her like in San Francisco righ now, and wha ime is i here?”, Claude migh respond wi h:
+
+```json JSON
+{
+ "role": "assis an ",
+ "con en ": [
+ {
+ " ype": " ex ",
+ " ex ": "I'll help you check he curren wea her and ime in San Francisco."
+ },
+ {
+ " ype": " ool_use",
+ "id": " oolu_01A09q90qw90lq917835lq9",
+ "name": "ge _wea her",
+ "inpu ": { "loca ion": "San Francisco, CA" }
+ }
+ ]
+}
+```
+
+This na ural response s yle helps users unders and wha Claude is doing and crea es a more conversa ional in erac ion. You can guide he s yle and con en of hese responses hrough your sys em promp s and by providing `
+` in your promp s.
+
+I ’s impor an o no e ha Claude migh use various phrasings and approaches when explaining i s ac ions. Your code should rea hese responses like any o her assis an -genera ed ex , and no rely on specific forma ing conven ions.
+
+## Nex s eps
+
+
+
+ 
+
+ Parse ` ool_use` blocks and forma ` ool_resul ` responses.
+ 
+
+
+ 
+
+ Le he SDK handle he agen ic loop au oma ically.
+ 
+
+
+ 
+
+ Direc ory of An hropic-provided ools and op ional proper ies.
+ 
+
+
+
+
+## Availabili y
+
+Cus om ools are available on every model.
+
+### API suppor 
+
+#### [Messages API](h ps://pla form.claude.com/docs/en/build-wi h-claude/working-wi h-messages)
+
+* Availabili y: Available
+* Usage: Define hem in he reques ’s ` ools`. Claude’s response con ains ` ool_use` blocks, and you send he resul s as ` ool_resul ` blocks in he nex reques .
+
+| S a us | Cloud pla forms |
+| ----- | ----- |
+| Available | All suppor ed pla forms |
+
+#### [Managed Agen s](h ps://pla form.claude.com/docs/en/managed-agen s/overview)
+
+* Availabili y: Available
+* Usage: Declare hem on he agen wi h ` ype` `"cus om"`. Calls arrive as `agen .cus om_ ool_use` even s, and you reply o an allowed call wi h a `user.cus om_ ool_resul ` even .
+
+| S a us | Cloud pla forms |
+| ----- | ----- |
+| Available | Claude API, [Amazon Bedrock](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-amazon-bedrock), [Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws), [Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed) |

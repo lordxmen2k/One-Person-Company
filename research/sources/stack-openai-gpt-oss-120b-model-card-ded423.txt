@@ -1,0 +1,204 @@
+---
+license: apache-2.0
+pipeline_ ag: ex -genera ion
+library_name: ransformers
+ ags:
+- vllm
+---
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+Try gp -oss
+
+ ·
+ 
+
+Guides
+
+ ·
+ 
+
+Model card
+
+ ·
+ 
+
+OpenAI blog
+
+
+
+
+
+
+
+
+Welcome o he gp -oss series, [OpenAI’s open-weigh models](h ps://openai.com/open-models) designed for powerful reasoning, agen ic asks, and versa ile developer use cases.
+
+We’re releasing wo flavors of hese open models:
+- `gp -oss-120b` — for produc ion, general purpose, high reasoning use cases ha fi in o a single 80GB GPU (like NVIDIA H100 or AMD MI300X) (117B parame ers wi h 5.1B ac ive parame ers)
+- `gp -oss-20b` — for lower la ency, and local or specialized use cases (21B parame ers wi h 3.6B ac ive parame ers)
+
+Bo h models were rained on our [harmony response forma ](h ps://gi hub.com/openai/harmony) and should only be used wi h he harmony forma as i will no work correc ly o herwise.
+
+
+> [!NOTE]
+> This model card is dedica ed o he larger `gp -oss-120b` model. Check ou [`gp -oss-20b`](h ps://huggingface.co/openai/gp -oss-20b) for he smaller model.
+
+# Highligh s
+
+* **Permissive Apache 2.0 license:** Build freely wi hou copylef res ric ions or pa en risk—ideal for experimen a ion, cus omiza ion, and commercial deploymen . 
+* **Configurable reasoning effor :** Easily adjus he reasoning effor (low, medium, high) based on your specific use case and la ency needs. 
+* **Full chain-of- hough :** Gain comple e access o he model’s reasoning process, facili a ing easier debugging and increased rus in ou pu s. I ’s no in ended o be shown o end users. 
+* **Fine- unable:** Fully cus omize models o your specific use case hrough parame er fine- uning.
+* **Agen ic capabili ies:** Use he models’ na ive capabili ies for func ion calling, [web browsing](h ps://gi hub.com/openai/gp -oss/ ree/main? ab=readme-ov-file#browser), [Py hon code execu ion](h ps://gi hub.com/openai/gp -oss/ ree/main? ab=readme-ov-file#py hon), and S ruc ured Ou pu s.
+* **MXFP4 quan iza ion:** The models were pos - rained wi h MXFP4 quan iza ion of he MoE weigh s, making `gp -oss-120b` run on a single 80GB GPU (like NVIDIA H100 or AMD MI300X) and he `gp -oss-20b` model run wi hin 16GB of memory. All evals were performed wi h he same MXFP4 quan iza ion.
+
+---
+
+# Inference examples
+
+## Transformers
+
+You can use `gp -oss-120b` and `gp -oss-20b` wi h Transformers. If you use he Transformers cha empla e, i will au oma ically apply he [harmony response forma ](h ps://gi hub.com/openai/harmony). If you use `model.genera e` direc ly, you need o apply he harmony forma manually using he cha empla e or use our [openai-harmony](h ps://gi hub.com/openai/harmony) package.
+
+To ge s ar ed, ins all he necessary dependencies o se up your environmen :
+
+```
+pip ins all -U ransformers kernels orch 
+```
+
+Once, se up you can proceed o run he model by running he snippe below:
+
+```py
+from ransformers impor pipeline
+impor orch
+
+model_id = "openai/gp -oss-120b"
+
+pipe = pipeline(
+ " ex -genera ion",
+ model=model_id,
+ orch_d ype="au o",
+ device_map="au o",
+)
+
+messages = [
+ {"role": "user", "con en ": "Explain quan um mechanics clearly and concisely."},
+]
+
+ou pu s = pipe(
+ messages,
+ max_new_ okens=256,
+)
+prin (ou pu s[0]["genera ed_ ex "][-1])
+```
+
+Al erna ively, you can run he model via [`Transformers Serve`](h ps://huggingface.co/docs/ ransformers/main/serving) o spin up a OpenAI-compa ible webserver:
+
+```
+ ransformers serve
+ ransformers cha localhos :8000 --model-name-or-pa h openai/gp -oss-120b
+```
+
+[Learn more abou how o use gp -oss wi h Transformers.](h ps://cookbook.openai.com/ar icles/gp -oss/run- ransformers)
+
+## vLLM
+
+vLLM recommends using [uv](h ps://docs.as ral.sh/uv/) for Py hon dependency managemen . You can use vLLM o spin up an OpenAI-compa ible webserver. The following command will au oma ically download he model and s ar he server.
+
+```bash
+uv pip ins all --pre vllm==0.10.1+gp oss 
+ --ex ra-index-url h ps://wheels.vllm.ai/gp -oss/ 
+ --ex ra-index-url h ps://download.py orch.org/whl/nigh ly/cu128 
+ --index-s ra egy unsafe-bes -ma ch
+
+vllm serve openai/gp -oss-120b
+```
+
+[Learn more abou how o use gp -oss wi h vLLM.](h ps://cookbook.openai.com/ar icles/gp -oss/run-vllm)
+
+## PyTorch / Tri on
+
+To learn abou how o use his model wi h PyTorch and Tri on, check ou our [reference implemen a ions in he gp -oss reposi ory](h ps://gi hub.com/openai/gp -oss? ab=readme-ov-file#reference-py orch-implemen a ion).
+
+## Ollama
+
+If you are rying o run gp -oss on consumer hardware, you can use Ollama by running he following commands af er [ins alling Ollama](h ps://ollama.com/download).
+
+```bash
+# gp -oss-120b
+ollama pull gp -oss:120b
+ollama run gp -oss:120b
+```
+
+[Learn more abou how o use gp -oss wi h Ollama.](h ps://cookbook.openai.com/ar icles/gp -oss/run-locally-ollama)
+
+#### LM S udio
+
+If you are using [LM S udio](h ps://lms udio.ai/) you can use he following commands o download.
+
+```bash
+# gp -oss-120b
+lms ge openai/gp -oss-120b
+```
+
+Check ou our [awesome lis ](h ps://gi hub.com/openai/gp -oss/blob/main/awesome-gp -oss.md) for a broader collec ion of gp -oss resources and inference par ners.
+
+---
+
+# Download he model
+
+You can download he model weigh s from he [Hugging Face Hub](h ps://huggingface.co/collec ions/openai/gp -oss-68911959590a1634ba11c7a4) direc ly from Hugging Face CLI:
+
+```shell
+# gp -oss-120b
+huggingface-cli download openai/gp -oss-120b --include "original/*" --local-dir gp -oss-120b/
+pip ins all gp -oss
+py hon -m gp _oss.cha model/
+```
+
+# Reasoning levels
+
+You can adjus he reasoning level ha sui s your ask across hree levels:
+
+* **Low:** Fas responses for general dialogue. 
+* **Medium:** Balanced speed and de ail. 
+* **High:** Deep and de ailed analysis.
+
+The reasoning level can be se in he sys em promp s, e.g., "Reasoning: high".
+
+# Tool use
+
+The gp -oss models are excellen for:
+* Web browsing (using buil -in browsing ools)
+* Func ion calling wi h defined schemas
+* Agen ic opera ions like browser asks
+
+# Fine- uning
+
+Bo h gp -oss models can be fine- uned for a varie y of specialized use cases.
+
+This larger model `gp -oss-120b` can be fine- uned on a single H100 node, whereas he smaller [`gp -oss-20b`](h ps://huggingface.co/openai/gp -oss-20b) can even be fine- uned on consumer hardware.
+
+# Ci a ion
+
+```bib ex
+@misc{openai2025gp oss120bgp oss20bmodel,
+ i le={gp -oss-120b & gp -oss-20b Model Card}, 
+ au hor={OpenAI},
+ year={2025},
+ eprin ={2508.10925},
+ archivePrefix={arXiv},
+ primaryClass={cs.CL},
+ url={h ps://arxiv.org/abs/2508.10925}, 
+}
+```

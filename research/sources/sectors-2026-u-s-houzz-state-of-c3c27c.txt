@@ -1,0 +1,785 @@
+1
+\n\nContents  
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 2
+Pros & AI           3
+Construction Firms & AI         12
+Design Firms & AI                         27
+Homeowners & AI           42
+Methodology 56
+About Houzz                           59\n\nPros & AI
+Findings are from U.S.-based construction and design businesses, 
+such as architects, interior designers, remodelers with or without 
+design services, general contractors, builders and specialty service 
+providers on Houzz.
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+3
+\n\nDATA COLLECTION  |  CONSTRUCTION AND DESIGN BUSINESSES ON HOUZZ
+Survey Respondents and Methodology
+97% 
+provide residential services
+43% 
+have $500,000 or more in 
+gross annual revenue
+17%
+have $2 million or more 
+in gross annual revenue
+About data collection
+Data for this report were gathered through a survey fielded 
+between June and July 2026, sent via email to U.S.-based 
+professionals in the construction and design industry who 
+are registered on Houzz.
+90% 
+have full visibility into the 
+company
+84% 
+are an owner or a partner
+26%
+have 5 or more employees601 
+U.S. businesses
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 4 \n\nState of the Industry: Where AI Stands Today
+Construction and design professionals are familiar with artificial intelligence and are applying it to their work. This year, 
+83% of professionals say they're familiar with AI in general — up sharply from 69% a year ago. Only 7% remain entirely 
+unfamiliar. The shift goes beyond general awareness. Three in four professionals (75%) now report familiarity with AI tools 
+built expressly for construction and design, a 16-percentage-point jump from 2025, and that is spurring adoption. In 
+2026, 41% of firms report using AI for everyday business tasks, up 7 percentage points year over year.
+Professionals who use AI are saving time and money. Among users, 52% save three or more hours a week, and nearly 1 in 
+5 (18%) save eight or more hours — a full workday every week. That translates to an estimated $134,000 in annual 
+productivity gains per firm on average. 
+As more construction and design professionals work with AI, the larger share of businesses expect the technology to 
+transform their industry. Still,  37% of pros are concerned about the reliability and accuracy of AI (up from 33% in 2025). 
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 5\n\nNote: Respondents were asked, “Which of the following best describes your familiarity with what 
+AI is and how it is used in general?”
+GENERAL FAMILIARITY  |  PROS & AI
+Most construction and design firms 
+are familiar with AI 
+83%
+are familiar with AI in general
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 6
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.
++14 pp#\n\nINDUSTRY-SPECIFIC FAMILIARITY  |  PROS & AI
+Awareness of AI tools jumps
+75%
+are familiar with AI tools for 
+construction and design
+Note: Respondents who had at least heard about AI in general were asked, “Which of the following 
+best describes your familiarity with AI applications in the construction or design industry?”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 7
++16 pp#
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.\n\nADOPTION RATE  |  PROS & AI
+Adoption rates are climbing
+Note: Respondents were asked, “Is your company currently using any AI-powered 
+tools or software for everyday business tasks?”
+8
+33%
+of construction and design firms are 
+exploring AI for business
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.
++7 pp#\n\nPRODUCTIVITY GAINS BY SECTOR  |  PROS & AI
+Weekly time savings add up to annual 
+gains
+Time Saved Weekly Using AI
+$134,000
+average gain annually per firm among 
+construction and design pros
+$244,000
+average gain annually per firm among 
+construction pros
+$80,000
+average gain annually per firm among 
+designers 
+Notes: Respondents using AI tools or software for business tasks were asked, “How much time are you saving a week as a result of incorporating AI tools?” 
+The estimated average annual productivity gains per firm are based on self-reported weekly time savings from AI use and average annual revenues. The calculation assumes a 40-hour workweek and that 
+time saved translates into a productivity gain. The aggregated gain across the construction and design sectors is calculated as a weighted average of the sector-specific estimates, using weights of 33% 
+for construction firms and 67% for design firms. Productivity gains are rounded to the nearest dollar.
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 9
+\n\nPARADIGM  |  PROS & AI
+Most pros expect AI to transform 
+construction and design industry 
+Pros’ Perspectives on AI’s Current and Future Industry Impact
+Note: Respondents were asked, “How do you see AI’s current impact on the construction and design  
+industry?” and “What do you expect AI’s industry impact to be in 5 years?”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 10
+97%
+of construction and design pros 
+believe AI will have some impact on 
+their industry in the next five years
+\n\nWorries about reliability and 
+accuracy grow
+CONCERNS  |  PROS & AI
+Concerns About Using AI Tools
+Note: Respondents were asked, “Which of the following is your biggest concern about using AI tools 
+for your business?”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 11
+95%
+have some concerns about using AI
+\n\nConstruction 
+Firms & AI
+Findings are from U.S.-based professionals providing residential or 
+commercial construction services on Houzz.
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+12
+\n\n2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 13
+AI use by construction firms has jumped from 2025. Today, more than half of construction firms (52%) use AI tools for 
+everyday business tasks, up 20 percentage points from a year ago. Another 34% are exploring AI solutions, and 14% 
+aren't using them at all. Among firms that have adopted AI, the vast majority are frequent users. Four in five (80%) use 
+AI daily, 16% weekly, and only 4% turn to it rarely.
+Construction firms are using AI tools across their work. Sales and marketing is the top use (64%), followed by planning 
+and design (61%), project and client management (59%), administrative work (52%) and business operations (45%). Each 
+function grew year over year, with the steepest climb in creative and client-facing work: AI use in sales and marketing 
+nearly doubled, as did planning and design. Within those areas, AI is used the most to create social media content (74%), 
+pre-project visuals (70%, up from 42%), and task creation and tracking (70%, up from 33%). Estimates or proposals 
+remain the most common application (87%).
+The returns are substantial. Construction firms using AI save 4.7 hours a week on average, and nearly a third (32%) save 
+eight hours or more. That share is close to double the industrywide figure of 18%. Those savings translate into an 
+estimated $244,000 in annual productivity gains per construction firm on average. Satisfaction with AI is more 
+widespread compared with a year ago. 
+State of AI: Construction Sector\n\nADOPTION OVERALL  |  CONSTRUCTION
+AI adoption is growing across 
+construction
+Note: Respondents were asked, “Is your company currently using any AI tools or 
+software for everyday business tasks?”
+AI Use Among Construction Firms
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 14
+34%
+of construction firms are exploring AI 
+for business
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.
++20 pp#
+A majority (52%) of construction firms are using AI tools for 
+everyday business tasks, up 20 percentage points from a year 
+ago. 
+Only a small fraction (14%) of the industry is not using AI tools 
+and has no plans to use them. \n\nMost contractors use AI daily
+FREQUENCY OF USE  |  CONSTRUCTION
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 15
+Note: Respondents were asked, “Are you currently using any AI tools or software for business tasks?”
+    
+use AI daily
+use AI rarely or as 
+needed
+use AI weekly
+16% 4%80%\n\nWORKFLOW APPLICATIONS  |  CONSTRUCTION
+Note: Respondents were asked, “For which of the following functions is AI being currently used 
+within your company? Select all that apply.”
+AI Business Applications Among Construction Firms
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 16
+Every area where AI was used rose from last year, several 
+sharply. 
+AI use for sales and marketing climbed 27 percentage points; 
+planning and design grew 29 percentage points. 
+AI adoption expands across business 
+functions\n\nADMINISTRATIVE TASKS  |  CONSTRUCTION
+Note: Respondents were asked, “For which of the following administrative tasks is AI being currently 
+used within your company? Select all that apply.”
+Top AI Applications for Administrative Tasks
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 17
+Writing is the most common use of AI in administrative tasks. 
+While fewer firms use AI for cross-language communication, 
+including translation, this area showed the most growth, from 
+18% to 25%.
+Writing remains top administrative 
+use\n\nPROJECT & CLIENT MANAGEMENT  |  CONSTRUCTION
+Top AI Applications in Project and Client Management
+Note: Respondents were asked, “For which of the following project and client management tasks is 
+AI being currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 18
+AI usage increased across all project and client management 
+applications, with task creation and tracking more than 
+doubling from last year. 
+Use in scheduling also grew, to 43% from 33%. 
+AI is supporting more project tasks \n\nSALES & MARKETING  |  CONSTRUCTION
+Top AI Applications in Sales and Marketing 
+Note: Respondents were asked, “For which of the following sales and marketing tasks is AI being 
+currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 19
+The concentration of AI use across sales and marketing 
+functions signals that AI tools are handling high-volume, 
+fast-turnaround work that firms need but may not have time 
+to produce, such as social media posts. 
+Firms turn to AI for social media help \n\nPLANNING & DESIGN  |  CONSTRUCTION
+Top AI Applications in Planning and Design 
+Note: Respondents were asked, “For which of the following planning and design tasks is AI being 
+currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 20
+Pre-project visuals became the leading planning and design 
+application, climbing to 70% from 42%. 
+In this early stage, construction firms use AI to illustrate an 
+idea for clients before technical work begins.
+Pre-project visuals are the top 
+planning application\n\nBUSINESS OPERATIONS & REPORTING  |  CONSTRUCTION
+Top AI Applications in Business Operations and Reporting
+Note: Respondents were asked, “For which of the following business operations and reporting tasks 
+is AI being currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 21
+Back-office use of AI was nearly flat compared with last year. 
+Drafting contracts or permits was the most widespread 
+operations application at 69%, up from 60% last year, and the 
+only category to post a meaningful gain. 
+Contract and permit drafting is a 
+leading application \n\nTIME SAVED  |  CONSTRUCTION
+4.7
+hours saved on average weekly
+Note: Respondents using AI tools or software for business tasks were asked, “How much time are you saving a week as a result of incorporating AI tools?”
+*The calculation assumes a 40-hour workweek and that time saved translates into a productivity gain. Productivity gains are rounded to the nearest dollar.
+Time Saved Using AI Tools
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 22
+Construction firms using AI save 4.7 hours a week on average. 
+Nearly a third (32%) report saving eight or more hours weekly. 
+These savings translate into annual productivity gains, at an 
+estimated $244,000 per construction firm.*
+Nearly a third of firms save a full 
+workday each week\n\nMajority of contractors are satisfied 
+with AI tools
+Nearly 9 in 10 construction pros (88%) are satisfied with AI 
+tools this year, with more than half (55%) very satisfied with 
+the results. 
+SATISFACTION LEVELS  |  CONSTRUCTION
+Levels of Satisfaction With AI Tools
+Note: Respondents using AI tools or software for business tasks were asked, “Overall, how satisfied 
+are you with the use of AI-powered tools in your workflow?”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 23
+\n\nTYPES OF AI TOOLS  |  CONSTRUCTION
+Pros are paying for stand-alone AI 
+tools
+Usage of Stand-Alone and Integrated AI Tools
+Among contractors using AI, 61% work only with 
+independent tools outside their existing business software, 
+and another 26% use those alongside integrated features. 
+Just 13% rely on integrated AI alone — a figure likely 
+understated, as AI often works inside existing software 
+unnoticed. Nearly three-quarters pay for stand-alone AI.
+Notes: Respondents using AI tools or software for business tasks were asked, “Which of the following 
+best describes the AI tools you use for business tasks?”
+Stand-alone AI refers to tools that operate without depending on other software or systems.  
+Integrated AI refers to AI-powered features built into existing business software.
+74% 
+pay for stand-alone AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 24
++6 pp#
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.\n\nAI BENEFITS  |  CONSTRUCTION
+Time savings is the biggest AI 
+benefit
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 25
+No. 1
+Save time
+(71%)
+No. 2
+Improve quality of written 
+communication
+(51%)
+No. 3 Organize project 
+(34%)
+Benefits of Using AI Tools
+Note: Respondents using AI tools or software for business tasks were asked, “Which of the following 
+benefits have you experienced from using AI? Select top three.”
+Nearly three-quarters (71%) of construction pros using AI 
+say time savings is one of the top three benefits — 20 
+percentage points ahead of improved written 
+communication (51%), and more than double project 
+organization (34%).\n\nAI & CLIENT-FACING WORK  |  CONSTRUCTION
+AI improves client proposals
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 26
+No. 1
+Allows for more 
+professional proposals
+(58%)
+No. 2 Show clients visuals quicker
+(52%)
+No. 3 Respond to clients faster
+(39%)
+Ways AI Changed Client-Facing Work
+Note: Respondents using AI tools or software for business tasks were asked, “Which of the following 
+best describe how, if at all, has using AI changed your client-facing work?” Select top three.
+AI tools are polishing some client-facing tasks and speeding 
+up others for construction firms: 58% produce more 
+professional proposals, 52% share visuals faster, and 39% 
+respond more quickly to clients.\n\nDesign Firms 
+& AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+Findings are from U.S.-based professionals providing residential or 
+commercial design-only services.
+\n\n2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 28
+AI adoption is rising steadily among design firms. Nearly 2 in 5 design businesses use AI for everyday tasks (39%), up 8 
+percentage points from a year ago. Of the 61% not yet using AI, 31% are actively exploring where it fits into their business. 
+Once adopted, AI becomes a regular tool: More than half (53%) use AI tools daily, 45% weekly and only 3% rarely.
+Planning and design work has replaced administrative tasks as the most-used AI application, doubling to 68%. 
+Administrative work fell to 67% from 79%, and sales and marketing dropped to 44% from 59%. Business operations 
+(27%) and project and client management (25%) nearly doubled from last year. Within those functions, AI use is heavily 
+concentrated on pre-project visuals (82%) and social media content creation (90%). Client communication and creating 
+and tracking tasks (both 82%) are also growth areas, with task tracking nearly tripling from a year ago. Estimate (53%) 
+and schedule (41%) applications, areas where specialized tools may still lack AI, dipped.
+Design firms using AI save 3.6 hours a week on average, with most saving between one to three hours (43%) or three to 
+five hours (21%). Roughly a quarter save five hours or more. Those hours translate into an estimated $80,000 in annual 
+productivity gains per design firm on average. 
+Satisfaction with AI rose to 84%, up from 70%, boosted almost entirely by designers who previously had been undecided. 
+Among the firms using stand-alone AI tools, 76% are paying for use.
+State of AI: Design Sector\n\nADOPTION OVERALL  |  DESIGN
+Note: Respondents were asked, “Is your company currently using any AI tools or 
+software for everyday business tasks?”
+AI Use Among Design Firms
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 29
+More than a third of design firms (39%) are using AI for 
+everyday business tasks, up 8 percentage points from last 
+year. 
+While 61% of designers are not using AI in their business 
+workflows, 31% are exploring their options. 
+Nearly 2 in 5 designers use AI for 
+business
++8 pp#
+31%
+of design firms are exploring AI for 
+business
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.\n\nMost designers use AI daily
+FREQUENCY OF USE  |  DESIGN
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 30
+Note: Respondents were asked, “Are you currently using any AI tools or software for 
+business tasks?”
+    
+use AI daily
+use AI rarely or as 
+needed
+use AI weekly
+45% 2%53%\n\nWORKFLOW APPLICATIONS  |  DESIGN
+Note: Respondents were asked, “For which of the following functions is AI being currently used 
+within your company? Select all that apply.”
+AI Business Applications Among Design Firms
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 31
+Planning and design are the 
+top AI application
+Planning and design is the leading AI application for design 
+firms this year, doubling to 68%. 
+\n\nTop AI Applications in Planning and Design 
+Note: Respondents were asked, “For which of the following planning and design tasks is AI being 
+currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 32
+PLANNING & DESIGN  |  DESIGN
+Designers use AI to show clients 
+their vision
+Designers use AI the most to help their clients envision a 
+finished project before work begins.
+AI use is spread more evenly between other tasks.
+\n\nNote: Respondents were asked, “For which of the following administrative tasks is AI being currently 
+used within your company? Select all that apply.”
+Top AI Applications for Administrative Tasks
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 33
+ADMINISTRATIVE TASKS  |  DESIGN
+Writing is a top AI application
+For administrative tasks, designers mostly rely on AI for 
+writing. 
+AI use for all administrative tasks stayed relatively steady 
+year over year. 
+\n\nTop AI Applications in Sales and Marketing 
+Note: Respondents were asked, “For which of the following sales and marketing tasks is AI being 
+currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 34
+SALES & MARKETING  |  DESIGN
+AI use is focused in social 
+media content creation
+Design firms lean on AI for help creating marketing content, 
+particularly for activities like social media posts (90%).
+\n\nTop AI Applications in Project and Client Management
+Note: Respondents were asked, “For which of the following project and client management tasks is 
+AI being currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 35
+PROJECT & CLIENT MANAGEMENT  |  DESIGN
+AI task tracking nearly triples
+Client communication, along with task creation and 
+tracking, are the leading project and client management 
+applications for design firms, both used by 82% of firms. \n\nTop AI Applications in Business Operations and Reporting
+Note: Respondents were asked, “For which of the following business operations and reporting tasks 
+is AI being currently used within your company? Select all that apply.”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 36
+BUSINESS OPERATIONS & REPORTING  |  DESIGN
+Expense tracking leads operational 
+AI applications
+More design firms are using AI tools to track expenses and 
+oversee company performance metrics. 
+Interestingly, designers are cutting back AI use for invoices 
+or tax documents.
+\n\nNote: Respondents using AI tools or software for business tasks were asked, “How much time are you 
+saving a week as a result of incorporating AI tools?”
+Time Saved Using AI Tools
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 37
+TIME SAVED  |  DESIGN
+Designers save nearly four 
+hours a week
+3.6 
+hours saved on average weekly
+AI tools are saving most designers one to five hours a week.
+Notably, 24% of designers say AI saves them more than five 
+hours each week, up from 18% last year.\n\nLevels of Satisfaction With AI Tools
+Note: Respondents using AI tools or software for business tasks were asked, “Overall, how satisfied 
+are you with the use of AI-powered tools in your workflow?”
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 38
+AI satisfaction is more 
+widespread among 
+designers in 2026
+More than 4 in 5 designers (84%) are satisfied with AI tools 
+this year, up from 70%, and nearly a third (32%) say they are 
+very satisfied. Most of that improvement came from 
+designers who had been neutral. 
+SATISFACTION LEVELS  |  DESIGN
+2%    1% 2%    1%\n\nUse of Stand-Alone and Integrated AI Tools
+Notes: Respondents using AI tools or software for business tasks were asked, “Which of the following 
+best describes the AI tools you use for business tasks?”
+Stand-alone AI refers to tools that operate without depending on other software or systems.  
+Integrated AI refers to AI-powered features built into existing business software.
+76% 
+pay for stand-alone AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 39
+TYPES OF AI TOOLS  |  DESIGN
+Designers invest in AI beyond their 
+existing software
+Most designers use stand-alone AI directly in their workflow, 
+and 76% pay for those tools, a 34-percentage-point jump 
+from last year.
+Reliance on integrated AI alone is far lower, at 8%, though 
+that figure is likely understated, as AI often works inside 
+existing software unnoticed.
+ +34 pp#
+#Shows a statistically significant difference between 2026 and 2025 studies at 
+or above a 90% confidence level.
+\n\nAI BENEFITS  |  DESIGN
+Designers value time savings and 
+reduced manual workload
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 40
+No. 1
+Save time
+(69%)
+No. 2 Reduce manual effort
+(51%)
+No. 3
+Improve quality of written 
+communication
+(46%)
+Benefits of Using AI Tools
+Note: Respondents using AI tools or software for business tasks were asked, “Which of the following 
+benefits have you experienced from using AI?” Select top three.
+Designers say the biggest benefits of using AI tools are time 
+savings and the hands-on production work it absorbs.\n\nAI & CLIENT-FACING WORK |  DESIGN
+Clients get visuals faster when 
+designers use AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 41
+No. 1
+Show clients visuals more 
+quickly
+(66%)
+No. 2
+Allow for more professional 
+proposals
+(52%)
+No. 3 Respond to clients faster
+(36%)
+Ways AI Changed Client-Facing Work
+Note: Respondents using AI tools or software for business tasks were asked, “Which of the following 
+best describe how, if at all, has using AI changed your client-facing work?” Select top three.
+The change designers notice most is speed: Visuals reach 
+clients faster and responses are quicker.\n\nHomeowners 
+& AI
+Findings are from 18+ homeowners in the U.S. who completed, are in 
+the middle of or are in the planning phase of renovation.
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+\n\nDATA COLLECTION |  HOMEOWNERS ON HOUZZ
+Survey Respondents and Methodology
+68%
+are 62 or older
+34% 
+completed project
+About data collection
+Data were gathered through a survey fielded in June 2026, 
+sent via email to homeowners in the U.S. who are 
+registered on Houzz.
+75% 
+report project budgets up 
+to $100K 
+5%
+report project budget more than 
+$500K
+3,149
+18+ renovating 
+homeowners in the U.S. 
+43 2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\n2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 44
+Homeowner adoption of AI for renovation projects remains modest and differs strongly by generation. More than 1 in 5 renovating 
+homeowners (22%) use AI for their projects, while 78% have yet to use it for their home improvement project. The biggest users are 
+Millennials (41%), followed by Generation X (27%), Baby Boomers (17%) and Seniors (7%). Projects move faster for AI users, going 
+from gathering ideas to breaking ground in about eight months on average, compared with nine months for nonusers. Adoption 
+rests largely on free, general-purpose tools (63%), with the majority relying on general chatbots (79%). Half of millennials (50%) use 
+at least one paid tool.
+Homeowners use AI mostly for inspiration, including gathering renovation, design or style ideas (64%); creating or visualizing design 
+concepts (58%); comparing layouts, products and finishes (50%); and understanding what is possible for a space (44%). Once a 
+project moves to the budgeting and planning phase, AI use falls sharply for troubleshooting and estimating costs (24%, each); 
+planning the timeline (11%); permitting (10%); and understanding contracts (6%). 
+Just over a quarter of renovating homeowners (27%) are very satisfied with AI tools, while half are somewhat satisfied (50%), and 
+18% remain neutral. Visualization is both AI's most valued application and its most cited shortcoming — 26% say AI falls short there.
+Four in five renovating homeowners (80%) hire a professional for their projects. When pros use AI tools, 76% of homeowners say it 
+helps them visualize the project, where general-purpose tools fall short, and 49% say it helps them understand the pro's ideas. More 
+than a third of homeowners (35%) find pros using AI are better prepared, and 31% see those pros as more modern. Nearly 2 in 5  
+renovating homeowners who don’t use AI prefer professional advice (38%).
+State of AI: Renovating Homeowners
+Note: Generational categories follow Pew Research Center’s age ranges: Millennials (30-45), Gen X (46-61), Baby Boomers (62-80) and Seniors (81+).\n\nAI Adoption Among Renovating Homeowners*
+45
+*Percentages reflect the proportion of all renovating homeowners surveyed.
+#Generational categories follow Pew Research Center’s age ranges: Millennials (30-45), Gen X (46-61), 
+Baby Boomers (62-80) and Seniors (81+).
+Millennials 41%
+Gen Xers 27%
+Baby Boomers 17%
+Seniors  7%
+Shares of Renovating Homeowners Using AI, by Generation*#
+8 months
+average planning time for AI users
+HOMEOWNERS & AI
+More than 1 in 5 homeowners (22%) turned to AI for their 
+renovation projects. Adoption is heavily generational, 
+concentrated among the youngest homeowners and thinning with 
+each older group.
+AI users also moved a little faster, going from gathering ideas to 
+breaking ground about a month sooner than nonusers.
+AI adoption differs strongly
+by generation 
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+\n\nHomeowners find AI the same way across every generation: search 
+engines first, friends and family second. Only after that do the paths 
+diverge, with younger homeowners turning to social media and Baby 
+Boomers to articles and videos.
+Homeowners find AI tools through 
+search and word of mouth
+How Homeowners Become Aware of AI-Powered Tools*
+46
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. Multiple responses were allowed.
+#Generational categories follow Pew Research Center’s age ranges: Millennials (30-45), Gen X (46-61), 
+Baby Boomers (62-80).
+ No. 1 No. 2 No. 3
+Millennials Search engine
+(39%)
+Friend or family
+(34%)
+Social media
+(21%)
+Gen Xers Search engine
+(38%)
+Friend or family
+(34%)
+Social media
+(22%)
+Baby Boomers Search engine
+(40%)
+Friend or family
+(34%)
+Online article or 
+video
+(18%)
+Top 3 Awareness Sources, by Generation*#
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nHomeowner adoption runs largely on free versions, with 63% 
+paying nothing. 
+Willingness to pay tracks with age, highest among Millennials 
+and thinning with each older group.
+Free tools dominate, but half of 
+youngest homeowners pay
+Use of Paid vs. Free AI-Powered Tools*
+47
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. 
+#Generational categories follow Pew Research Center’s age ranges: Millennials (30-45), Gen X (46-61) 
+and Baby Boomers (62-80).
+37%
+pay for the AI-powered 
+tools they use for their 
+projects
+Millennials 50%
+Gen Xers 40%
+Baby Boomers  30%
+Shares of Homeowners Paying for AI-Powered Tools, by Generation*#
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nGeneral-purpose chatbots are the tool of choice among 
+homeowners with a renovation project at 79%, more than 
+double any alternative. 
+The tools built specifically for renovation work draw the least 
+use.
+General-purpose chatbots are No. 1 
+AI among homeowners
+AI Types Used*
+48
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. Multiple responses were allowed.
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nAI use concentrates in the early phases — gathering ideas, visualizing 
+concepts, comparing options. Once a project moves into execution, 
+use drops sharply across budgeting, scheduling, permitting, and 
+finding pros.
+The split is clear: Homeowners lean on AI far more to imagine and 
+design their projects than to manage the execution of those projects.
+AI use is concentrated in early design 
+stages
+How Homeowners Use AI for Their Renovation Projects*
+49
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. Multiple responses were allowed.
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nSatisfaction is real but reserved. Just over a quarter (27%) are 
+very satisfied, while half land at somewhat satisfied and nearly 
+a fifth stay neutral. 
+Outright dissatisfaction is rare at 5%.
+Satisfaction with AI is far from 
+unanimous
+Satisfaction Levels With AI-Powered Tools Overall*
+50
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project.
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nAI is most helpful in gathering ideas and visualizing concepts. It’s 
+least helpful for budgeting, scheduling, permitting and understanding 
+contracts. Only 3% of homeowners say AI wasn't helpful at all.
+The figures suggest that real-world expertise is preferred to AI help 
+for more complex, cost-related and team-related tasks.
+Homeowners find AI most helpful for 
+visualizing projects
+AI Features Homeowners Find Most Helpful*
+51
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. Multiple responses were allowed.
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nVisualization is both AI's most valued application and its most 
+cited shortcoming — more than a quarter of homeowners 
+(26%) say it falls short there, ahead of product 
+recommendations (15%) and cost estimates (14%).
+Homeowners place a high priority on seeing their project 
+designs rendered accurately, and the current sentiment is 
+broadly positive, even as certain areas have room for 
+improvement.
+Homeowners outline where AI falls 
+short
+Areas Where AI Falls Short*
+52
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. Multiple responses were allowed.
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nPros remain important: 80% of renovating homeowners hire 
+one. When the pro uses AI, homeowners see the project more 
+clearly, understand the ideas better, and view the pro as more 
+prepared.
+Pros are valued, and their AI use 
+impresses homeowners
+Ways a Pro’s AI Use Affected Homeowner Experience
+53
+*Percentage reflects the proportion of homeowners who completed or are in the middle of a project. 
+Multiple responses were allowed.
+80%
+of renovating homeowners hired a pro*
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nAI shapes design and product decisions, but barely affects the 
+practical ones — budget, scope, hiring and timeline.
+That reinforces the idea that AI is most helpful in visualization 
+than execution.
+AI shapes design and product 
+choices early on
+How AI-Powered Tools Influence Homeowners’ Renovation Decisions*
+54
+*Percentages reflect the proportion of homeowners who have used or are using AI tools for their 
+renovation project. Multiple responses were allowed.
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nThe top reason homeowners skip AI is that they would rather have a 
+professional (38%) — a preference that holds across every 
+generation. 
+After that, the reasons split by age: Younger nonusers cite distrust, 
+older ones cite unfamiliarity.
+Homeowners who skip AI trust pros 
+Reasons for Not Using AI-Powered Tools*
+55
+*Percentages reflect the proportion of homeowners who did not use AI tools for their renovation 
+project. Multiple responses were allowed.
+#Generational categories follow Pew Research Center’s age ranges: Millennials (30-45), Gen X (46-61), 
+Baby Boomers (62-80) and Seniors (81+).
+ No. 1 No. 2 No. 3
+Millennials Preferred pro advice
+(41%)
+Didn’t trust AI
+(24%)
+Didn’t think AI would be 
+useful
+(21%)
+Gen Xers Preferred pro advice
+(37%)
+Didn’t know AI tools existed
+(25%)
+Didn’t trust AI
+(22%)
+Baby Boomers Preferred pro advice
+(38%)
+Didn’t know AI tools existed
+(19%)
+Didn’t know how to use AI
+(18%)
+Seniors Preferred pro advice
+(48%)
+Didn’t know AI tools existed
+(25%)
+Didn’t know how to use AI
+(21%)
+Top 3 Reasons for Not Using AI for Home Improvement, by Generation#
+HOMEOWNERS & AI
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.\n\nMethodology
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+\n\nMethodology - Businesses on Houzz
+Approach
+Houzz is the leading platform for construction and design, empowering industry professionals and homeowners with 
+the tools they need to make every project a success. Leveraging our large and engaged user base, we collect and 
+share insights to help home professionals stay informed on market trends. To explore the role of artificial intelligence 
+(AI) in the industry, the Houzz research team conducted an online quantitative survey of registered professionals 
+focused on their familiarity with and use of AI.
+Completeness and Qualifications
+The sample includes 601 U.S. businesses offering construction and design services, many of which provide integrated 
+design-build solutions. 
+Sampling
+Data were collected via an email invitation sent to U.S. professionals registered on Houzz. Respondents were informed 
+that findings would be shared in aggregate with the Houzz community and that individual responses would remain 
+confidential. The survey was fielded between June and July 2026.
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 57\n\nMethodology - Homeowners on Houzz
+Approach
+Houzz is the leading AI platform for construction and design, empowering industry professionals and homeowners 
+with the tools they need to make every project a success. Our large and engaged community provides unprecedented 
+insights into the latest market trends based on their home improvement activity. We aggregate and share these 
+insights with the community to give people greater confidence in the choices they make for their homes, and to give 
+home professionals greater insights into their clients’ wants and needs. With these goals in mind, Houzz conducted an 
+online quantitative survey of registered Houzz users regarding their renovation projects, fielded between June 1 and 
+June 7, 2026.
+Sampling and Weighting
+Data were gathered via a link in the Houzz newsletter sent out by email twice a week to registered Houzz users. The 
+link invited homeowners to share their renovation details, and people who did not meet the qualification criteria were 
+then eliminated. Respondents were notified that aggregate findings would be shared with the larger Houzz 
+community to help others navigate their renovation projects. 
+Completeness and Qualifications
+The 32-question survey gathered information from 3,149 renovating homeowners, who reported that they were 18 or 
+older and lived in the U.S. 
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc. 58\n\nAbout Houzz
+Houzz is the leading AI platform for construction 
+and design, empowering industry professionals 
+and homeowners with the tools they need to make 
+every project a success. Houzz Pro 
+(pro.houzz.com) is an all-in-one software for 
+construction and design professionals that puts AI 
+trained on real industry data to work helping pros 
+collaborate more effectively with clients and 
+teams, deliver exceptional projects, and run more 
+efficient, profitable businesses. The platform gives 
+pros and their clients 24/7 access to project 
+information, 3D visualizations and financial tools. 
+Houzz helps people find ideas and inspiration, hire 
+professionals and get advice for their projects, 
+with more than 3 million pros and over 70 million 
+homeowners and home design enthusiasts around 
+the world relying on it today. For more information, 
+visit houzz.com.
+59
+2026 U.S. Houzz State of AI in Construction & Design | © Houzz Inc.
+\n\n\n\nhouzz.com/research
+61

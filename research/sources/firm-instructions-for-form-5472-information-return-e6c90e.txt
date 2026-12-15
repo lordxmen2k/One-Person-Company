@@ -1,0 +1,4949 @@
+window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config. empla es={};
+
+
+ 
+Ins ruc ions for Form 5472 (12/2026) | In ernal Revenue Service
+
+ 
+
+
+
+
+
+
+ 
+{"pa h":{"baseUrl":" /","pa hPrefix":"","curren Pa h":"node /40646","curren Pa hIsAdmin":false,"isFron ":false,"curren Language":"en"},"pluralDelimi er":" u0003","suppressDepreca ionErrors": rue,"g ag":{" agId":"","consen Mode":false,"o herIds":[],"even s":[],"addi ionalConfigInfo":[]},"ajaxPageS a e":{"libraries":"eJx1U vanCAMfCGUR-ILEjEVEsphD29fXNf-dd3eqDMTMyQMTJNkR8ImIrei4YzNnZzHqsC5KsBPfXyMcxauyorUUjMkYyFnEj1LjlfWB7EQhlKfgdhfdYrg0cyhkbuKEUvpcjGB_PLFksWhmhYpyHp_jRbng3G5JQjjj 5k72SP0qkU1UdGPUlMwsi1jJ8Ww7A w0Qgv SmlgzlcqpUDioEeGLWFhe4keSinNw5CLhuzqsJYDF0_WCHjR3e7FAXjKjwUTf2GOENlRfxAU0Fr31_fOIRfsHjTEaVIIPvAy3l6PbDjI1Ts4HKgk5 4_QM9JWTpUB1u_FIbKpI6CO-9GlFR1WySaF54n9C8112WMjz8LO04RUeZPe9_hv5q xjZArmG_Uj6i-cO -HnjNEvE eP4UjklRxmBFqy9efWXg_6pAy9bRvskSmLuvfjaa120KelpdQKKa-8a1hhKTP0MgNe0v39njEYGwLq2lpu3zdsZ1Mj-LfOrV3NpDIQKuyLS9gRf0fXpVn6U7aQsE_n0WEpA"," heme":"pup_irs_barrio"," heme_ oken":"Rjhln8YxS2YIFTNK2qUvVAYpDVuSnRTeq_6G6-dZKnE"},"ajaxTrus edUrl":{" /si e-index-search": rue},"g m":{" agId":null,"se ings":{"da a_layer":"da aLayer","include_environmen ":false}," agIds":["GTM-KV978ZL"]},"da aLayer":{"defaul Lang":"en","languages":{"en":{"id":"en","name":"English","direc ion":"l r","weigh ":-10},"es":{"id":"es","name":"Spanish","direc ion":"l r","weigh ":-9},"zh-hans":{"id":"zh-hans","name":"Chinese, Simplified","direc ion":"l r","weigh ":-8},"zh-han ":{"id":"zh-han ","name":"Chinese, Tradi ional","direc ion":"l r","weigh ":-7},"ko":{"id":"ko","name":"Korean","direc ion":"l r","weigh ":-6},"ru":{"id":"ru","name":"Russian","direc ion":"l r","weigh ":-5},"vi":{"id":"vi","name":"Vie namese","direc ion":"l r","weigh ":-4},"h ":{"id":"h ","name":"Hai ian Creole","direc ion":"l r","weigh ":-3}}},"da a":{"ex link":{"ex Targe ":false,"ex Targe AppendNewWindowLabel":"(opens in a new window)","ex Targe NoOverride":false,"ex Nofollow":false,"ex Ti leNoOverride":false,"ex Noreferrer":false,"ex FollowNoOverride":false,"ex Class":"ex ","ex Label":"(link is ex ernal)","ex ImgClass": rue,"ex Subdomains": rue,"ex Exclude":"","ex Include":"","ex CssExclude":".paragraph-- ype--social-media-foo er, .b n-primary, .b n-secondary","ex CssInclude":"","ex CssExplici ":"","ex Aler ":false,"ex Aler Tex ":"This link will ake you o an ex ernal web si e. We are no responsible for heir con en .","ex HideIcons":false,"mail oClass":"mail o"," elClass":"","mail oLabel":"(link sends email)"," elLabel":"(link is a phone number)","ex UseFon Awesome": rue,"ex IconPlacemen ":"append","ex Preven Orphan":false,"ex FaLinkClasses":"fa fa-ex ernal-link fa-ex ernal-link-al ","ex FaMail oClasses":"fa fa-envelope-o","ex Addi ionalLinkClasses":"","ex Addi ionalMail oClasses":"","ex Addi ionalTelClasses":"","ex FaTelClasses":"fa fa-phone","whi elis edDomains":[],"ex ExcludeNoreferrer":""}},"chosen":{"selec or":"selec :no (:hidden,[id*= u0027edi -s a e u0027],[id^= u0022views-form-user-admin-people-page u0022] #edi -ac ion)","minimum_single":25,"minimum_mul iple":20,"minimum_wid h":200,"use_rela ive_wid h":false,"op ions":{"disable_search":false,"disable_search_ hreshold":0,"allow_single_deselec ":false,"add_helper_bu ons":false,"search_con ains": rue,"placeholder_ ex _mul iple":"Choose some op ion","placeholder_ ex _single":"Choose an op ion","no_resul s_ ex ":"No resul s ma ch","max_shown_resul s":null,"inheri _selec _classes": rue}},"search_api_au ocomple e":{"pup_si e_index_search":{"delay":600,"au o_submi ": rue,"min_leng h":3}},"accordion_menus":{"accordion_closed":{"main_mobile":"main_mobile"}},"ajax":[],"user":{"uid":0,"permissionsHash":"e9da02e5b7417a890b4132fa11d6d613c1b2cb82c70d51ba8112726ab1c5a870"}}
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ Skip o main con en 
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ An official websi e of he Uni ed S a es governmen 
+ 
+
+
+ 
+
+ 
+
+ Here's how you know
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Official websi es use .gov
+
+
+ 
+A 
+.gov
+ websi e belongs o an official governmen organiza ion in he Uni ed S a es.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Secure .gov websi es use HTTPS
+
+
+ 
+
+ A 
+lock
+
+ (
+)
+ or 
+h ps://
+ means you've safely connec ed o he .gov websi e. Share sensi ive informa ion only on official, secure websi es.
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+
+ 
+
+ Search IRS asks, forms, and answers
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Sugges ions
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+ 
+Informa ion Menu
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Sign in 
+
+
+
+ 
+
+ 
+
+ 
+Individual
+
+ 
+
+ 
+
+ 
+Business
+
+ 
+
+ 
+
+ 
+Tax Pro
+
+ 
+
+ 
+
+ 
+ 
+
+Access your ax informa ion wi h an IRS accoun .
+
+
+
+
+	
+Refunds
+
+	
+Paymen s
+
+	
+Tax records
+
+
+
+
+
+ 
+ 
+
+ 
+
+ 
+Crea e accoun 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+Main naviga ion
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+	
+ 
+File
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Overview
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+INFORMATION FOR…
+
+ 
+ 
+
+ 
+ 
+ 
+
+Individuals
+
+ 
+ 
+
+ 
+ 
+ 
+
+Business and self-employed
+
+ 
+ 
+
+ 
+ 
+ 
+
+Chari ies and nonprofi s
+
+ 
+ 
+
+ 
+ 
+ 
+
+In erna ional filers
+
+ 
+ 
+
+ 
+ 
+ 
+
+Re iremen 
+
+ 
+ 
+
+ 
+ 
+ 
+
+Governmen s and ax-exemp bonds
+
+ 
+ 
+
+ 
+ 
+ 
+
+Indian Tribal Governmen s
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+FILING FOR INDIVIDUALS
+
+ 
+ 
+
+ 
+ 
+ 
+
+How o file
+
+ 
+ 
+
+ 
+ 
+ 
+
+When o file
+
+ 
+ 
+
+ 
+ 
+ 
+
+Where o file
+
+ 
+ 
+
+ 
+ 
+ 
+
+Upda e your informa ion
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+POPULAR
+
+ 
+ 
+
+ 
+ 
+ 
+
+Tax record ( ranscrip )
+
+ 
+ 
+
+ 
+ 
+ 
+
+Apply for an Employer ID Number (EIN)
+
+ 
+ 
+
+ 
+ 
+ 
+
+Amend re urn
+
+ 
+ 
+
+ 
+ 
+ 
+
+Iden i y Pro ec ion PIN (IP PIN)
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+	
+ 
+Pay
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Overview
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+PAY BY
+
+ 
+ 
+
+ 
+ 
+ 
+
+Bank Accoun (Direc Pay)
+
+ 
+ 
+
+ 
+ 
+ 
+
+Paymen Plan (Ins allmen Agreemen )
+
+ 
+ 
+
+ 
+ 
+ 
+
+Elec ronic Federal Tax Paymen Sys em (EFTPS)
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+POPULAR
+
+ 
+ 
+
+ 
+ 
+ 
+
+Your Online Accoun 
+
+ 
+ 
+
+ 
+ 
+ 
+
+Tax Wi hholding Es ima or
+
+ 
+ 
+
+ 
+ 
+ 
+
+Es ima ed Taxes
+
+ 
+ 
+
+ 
+ 
+ 
+
+Penal ies
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+	
+ 
+Refunds
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Overview
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+Abou refunds
+
+ 
+ 
+
+ 
+ 
+ 
+
+Direc deposi 
+
+ 
+ 
+
+ 
+ 
+ 
+
+Reduced refunds
+
+ 
+ 
+
+ 
+ 
+ 
+
+Where’s my amended re urn?
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+	
+ 
+Credi s & Deduc ions
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Overview
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+INFORMATION FOR...
+
+ 
+ 
+
+ 
+ 
+ 
+
+Individuals
+
+ 
+ 
+
+ 
+
+ 
+
+ For you and your family
+ 
+
+ 
+
+ 
+ 
+ 
+
+Businesses & Self-Employed
+
+ 
+ 
+
+ 
+
+ 
+
+ S andard mileage and o her informa ion
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+POPULAR
+
+ 
+ 
+
+ 
+ 
+ 
+
+Earned Income Credi (EITC)
+
+ 
+ 
+
+ 
+ 
+ 
+
+Child Tax Credi 
+
+ 
+ 
+
+ 
+ 
+ 
+
+Clean Energy and Vehicle Credi s
+
+ 
+ 
+
+ 
+ 
+ 
+
+S andard Deduc ion
+
+ 
+ 
+
+ 
+ 
+ 
+
+Re iremen Plans
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+	
+ 
+Forms
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Overview
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+POPULAR FORMS & INSTRUCTIONS
+
+ 
+ 
+
+ 
+ 
+ 
+
+Form 1040
+
+ 
+ 
+
+ 
+
+ 
+
+ Individual Income Tax Re urn
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form 1040 Ins ruc ions
+
+ 
+ 
+
+ 
+
+ 
+
+ Ins ruc ions for Form 1040 
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form W-9
+
+ 
+ 
+
+ 
+
+ 
+
+ Reques for Taxpayer Iden ifica ion Number (TIN) and Cer ifica ion
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form 4506-T
+
+ 
+ 
+
+ 
+
+ 
+
+ Reques for Transcrip of Tax Re urn
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+Form W-4
+
+ 
+ 
+
+ 
+
+ 
+
+ Employee's Wi hholding Cer ifica e
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form 941
+
+ 
+ 
+
+ 
+
+ 
+
+ Employer's Quar erly Federal Tax Re urn
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form W-2
+
+ 
+ 
+
+ 
+
+ 
+
+ Wage and Tax S a emen 
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form 9465
+
+ 
+ 
+
+ 
+
+ 
+
+ Ins allmen Agreemen Reques 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+POPULAR FOR TAX PROS
+
+ 
+ 
+
+ 
+ 
+ 
+
+Form 1040-X
+
+ 
+ 
+
+ 
+
+ 
+
+ Amended Individual Income Tax Re urn
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form 2848
+
+ 
+ 
+
+ 
+
+ 
+
+ Power of A orney
+ 
+
+ 
+
+ 
+ 
+ 
+
+Form W-7
+
+ 
+ 
+
+ 
+
+ 
+
+ Apply for an ITIN
+ 
+
+ 
+
+ 
+ 
+ 
+
+Circular 230
+
+ 
+ 
+
+ 
+
+ 
+
+ Regula ions Governing Prac ice before he IRS
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+	
+ 
+Repor Fraud
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+Overview
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+Tax fraud and scams
+
+ 
+ 
+
+ 
+ 
+ 
+
+Iden i y hef 
+
+ 
+ 
+
+ 
+ 
+ 
+
+Fake IRS email or message
+
+ 
+ 
+
+ 
+ 
+ 
+
+Tax re urn preparer misconduc 
+
+ 
+ 
+
+ 
+ 
+ 
+
+Help for ax professionals
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+
+
+ 
+ 
+Informa ion Menu 2
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Help
+
+ 
+
+ 
+
+ 
+News
+
+ 
+
+ 
+
+ 
+Tax Pros
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ English
+ 
+
+
+ 
+
+ 
+
+
+Español
+
+
+
+中文 (简体)
+
+
+
+中文 (繁體)
+
+
+
+한국어
+
+
+
+Русский
+
+
+
+Tiếng Việ 
+
+
+
+Kreyòl ayisyen
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+Help Menu Mobile
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Sign in 
+
+
+
+ 
+
+ 
+
+ 
+Individual
+
+ 
+
+ 
+
+ 
+Business
+
+ 
+
+ 
+
+ 
+Tax Pro
+
+ 
+
+ 
+
+ 
+ 
+
+Access your ax informa ion wi h an IRS accoun .
+
+
+
+
+	
+Refunds
+
+	
+Paymen s
+
+	
+Tax records
+
+
+
+
+
+ 
+ 
+
+ 
+
+ 
+Crea e accoun 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+File
+
+ 
+
+ 
+
+ 
+
+
+
+Overview
+
+
+
+INFORMATION FOR…
+
+
+
+Individuals
+
+
+
+Business and self-employed
+
+
+
+Chari ies and nonprofi s
+
+
+
+In erna ional filers
+
+
+
+Re iremen 
+
+
+
+Governmen s and ax-exemp bonds
+
+
+
+Indian Tribal Governmen s
+
+
+
+FILING FOR INDIVIDUALS
+
+
+
+How o file
+
+
+
+When o file
+
+
+
+Where o file
+
+
+
+Upda e your informa ion
+
+
+
+POPULAR
+
+
+
+Tax record ( ranscrip )
+
+
+
+Apply for an Employer ID Number (EIN)
+
+
+
+Amend re urn
+
+
+
+Iden i y Pro ec ion PIN (IP PIN)
+
+
+
+
+ 
+
+ 
+
+ 
+Pay
+
+ 
+
+ 
+
+ 
+
+
+
+Overview
+
+
+
+PAY BY
+
+
+
+Bank Accoun (Direc Pay)
+
+
+
+Paymen Plan (Ins allmen Agreemen )
+
+
+
+Elec ronic Federal Tax Paymen Sys em (EFTPS)
+
+
+
+POPULAR
+
+
+
+Your Online Accoun 
+
+
+
+Tax Wi hholding Es ima or
+
+
+
+Es ima ed Taxes
+
+
+
+Penal ies
+
+
+
+
+ 
+
+ 
+
+ 
+Refunds
+
+ 
+
+ 
+
+ 
+
+
+
+Overview
+
+
+
+Abou refunds
+
+
+
+Direc deposi 
+
+
+
+Reduced refunds
+
+
+
+Where’s my amended re urn?
+
+
+
+
+ 
+
+ 
+
+ 
+Credi s & Deduc ions
+
+ 
+
+ 
+
+ 
+
+
+
+Overview
+
+
+
+INFORMATION FOR...
+
+
+
+Individuals
+
+
+
+Businesses & Self-Employed
+
+
+
+POPULAR
+
+
+
+Earned Income Credi (EITC)
+
+
+
+Child Tax Credi 
+
+
+
+Clean Energy and Vehicle Credi s
+
+
+
+S andard Deduc ion
+
+
+
+Re iremen Plans
+
+
+
+
+ 
+
+ 
+
+ 
+Forms
+
+ 
+
+ 
+
+ 
+
+
+
+Overview
+
+
+
+POPULAR FORMS & INSTRUCTIONS
+
+
+
+Form 1040
+
+
+
+Form 1040 Ins ruc ions
+
+
+
+Form W-9
+
+
+
+Form 4506-T
+
+
+
+Form W-4
+
+
+
+Form 941
+
+
+
+Form W-2
+
+
+
+Form 9465
+
+
+
+POPULAR FOR TAX PROS
+
+
+
+Form 1040-X
+
+
+
+Form 2848
+
+
+
+Form W-7
+
+
+
+Circular 230
+
+
+
+
+ 
+
+ 
+
+ 
+Repor Fraud
+
+ 
+
+ 
+
+ 
+
+
+
+Overview
+
+
+
+Tax fraud and scams
+
+
+
+Iden i y hef 
+
+
+
+Fake IRS email or message
+
+
+
+Tax re urn preparer misconduc 
+
+
+
+Help for ax professionals
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+ 
+Main naviga ion
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+File
+
+ 
+
+ 
+
+ 
+Pay
+
+ 
+
+ 
+
+ 
+Refunds
+
+ 
+
+ 
+
+ 
+Credi s & Deduc ions
+
+ 
+
+ 
+
+ 
+Forms & Ins ruc ions
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+ 
+Info Menu Mobile
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Chari ies & Nonprofi s
+
+ 
+
+ 
+
+ 
+Help
+
+ 
+
+ 
+
+ 
+News
+
+ 
+
+ 
+
+ 
+Tax Pros
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+Search
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+Include His orical Con en 
+
+ 
+
+- Any -
+
+No
+
+
+ 
+
+
+
+
+
+ 
+Include His orical Con en 
+
+ 
+
+- Any -
+
+No
+
+
+ 
+
+
+Search
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Home
+
+ 
+
+ 
+
+ 
+Ins ruc ions
+
+ 
+
+ 
+
+ Ins ruc ions for Form 5472 (12/2026) 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+  
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+
+
+
+
+
+
+
+Ins ruc ions for Form 5472 - In roduc ory Ma erial
+
+
+
+
+Fu ure Developmen s
+
+
+
+
+Wha ’s New
+
+
+
+
+
+
+Par VII, lines 38a, 38b, and 38c.
+
+
+
+
+Par VII, line 41a.
+
+
+
+
+
+
+
+
+
+
+
+General Ins ruc ions
+
+
+
+
+Purpose of Form
+
+
+
+
+Defini ions
+
+
+
+
+
+
+Repor ing corpora ion.
+
+
+
+
+25% foreign owned.
+
+
+
+
+25% foreign shareholder.
+
+
+
+
+Direc 25% foreign shareholder.
+
+
+
+
+Ul ima e indirec 25% foreign shareholder.
+
+
+
+
+Rela ed par y.
+
+
+
+
+Repor able ransac ion.
+
+
+
+
+Foreign person.
+
+
+
+
+Disregarded en i y (DE).
+
+
+
+
+Foreign-owned U.S. DE.
+
+
+
+
+
+
+Who Mus File
+
+
+
+
+
+
+Excep ions from filing.
+
+
+
+
+Consolida ed re urns.
+
+
+
+
+
+
+When and Where To File
+
+
+
+
+
+
+Foreign-owned U.S. DEs.
+
+
+
+
+
+
+Dedica ed mailing address.
+
+
+
+
+Ex ension of ime o file.
+
+
+
+
+
+
+Elec ronic Filing of Form 5472
+
+
+
+
+
+
+Accrued Paymen s and Receip s
+
+
+
+
+Penal ies
+
+
+
+
+
+Penal ies for failure o file Form 5472.
+
+
+
+
+
+Record Main enance Requiremen s
+
+
+
+
+
+
+
+
+
+Specific Ins ruc ions
+
+
+
+
+Par I—Repor ing Corpora ion
+
+
+
+
+
+
+Line 1a.
+
+
+
+
+
+Foreign address.
+
+
+
+
+
+Line 1c—To al asse s.
+
+
+
+
+Lines 1d and 1e—Principal business ac ivi y and principal business ac ivi y code.
+
+
+
+
+Line 1f—To al value of gross paymen s made or received repor ed on his Form 5472.
+
+
+
+
+Line 1g—To al number of Forms 5472 filed for he ax year.
+
+
+
+
+Line 1h—To al value of gross paymen s made or received repor ed on all Forms 5472.
+
+
+
+
+Line 1j—Ini ial year for which U.S. repor ing corpora ion is filing Form 5472.
+
+
+
+
+Line 1k—To al number of Par s VIII a ached o Form 5472.
+
+
+
+
+Lines 1o, 5c, 6c, and 8f—Principal coun ry(ies) where business is conduc ed.
+
+
+
+
+Line 2.
+
+
+
+
+Line 3.
+
+
+
+
+
+
+Par II—25% Foreign Shareholder
+
+
+
+
+
+
+Par II heading.
+
+
+
+
+Lines 4b(1), 5b(1), 6b(1), and 7b(1)—U.S. iden ifying number.
+
+
+
+
+Lines 4b(2), 5b(2), 6b(2), and 7b(2)—Reference ID number.
+
+
+
+
+Reference ID number.
+
+
+
+
+Requiremen s.
+
+
+
+
+Lines 4b(3), 5b(3), 6b(3), and 7b(3)—Foreign axpayer iden ifica ion number (FTIN).
+
+
+
+
+Lines 6a–6e and lines 7a–7e.
+
+
+
+
+
+
+Par III—Rela ed Par y
+
+
+
+
+
+
+Line 8b(1)—U.S. iden ifying number.
+
+
+
+
+Line 8b(2)—Reference ID number.
+
+
+
+
+
+
+Par IV—Mone ary Transac ions Be ween Repor ing Corpora ions and Foreign Rela ed Par y
+
+
+
+
+
+
+Reasonable es ima es.
+
+
+
+
+Small amoun s.
+
+
+
+
+Lines 11 and 25—Pla form con ribu ion ransac ion paymen s received and paid.
+
+
+
+
+Lines 12 and 26—Cos sharing ransac ion paymen s received and paid.
+
+
+
+
+Line 17—Amoun s borrowed.
+
+
+
+
+Line 21—O her amoun s received.
+
+
+
+
+Line 31—Amoun s loaned.
+
+
+
+
+Line 32—In eres paid.
+
+
+
+
+Line 35—O her amoun s paid.
+
+
+
+
+
+
+Par V—Repor able Transac ions of a Repor ing Corpora ion Tha Is a Foreign-Owned U.S. DE
+
+
+
+
+Par VI—Nonmone ary and Less-Than-Full Considera ion Transac ions Be ween he Repor ing Corpora ion and he Foreign Rela ed Par y
+
+
+
+
+Par VII—Addi ional Informa ion
+
+
+
+
+
+
+Lines 37 hrough 38c
+
+
+
+
+
+
+Line 37.
+
+
+
+
+Line 38a.
+
+
+
+
+Line 38b.
+
+
+
+
+
+Required S a emen .
+
+
+
+
+
+Line 38c.
+
+
+
+
+
+
+Lines 40a and 40b.
+
+
+
+
+
+
+Paymen s o which sec ion 267A applies.
+
+
+
+
+Ex en o which deduc ion is disallowed.
+
+
+
+
+
+
+Lines 41a–41d.
+
+
+
+
+Line 42a.
+
+
+
+
+Line 42b.
+
+
+
+
+Lines 43a and 43b 
+
+
+
+
+Line 43a.
+
+
+
+
+Line 43b(1).
+
+
+
+
+Line 43b(2).
+
+
+
+
+
+
+Par VIII—Cos Sharing Arrangemen (CSA)
+
+
+
+
+
+
+Line 44.
+
+
+
+
+Line 47.
+
+
+
+
+Lines 48b and 48c.
+
+
+
+
+Lines 49a and 49b.
+
+
+
+
+
+
+Par IX—Base Erosion Paymen s and Base Erosion Tax Benefi s Under Sec ion 59A
+
+
+
+
+
+
+Line 50.
+
+
+
+
+Line 51.
+
+
+
+
+Line 52.
+
+
+
+
+
+
+
+
+
+
+
+Ins ruc ions for Form 5472 - No ices
+
+
+
+Paperwork Reduc ion Ac No ice.
+
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+
+Ins ruc ions for Form 5472 (12/2026)
+ 
+
+Informa ion Re urn of a 25% Foreign-Owned U.S. Corpora ion or a Foreign Corpora ion Engaged in a U.S. Trade or Business
+
+ 
+
+ 
+
+
+Sec ion references are o he In ernal Revenue Code unless o herwise no ed.
+ 
+
+ 
+
+Revised: 12/2026
+
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+
+Ins ruc ions for Form 5472 - In roduc ory Ma erial
+
+
+
+ 
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+Fu ure Developmen s
+
+
+
+ 
+For he la es informa ion abou developmen s rela ed o Form 5472 and i s ins ruc ions, such as legisla ion enac ed af er hey were published, go o 
+IRS.gov/Form5472
+. 
+ 
+ 
+ 
+
+
+
+ 
+
+
+
+ 
+
+Wha ’s New
+
+
+
+ 
+ 
+
+Par VII, lines 38a, 38b, and 38c.
+ 
+ 
+
+On page 3 of he form, lines 38a, 38b, and 38c have been revised o be er reflec he rules of sec ion 1059A, which apply o axpayers who impor from rela ed par ies.
+
+ 
+ 
+ 
+
+Par VII, line 41a.
+ 
+ 
+
+On page 3 of he form, line 41a has been revised o reflec changes made o Code sec ion 250 by sec ion 70323 of P.L. 119-21, commonly known as he One Big Beau iful Bill Ac . Specifically, he erm “foreign-derived in angible income” has been replaced wi h he phrase “foreign-derived deduc ion eligible income.”
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+General Ins ruc ions
+ 
+
+ 
+ 
+
+
+
+ 
+ 
+
+Purpose of Form
+ 
+Use Form 5472 o provide informa ion required under sec ions 6038A and 6038C when repor able ransac ions occur during he ax year of a repor ing corpora ion wi h a foreign or domes ic rela ed par y.
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Defini ions
+ 
+ 
+
+Repor ing corpora ion.
+ 
+ 
+
+A repor ing corpora ion is ei her: 
+
+
+ 
+
+A 25% foreign-owned U.S. corpora ion (including a foreign-owned U.S. disregarded en i y (DE)), or
+
+ 
+
+A foreign corpora ion engaged in a rade or business wi hin he Uni ed S a es.
+
+ 
+
+ 
+ 
+ 
+ 
+
+25% foreign owned.
+ 
+ 
+
+A corpora ion is 25% foreign owned if i has a leas one direc or indirec 25% foreign shareholder a any ime during he ax year.
+
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+25% foreign shareholder.
+ 
+Generally, a 
+ 
+foreign person
+ 
+ (defined la er) is a 25% foreign shareholder if he person owns, direc ly or indirec ly, a leas 25% of ei her:
+
+
+ 
+
+The o al vo ing power of all classes of s ock en i led o vo e, or
+
+ 
+
+ The o al value of all classes of s ock of he corpora ion. 
+
+ 
+
+ 
+The cons ruc ive ownership rules of sec ion 318 apply wi h he following modifica ions o de ermine if a corpora ion is 25% foreign owned. Subs i u e “10%” for “50%” in sec ion 318(a)(2)(C). Do no apply sec ions 318(a)(3)(A), (B), and (C), so as o consider a U.S. person as owning s ock ha is owned by a foreign person.
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Direc 25% foreign shareholder.
+ 
+A foreign person is a direc 25% foreign shareholder if i owns direc ly a leas 25% of he s ock of he repor ing corpora ion by vo e or value.
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Ul ima e indirec 25% foreign shareholder.
+ 
+An ul ima e indirec 25% foreign shareholder is a 25% foreign shareholder whose ownership of s ock of he repor ing corpora ion is no a ribu ed (under he principles of sec ions 958(a)(1) and (2)) o any o her 25% foreign shareholder. See Rev. Proc. 91-55, 1991-2 C.B. 784.
+ 
+ 
+ 
+
+Rela ed par y.
+ 
+ 
+
+A rela ed par y is: 
+
+
+ 
+
+Any direc or indirec 25% foreign shareholder of he repor ing corpora ion,
+
+ 
+
+Any person who is rela ed (wi hin he meaning of sec ion 267(b) or 707(b)(1)) o he repor ing corpora ion, 
+
+ 
+
+Any person who is rela ed (wi hin he meaning of sec ion 267(b) or 707(b)(1)) o a 25% foreign shareholder of he repor ing corpora ion, or
+
+ 
+
+Any o her person who is rela ed o he repor ing corpora ion wi hin he meaning of sec ion 482 and he rela ed regula ions.
+
+ 
+
+ 
+“Rela ed par y” does no include any corpora ion filing a consolida ed federal income ax re urn wi h he repor ing corpora ion. 
+ 
+The rules in sec ion 318 apply o he defini ion of rela ed par y wi h he modifica ions lis ed under he defini ion of 
+ 
+25% foreign shareholder
+ 
+, earlier. 
+
+ 
+ 
+ 
+
+Repor able ransac ion.
+ 
+ 
+
+A repor able ransac ion is:
+
+
+ 
+
+Any ype of ransac ion lis ed in Par IV (for example, sales, ren s, e c.) for which mone ary considera ion (including U.S. and foreign currency) was he sole considera ion paid or received during he repor ing corpora ion’s ax year;
+
+ 
+
+Any ransac ion lis ed in Par V; or
+
+ 
+
+Any ransac ion or group of ransac ions lis ed in Par VI.
+
+ 
+
+ 
+Transac ions wi h a U.S. rela ed par y, however, are no required o be specifically iden ified in Par s IV, V, and VI. 
+
+ 
+ 
+ 
+
+Foreign person.
+ 
+ 
+
+A foreign person is:
+
+
+ 
+
+An individual who is no a ci izen or residen of he Uni ed S a es;
+
+ 
+
+An individual who is a ci izen or residen of a U.S. possession who is no o herwise a ci izen or residen of he Uni ed S a es; 
+
+ 
+
+Any par nership, associa ion, company, or corpora ion ha is no crea ed or organized in he Uni ed S a es;
+
+ 
+
+Any foreign es a e or foreign rus described in sec ion 7701(a)(31); or
+
+ 
+
+Any foreign governmen (or agency or ins rumen ali y hereof) o he ex en ha he foreign governmen is engaged in he conduc of a commercial ac ivi y, as defined in sec ion 892. 
+
+ 
+
+ 
+However, he erm “foreign person” does no include any individual for whom an elec ion under sec ion 6013(g) or (h) (rela ing o an elec ion o file a join re urn) is in effec . 
+ 
+See Regula ions sec ion 1.6038A-1(f).
+
+ 
+ 
+ 
+
+Disregarded en i y (DE).
+ 
+ 
+
+A DE is an en i y ha is disregarded as an en i y separa e from i s owner for U.S. income ax purposes under Regula ions sec ions 301.7701-2 and 301.7701-3. See he ins ruc ions for Form 8832, En i y Classifica ion Elec ion, available a 
+IRS.gov/Form8832
+.
+
+ 
+ 
+ 
+
+Foreign-owned U.S. DE.
+ 
+ 
+
+A foreign-owned U.S. DE is a domes ic DE ha is wholly owned by a foreign person. For ax years beginning on or af er January 1, 2017, and ending on or af er December 13, 2017, a foreign-owned U.S. DE is rea ed as an en i y separa e from i s owner and classified as a corpora ion for he limi ed purposes of he requiremen s under sec ion 6038A ha apply o 25% foreign-owned domes ic corpora ions. See he final regula ions a 
+IRS.gov/irb/2017-03_IRB#TD-9796
+.
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Who Mus File
+ 
+Generally, a repor ing corpora ion mus file Form 5472 if i had a repor able ransac ion wi h a foreign or domes ic rela ed par y.
+ 
+ 
+
+Excep ions from filing.
+ 
+ 
+
+ A repor ing corpora ion is no required o file Form 5472 if any of he following apply.
+
+
+ 
+
+I had no repor able ransac ions of he ypes lis ed in Par s IV and VI of he form and, in he case of a repor ing corpora ion ha is a foreign-owned U.S. DE, also had no repor able ransac ions of he ype lis ed in Par V of he form.
+
+ 
+
+A U.S. person ha con rols he foreign rela ed corpora ion files Form 5471, Informa ion Re urn of U.S. Persons Wi h Respec To Cer ain Foreign Corpora ions, available a 
+IRS.gov/Form5471
+, for he ax year o repor informa ion under sec ion 6038. To qualify for his excep ion, he U.S. person mus comple e Schedule M (Form 5471) showing all repor able ransac ions be ween he repor ing corpora ion and he rela ed par y for he ax year. This excep ion does no apply o foreign-owned U.S. DEs.
+
+ 
+
+The rela ed corpora ion qualifies as a foreign sales corpora ion for he ax year and files Form 1120-FSC, U.S. Income Tax Re urn of a Foreign Sales Corpora ion, available a 
+IRS.gov/Form1120FSC
+. This excep ion does no apply o foreign-owned U.S. DEs.
+
+ 
+
+I is a foreign corpora ion ha does no have a permanen es ablishmen in he Uni ed S a es under an applicable income ax rea y and imely files Form 8833, Trea y-Based Re urn Posi ion Disclosure Under Sec ion 6114 or 7701(b), available a 
+IRS.gov/Form8833
+.
+
+ 
+
+I is a foreign corpora ion all of whose gross income is exemp from axa ion under sec ion 883 and i imely and fully complies wi h he repor ing requiremen s of sec ions 883 and 887.
+
+ 
+
+Bo h he repor ing corpora ion and he rela ed par y are no U.S. persons, as defined in sec ion 7701(a)(30) and he ransac ions will no genera e in any ax year: 
+
+ 
+
+ 
+
+ 
+
+Gross income from sources wi hin he Uni ed S a es or income effec ively connec ed, or rea ed as effec ively connec ed, wi h he conduc of a rade or business wi hin he Uni ed S a es; or 
+
+ 
+
+Any expense, loss, or o her deduc ion ha is allocable or appor ionable o such income.
+
+ 
+
+ 
+ 
+ 
+
+No e:
+ 
+Excep ion 6 does no apply o foreign-owned U.S. DEs.
+ 
+ 
+ 
+ 
+ 
+
+Consolida ed re urns.
+ 
+ 
+
+ If a repor ing corpora ion is a member of an affilia ed group filing a consolida ed income ax re urn, Regula ions sec ion 1.6038A-2 may be sa isfied by filing a U.S. consolida ed Form 5472. The common paren mus a ach o Form 5472 a schedule s a ing which members of he U.S. affilia ed group are repor ing corpora ions under sec ion 6038A, and which of hose members are joining in he consolida ed filing of Form 5472. The schedule mus show he name, address, and employer iden ifica ion number (EIN) of each member who is including ransac ions on he consolida ed Form 5472. 
+
+ 
+ 
+
+No e:
+ 
+A member is no required o join in filing a consolida ed Form 5472 jus because he o her members of he group choose o file one or more Forms 5472 on a consolida ed basis.
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+When and Where To File
+ 
+File Form 5472 as an a achmen o he repor ing corpora ion’s income ax re urn by he due da e (including ex ensions) of ha re urn.
+ 
+ 
+
+Foreign-owned U.S. DEs.
+ 
+ 
+
+While a foreign-owned U.S. DE has no income ax re urn filing requiremen , as a resul of final regula ions under sec ion 6038A, i will now be required o file a pro forma Form 1120, U.S. Corpora ion Income Tax Re urn, available a 
+IRS.gov/Form1120
+, wi h Form 5472 a ached by he due da e (including ex ensions) of ha Form 1120. The 
+
+only
+
+ informa ion required o be comple ed on Form 1120 is he name and address of he foreign-owned U.S. DE and i ems B and E on he firs page. The foreign-owned U.S. DE has he same ax year used by i s owner for U.S. ax filing requiremen s or, if none, he calendar year.
+ 
+ 
+
+
+
+ 
+ 
+
+Dedica ed mailing address.
+ 
+Foreign-owned U.S. DEs are required o use he following dedica ed mailing address. These filers do no use he mailing address provided in he Ins ruc ions for Form 1120.
+ 
+ 
+ 
+
+No e:
+ 
+“Foreign-owned U.S. DE” should be wri en across he op of he Form 1120. File hese forms by:
+
+
+ 
+
+ Fax (300 DPI or higher) o 855-887-7737, or
+
+ 
+
+ Mail o:
+
+In ernal Revenue Service 
+1973 Rulon Whi e Blvd 
+M/S 6112 
+A n: PIN Uni 
+Ogden, UT 84201
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+Cau ion:
+ 
+ 
+Foreign-owned U.S. DEs are required o use he special mailing address, as men ioned earlier. These filers do no use he mailing addresses provided in he Ins ruc ions for Form 1120.
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Ex ension of ime o file.
+ 
+A foreign-owned U.S. DE required o file Form 5472 can reques an ex ension of ime o file by filing Form 7004, Applica ion for Au oma ic Ex ension of Time To File Cer ain Business Income Tax, Informa ion, and O her Re urns, available a 
+IRS.gov/Form7004
+. The DE mus file Form 7004 by he regular due da e of he re urn. Because he Form 5472 of a DE mus be a ached o a pro forma Form 1120, he code for Form 1120 should be en ered on Form 7004, Par I, line 1. “Foreign-owned U.S. DE” should be wri en across he op of Form 7004. 
+ 
+The DE mus fax or mail he Form 7004 o he fax number or mailing address iden ified earlier by he due da e (excluding ex ensions) of he re urn. For hese en i ies, do no use he regular filing address lis ed in he Ins ruc ions for Form 7004.
+ 
+For fur her general informa ion, see he Ins ruc ions for Form 7004.
+ 
+
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Elec ronic Filing of Form 5472
+ 
+If you file your income ax re urn elec ronically, see he ins ruc ions for your income ax re urn for general informa ion abou elec ronic filing.
+ 
+ 
+ 
+
+Cau ion:
+ 
+If you are a foreign-owned U.S. DE, you canno file Form 5472 elec ronically. See 
+ 
+Foreign-owned U.S. DEs
+ 
+, under 
+When and Where To File
+, earlier, for accep able me hods of filing.
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Accrued Paymen s and Receip s
+ 
+A repor ing corpora ion ha uses an accrual me hod of accoun ing mus use accrued paymen s and accrued receip s for purposes of compu ing he o al amoun o en er on each line of Form 5472. See Regula ions sec ion 1.6038A-2(b)(10).
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Penal ies
+ 
+ 
+
+Penal ies for failure o file Form 5472.
+ 
+ 
+
+A penal y of $25,000 will be assessed on any repor ing corpora ion ha fails o file Form 5472 when due and in he manner prescribed. The penal y also applies for failure o main ain records as required by Regula ions sec ion 1.6038A-3.
+
+ 
+ 
+
+No e:
+ 
+Filing a subs an ially incomple e Form 5472 cons i u es a failure o file Form 5472.
+ 
+ 
+Each member of a group of corpora ions filing a consolida ed informa ion re urn is a separa e repor ing corpora ion subjec o a separa e $25,000 penal y and each member is join ly and severally liable.
+ 
+ If he failure con inues for more han 90 days af er no ifica ion by he IRS, an addi ional penal y of $25,000 will apply. This penal y applies wi h respec o each rela ed par y for which a failure occurs for each 30-day period (or par of a 30-day period) during which he failure con inues af er he 90-day period ends.
+ 
+Criminal penal ies under sec ions 7203, 7206, and 7207 may also apply for failure o submi informa ion or for filing false or fraudulen informa ion. 
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Record Main enance Requiremen s
+ 
+A repor ing corpora ion mus keep he permanen books of accoun or records as required by sec ion 6001. These books mus be sufficien o es ablish he correc ness of he repor ing corpora ion’s federal income ax re urn, including informa ion or records ha migh be relevan o de ermine he correc rea men of ransac ions wi h rela ed par ies. See Regula ions sec ion 1.6038A-3 for more de ailed informa ion. Also, see Regula ions sec ions 1.6038A-1(h) and 1.6038A-1(i) for special rules ha apply o small corpora ions and repor ing corpora ions wi h rela ed par y ransac ions of de minimis value. 
+ 
+ 
+ 
+ 
+
+ 
+
+
+Specific Ins ruc ions
+ 
+
+ 
+ 
+
+
+
+ 
+ 
+
+Par I—Repor ing Corpora ion
+ 
+ 
+
+Line 1a.
+ 
+ 
+
+ Include he sui e, room, or o her uni number af er he s ree address. If he pos office does no deliver mail o he s ree address and he corpora ion has a P.O. box, show he box number ins ead.
+ 
+ 
+
+
+
+ 
+ 
+
+Foreign address.
+ 
+En er he informa ion in he following order: ci y, province or s a e, and coun ry. Follow he coun ry’s prac ice for en ering he pos al code, if any. Do no abbrevia e he coun ry name. 
+ 
+
+ 
+ 
+ 
+
+Line 1c—To al asse s.
+ 
+ 
+
+Domes ic repor ing corpora ions en er he o al asse s from Form 1120, page 1, i em D. Foreign repor ing corpora ions en er he amoun from Form 1120-F, U.S. Income Tax Re urn of a Foreign Corpora ion, Schedule L, line 17, column (d), available a 
+IRS.gov/Form1120F
+.
+
+ 
+ 
+ 
+
+Lines 1d and 1e—Principal business ac ivi y and principal business ac ivi y code.
+ 
+ 
+
+En er a descrip ion of he principal business ac ivi y and en er he principal business ac ivi y code. See he Ins ruc ions for Form 1120 or he Ins ruc ions for Form 1120-F for a lis of principal business ac ivi ies and heir associa ed codes. 
+
+ 
+ 
+ 
+
+Line 1f—To al value of gross paymen s made or received repor ed on his Form 5472.
+ 
+ 
+
+En er he o al value in U.S. dollars of all foreign rela ed par y ransac ions repor ed in Par s IV and VI (and if he repor ing corpora ion is a foreign-owned U.S. DE, Par V) of 
+
+ his
+
+ Form 5472. This is he o al of he amoun s en ered on lines 22 and 36 of Par IV plus he fair marke value (FMV) of he nonmone ary and less- han-full considera ion ransac ions repor ed in Par VI. Do 
+
+no 
+
+ comple e line 1f if he repor able ransac ion is wi h a U.S. rela ed par y.
+
+ 
+ 
+ 
+
+Line 1g—To al number of Forms 5472 filed for he ax year.
+ 
+ 
+
+File a separa e Form 5472 for each foreign or U.S. person who is a rela ed par y wi h which he repor ing corpora ion had a repor able ransac ion. En er he o al number of Forms 5472 (including his one) being filed for he ax year. 
+
+ 
+ 
+ 
+
+Line 1h—To al value of gross paymen s made or received repor ed on all Forms 5472.
+ 
+ 
+
+En er he o al value in U.S. dollars of all foreign rela ed par y ransac ions repor ed in Par s IV and VI (and if he repor ing corpora ion is a foreign-owned U.S. DE, Par V) of 
+
+all
+
+ Forms 5472 filed for he ax year. This is he o al of he amoun s en ered on line 1f of 
+
+all
+
+ Forms 5472 filed for he ax year (including his one).
+
+ 
+ 
+ 
+
+Line 1j—Ini ial year for which U.S. repor ing corpora ion is filing Form 5472.
+ 
+ 
+
+Check he box if his is he firs year he U.S. repor ing corpora ion is filing a Form 5472.
+
+ 
+ 
+ 
+
+Line 1k—To al number of Par s VIII a ached o Form 5472.
+ 
+ 
+
+Comple e Par VIII for each cos sharing arrangemen (CSA) and en er he o al number of Par s VIII a ached o Form 5472 on line 1k.
+
+ 
+ 
+ 
+
+Lines 1o, 5c, 6c, and 8f—Principal coun ry(ies) where business is conduc ed.
+ 
+ 
+
+Provide he principal coun ry(ies) where business is conduc ed. 
+
+Do no 
+
+ include any coun ry(ies) in which business is conduc ed solely hrough a subsidiary. 
+
+Do no 
+
+ en er “worldwide” ins ead of lis ing he coun ry(ies).
+
+ 
+ 
+ 
+
+Line 2.
+ 
+ 
+
+For purposes of his line: 
+
+
+ 
+
+ 
+ 
+Foreign person
+ 
+ has he same meaning as provided earlier under 
+Defini ions
+; and 
+
+ 
+
+50% direc or indirec ownership is de ermined by applying he cons ruc ive ownership rules of sec ion 318 wi h he modifica ions lis ed under he defini ion of 
+ 
+25% foreign shareholder
+ 
+, earlier.
+
+ 
+
+ 
+ 
+ 
+ 
+
+Line 3.
+ 
+ 
+
+Check his box if you are a 
+ 
+foreign-owned U.S. DE
+ 
+.
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par II—25% Foreign Shareholder
+ 
+ 
+ 
+
+No e:
+ 
+Only 25% foreign-owned U.S. corpora ions, including foreign-owned U.S. DEs, comple e Par II. For a foreign-owned U.S. DE, repor he informa ion for he foreign owner on he lines provided for he 25% foreign shareholder. 
+ 
+ 
+The form provides sufficien space o repor informa ion for wo direc 25% foreign shareholders and wo ul ima e indirec 25% foreign shareholders. If more space is needed, show he informa ion reques ed in Par II on an a ached shee .
+ 
+Repor on lines 4a hrough 4e informa ion abou he direc 25% foreign shareholder who owns (by vo e or value) he larges percen age of he s ock of he U.S. repor ing corpora ion.
+ 
+Repor on lines 5a hrough 5e informa ion abou he direc 25% foreign shareholder who owns (by vo e or value) he second larges percen age of he s ock of he U.S. repor ing corpora ion.
+ 
+Repor on lines 6a hrough 6e informa ion abou he ul ima e indirec 25% foreign shareholder who owns (by vo e or value) he larges percen age of he s ock of he U.S. repor ing corpora ion.
+ 
+Repor on lines 7a hrough 7e informa ion abou he ul ima e indirec 25% foreign shareholder who owns (by vo e or value) he second larges percen age of he s ock of he U.S. repor ing corpora ion. 
+ 
+ 
+
+Par II heading.
+ 
+ 
+
+Check he box in he Par II heading if any direc or indirec 25% foreign shareholder iden ified in Par II is a surroga e foreign corpora ion, as defined in sec ion 7874(a)(2)(B) resul ing from an inversion in he curren year or in he previous 10 years.
+
+ 
+ 
+ 
+
+Lines 4b(1), 5b(1), 6b(1), and 7b(1)—U.S. iden ifying number.
+ 
+ 
+
+For each 25% foreign shareholder lis ed in Par II, en er he shareholder’s U.S. iden ifying number, if any. Individuals should en er a social securi y number (SSN), or an IRS individual axpayer iden ifica ion number (ITIN). All o her en i ies should en er an EIN.
+
+ 
+ 
+ 
+
+Lines 4b(2), 5b(2), 6b(2), and 7b(2)—Reference ID number.
+ 
+ 
+
+For each 25% foreign shareholder lis ed in Par II, en er he shareholder’s reference ID number, if required. A reference ID number is required only in cases where no U.S. iden ifying number was en ered for he shareholder on he preceding line (line 4b(1), 5b(1), 6b(1), or 7b(1), respec ively). However, filers are permi ed o en er bo h an EIN and a reference ID number. If applicable, en er he 
+ 
+reference ID number
+ 
+ (defined la er) you have assigned o he 25% foreign shareholder.
+
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Reference ID number.
+ 
+A reference ID number is a number es ablished by or on behalf of he repor ing corpora ion iden ified in Par I ha is assigned o 25% foreign shareholders and/or rela ed foreign par ies wi h respec o which Form 5472 repor ing is required. These numbers are used o uniquely iden ify he 25% foreign shareholder or rela ed foreign par y in order o keep rack of such foreign person from ax year o ax year. The reference ID number mus mee he 
+ 
+requiremen s
+ 
+ se for h la er.
+
+ 
+ 
+
+No e:
+ 
+Because reference ID numbers are es ablished by or on behalf of he repor ing corpora ion filing Form 5472, here is no need o apply o he IRS o reques a reference ID number or for permission o use hese numbers.
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Requiremen s.
+ 
+The reference ID number ha is en ered mus be alphanumeric (defined la er), and no special charac ers or spaces are permi ed. The leng h of a given reference ID number is limi ed o 50 charac ers.
+ 
+For hese purposes, he erm “alphanumeric” means he en ry can be alphabe ical, numeric, or any combina ion of he wo.
+ 
+The same reference ID number mus be used consis en ly from ax year o ax year wi h respec o a given 25% foreign shareholder or rela ed foreign par y. If for any reason a reference ID number falls ou of use (for example, he 25% foreign shareholder or rela ed foreign par y no longer exis s due o disposi ion or liquida ion), he reference ID number used for such foreign person canno be used again for ano her 25% foreign shareholder or rela ed foreign par y for purposes of Form 5472 repor ing.
+ 
+There are some si ua ions ha warran correla ion of a new reference ID number wi h a previous reference ID number when assigning a new reference ID number o a 25% foreign shareholder or rela ed foreign par y.
+ 
+For example, in he case of a merger or acquisi ion involving a 25% foreign shareholder or rela ed foreign par y, a Form 5472 filer mus use a reference ID number ha correla es he previous reference ID number wi h he new reference ID number assigned o he 25% foreign shareholder or rela ed foreign par y.
+ 
+In he case of an en i y classifica ion elec ion ha is made on behalf of a 25% foreign shareholder or rela ed foreign par y on Form 8832, Regula ions sec ion 301.6109-1(b)(2)(v) requires he 25% foreign shareholder or rela ed foreign par y o have an EIN for his elec ion. For he firs ax year ha Form 5472 is filed af er an en i y classifica ion elec ion is made on behalf of he 25% foreign shareholder or rela ed foreign par y on Form 8832, he new EIN mus be en ered in he applicable en ry space in Par II or Par III and he old reference ID number mus be en ered in he applicable en ry space o he righ . In subsequen years, he Form 5472 filer may con inue o en er bo h he EIN and he reference ID number, bu mus en er a leas he EIN.
+ 
+You mus correla e he reference ID numbers as follows.
+
+
+ 
+
+New reference ID number [space] Old reference ID number. 
+
+ 
+
+If here is more han one old reference ID number, you mus en er a space be ween each such number.
+
+ 
+
+ As indica ed earlier, he leng h of a given reference ID number is limi ed o 50 charac ers and each number mus be alphanumeric and no special charac ers are permi ed.
+
+ 
+
+ 
+ 
+ 
+
+No e:
+ 
+This correla ion requiremen applies only o he firs year he new reference ID number is used.
+ 
+ 
+ 
+ 
+
+Lines 4b(3), 5b(3), 6b(3), and 7b(3)—Foreign axpayer iden ifica ion number (FTIN).
+ 
+ 
+
+A foreign-owned U.S. DE 
+
+mus 
+
+ en er an FTIN, if any, for each direc and ul ima e foreign owner lis ed in Par II. If a foreign-owned U.S. DE has, as a direc owner, a foreign DE, repor ha foreign DE as he direc owner. The FTIN should be used consis en ly on an annual basis when filing Form 5472, as an EIN or reference ID number would be used. If you do no have an FTIN, en er “None” or “N/A” in he FTIN block. If you have a U.S. iden ifying number and/or reference ID number, you can en er i in he appropria e block, as discussed earlier.
+ 
+Filers of Form 5472, o her han foreign-owned U.S. DEs, can en er an FTIN on hese lines. However, hey mus also en er a U.S. iden ifying number or reference ID number on lines 4b(1)/7b(1) or 4b(2)/7b(2), respec ively. If you are no a foreign-owned U.S. DE, and do no have an FTIN, leave he block blank.
+
+ 
+ 
+ 
+
+Lines 6a–6e and lines 7a–7e.
+ 
+ 
+
+A ach an explana ion of he a ribu ion of ownership. See Rev. Proc. 91-55, and Regula ions sec ion 1.6038A-1(e).
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par III—Rela ed Par y
+ 
+All filers mus comple e Par III even if he rela ed par y has been iden ified in Par II as a 25% foreign shareholder. Repor in Par III informa ion abou he rela ed par y (domes ic or foreign) wi h which he repor ing corpora ion had repor able ransac ions during he ax year.
+ 
+ 
+
+Line 8b(1)—U.S. iden ifying number.
+ 
+ 
+
+En er he rela ed par y’s U.S. iden ifying number, if any. For individuals, en er an SSN, or an IRS ITIN. For all o her en i ies, en er an EIN.
+
+ 
+ 
+ 
+
+Line 8b(2)—Reference ID number.
+ 
+ 
+
+If he rela ed par y is a foreign person, en er he rela ed par y’s reference ID number, if required. A reference ID number is required only in cases where no U.S. iden ifying number was en ered for he foreign rela ed par y on line 8b(1). However, filers are permi ed o en er bo h an EIN and a reference ID number. If applicable, en er he reference ID number you have assigned o he foreign rela ed par y. See 
+
+
+reference ID number
+
+
+, earlier, for more informa ion.
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par IV—Mone ary Transac ions Be ween Repor ing Corpora ions and Foreign Rela ed Par y
+ 
+ 
+
+ 
+ 
+
+No e:
+ 
+Do 
+
+no 
+
+ comple e Par IV for ransac ions wi h a domes ic rela ed par y.
+ 
+ 
+When comple ing Par IV or Par VI, he erms “paid” and “received” include accrued paymen s and accrued receip s.
+ 
+S a e all amoun s in U.S. dollars and a ach a schedule showing he exchange ra es used.
+ 
+If he rela ed par y ransac ions occur be ween a rela ed par y and a par nership ha is, in whole or in par , owned by a repor ing corpora ion, he repor ing corpora ion repor s only he percen age of he value of he ransac ion(s) equal o he percen age of i s par nership in eres . This rule does no apply if he repor ing corpora ion owns a less- han-25% in eres in he par nership. The rules of a ribu ion apply when de ermining he repor ing corpora ion’s percen age of par nership in eres .
+ 
+ 
+
+Reasonable es ima es.
+ 
+ 
+
+When ac ual amoun s are no de erminable, en er reasonable es ima es (discussed la er) of he o al dollar amoun of each of he ca egories of ransac ions conduc ed be ween he repor ing corpora ion and he rela ed person in which mone ary considera ion (U.S. currency or foreign currency) was he sole considera ion paid or received during he ax year of he repor ing corpora ion.
+ 
+A reasonable es ima e is any amoun repor ed on Form 5472 ha is a leas 75% bu no more han 125% of he ac ual amoun required o be repor ed.
+
+ 
+ 
+ 
+
+Small amoun s.
+ 
+ 
+
+ If any ac ual amoun in a ransac ion or a series of ransac ions be ween a foreign rela ed par y and he repor ing corpora ion does no exceed a o al of $50,000, he amoun may be repor ed as “$50,000 or less.”
+
+ 
+ 
+ 
+
+Lines 11 and 25—Pla form con ribu ion ransac ion paymen s received and paid.
+ 
+ 
+
+Repor on hese lines pla form con ribu ion ransac ion paymen s received and paid by he repor ing corpora ion (wi hou giving effec o any ne ing of paymen s due and owed). See Regula ions sec ion 1.482-7(b)(1)(ii). 
+
+ 
+ 
+
+No e:
+ 
+The erm “pla form con ribu ion ransac ion” is no limi ed o ransac ions ha occurred on or af er January 5, 2009, or ransac ions ha occur according o a CSA ha was no in effec before January 5, 2009. See Regula ions sec ions 1.482-7(m)(1) and (m)(2)(i).
+ 
+ 
+ 
+ 
+ 
+
+Lines 12 and 26—Cos sharing ransac ion paymen s received and paid.
+ 
+ 
+
+Repor on hese lines cos sharing ransac ion paymen s received and paid by he repor ing corpora ion (wi hou giving effec o any ne ing of paymen s). See Regula ions sec ion 1.482-7(b)(1)(i). The corpora ion is required o comple e line 12 only if he corpora ion i self incurred in angible developmen cos s (IDCs). If he corpora ion does no i self incur IDCs, hen i should only repor cos sharing ransac ion paymen s made on line 26.
+
+ 
+ 
+
+No e:
+ 
+The erm “cos sharing ransac ion” is no limi ed o ransac ions ha occurred on or af er January 5, 2009, or ransac ions ha occur according o a CSA ha was no in effec before January 5, 2009. See Regula ions sec ions 1.482-7(m)(1) and (m)(2)(i).
+ 
+ 
+ 
+ 
+ 
+
+Line 17—Amoun s borrowed.
+ 
+ 
+
+Repor amoun s borrowed (including borrowings in place a he beginning of he ax year) using ei her he ou s anding balance me hod or he mon hly average me hod. If he ou s anding balance me hod is used, en er he beginning and ending ou s anding balances for he ax year on lines 17a and 17b. If he mon hly average me hod is used, skip line 17a and en er he mon hly average for he ax year on line 17b.
+
+ 
+ 
+ 
+
+Line 21—O her amoun s received.
+ 
+ 
+
+En er amoun s received ha are no specifically repor ed on lines 9 hrough 20. Include amoun s on line 21 o he ex en ha hese amoun s are aken in o accoun in de ermining he axable income of he repor ing corpora ion.
+
+ 
+ 
+ 
+
+Line 31—Amoun s loaned.
+ 
+ 
+
+Repor amoun s loaned (including loans in place a he beginning of he ax year) using ei her he ou s anding balance me hod or he mon hly average me hod. If he ou s anding balance me hod is used, en er he beginning and ending ou s anding balances for he ax year on lines 31a and 31b. If he mon hly average me hod is used, skip line 31a and en er he mon hly average for he ax year on line 31b.
+
+ 
+ 
+ 
+
+Line 32—In eres paid.
+ 
+ 
+
+Repor he amoun of in eres paid or accrued. If he amoun of in eres paid or accrued is subjec o he limi a ion of sec ion 163(j), repor only he amoun allowed as a deduc ion under ha sec ion. For more informa ion, see he Ins ruc ions for Form 8990, Limi a ion on Business In eres Expense Under Sec ion 163(j), available a 
+IRS.gov/Form8990
+. Any amoun s accrued or paid in excess of he amoun allowed as a deduc ion under sec ion 163(j) will be rea ed as in eres paid or accrued in a subsequen year and are required o be repor ed on his line in he year he deferred amoun is allowed as a deduc ion.
+
+ 
+ 
+ 
+
+Line 35—O her amoun s paid.
+ 
+ 
+
+En er amoun s paid ha are no specifically repor ed on lines 23 hrough 34. Include amoun s on line 35 o he ex en ha hese amoun s are aken in o accoun in de ermining he axable income of he repor ing corpora ion. 
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par V—Repor able Transac ions of a Repor ing Corpora ion Tha Is a Foreign-Owned U.S. DE
+ 
+You mus check he box in Par V if you are a foreign-owned DE ha had any o her ransac ion, as defined by Regula ions sec ion 1.482-1(i)(7) no already en ered in Par IV. These ransac ions include amoun s paid or received in connec ion wi h he forma ion, dissolu ion, acquisi ion, and disposi ion of he en i y, including con ribu ions o, and dis ribu ions from, he en i y. Describe hese on an a ached s a emen . 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par VI—Nonmone ary and Less-Than-Full Considera ion Transac ions Be ween he Repor ing Corpora ion and he Foreign Rela ed Par y
+ 
+ 
+
+ 
+ 
+
+No e:
+ 
+Do no comple e Par VI for ransac ions wi h a domes ic rela ed par y.
+ 
+ 
+ If he rela ed par y is a foreign person, he repor ing corpora ion mus a ach a schedule describing each repor able ransac ion or group of repor able ransac ions. The descrip ion mus include sufficien informa ion so ha he na ure and approxima e mone ary value of he ransac ion or group of ransac ions can be de ermined. The schedule should include: 
+
+
+ 
+
+A descrip ion of all proper y (including mone ary considera ion), righ s, or obliga ions ransferred from he repor ing corpora ion o he foreign rela ed par y and from he foreign rela ed par y o he repor ing corpora ion;
+
+ 
+
+A descrip ion of all services performed by he repor ing corpora ion for he foreign rela ed par y and by he foreign rela ed par y for he repor ing corpora ion; and 
+
+ 
+
+A reasonable es ima e of he FMV of all proper ies and services exchanged, if possible, or some o her reasonable indica or of value. 
+
+ 
+
+ 
+ See he ins ruc ions for 
+ 
+Par IV
+ 
+, earlier, for informa ion on reasonable es ima es and small amoun s.
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par VII—Addi ional Informa ion
+ 
+ 
+ 
+
+Cau ion:
+ 
+All repor ing corpora ions mus comple e he addi ional informa ion in Par VII. 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Lines 37 hrough 38c
+ 
+See generally sec ion 1059A and he regula ions hereunder.
+ 
+ 
+
+Line 37.
+ 
+ 
+
+If, during he ax year, he repor ing corpora ion impor ed goods in o he Uni ed S a es direc ly or indirec ly from a rela ed par y (wi hin he meaning of sec ion 482) ha is a foreign person, check “Yes” and comple e lines 38a hrough 38c wi h respec o he goods. If “No,” do no comple e lines 38a hrough 38c.
+
+ 
+ 
+ 
+
+Line 38a.
+ 
+ 
+
+If he repor ing corpora ion’s o al basis or inven ory cos in any of he goods is grea er han he cus oms value of such goods (repor ed o he Uni ed S a es for he purpose of de ermining any du ies), check “Yes.” O herwise, check “No.”
+
+ 
+ 
+ 
+
+Line 38b.
+ 
+ 
+
+If he amoun of any cos i em(s) aken in o accoun by he repor ing corpora ion in compu ing basis or inven ory cos in any of he goods is grea er han he amoun of such cos (s) as hey are aken in o accoun in compu ing he cus oms value of he impor ed goods, check “Yes.” O herwise, check “No.”
+ 
+ 
+
+
+
+ 
+ 
+
+Required S a emen .
+ 
+If he answer o ei her line 38a or 38b (or bo h) is yes, a ach a s a emen describing he difference(s) referenced in he respec ive line, including amoun s, and explaining he reason(s) for such difference(s). Address each applicable line under a separa e heading.
+ 
+
+ 
+ 
+ 
+
+Line 38c.
+ 
+ 
+
+If documen s were used o suppor he rea men described in line 38a or 38b (or bo h, if applicable) and were all in exis ence and available in he Uni ed S a es a he ime of filing Form 5472, check “Yes.” These documen s would need o con ain a reasoned explana ion for he rea men , bu he 
+ 
+Required S a emen 
+ 
+, described in he preceding paragraph, may provide addi ional de ail as necessary. O herwise, check “No.”
+
+ 
+ 
+ 
+ 
+
+No e:
+ 
+ 
+
+
+ 
+
+For purposes of lines 38a–c, including he requiremen o a ach a s a emen , disregard goods ha are no subjec o any cus oms du y, or ha are subjec o a free ra e of du y.
+
+ 
+
+The op ion of a “Yes” answer o line 38b is no in ended o imply ha he rea men described would be correc .
+
+ 
+
+ 
+ 
+ 
+ 
+
+Lines 40a and 40b.
+ 
+ 
+
+Sec ion 267A disallows a deduc ion for cer ain in eres or royal y paid or accrued pursuan o a hybrid arrangemen , o he ex en ha , under he foreign ax law, here is no a corresponding income inclusion (including long- erm deferral). Repor on line 40b he o al amoun of in eres and royal y paid or accrued by he repor ing corpora ion (including, in he case of a repor ing corpora ion ha is a par ner of a par nership, he repor ing corpora ion’s allocable share of in eres or royal y paid or accrued by he par nership) for which a deduc ion is disallowed under sec ion 267A.
+ 
+ 
+
+
+
+ 
+ 
+
+Paymen s o which sec ion 267A applies.
+ 
+In eres or royal y paid or accrued by he repor ing corpora ion (including hrough a par nership) is subjec o sec ion 267A. Sec ion 267A generally applies o in eres or royal y paid or accrued pursuan o a hybrid arrangemen (such as, for example, a paymen pursuan o a hybrid ins rumen , or a paymen o a reverse hybrid), provided ha he paymen or accrual is o a rela ed par y (or pursuan o a s ruc ured arrangemen ). In addi ion, pursuan o an impor ed misma ch rule, sec ion 267A generally applies o in eres or royal y paid or accrued pursuan o a nonhybrid arrangemen where he income a ribu able o ha paymen or accrual is direc ly or indirec ly offse by cer ain deduc ions involving hybridi y incurred by a rela ed par y or pursuan o a s ruc ured arrangemen . However, sec ion 267A does no apply if a de minimis excep ion is sa isfied. See Regula ions sec ion 1.267A-1(c). For purposes of sec ion 267A, in eres and royal y are defined broadly. For addi ional informa ion abou arrangemen s subjec o sec ion 267A, see Regula ions sec ions 1.267A-2 and 1.267A-4. Also see he an i-avoidance rule under Regula ions sec ion 1.267A-5(b)(6).
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Ex en o which deduc ion is disallowed.
+ 
+When sec ion 267A applies o in eres or royal y paid or accrued pursuan o a hybrid arrangemen , i generally disallows a deduc ion for he amoun o he ex en ha , under he foreign ax law, here is no a corresponding income inclusion (including long- erm deferral). However, he deduc ion is no disallowed o he ex en he amoun is direc ly or indirec ly included in income in he Uni ed S a es, such as if he amoun is aken in o accoun wi h respec o a U.S. shareholder under sec ion 951(a) or sec ion 951A. For addi ional informa ion, see Regula ions sec ions 1.267A-2 hrough 1.267A-4. For examples illus ra ing he applica ion of sec ion 267A, see Regula ions sec ion 1.267A-7.
+ 
+
+ 
+ 
+ 
+
+Lines 41a–41d.
+ 
+ 
+
+Check he “Yes” box on line 41a if he repor ing corpora ion is claiming a FDDEI deduc ion (under sec ion 250) wi h respec o any ransac ion wi h he foreign rela ed par y and en er hose amoun s as reques ed on lines 41b hrough 41d. S a e all amoun s in U.S. dollars and a ach a schedule showing he exchange ra es used. Wi h respec o lines 41b and 41c, he erm “sales” includes any lease, license, sublicense, exchange, or o her disposi ion of proper y. See Code sec ions 250(b)(2)(A) and 250(b)(3)(A)(i)(VII), and proposed Regula ions sec ions 1.250(b)-1(h) and 1.250(b)-3(b)(16), 91 FR 53792 (Augus 20, 2026).
+ 
+If he repor ing corpora ion is no claiming an FDDEI deduc ion (under sec ion 250) wi h respec o any ransac ion wi h he foreign rela ed par y, check he “No” box on line 41a and skip lines 41b hrough 41d.
+ 
+See Form 8993, Sec ion 250 Deduc ion for Foreign-Derived Deduc ion Eligible Income (FDDEI) and Ne CFC Tes ed Income (NCTI), and i s ins ruc ions, available a 
+IRS.gov/Form8993
+, for informa ion on he sec ion 250 deduc ion.
+
+ 
+ 
+ 
+
+Line 42a.
+ 
+ 
+
+Check he “Yes” box if, during he ax year, he repor ing corpora ion had any loans o or from he rela ed par y o which he safe-haven ra e rules of Regula ions sec ion 1.482-2(a)(2)(iii)(B) are applicable, and for which he repor ing corpora ion used a ra e of in eres wi hin he relevan safe-haven range (100% o 130% of he Applicable Federal Ra e (AFR) for he relevan erm).
+
+ 
+ 
+ 
+
+Line 42b.
+ 
+ 
+
+Check he “Yes” box if during he ax year he repor ing corpora ion had any loans o or from he rela ed par y o which he safe-haven ra e rules of Regula ions sec ion 1.482-2(a)(2)(iii)(B) are applicable, and for which he repor ing corpora ion used a ra e of in eres ou side he relevan safe-haven range (100% o 130% of he AFR for he relevan erm).
+
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Lines 43a and 43b 
+ 
+ 
+ 
+
+No e:
+ 
+Comple e lines 43a, 43b(1), and 43b(2) only if he repor ing corpora ion is a domes ic corpora ion. (Do no comple e hese lines if he repor ing corpora ion is a foreign-owned U.S. DE.) In comple ing hese lines, do no accoun for deb ins rumen s ha were issued, or dis ribu ions or acquisi ions ha occurred, before April 5, 2016. See Regula ions sec ions 1.385-3(g)(3) and (b)(3)(viii).
+ 
+ 
+ 
+ 
+
+Line 43a.
+ 
+ 
+
+Check he “Yes” box if he repor ing corpora ion issued a covered deb ins rumen in any of he ransac ions described in Regula ions sec ion 1.385-3(b)(2) during he ax year wi h respec o a rela ed par y ha is a corpora ion. Also check “Yes” if he repor ing corpora ion issued or refinanced indeb edness owed o a rela ed par y ha is a corpora ion during he 36 mon hs before or af er he da e of a dis ribu ion or acquisi ion described in Regula ions sec ion 1.385-3(b)(3)(i) made by he repor ing corpora ion, and ei her he issuance or refinance of indeb edness, or he dis ribu ion or acquisi ion, occurred during he ax year. O herwise, check “No.” Apply Regula ions sec ion 1.385-3(b)(3)(iii)(E) o de ermine when a deb ins rumen is rea ed as issued for purposes of Regula ions sec ion 1.385-3(b)(3)(iii). Apply Regula ions sec ion 1.385-3(f) in he case of a con rolled par nership wi hin he meaning of Regula ions sec ion 1.385-1(c)(1).
+ 
+Deb ha he repor ing corpora ion rea s as s ock pursuan o Regula ions sec ion 1.385-3 s ill should be included when comple ing line 43a.
+
+ 
+ 
+ 
+
+Line 43b(1).
+ 
+ 
+
+Provide he o al amoun of he ransac ions described in Regula ions sec ion 1.385-3(b)(2) (as measured by he FMV of he dis ribu ions or, as he case may be, of he proper y exchanged for he deb ins rumen s), and of he dis ribu ions and/or acquisi ions described in Regula ions sec ion 1.385-3(b)(3)(i) (as measured by he FMV of he proper y dis ribu ed and/or acquired).
+
+ 
+ 
+ 
+
+Line 43b(2).
+ 
+ 
+
+Provide he o al amoun (as measured by issue price in he case of an ins rumen rea ed as s ock upon issuance, or adjus ed issue price in he case of an ins rumen deemed exchanged for s ock) of he deb ins rumen issuances addressed by line 43a. See Regula ions sec ions 1.385-1(d)(1) and 1.385-3(d). The adjus ed issue price of a deb ins rumen is he issue price increased by he amoun of original issue discoun previously includible in gross income of any holder and decreased by paymen s o her han paymen s of qualified s a ed in eres . See sec ion 1272(a)(4) and Regula ions sec ion 1.1275-1(b)(1).
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par VIII—Cos Sharing Arrangemen (CSA)
+ 
+ 
+ 
+
+No e:
+ 
+A separa e Par VIII mus be filed for each CSA, as defined in Regula ions sec ion 1.482-7(b) in which he repor ing corpora ion was a con rolled par icipan (as defined in Regula ions sec ion 1.482-7(j)) during he ax year.
+ 
+ All amoun s should be repor ed in U.S. dollars.
+ 
+ 
+ 
+
+Line 44.
+ 
+ 
+
+Provide a brief descrip ion of he CSA, including he indus ry and in angibles involved, and sufficien de ail o dis inguish he CSA from any o her CSAs in which he repor ing corpora ion is a con rolled par icipan .
+
+ 
+ 
+ 
+
+Line 47.
+ 
+ 
+
+En er he repor ing corpora ion’s share of reasonably an icipa ed benefi s (RAB) for he CSA during he ax year. See Regula ions sec ion 1.482-7(e) for rules on de ermining and upda ing a con rolled par icipan ’s RAB share. If he repor ing corpora ion applied more han one RAB share during he ax year in de ermining i s share of IDCs, en er he RAB share ha was applied o IDCs incurred a he end of he year. See Regula ions sec ion 1.482-7(d) for more informa ion on IDCs.
+
+ 
+ 
+ 
+
+Lines 48b and 48c.
+ 
+ 
+
+See Regula ions sec ion 1.482-7 for more informa ion on de ermining whe her s ock-based compensa ion is direc ly iden ified wi h, or reasonably allocable o, he in angible developmen ac ivi y (IDA) under he CSA. See Regula ions sec ion 1.482-7(d)(3) and 
+No ice 2005-99
+ for more informa ion on de ermining he measuremen and iming of s ock-based compensa ion IDCs, including an elec ion available wi h respec o op ions on publicly raded s ock and cer ain o her s ock-based compensa ion. If he axpayer made he elec ion described in Regula ions sec ion 1.482-7(d)(3)(iii)(B) or No ice 2005-99, he axpayer should a ach a s a emen o Form 5472 explaining ha he axpayer made such elec ion and include in such s a emen he o al amoun of s ock-based compensa ion aken in o accoun as an IDC for he ax year pursuan o such elec ion. If he axpayer a aches he s a emen described in he previous sen ence, hen in he en ry space provided for line 48b he axpayer should include he o al amoun of s ock-based compensa ion aken in o accoun as an IDC, including s ock-based compensa ion pursuan o he elec ion described above and any no subjec o such elec ion.
+ 
+Check he appropria e box on line 48c o indica e whe her any s ock-based compensa ion was gran ed during he erm of he CSA o individuals who performed func ions in business ac ivi ies ha genera e cos shared in angibles ha was no rea ed as direc ly iden ified wi h, or reasonably allocable o, he IDA, as defined in Regula ions sec ion 1.482-7(d)(1)(i). This would include s ock-based compensa ion gran ed in earlier years (which could give rise o deduc ions in he curren ax year) ha were no rea ed as iden ified wi h, or reasonably allocable o, he IDA.
+
+ 
+ 
+ 
+
+Lines 49a and 49b.
+ 
+ 
+
+For he ax year, en er he o al amoun of IDCs for he CSA on line 49a. See Regula ions sec ion 1.482-7(d) for more informa ion on IDCs. On line 49b, en er he amoun of IDCs allocable o he repor ing corpora ion for he ax year based on he repor ing corpora ion’s RAB share.
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+Par IX—Base Erosion Paymen s and Base Erosion Tax Benefi s Under Sec ion 59A
+ 
+ 
+
+Line 50.
+ 
+ 
+
+En er he amoun of base erosion paymen s made by he repor ing corpora ion (if any). The erm “base erosion paymen ” generally means any amoun paid or accrued by he repor ing corpora ion o a foreign person, which is a rela ed par y, and wi h respec o which a deduc ion is allowed under chap er 1 of he Code. See sec ion 59A(d)(1) and Regula ions sec ion 1.59A-3(b)(1)(i).
+ 
+Base erosion paymen s also include amoun s paid or accrued by he repor ing corpora ion o a foreign rela ed par y in connec ion wi h he acquisi ion of depreciable or amor izable proper y (see sec ion 59A(d)(2) and Regula ions sec ion 1.59A-3(b)(1)(ii)), cer ain reinsurance paymen s (see sec ion 59A(d)(3) and Regula ions sec ion 1.59A-3(b)(1)(iii)), and cer ain paymen s rela ing o expa ria ed en i ies (see sec ion 59A(d)(4) and Regula ions sec ion 1.59A-3(b)(1)(iv)). 
+ 
+For addi ional informa ion abou base erosion paymen s, including rules for de ermining he amoun paid or accrued, and cer ain excep ions, see Regula ions sec ion 1.59A-3.
+
+ 
+ 
+ 
+
+Line 51.
+ 
+ 
+
+En er he amoun of base erosion ax benefi s of he repor ing corpora ion (if any). The erm “base erosion ax benefi ” generally means any deduc ion ha is allowed under chap er 1 for he ax year wi h respec o any base erosion paymen . See sec ions 59A(c)(2)(A) and 59A(c)(2)(B) and Regula ions sec ion 1.59A-3(c) for fur her de ails. 
+ 
+The erm “base erosion ax benefi ” also includes cer ain reduc ions in gross premiums wi h respec o cer ain reinsurance paymen s described in sec ion 59A(d)(3) and Regula ions sec ion 1.59A-3(c)(1)(iii) and cer ain reduc ions in gross receip s wi h respec o cer ain expa ria ed en i ies described in sec ion 59A(d)(4) and Regula ions sec ion 1.59A-3(c)(1)(iv).
+
+ 
+ 
+ 
+
+Line 52.
+ 
+ 
+
+En er he amoun of qualified deriva ive paymen s made by he repor ing corpora ion. The erm “qualified deriva ive paymen ” generally means any paymen made by a axpayer according o a deriva ive wi h respec o which he axpayer: 
+
+
+ 
+
+Recognizes gain or loss as if such deriva ive were sold for i s FMV on he las business day of he ax year (and any addi ional imes required by he axpayer’s me hod of accoun ing); 
+
+ 
+
+Trea s any gain or loss so recognized as ordinary; and 
+
+ 
+
+Trea s he charac er of all i ems of income, deduc ion, gain, or loss wi h respec o a paymen according o he deriva ive as ordinary.
+
+ 
+
+ 
+ De ermine he amoun of he qualified deriva ive paymen s af er combining all i ems of income, gain, loss, or deduc ion arising wi h respec o he posi ion during he ax year. A qualified deriva ive paymen is no a base erosion paymen or a base erosion ax benefi and should no be included on Par IX, lines 50 and 51. See sec ion 59A(h) and Regula ions sec ion 1.59A-6 for fur her de ails.
+
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+
+Ins ruc ions for Form 5472 - No ices
+
+
+
+ 
+ 
+
+
+
+ 
+
+
+
+ 
+
+Paperwork Reduc ion Ac No ice.
+
+
+
+ 
+We ask for he informa ion on his form o carry ou he In ernal Revenue laws of he Uni ed S a es. You are required o give us he informa ion. We need i o ensure ha you are complying wi h hese laws and o allow us o figure and collec he righ amoun of ax. 
+ 
+ You are no required o provide he informa ion reques ed on a form ha is subjec o he Paperwork Reduc ion Ac unless he form displays a valid OMB con rol number. Books or records rela ing o a form or i s ins ruc ions mus be re ained as long as heir con en s may become ma erial in he adminis ra ion of any In ernal Revenue law. Generally, ax re urns and re urn informa ion are confiden ial, as required by sec ion 6103. 
+ 
+The ime needed o comple e and file his form will vary depending on individual circums ances. The es ima ed burden for business axpayers filing his form is approved under OMB con rol number 1545-0123. The es ima ed burden for all o her axpayers who file his form is:
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Recordkeeping
+
+ 
+ 
+17 hr., 42 min.
+ 
+ 
+ 
+ 
+
+Learning abou he law or he form
+
+ 
+ 
+3 hr., 4 min.
+ 
+ 
+ 
+ 
+
+Preparing and sending he form o he IRS
+
+ 
+ 
+3 hr., 30 min.
+ 
+ 
+ 
+
+ 
+If you have commen s concerning he accuracy of hese ime es ima es or sugges ions for making his form simpler, we would be happy o hear from you. See he ins ruc ions for he ax re urn wi h which his form is filed.
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Page Las Reviewed or Upda ed: 11-Dec-2026
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+
+
+
+Share
+
+
+
+
+
+
+Facebook
+
+
+
+
+
+
+
+
+
+Twi er
+
+
+
+
+
+
+Linkedin
+
+
+
+
+
+
+
+
+Prin 
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+Foo er Naviga ion
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Our Agency
+
+ 
+
+ 
+
+ 
+
+ 
+Abou IRS
+
+ 
+
+ 
+
+ 
+Careers
+
+ 
+
+ 
+
+ 
+Financial and Budge Repor s
+
+ 
+
+ 
+
+ 
+Tax S a is ics
+
+ 
+
+ 
+
+ 
+Help
+
+ 
+
+ 
+
+ 
+Find a Local Office
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Know Your Righ s
+
+ 
+
+ 
+
+ 
+
+ 
+Taxpayer Bill of Righ s
+
+ 
+
+ 
+
+ 
+Taxpayer Advoca e Service
+
+ 
+
+ 
+
+ 
+Independen Office of Appeals
+
+ 
+
+ 
+
+ 
+Civil Righ s 
+
+ 
+
+ 
+
+ 
+FOIA
+
+ 
+
+ 
+
+ 
+No FEAR Ac Da a
+
+ 
+
+ 
+
+ 
+Reliance on Guidance
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Resolve an Issue
+
+ 
+
+ 
+
+ 
+
+ 
+IRS No ices and Le ers
+
+ 
+
+ 
+
+ 
+Iden i y Thef 
+
+ 
+
+ 
+
+ 
+Tax scams
+
+ 
+
+ 
+
+ 
+Tax Fraud
+
+ 
+
+ 
+
+ 
+Criminal Inves iga ion
+
+ 
+
+ 
+
+ 
+Whis leblower Office
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Languages
+
+ 
+
+ 
+
+ 
+
+ 
+Español
+
+ 
+
+ 
+
+ 
+中文 (简体)
+
+ 
+
+ 
+
+ 
+中文 (繁體)
+
+ 
+
+ 
+
+ 
+한국어
+
+ 
+
+ 
+
+ 
+Pусский
+
+ 
+
+ 
+
+ 
+Tiếng Việ 
+
+ 
+
+ 
+
+ 
+Kreyòl ayisyen
+
+ 
+
+ 
+
+ 
+English
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Rela ed Si es
+
+ 
+
+ 
+
+ 
+
+ 
+U.S. Treasury
+
+ 
+
+ 
+
+ 
+Treasury Inspec or General for Tax Adminis ra ion
+
+ 
+
+ 
+
+ 
+USA.gov
+
+ 
+
+ 
+
+ 
+USAspending.gov
+
+ 
+
+ 
+
+ 
+Vo e.gov
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+Subfoo er
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Privacy Policy
+
+ 
+
+ 
+
+ 
+Accessibili y
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+window.da aLayer = window.da aLayer || []; window.da aLayer.push({"en i yLanguage":"en","en i yCoun ry":"US","si eName":"In ernal Revenue Service","en i yLangcode":"en","en i yVid":"6399536","en i yCrea ed":"1674264048","en i yS a us":"1","en i yType":"node","en i yBundle":"pup_xmlbc","en i yId":"40646","en i yTi le":"Ins ruc ions for Form 5472 (12 /2026) ","primaryCa egory":"ins ruc ions","subCa egory1":"i5472","en i yTaxonomy":{"pup_channels":{"6246":"Ins ruc ions"}},"userUid":0});

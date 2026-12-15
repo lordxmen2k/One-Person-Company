@@ -1,0 +1,8449 @@
+GPU Cloud Pricing | Per-Second H100, A100, RTX | Runpod
+
+
+
+
+
+
+
+
+
+
+
+
+
+!func ion(o,c){var n=c.documen Elemen , =" w-mod-";n.className+= +"js",("on ouchs ar "in o||o.Documen Touch&&c ins anceof Documen Touch)&&(n.className+= +" ouch")}(window,documen );
+
+
+
+
+
+{
+ "@con ex ": "h ps://schema.org",
+ "@graph": [
+ {
+ "@ ype": "WebPage",
+ "@id": "h ps://www.runpod.io/pricing/#webpage",
+ "url": "h ps://www.runpod.io/pricing",
+ "name": "Pricing | Runpod GPU cloud compu ing ra es",
+ "descrip ion": "Flexible GPU pricing for AI workloads. Ren H100 PCIe from $2.89/hr, RTX 4090 from $0.89/hr, and more. Pay-as-you-go, no commi men s.",
+ "primaryImageOfPage": {
+ "@ ype": "ImageObjec ",
+ "url": "h ps://cdn.prod.websi e-files.com/67d20fb9f56ff2ec6a7a657d/6851a6263ab19185a7db2ae3_e3501b2e5eeac39a00cc46ddd17244b4_opengraph-cover-image.jpg"
+ },
+ "isPar Of": {
+ "@id": "h ps://www.runpod.io/#websi e"
+ },
+ "abou ": {
+ "@id": "h ps://www.runpod.io/#organiza ion"
+ },
+ "inLanguage": "en",
+ "da eModified": "2026-12-14"
+ },
+ {
+ "@ ype": "BreadcrumbLis ",
+ "@id": "h ps://www.runpod.io/pricing/#breadcrumbs",
+ "i emLis Elemen ": [
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 1,
+ "name": "Home",
+ "i em": "h ps://www.runpod.io/"
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 2,
+ "name": "Pricing",
+ "i em": "h ps://www.runpod.io/pricing"
+ }
+ ]
+ },
+ {
+ "@ ype": "OfferCa alog",
+ "@id": "h ps://www.runpod.io/pricing/#offer-ca alog",
+ "name": "Runpod pricing ca alog",
+ "descrip ion": "Pricing for Cloud GPUs, Serverless endpoin s, GPU clus ers, and s orage op ions on Runpod.",
+ "i emLis Elemen ": [
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 1,
+ "i em": {
+ "@ ype": "Sof wareApplica ion",
+ "@id": "h ps://www.runpod.io/produc /cloud-gpus/#sof ware",
+ "name": "Cloud GPUs",
+ "url": "h ps://www.runpod.io/produc /cloud-gpus"
+ }
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 2,
+ "i em": {
+ "@ ype": "Sof wareApplica ion",
+ "@id": "h ps://www.runpod.io/produc /serverless/#sof ware",
+ "name": "Serverless",
+ "url": "h ps://www.runpod.io/produc /serverless"
+ }
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 3,
+ "i em": {
+ "@ ype": "Sof wareApplica ion",
+ "@id": "h ps://www.runpod.io/produc /clus ers/#sof ware",
+ "name": "Clus ers",
+ "url": "h ps://www.runpod.io/produc /clus ers"
+ }
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 4,
+ "i em": {
+ "@ ype": "Sof wareApplica ion",
+ "@id": "h ps://www.runpod.io/produc /runpod-hub/#sof ware",
+ "name": "Runpod Hub",
+ "url": "h ps://www.runpod.io/produc /runpod-hub"
+ }
+ }
+ ]
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-b300",
+ "name": "B300 GPU on Runpod",
+ "descrip ion": "On-demand B300 cloud GPU ren al on Runpod. Secure Cloud $9.29/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "9.29",
+ "priceCurrency": "USD",
+ "descrip ion": "B300 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-h200",
+ "name": "H200 GPU on Runpod",
+ "descrip ion": "On-demand H200 cloud GPU ren al on Runpod. Secure Cloud $5.29/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "5.29",
+ "priceCurrency": "USD",
+ "descrip ion": "H200 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-b200",
+ "name": "B200 GPU on Runpod",
+ "descrip ion": "On-demand B200 cloud GPU ren al on Runpod. Secure Cloud $8.99/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "8.99",
+ "priceCurrency": "USD",
+ "descrip ion": "B200 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-pro-6000",
+ "name": "RTX Pro 6000 GPU on Runpod",
+ "descrip ion": "On-demand RTX Pro 6000 cloud GPU ren al on Runpod. Secure Cloud $2.69/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "2.69",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX Pro 6000 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-h100-nvl",
+ "name": "H100 NVL GPU on Runpod",
+ "descrip ion": "On-demand H100 NVL cloud GPU ren al on Runpod. Secure Cloud $3.19/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "3.19",
+ "priceCurrency": "USD",
+ "descrip ion": "H100 NVL per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-h100-pcie",
+ "name": "H100 PCIe GPU on Runpod",
+ "descrip ion": "On-demand H100 PCIe cloud GPU ren al on Runpod. Secure Cloud $2.89/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "2.89",
+ "priceCurrency": "USD",
+ "descrip ion": "H100 PCIe per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-h100-sxm",
+ "name": "H100 SXM GPU on Runpod",
+ "descrip ion": "On-demand H100 SXM cloud GPU ren al on Runpod. Secure Cloud $4.39/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "4.39",
+ "priceCurrency": "USD",
+ "descrip ion": "H100 SXM per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-a100-pcie",
+ "name": "A100 PCIe GPU on Runpod",
+ "descrip ion": "On-demand A100 PCIe cloud GPU ren al on Runpod. Secure Cloud $2.09/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "2.09",
+ "priceCurrency": "USD",
+ "descrip ion": "A100 PCIe per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-a100-sxm",
+ "name": "A100 SXM GPU on Runpod",
+ "descrip ion": "On-demand A100 SXM cloud GPU ren al on Runpod. Secure Cloud $2.19/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "2.19",
+ "priceCurrency": "USD",
+ "descrip ion": "A100 SXM per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-l40s",
+ "name": "L40S GPU on Runpod",
+ "descrip ion": "On-demand L40S cloud GPU ren al on Runpod. Secure Cloud $1.09/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "1.09",
+ "priceCurrency": "USD",
+ "descrip ion": "L40S per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-6000-ada",
+ "name": "RTX 6000 Ada GPU on Runpod",
+ "descrip ion": "On-demand RTX 6000 Ada cloud GPU ren al on Runpod. Secure Cloud $1.09/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "1.09",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX 6000 Ada per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-a40",
+ "name": "A40 GPU on Runpod",
+ "descrip ion": "On-demand A40 cloud GPU ren al on Runpod. Secure Cloud $0.59/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.59",
+ "priceCurrency": "USD",
+ "descrip ion": "A40 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-l40",
+ "name": "L40 GPU on Runpod",
+ "descrip ion": "On-demand L40 cloud GPU ren al on Runpod. Secure Cloud $0.82/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.82",
+ "priceCurrency": "USD",
+ "descrip ion": "L40 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-a6000",
+ "name": "RTX A6000 GPU on Runpod",
+ "descrip ion": "On-demand RTX A6000 cloud GPU ren al on Runpod. Secure Cloud $0.69/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.69",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX A6000 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-5090",
+ "name": "RTX 5090 GPU on Runpod",
+ "descrip ion": "On-demand RTX 5090 cloud GPU ren al on Runpod. Secure Cloud $1.39/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "1.39",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX 5090 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-l4",
+ "name": "L4 GPU on Runpod",
+ "descrip ion": "On-demand L4 cloud GPU ren al on Runpod. Secure Cloud $0.69/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.69",
+ "priceCurrency": "USD",
+ "descrip ion": "L4 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-3090",
+ "name": "RTX 3090 GPU on Runpod",
+ "descrip ion": "On-demand RTX 3090 cloud GPU ren al on Runpod. Secure Cloud $0.50/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.50",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX 3090 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-4090",
+ "name": "RTX 4090 GPU on Runpod",
+ "descrip ion": "On-demand RTX 4090 cloud GPU ren al on Runpod. Secure Cloud $0.89/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.89",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX 4090 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-r x-a5000",
+ "name": "RTX A5000 GPU on Runpod",
+ "descrip ion": "On-demand RTX A5000 cloud GPU ren al on Runpod. Secure Cloud $0.27/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.27",
+ "priceCurrency": "USD",
+ "descrip ion": "RTX A5000 per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-pro-6000-mig-48gb",
+ "name": "Pro 6000 MIG 48GB GPU on Runpod",
+ "descrip ion": "On-demand Pro 6000 MIG 48GB cloud GPU ren al on Runpod. Secure Cloud $1.39/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "1.39",
+ "priceCurrency": "USD",
+ "descrip ion": "Pro 6000 MIG 48GB per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "Produc ",
+ "@id": "h ps://www.runpod.io/pricing/#gpu-pro-6000-mig-24gb",
+ "name": "Pro 6000 MIG 24GB GPU on Runpod",
+ "descrip ion": "On-demand Pro 6000 MIG 24GB cloud GPU ren al on Runpod. Secure Cloud $0.69/hr.",
+ "url": "h ps://www.runpod.io/pricing",
+ "offers": {
+ "@ ype": "Offer",
+ "name": "Secure Cloud",
+ "price": "0.69",
+ "priceCurrency": "USD",
+ "descrip ion": "Pro 6000 MIG 24GB per-hour on-demand ra e on Runpod Secure Cloud"
+ }
+ },
+ {
+ "@ ype": "FAQPage",
+ "@id": "h ps://www.runpod.io/pricing#gpu-price-faq",
+ "mainEn i y": [
+ {
+ "@ ype": "Ques ion",
+ "name": "Does Runpod offer spo or preemp ible ins ances?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "No. Runpod sells on-demand pods, billed per second. On-demand resources are dedica ed o your pod and canno be displaced by ano her cus omer while i runs."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he B300 cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he B300 a $9.29/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he B200 cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he B200 a $8.99/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he H100 PCIe cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he H100 PCIe a $2.89/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he H100 SXM cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he H100 SXM a $4.39/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he A100 PCIe cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he A100 PCIe a $2.09/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he A100 SXM cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he A100 SXM a $2.19/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "How much does he H200 cos per hour on Runpod?",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ " ex ": "Runpod ren s he H200 a $5.29/hr on Secure Cloud, billed per second wi h no commi men ."
+ }
+ }
+ ]
+ }
+ ]
+}
+
+
+[da a-wf-hidden-varia ion], [da a-wf-hidden-varia ion] * {
+ display: none !impor an ;
+ }
+
+
+{
+ "impor s": {
+ "h ps://cdn.jsdelivr.ne /npm/@finswee /a ribu es-cmscore@1/cmscore.js": "h ps://cdn.jsdelivr.ne /npm/@finswee /a ribu es-cmscore@1.13.1/cmscore.js",
+ "h ps://cdn.jsdelivr.ne /npm/@finswee /a ribu es-anima ion@1/anima ion.esm.js": "h ps://cdn.jsdelivr.ne /npm/@finswee /a ribu es-anima ion@1.2.2/anima ion.esm.js"
+ },
+ "in egri y": {
+ "h ps://cdn.jsdelivr.ne /npm/@finswee /a ribu es-cmscore@1.13.1/cmscore.js": "sha384-IlHywXEzyRyBEG55P2nfGcEB/eRuzwUgEeoTs76IuEhwUpJdM8Hvy/G7DvgckoOm",
+ "h ps://cdn.jsdelivr.ne /npm/@finswee /a ribu es-anima ion@1.2.2/anima ion.esm.js": "sha384-0+IqYUZTx09PXqYohVjNo4KfB6ukS/iaVrCeQwIggxM+Bx/4qC88c1X4kzO+XiEv"
+ }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+func ion g ag(){da aLayer.push(argumen s)}window.da aLayer=window.da aLayer||[],g ag("consen ","defaul ",{analy ics_s orage:"denied",ad_s orage:"denied",ad_personaliza ion:"denied",ad_user_da a:"denied",func ionali y_s orage:"denied",personaliza ion_s orage:"denied",securi y_s orage:"gran ed",wai _for_upda e:2e3}),g ag("se ","ads_da a_redac ion",!0),g ag("se ","url_pass hrough",!1);
+
+
+
+
+
+/* MOP-269 candida e. Ins all once, before GTM and any URL cleanup. */
+(func ion (w, d) {
+ 'use s ric ';
+ w.__rpAcquisi ionPolicy = {"version":1,"re en ion":"session","ca egories":["performance"]};
+ if (w.__rpAcquisi ion) re urn;
+ var KEYS = ['u m_source', 'u m_medium', 'u m_campaign', 'u m_con en ',
+ 'u m_ erm', 'u m_id', 'rp_ini ia ive_id', 'rp_link_id'];
+ var STORE = 'rp.acquisi ion.v1';
+ var policy = w.__rpAcquisi ionPolicy;
+ // No ca egory or re en ion assump ion is a produc ion defaul .
+ var configured = !!(policy && policy.version === 1 && policy.re en ion === 'session' &&
+ Array.isArray(policy.ca egories) && policy.ca egories.leng h &&
+ policy.ca egories.every(func ion (c) { re urn c === 'performance' || c === ' arge ing'; }));
+ var ca egories = configured ? policy.ca egories.slice() : [];
+ var values = Objec .crea e(null);
+ var s a us = 'unknown';
+ var las Published = '';
+ var las Saved = null;
+ var rejec ed = false;
+ var las Landing = null;
+ var ou sideRegion = false;
+ var links = new Map();
+
+ func ion valid(key, value) {
+ if ( ypeof value !== 's ring') re urn null;
+ value = value. rim();
+ if (!value || value.leng h > 256 || /[ u0000- u001f u007f- u009f<>" ]/. es (value) ||
+ /[A-Z0-9._%+-]+@[A-Z0-9.-]+ .[A-Z]{2,}/i. es (value) ||
+ /h ps?: / //i. es (value)) re urn null;
+ var prefix = { u m_id: 'rpc_', rp_ini ia ive_id: 'rpi_', rp_link_id: 'rpl_' }[key];
+ if (prefix && !(new RegExp('^' + prefix + '[0-7][0-9A-HJKMNP-TV-Z]{25}$')). es (value)) re urn null;
+ re urn value;
+ }
+ func ion readPermission() {
+ if (w.naviga or.globalPrivacyCon rol === rue || rejec ed) re urn 'denied';
+ if (!configured) re urn 'unconfigured';
+ // Ou side he banner region, CookieScrip 's geo loader never loads he CMP.
+ // I gran s every ca egory and fires CookieScrip Ou sideGeoLoaded ins ead.
+ // Only ha even allows his pa h; a missing or broken CMP s ill fails closed.
+ if (ou sideRegion && !w.CookieScrip ) re urn 'allowed';
+ ry {
+ var s a e = w.CookieScrip .ins ance.curren S a e();
+ if (!s a e || !Array.isArray(s a e.ca egories)) re urn 'unknown';
+ if (s a e.ac ion === 'rejec ') re urn 'denied';
+ // An un ouched banner can repor s ric /emp y ca egories. I is no a
+ // rejec ion, and mus no erase he priva e landing before a firs choice.
+ if (s a e.ac ion !== 'accep ') re urn 'unknown';
+ re urn s a e.ca egories.indexOf('all') !== -1 || ca egories.some(func ion (c) {
+ re urn s a e.ca egories.indexOf(c) !== -1;
+ }) ? 'allowed' : 'denied';
+ } ca ch (_) { re urn 'unknown'; }
+ }
+ func ion clearS orage() {
+ las Saved = null;
+ ry { w.sessionS orage.removeI em(STORE); } ca ch (_) {}
+ // Remove only his con rac 's old unbounded copies, never unrela ed keys.
+ KEYS.forEach(func ion (key) {
+ ry { w.sessionS orage.removeI em(key); } ca ch (_) {}
+ ry { w.localS orage.removeI em(key); } ca ch (_) {}
+ ['', '; domain=.runpod.io'].forEach(func ion (domain) {
+ ry { d.cookie = encodeURIComponen (key) + '=; Max-Age=0; pa h=/' + domain + '; SameSi e=Lax; Secure'; } ca ch (_) {}
+ });
+ });
+ }
+ func ion res oreLinks() {
+ links.forEach(func ion (record, link) {
+ if (link.ge A ribu e('href') === record.decora ed) link.se A ribu e('href', record.original);
+ else {
+ // Ano her con roller may add na ive click/referral fields af er us.
+ // Remove only fields we appended and which s ill have our value.
+ ry {
+ var curren = new URL(link.href, w.loca ion.href);
+ Objec .keys(record.appended).forEach(func ion (key) {
+ if (curren .searchParams.ge (key) === record.appended[key]) curren .searchParams.dele e(key);
+ });
+ link.se A ribu e('href', curren .href);
+ } ca ch (_) {}
+ }
+ });
+ links.clear();
+ }
+ func ion publish() {
+ var params = {};
+ var upda e = { even : 'rp_acquisi ion_upda e', rp_acquisi ion_version: 1,
+ rp_acquisi ion_s a us: s a us };
+ KEYS.forEach(func ion (key) {
+ params[key] = s a us === 'allowed' ? values[key] || null : null;
+ // Fla , explici nulls avoid GTM's recursive objec -merge residue.
+ upda e['rp_acquisi ion_' + key] = params[key];
+ });
+ var snapsho = Objec .freeze({ version: 1, s a us: s a us, params: Objec .freeze(params) });
+ var signa ure = JSON.s ringify(snapsho );
+ if (signa ure !== las Published) {
+ las Published = signa ure;
+ w.da aLayer = w.da aLayer || [];
+ w.da aLayer.push(upda e);
+ w.dispa chEven (new w.Cus omEven ('rp:acquisi ion', { de ail: snapsho }));
+ }
+ re urn snapsho ;
+ }
+ func ion sync(forcedDenial) {
+ var nex = forcedDenial ? 'denied' : readPermission();
+ if (nex !== 'allowed' && (nex === 'denied' || s a us === 'allowed')) {
+ values = Objec .crea e(null);
+ clearS orage();
+ res oreLinks();
+ }
+ if (nex === 'allowed' && s a us !== 'allowed') {
+ ry {
+ var s ored = JSON.parse(w.sessionS orage.ge I em(STORE));
+ if (s ored && s ored.version === 1 && s ored.params && ypeof s ored.params === 'objec ') {
+ KEYS.forEach(func ion (key) {
+ var value = valid(key, s ored.params[key]);
+ if (value) values[key] = value; // Earlier permi ed session wins.
+ });
+ }
+ } ca ch (_) {}
+ }
+ s a us = nex ;
+ if (s a us === 'allowed') {
+ var serialized = JSON.s ringify({ version: 1, params: values });
+ if (serialized !== las Saved) {
+ ry { w.sessionS orage.se I em(STORE, serialized); las Saved = serialized; } ca ch (_) {}
+ }
+ }
+ re urn publish();
+ }
+ func ion cap ure() {
+ // Parse raw pairs o rejec malformed encoding and ambiguous repea ed keys.
+ var bucke s = Objec .crea e(null);
+ w.loca ion.search.slice(1).spli ('&').forEach(func ion (pair) {
+ var spli = pair.indexOf('=');
+ var rawKey = spli === -1 ? pair : pair.slice(0, spli );
+ var rawValue = spli === -1 ? '' : pair.slice(spli + 1);
+ ry {
+ var key = decodeURIComponen (rawKey.replace(/ +/g, ' '));
+ if (KEYS.indexOf(key) === -1) re urn;
+ bucke s[key] = bucke s[key] || [];
+ ry { bucke s[key].push(valid(key, decodeURIComponen (rawValue.replace(/ +/g, ' ')))); }
+ ca ch (_) { bucke s[key].push(null); }
+ } ca ch (_) {}
+ });
+ // Na ive-ID res ora ion and unrela ed same-page URL edi s are no a new
+ // acquisi ion landing. In par icular, hey mus no resurrec rejec ed UTMs.
+ var landing = w.loca ion.pa hname + ':' + JSON.s ringify(bucke s);
+ if (landing === las Landing) { sync(false); re urn; }
+ las Landing = landing;
+ var permission = readPermission();
+ if (permission === 'denied') { sync( rue); re urn; }
+ KEYS.forEach(func ion (key) {
+ if (!values[key] && bucke s[key] && bucke s[key].leng h === 1 && bucke s[key][0]) {
+ values[key] = bucke s[key][0];
+ }
+ });
+ sync(false);
+ }
+ func ion decora e(link, snapsho ) {
+ ry {
+ var url = new URL(link.href, w.loca ion.href);
+ if (url.pro ocol !== 'h ps:' || url.username || url.password || url.por ||
+ ['console.runpod.io', 'share.hsforms.com'].indexOf(url.hos name) === -1) re urn;
+ var original = link.ge A ribu e('href');
+ var appended = {};
+ KEYS.forEach(func ion (key) {
+ if (snapsho .params[key] && !url.searchParams.has(key)) {
+ url.searchParams.se (key, snapsho .params[key]);
+ appended[key] = snapsho .params[key];
+ }
+ });
+ if (url.href !== link.href) {
+ var prior = links.ge (link);
+ links.se (link, { original: prior && prior.decora ed === original ? prior.original : original,
+ decora ed: url.href, appended: Objec .assign({}, prior ? prior.appended : {}, appended) });
+ link.se A ribu e('href', url.href);
+ }
+ } ca ch (_) {}
+ }
+ func ion decora eAll() {
+ var snapsho = sync(false);
+ if (snapsho .s a us !== 'allowed') re urn;
+ d.querySelec orAll('a[href]').forEach(func ion (link) { decora e(link, snapsho ); });
+ }
+ w.__rpAcquisi ion = Objec .freeze({ version: 1, ge : func ion () { re urn sync(false); } });
+ // Cap ure synchronously while URL parame ers s ill exis , even wi h a loading DOM.
+ cap ure();
+ ['pushS a e', 'replaceS a e'].forEach(func ion (me hod) {
+ var original = w.his ory[me hod];
+ w.his ory[me hod] = func ion () {
+ var resul = original.apply( his, argumen s); // Preserve na ive errors and re urn value.
+ cap ure();
+ decora eAll();
+ re urn resul ;
+ };
+ });
+ w.addEven Lis ener('pops a e', func ion () { cap ure(); decora eAll(); });
+ ['CookieScrip Loaded', 'CookieScrip Close',
+ 'CookieScrip Consen Upda ed', 'CookieScrip Ca egory-all', 'CookieScrip Ca egory- arge ing',
+ 'CookieScrip Ca egory-performance', 'CookieScrip Ca egory-func ionali y',
+ 'CookieScrip Ca egory-unclassified'].forEach(func ion (name) {
+ w.addEven Lis ener(name, decora eAll);
+ });
+ ['CookieScrip Accep ', 'CookieScrip Accep All'].forEach(func ion (name) {
+ w.addEven Lis ener(name, func ion () { rejec ed = false; decora eAll(); });
+ });
+ w.addEven Lis ener('CookieScrip Rejec ', func ion () { rejec ed = rue; sync( rue); });
+ w.addEven Lis ener('CookieScrip Ou sideGeoLoaded', func ion () { ou sideRegion = rue; decora eAll(); });
+ d.addEven Lis ener('DOMCon en Loaded', decora eAll, { once: rue });
+ if (d.readyS a e !== 'loading') decora eAll();
+ // Dynamic anchors and keyboard ac iva ion are handled immedia ely before naviga ion.
+ d.addEven Lis ener('click', func ion (even ) {
+ var link = even . arge && even . arge .closes && even . arge .closes ('a[href]');
+ if (!link) re urn;
+ var snapsho = sync(false);
+ if (snapsho .s a us === 'allowed') decora e(link, snapsho );
+ }, rue);
+ // BFCache res ore mus re-evalua e permission before reusing session values.
+ w.addEven Lis ener('pageshow', decora eAll);
+})(window, documen );
+
+
+
+!func ion(e, ,a,n){e[n]=e[n]||[],e[n].push({"g m.s ar ":(new Da e).ge Time(),even :"g m.js"});var g= .ge Elemen sByTagName(a)[0],m= .crea eElemen (a);m.async=!0,m.src="h ps://www.google agmanager.com/g m.js?id=GTM-NMTVNGPD",g.paren Node.inser Before(m,g)}(window,documen ,"scrip ","da aLayer");
+
+
+
+
+
+!func ion(){if(!window.__rpConsen CookieMigra ionV1Loaded){window.__rpConsen CookieMigra ionV1Loaded=!0;var e="CookieScrip Consen ", ="runpod.io",o=window.loca ion.hos name. oLowerCase();if(o=== ||o.slice(-10)==="."+ ){var n=e+"=",r=documen .cookie.spli (";").map((func ion(e){re urn e. rim()})).fil er((func ion(e){re urn 0===e.indexOf(n)})).map((func ion(e){var =e.slice(20);re urn{rawValue: ,record:a( )}})).fil er((func ion(e){re urn e.record})).sor ((func ion(e, ){re urn c( .record)-c(e.record)})),i=!1; ry{i="1"===window.localS orage.ge I em("runpodConsen DomainMigra ionV1")}ca ch(e){}if(r.leng h&&(r.leng h>1||!i)){documen .cookie=e+"="+r[0].rawValue+"; Domain=."+ +"; Pa h=/; Max-Age=2592000; Secure; SameSi e=Lax",documen .cookie=e+"=; Pa h=/; Max-Age=0; Secure; SameSi e=Lax"; ry{window.localS orage.se I em("runpodConsen DomainMigra ionV1","1")}ca ch(e){}}}"loading"===documen .readyS a e?documen .addEven Lis ener("DOMCon en Loaded",d):d()}func ion a(e){var =[e]; ry{ .unshif (decodeURIComponen (e))}ca ch(e){}for(var o=0;o
+
+
+
+
+
+
+
+
+
+
+
+.announcemen -banner,
+.announcemen -banner-con en {
+ display: flex;
+ align-i ems: cen er;
+ min-wid h: 0;
+}
+
+.announcemen -banner-con en {
+ max-wid h: 100%;
+ overflow: hidden;
+}
+
+.announcemen -banner-icon,
+.announcemen -banner-con en > .icon-embed-small {
+ flex-shrink: 0;
+}
+
+.announcemen - x {
+ flex: 0 1 au o;
+ min-wid h: 0;
+ overflow: hidden;
+ margin-bo om: 0;
+}
+
+.announcemen - rack {
+ display: inline-flex;
+ wid h: max-con en ;
+ ver ical-align: op;
+}
+
+.announcemen -copy {
+ flex: none;
+ whi e-space: nowrap;
+}
+
+/* Allow manual scrolling for visi ors who prefer reduced mo ion. */
+@media (prefers-reduced-mo ion: reduce) {
+ .announcemen - x {
+ overflow-x: au o;
+ scrollbar-wid h: none;
+ }
+
+ .announcemen - x ::-webki -scrollbar {
+ display: none;
+ }
+}
+
+
+
+
+
+/* Announcemen ransi ions */
+[da a-nav- ype="is- ransparen "] .announcemen -banner {
+ ransi ion:
+ background-color 0.3s ease,
+ backdrop-fil er 0.3s ease,
+ -webki -backdrop-fil er 0.3s ease;
+}
+
+/* Transparen over he hero */
+[da a-nav- ype="is- ransparen "]:no (.is-pas -hero)
+.announcemen -banner {
+ background-color: ransparen ;
+ -webki -backdrop-fil er: none;
+ backdrop-fil er: none;
+}
+
+/* Blurred beyond he hero on all screen sizes */
+[da a-nav- ype="is- ransparen "].is-pas -hero
+.announcemen -banner {
+ background-color: rgba(10, 8, 20, 0.6);
+ -webki -backdrop-fil er: blur(16px);
+ backdrop-fil er: blur(16px);
+}
+
+@media screen and (max-wid h: 991px) {
+ .navbar_componen {
+ ransi ion:
+ background-color 0.3s ease,
+ backdrop-fil er 0.3s ease,
+ -webki -backdrop-fil er 0.3s ease;
+ }
+
+ /* Blur naviga ion when he mobile menu opens */
+ .navbar_componen :has(.w-nav-bu on.w--open) {
+ background-color: rgba(10, 8, 20, 0.6);
+ -webki -backdrop-fil er: blur(16px);
+ backdrop-fil er: blur(16px);
+ }
+
+ /* Blur announcemen when he mobile menu opens */
+ [da a-nav- ype="is- ransparen "]:has(.w-nav-bu on.w--open)
+ .announcemen -banner {
+ background-color: rgba(10, 8, 20, 0.6);
+ -webki -backdrop-fil er: blur(16px);
+ backdrop-fil er: blur(16px);
+ }
+}
+
+
+
+
+// Consen -aware a ribu ion cap ure and link decora ion.
+// TBT remedia ion 2026-09-05: body runs a DOMCon en Loaded ins ead of during
+// head parse; landing URL params are unchanged by hen and links exis .
+// INP remedia ion 2026-09-26: each pass reads consen and s ored values once,
+// CookieScrip 's consen even s coalesce in o one pass af er he nex pain ,
+// a ap decora es only he apped link, and unchanged hrefs are no rewri en.
+func ion __rpA ribu ionMain() {
+ cons COOKIE_DAYS = 30;
+
+ /*
+ A ribu ion persis ence is allowed when CookieScrip gran s ei her
+ arge ing or performance. If legal wan s one ca egory only, remove he o her.
+ */
+ cons ATTRIBUTION_CATEGORIES = [' arge ing', 'performance'];
+
+ /*
+ false = do no append a ribu ion o HubSpo /console links before consen .
+ rue = allow curren -page URL params o decora e links wi hou durable s orage.
+ */
+ cons DECORATE_LINKS_BEFORE_CONSENT = false;
+
+ /*
+ Needed for regions where no CookieScrip banner/s a e is ac ive.
+ Se o false for he s ric es fail-closed pos ure.
+ */
+ cons ALLOW_ATTRIBUTION_WHEN_COOKIESCRIPT_UNAVAILABLE = rue;
+ cons COOKIESCRIPT_WAIT_MS = 2000;
+
+ cons PARAM_MAP = {
+ gclid: 'gclid',
+ gbraid: 'gbraid',
+ wbraid: 'wbraid',
+ ps_xid: 'ps_xid',
+ ps_par ner_key: 'ps_par ner_key',
+ ref: 'runpodReferralId',
+ };
+
+ cons REFERRER_KEYS = ['referrer_link', 'in ernal_referrer_link'];
+
+ cons LINK_SELECTOR = 'a[href*="share.hsforms.com"], a[href*="console.runpod.io"]';
+
+ cons CONSENT_EVENTS = ['CookieScrip Loaded', 'CookieScrip Accep ', 'CookieScrip Accep All', 'CookieScrip Rejec ', 'CookieScrip Close', 'CookieScrip Consen Upda ed', 'CookieScrip Ca egory-all', 'CookieScrip Ca egory- arge ing', 'CookieScrip Ca egory-performance', 'CookieScrip Ca egory-func ionali y', 'CookieScrip Ca egory-unclassified'];
+
+ cons vola ileA ribu ion = {
+ params: {},
+ referrerKey: null,
+ referrerValue: null,
+ };
+
+ le cookieScrip UnavailableFallbackAllowed = false;
+
+ func ion ge CookieScrip S a e() {
+ ry {
+ if (window.CookieScrip && window.CookieScrip .ins ance && ypeof window.CookieScrip .ins ance.curren S a e === 'func ion') {
+ re urn window.CookieScrip .ins ance.curren S a e();
+ }
+ } ca ch (e) {}
+ re urn null;
+ }
+
+ func ion ca egoriesAllowA ribu ion(ca egories) {
+ if (!Array.isArray(ca egories)) re urn false;
+ re urn ca egories.includes('all') || ATTRIBUTION_CATEGORIES.some((ca egory) => ca egories.includes(ca egory));
+ }
+
+ // CookieScrip 's curren S a e() is he expensive call, so each pass makes i once.
+ // Global Privacy Con rol shor -circui s before CookieScrip is asked, as before.
+ func ion readConsen () {
+ if (naviga or.globalPrivacyCon rol === rue) {
+ re urn { s a e: null, allowed: false };
+ }
+
+ cons s a e = ge CookieScrip S a e();
+ cons ca egories = Array.isArray(s a e && s a e.ca egories) ? s a e.ca egories : null;
+ cons allowed = ca egories ? ca egoriesAllowA ribu ion(ca egories) : cookieScrip UnavailableFallbackAllowed;
+
+ re urn { s a e: s a e, allowed: allowed };
+ }
+
+ func ion se Cookie(name, value) {
+ cons maxAge = COOKIE_DAYS * 86400;
+ documen .cookie = encodeURIComponen (name) + '=' + encodeURIComponen (value) + '; ' + 'Max-Age=' + maxAge + '; pa h=/; domain=.runpod.io; SameSi e=Lax; Secure';
+ }
+
+ func ion clearCookie(name) {
+ documen .cookie = encodeURIComponen (name) + '=; Max-Age=0; pa h=/';
+ documen .cookie = encodeURIComponen (name) + '=; Max-Age=0; pa h=/; domain=.runpod.io';
+ }
+
+ func ion ge Cookie(name) {
+ cons escaped = name.replace(/([.$?*|{}() [ ] /+^])/g, ' $1');
+ cons ma ch = documen .cookie.ma ch(new RegExp('(?:^|; )' + escaped + '=([^;]*)'));
+ re urn ma ch ? decodeURIComponen (ma ch[1]) : null;
+ }
+
+ func ion safeSessionS orageGe (key) {
+ ry {
+ re urn sessionS orage.ge I em(key);
+ } ca ch (e) {
+ re urn null;
+ }
+ }
+
+ func ion safeSessionS orageSe (key, value) {
+ ry {
+ sessionS orage.se I em(key, value);
+ } ca ch (e) {}
+ }
+
+ func ion safeSessionS orageRemove(key) {
+ ry {
+ sessionS orage.removeI em(key);
+ } ca ch (e) {}
+ }
+
+ func ion safeLocalS orageGe (key) {
+ ry {
+ re urn localS orage.ge I em(key);
+ } ca ch (e) {
+ re urn null;
+ }
+ }
+
+ func ion safeLocalS orageSe (key, value) {
+ ry {
+ localS orage.se I em(key, value);
+ } ca ch (e) {}
+ }
+
+ func ion safeLocalS orageRemove(key) {
+ ry {
+ localS orage.removeI em(key);
+ } ca ch (e) {}
+ }
+
+ func ion readS oredValue(key) {
+ re urn safeSessionS orageGe (key) || safeLocalS orageGe (key) || ge Cookie(key);
+ }
+
+ func ion a ribu ionValue(s orageKey, consen Allowed) {
+ if (consen Allowed) {
+ re urn vola ileA ribu ion.params[s orageKey] || readS oredValue(s orageKey);
+ }
+
+ if (DECORATE_LINKS_BEFORE_CONSENT) {
+ re urn vola ileA ribu ion.params[s orageKey] || null;
+ }
+
+ re urn null;
+ }
+
+ // S orage key -> value o append, read once per pass.
+ func ion readA ribu ionValues(consen Allowed) {
+ cons values = {};
+
+ Objec .values(PARAM_MAP).forEach((s orageKey) => {
+ values[s orageKey] = a ribu ionValue(s orageKey, consen Allowed);
+ });
+
+ re urn values;
+ }
+
+ func ion cap ureVola ileA ribu ion() {
+ cons curren Params = new URLSearchParams(window.loca ion.search);
+
+ Objec .en ries(PARAM_MAP).forEach(([urlKey, s orageKey]) => {
+ cons value = curren Params.ge (urlKey);
+ if (value) {
+ vola ileA ribu ion.params[s orageKey] = value;
+ }
+ });
+
+ cons referrer = documen .referrer;
+ if (referrer) {
+ cons in ernalDomains = ['blog.runpod.io', 'docs.runpod.io'];
+ cons isIn ernal = in ernalDomains.some((domain) => referrer.includes(domain));
+ vola ileA ribu ion.referrerKey = isIn ernal ? 'in ernal_referrer_link' : 'referrer_link';
+ vola ileA ribu ion.referrerValue = referrer;
+ }
+ }
+
+ func ion persis A ribu ion() {
+ Objec .en ries(vola ileA ribu ion.params).forEach(([s orageKey, value]) => {
+ safeSessionS orageSe (s orageKey, value);
+ safeLocalS orageSe (s orageKey, value);
+ se Cookie(s orageKey, value);
+ });
+
+ if (vola ileA ribu ion.referrerKey && vola ileA ribu ion.referrerValue) {
+ if (!readS oredValue(vola ileA ribu ion.referrerKey)) {
+ safeSessionS orageSe (vola ileA ribu ion.referrerKey, vola ileA ribu ion.referrerValue);
+ safeLocalS orageSe (vola ileA ribu ion.referrerKey, vola ileA ribu ion.referrerValue);
+ se Cookie(vola ileA ribu ion.referrerKey, vola ileA ribu ion.referrerValue);
+ }
+ }
+ }
+
+ func ion clearPersis en A ribu ion() {
+ Array.from(new Se (Objec .values(PARAM_MAP))).forEach((key) => {
+ safeSessionS orageRemove(key);
+ safeLocalS orageRemove(key);
+ clearCookie(key);
+ });
+
+ REFERRER_KEYS.forEach((key) => {
+ safeSessionS orageRemove(key);
+ safeLocalS orageRemove(key);
+ clearCookie(key);
+ });
+ }
+
+ func ion res oreParamsIn oCurren URL(values) {
+ cons res oredURL = new URL(window.loca ion.href);
+ le upda ed = false;
+
+ Objec .en ries(PARAM_MAP).forEach(([urlKey, s orageKey]) => {
+ if (!res oredURL.searchParams.has(urlKey)) {
+ cons value = values[s orageKey];
+ if (value) {
+ res oredURL.searchParams.se (urlKey, value);
+ upda ed = rue;
+ }
+ }
+ });
+
+ if (upda ed) {
+ window.his ory.replaceS a e({}, '', res oredURL. oS ring());
+ }
+ }
+
+ func ion decora eLink(link, values) {
+ ry {
+ cons url = new URL(link.href);
+
+ Objec .en ries(PARAM_MAP).forEach(([urlKey, s orageKey]) => {
+ if (!url.searchParams.has(urlKey)) {
+ cons value = values[s orageKey];
+ if (value) {
+ url.searchParams.se (urlKey, value);
+ }
+ }
+ });
+
+ // Rewri ing an unchanged href s ill mu a es he DOM, and on /pricing ha 
+ // is 85 links per pass, so wri e only when he a ribu e ex changes.
+ cons decora ed = url. oS ring();
+ if (link.ge A ribu e('href') !== decora ed) {
+ link.href = decora ed;
+ }
+ } ca ch (e) {
+ console.warn('Ou bound link decora ion failed', e);
+ }
+ }
+
+ func ion decora eOu boundLinks(values) {
+ documen .querySelec orAll(LINK_SELECTOR).forEach((link) => decora eLink(link, values));
+ }
+
+ func ion applyConsen S a e() {
+ cons consen = readConsen ();
+
+ if (consen .allowed) {
+ persis A ribu ion();
+ } else if (naviga or.globalPrivacyCon rol === rue || consen .s a e) {
+ clearPersis en A ribu ion();
+ }
+
+ cons values = readA ribu ionValues(consen .allowed);
+
+ if (consen .allowed) {
+ res oreParamsIn oCurren URL(values);
+ }
+
+ decora eOu boundLinks(values);
+ }
+
+ // CookieScrip fires several of i s even s for one Accep . Run one pass af er
+ // he nex pain ins ead of one pass per even inside he ap. Hidden abs do
+ // no run anima ion frames, so a imer backs he frame up.
+ le passPending = false;
+
+ func ion scheduleConsen Pass() {
+ if (passPending) re urn;
+ passPending = rue;
+
+ le ran = false;
+ cons run = func ion () {
+ if (ran) re urn;
+ ran = rue;
+ passPending = false;
+ applyConsen S a e();
+ };
+
+ reques Anima ionFrame(func ion () {
+ se Timeou (run, 0);
+ });
+ se Timeou (run, 1000);
+ }
+
+ cap ureVola ileA ribu ion();
+
+ if (documen .readyS a e === 'loading') {
+ documen .addEven Lis ener('DOMCon en Loaded', applyConsen S a e);
+ } else {
+ applyConsen S a e();
+ }
+
+ CONSENT_EVENTS.forEach((even Name) => {
+ window.addEven Lis ener(even Name, scheduleConsen Pass);
+ });
+
+ documen .addEven Lis ener(
+ 'click',
+ func ion (even ) {
+ cons arge = even . arge ;
+ if (! arge || ypeof arge .closes !== 'func ion') re urn;
+
+ cons link = arge .closes (LINK_SELECTOR);
+ if (!link) re urn;
+
+ // The apped link ge s curren a ribu ion before he browser follows i ;
+ // persis ence and he o her links wai for he pass af er he nex pain .
+ decora eLink(link, readA ribu ionValues(readConsen ().allowed));
+ scheduleConsen Pass();
+ },
+ rue,
+ );
+
+ se Timeou (applyConsen S a e, 500);
+ se Timeou (applyConsen S a e, 2000);
+
+ se Timeou (func ion () {
+ if (ALLOW_ATTRIBUTION_WHEN_COOKIESCRIPT_UNAVAILABLE && !ge CookieScrip S a e() && naviga or.globalPrivacyCon rol !== rue) {
+ cookieScrip UnavailableFallbackAllowed = rue;
+ applyConsen S a e();
+ }
+ }, COOKIESCRIPT_WAIT_MS);
+ }
+if (documen .readyS a e !== 'loading') { __rpA ribu ionMain(); }
+else { documen .addEven Lis ener('DOMCon en Loaded', __rpA ribu ionMain, { once: rue }); }
+
+
+
+
+
+
+
+
+
+
+
+ {
+ "@con ex ": "h ps://schema.org",
+ "@graph": [
+ {
+ "@ ype": "Organiza ion",
+ "@id": "h ps://www.runpod.io/#organiza ion",
+ "name": "Runpod",
+ "legalName": "Runpod Inc.",
+ "al erna eName": ["runpod.io"],
+ "url": "h ps://www.runpod.io/",
+ "logo": {
+ "@ ype": "ImageObjec ",
+ "url": "h ps://cdn.prod.websi e-files.com/69ce570adca53340abab8376/69cfb722ebc6a6cfe4f48961_runpod-logo-whi e.svg"
+ },
+ "foundingDa e": "2022-10-31",
+ "descrip ion": "Runpod is he AI Developer Cloud. I gives developers, researchers, and AI companies on-demand GPUs o deploy and scale workloads, from serverless inference o mul i-node Clus ers.",
+ "sameAs": [
+ "h ps://www.linkedin.com/company/runpod-io/",
+ "h ps://x.com/runpod_io",
+ "h ps://gi hub.com/runpod",
+ "h ps://www.you ube.com/channel/UCrrgg7pwLmCfpF4nlj1cg0Q"
+ ],
+ "con ac Poin ": [
+ {
+ "@ ype": "Con ac Poin ",
+ "con ac Type": "cus omer suppor ",
+ "email": "help@runpod.io",
+ "url": "h ps://www.runpod.io/con ac ",
+ "availableLanguage": [
+ "en"
+ ]
+ }
+ ]
+ },
+ {
+ "@ ype": "WebSi e",
+ "@id": "h ps://www.runpod.io/#websi e",
+ "url": "h ps://www.runpod.io/",
+ "name": "Runpod",
+ "descrip ion": "Deploy, rain, and scale AI workloads on high-performance GPU infras ruc ure wi h Runpod's Pods, Serverless Endpoin s, Model APIs, and Clus ers.",
+ "publisher": {
+ "@id": "h ps://www.runpod.io/#organiza ion"
+ },
+ "inLanguage": "en"
+ }
+ ]
+ }
+
+
+
+
+
+ .ai-answer-block {
+ padding: 80px 5vw;
+ background: #050505;
+ border- op: 1px solid rgba(255, 255, 255, 0.08);
+ border-bo om: 1px solid rgba(255, 255, 255, 0.08);
+ color: #f4f7fb;
+ }
+ .ai-answer-inner {
+ wid h: min(980px, 100%);
+ margin: 0 au o;
+ display: grid;
+ gap: 20px;
+ }
+ .ai-answer-inner h2 {
+ max-wid h: 900px;
+ margin: 0;
+ fon -size: clamp(2rem, 4vw, 3.5rem);
+ line-heigh : 1.05;
+ le er-spacing: 0;
+ }
+ .ai-answer-inner p {
+ max-wid h: 900px;
+ margin: 0;
+ color: rgba(244, 247, 251, 0.78);
+ fon -size: 1rem;
+ line-heigh : 1.7;
+ }
+ .ai-answer-inner p a {
+ color: #ffffff;
+ ex -decora ion: underline;
+ ex -underline-offse : 0.2em;
+ }
+ .ai-answer-inner nav {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 12px;
+ align-i ems: cen er;
+ margin- op: 6px;
+ }
+ .ai-answer-inner nav a {
+ display: inline-flex;
+ align-i ems: cen er;
+ jus ify-con en : cen er;
+ min-heigh : 40px;
+ padding: 10px 14px;
+ border: 1px solid rgba(255, 255, 255, 0.14);
+ border-radius: 999px;
+ background: rgba(255, 255, 255, 0.06);
+ color: #ffffff;
+ fon -weigh : 600;
+ line-heigh : 1;
+ ex -decora ion: none;
+ }
+ .ai-answer-inner nav a:hover {
+ border-color: rgba(185, 160, 255, 0.5);
+ background: rgba(126, 87, 255, 0.18);
+ }
+ @media (max-wid h: 767px) {
+ .ai-answer-block {
+ padding: 56px 24px;
+ }
+ .ai-answer-inner {
+ gap: 16px;
+ }
+ .ai-answer-inner h2 {
+ fon -size: 2rem;
+ }
+ .ai-answer-inner nav {
+ gap: 10px;
+ }
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+ .hero_img-wrap {
+ ransi ion: ransform 0.25s ease-ou ;
+ will-change: ransform;
+ opaci y: 1;
+ visibili y: visible;
+ anima ion: none;
+ ransform: none;
+ }
+ #hero-img-gsap {
+ opaci y: 1 !impor an ;
+ visibili y: visible !impor an ;
+ }
+ @media (max-wid h: 767px) {
+ .hero_img-wrap {
+ opaci y: 1;
+ visibili y: visible;
+ anima ion: none;
+ ransform: none;
+ }
+ }
+
+
+
+
+
+
+ (func ion () {
+ if (window.__rpCwvTurns ileLazyLoaded) re urn;
+ window.__rpCwvTurns ileLazyLoaded = rue;
+
+ var TURNSTILE_SRC = 'h ps://challenges.cloudflare.com/ urns ile/v0/api.js?render=explici ';
+ var allowTurns ileLoad = false;
+ var apiPromise = null;
+
+ func ion isTurns ileSrc(src) {
+ re urn /challenges .cloudflare .com / urns ile /v0 /api .js/i. es (S ring(src || ''));
+ }
+
+ func ion quaran ineScrip (node) {
+ if (!node || node. agName !== 'SCRIPT') re urn;
+ var src = node.ge A ribu e('src') || node.src || '';
+ if (!allowTurns ileLoad && isTurns ileSrc(src)) {
+ node.da ase .rpDeferredTurns ileSrc = src;
+ node. ype = 'applica ion/x-rp-deferred- urns ile';
+ node.removeA ribu e('src');
+ }
+ }
+
+ var appendChild = Node.pro o ype.appendChild;
+ Node.pro o ype.appendChild = func ion (node) {
+ quaran ineScrip (node);
+ re urn appendChild.call( his, node);
+ };
+
+ var inser Before = Node.pro o ype.inser Before;
+ Node.pro o ype.inser Before = func ion (node, ref) {
+ quaran ineScrip (node);
+ re urn inser Before.call( his, node, ref);
+ };
+
+ ry {
+ var scrip Src = Objec .ge OwnProper yDescrip or(HTMLScrip Elemen .pro o ype, 'src');
+ if (scrip Src && scrip Src.se ) {
+ Objec .defineProper y(HTMLScrip Elemen .pro o ype, 'src', {
+ ge : scrip Src.ge ,
+ se : func ion (value) {
+ if (!allowTurns ileLoad && isTurns ileSrc(value)) {
+ his.da ase .rpDeferredTurns ileSrc = S ring(value);
+ his. ype = 'applica ion/x-rp-deferred- urns ile';
+ re urn;
+ }
+ re urn scrip Src.se .call( his, value);
+ },
+ });
+ }
+ } ca ch (e) {}
+
+ func ion forms(roo ) {
+ var scope = roo && roo .querySelec orAll ? roo : documen ;
+ re urn Array.pro o ype.slice.call(scope.querySelec orAll('form[da a- urns ile-si ekey], form[da a-rp- urns ile-si ekey]'));
+ }
+
+ func ion quaran ineForm(form) {
+ if (!form || form.da ase .rpTurns ileLazy === 'ready') re urn;
+ var si ekey = form.ge A ribu e('da a- urns ile-si ekey') || form.da ase .rpTurns ileSi ekey;
+ if (!si ekey) re urn;
+ form.da ase .rpTurns ileSi ekey = si ekey;
+ form.da ase .rpTurns ileLazy = 'ready';
+ form.removeA ribu e('da a- urns ile-si ekey');
+ }
+
+ func ion scan(roo ) {
+ forms(roo ).forEach(quaran ineForm);
+ var scope = roo && roo .querySelec orAll ? roo : documen ;
+ Array.pro o ype.forEach.call(scope.querySelec orAll('scrip [src*="challenges.cloudflare.com/ urns ile/v0/api.js"]'), quaran ineScrip );
+ }
+
+ func ion ensureApi() {
+ if (window. urns ile && window. urns ile.render) re urn Promise.resolve(window. urns ile);
+ if (apiPromise) re urn apiPromise;
+ allowTurns ileLoad = rue;
+ apiPromise = new Promise(func ion (resolve, rejec ) {
+ var exis ing = documen .querySelec or('scrip [da a-rp- urns ile-loader=" rue"], scrip [src*="challenges.cloudflare.com/ urns ile/v0/api.js"]');
+ if (exis ing && exis ing.src) {
+ exis ing.addEven Lis ener(
+ 'load',
+ func ion () {
+ resolve(window. urns ile);
+ },
+ { once: rue },
+ );
+ exis ing.addEven Lis ener('error', rejec , { once: rue });
+ re urn;
+ }
+ var scrip = documen .crea eElemen ('scrip ');
+ scrip .src = TURNSTILE_SRC;
+ scrip .async = rue;
+ scrip .defer = rue;
+ scrip .da ase .rpTurns ileLoader = ' rue';
+ scrip .onload = func ion () {
+ resolve(window. urns ile);
+ };
+ scrip .onerror = rejec ;
+ documen .head.appendChild(scrip );
+ });
+ re urn apiPromise;
+ }
+
+ func ion okenInpu (form) {
+ var inpu = form.querySelec or('inpu [name="cf- urns ile-response"]');
+ if (!inpu ) {
+ inpu = documen .crea eElemen ('inpu ');
+ inpu . ype = 'hidden';
+ inpu .name = 'cf- urns ile-response';
+ form.appendChild(inpu );
+ }
+ re urn inpu ;
+ }
+
+ func ion widge Con ainer(form) {
+ var con ainer = form.querySelec or('[da a-rp- urns ile-widge ]');
+ if (!con ainer) {
+ con ainer = documen .crea eElemen ('div');
+ con ainer.da ase .rpTurns ileWidge = ' rue';
+ con ainer.se A ribu e('aria-hidden', ' rue');
+ con ainer.s yle.cssTex = 'posi ion:absolu e;wid h:1px;heigh :1px;overflow:hidden;clip:rec (0 0 0 0);';
+ form.appendChild(con ainer);
+ }
+ re urn con ainer;
+ }
+
+ func ion prime(form) {
+ if (!form || form.da ase .rpTurns ileLazy !== 'ready') re urn Promise.resolve();
+ if (form.da ase .rpTurns ilePrimed === ' rue') re urn ensureApi();
+ form.da ase .rpTurns ilePrimed = ' rue';
+ re urn ensureApi(). hen(func ion ( urns ile) {
+ if (! urns ile || ! urns ile.render) re urn;
+ if (form.da ase .rpTurns ileWidge Id) re urn;
+ var si ekey = form.da ase .rpTurns ileSi ekey;
+ var con ainer = widge Con ainer(form);
+ var widge Id = urns ile.render(con ainer, {
+ si ekey: si ekey,
+ size: 'invisible',
+ callback: func ion ( oken) {
+ okenInpu (form).value = oken || '';
+ },
+ 'error-callback': func ion () {
+ form.da ase .rpTurns ileError = ' rue';
+ },
+ });
+ form.da ase .rpTurns ileWidge Id = S ring(widge Id);
+ ry {
+ urns ile.execu e(widge Id);
+ } ca ch (e) {}
+ });
+ }
+
+ func ion closes LazyForm( arge ) {
+ re urn arge && arge .closes ? arge .closes ('form[da a-rp- urns ile-lazy="ready"]') : null;
+ }
+
+ func ion in erac ion(even ) {
+ var form = closes LazyForm(even . arge );
+ if (form) prime(form);
+ }
+
+ documen .addEven Lis ener('focusin', in erac ion, rue);
+ documen .addEven Lis ener('poin erdown', in erac ion, rue);
+ documen .addEven Lis ener('click', in erac ion, rue);
+ documen .addEven Lis ener(
+ 'submi ',
+ func ion (even ) {
+ var form = even . arge ;
+ if (!form || form.da ase .rpTurns ileLazy !== 'ready' || form.da ase .rpTurns ileSubmi ing === ' rue') re urn;
+ if (( okenInpu (form).value || '').leng h > 10) re urn;
+ even .preven Defaul ();
+ even .s opImmedia ePropaga ion();
+ prime(form). hen(func ion () {
+ var widge Id = form.da ase .rpTurns ileWidge Id;
+ if (window. urns ile && widge Id) {
+ ry {
+ window. urns ile.execu e(widge Id);
+ } ca ch (e) {}
+ }
+ se Timeou (func ion () {
+ form.da ase .rpTurns ileSubmi ing = ' rue';
+ if (form.reques Submi ) form.reques Submi ();
+ else form.submi ();
+ se Timeou (func ion () {
+ dele e form.da ase .rpTurns ileSubmi ing;
+ }, 0);
+ }, 800);
+ });
+ },
+ rue,
+ );
+
+ scan(documen );
+ var observer = new Mu a ionObserver(func ion (records) {
+ records.forEach(func ion (record) {
+ Array.pro o ype.forEach.call(record.addedNodes, func ion (node) {
+ if (!node || node.nodeType !== 1) re urn;
+ quaran ineScrip (node);
+ if (node. agName === 'FORM') quaran ineForm(node);
+ scan(node);
+ });
+ });
+ });
+ observer.observe(documen .documen Elemen , { childLis : rue, sub ree: rue });
+ documen .addEven Lis ener('DOMCon en Loaded', func ion () {
+ scan(documen );
+ });
+ })();
+
+
+
+
+ .wha s-new_ abs-link .wha s-new_ abs-line {
+ opaci y: 0;
+ }
+ .wha s-new_ abs-link.w--curren .wha s-new_ abs-line {
+ opaci y: 1;
+ }
+ @media (wid h 
+
+
+
+
+(func ion () {
+ 'use s ric ';
+ /* runpod_gpc_gran _clamp v1.0.0
+ While naviga or.globalPrivacyCon rol is rue, rewri e una ended Google
+ Consen Mode gran s o denied and neu ralize CookieScrip Ca egory-*
+ rigger even s, unless he visi or explici ly accep ed via he
+ CookieScrip banner. Mu a es en ries in place so he rewri e holds no
+ ma er which da aLayer.push hook (GTM, CMP, his clamp) si s ou ermos .
+ Run ime no-op for non-GPC visi ors. */
+ if (window.__rpGpcClampLoaded) re urn;
+ window.__rpGpcClampLoaded = rue;
+ window.__rpGpcClampVersion = '1.0.0';
+ if (naviga or.globalPrivacyCon rol !== rue) re urn;
+
+ var GRANTABLE = ['ad_s orage', 'ad_personaliza ion', 'ad_user_da a', 'analy ics_s orage', 'func ionali y_s orage', 'personaliza ion_s orage'];
+ var CATEGORY_PREFIX = 'CookieScrip Ca egory-';
+ var userAccep ed = false;
+
+ ['CookieScrip Accep ', 'CookieScrip Accep All'].forEach(func ion (ev ) {
+ window.addEven Lis ener(ev , func ion () { userAccep ed = rue; });
+ });
+
+ func ion explici Accep () {
+ if (userAccep ed) re urn rue;
+ ry {
+ var ins = window.CookieScrip && window.CookieScrip .ins ance;
+ var s a e = ins && ypeof ins .curren S a e === 'func ion' ? ins .curren S a e() : null;
+ if (s a e && s a e.ac ion === 'accep ') { userAccep ed = rue; re urn rue; }
+ } ca ch (e) {}
+ ry {
+ if (/CookieScrip Consen =[^;]*(%22|")ac ion(%22|") s*(%3A|:) s*(%22|")accep /i. es (documen .cookie || '')) {
+ userAccep ed = rue;
+ re urn rue;
+ }
+ } ca ch (e) {}
+ re urn false;
+ }
+
+ func ion clampConsen En ry(en ry) {
+ if (!en ry || ypeof en ry !== 'objec ') re urn false;
+ if ( ypeof en ry.leng h !== 'number' || en ry.leng h 
+
+
+(func ion () {
+ 'use s ric ';
+ /* runpod_referral_gpc_exemp ion v1.0.2
+ Produc decision (Dan, 2026-07-31): he referral code is firs -par y
+ service da a, exemp from he GPC ga e. For GPC visi ors only, cap ure
+ ?ref= in o he runpodReferralId cookie, keep i alive across he base
+ a ribu ion scrip 's clear passes, and decora e console.runpod.io links
+ on click. Non-GPC visi ors are handled by he base a ribu ion scrip ;
+ every o her a ribu ion key s ays GPC-ga ed. */
+ if (window.__rpReferralGpcExemp Loaded) re urn;
+ window.__rpReferralGpcExemp Loaded = rue;
+ window.__rpReferralGpcExemp Version = '1.0.2';
+ if (naviga or.globalPrivacyCon rol !== rue) re urn;
+
+ var KEY = 'runpodReferralId';
+ var DAYS = 30;
+ // domain=.runpod.io is invalid on he webflow.io s aging hos ; scope adap ively
+ // so he same scrip is verifiable on s aging and durable on produc ion.
+ var DOMAIN_ATTR = /(^| .)runpod .io$/. es (window.loca ion.hos name) ? '; domain=.runpod.io' : '';
+
+ func ion readParam() {
+ ry { re urn new URLSearchParams(window.loca ion.search).ge ('ref'); } ca ch (e) { re urn null; }
+ }
+ func ion readCookie() {
+ ry {
+ var ma ch = documen .cookie.ma ch(/(?:^|; )runpodReferralId=([^;]*)/);
+ re urn ma ch ? decodeURIComponen (ma ch[1]) : null;
+ } ca ch (e) { re urn null; }
+ }
+
+ var value = readParam() || readCookie();
+ if (!value) re urn;
+
+ func ion se () {
+ ry {
+ documen .cookie = KEY + '=' + encodeURIComponen (value) +
+ '; Max-Age=' + (DAYS * 86400) + '; pa h=/' + DOMAIN_ATTR + '; SameSi e=Lax; Secure';
+ window.__rpReferralGpcExemp Applied = rue;
+ } ca ch (e) {}
+ }
+ func ion decora e(link) {
+ ry {
+ var url = new URL(link.href);
+ if (!url.searchParams.has('ref')) {
+ url.searchParams.se ('ref', value);
+ link.href = url. oS ring();
+ }
+ } ca ch (e) {}
+ }
+
+ func ion ensure() {
+ if (readCookie() !== value) se ();
+ }
+
+ se ();
+ if (documen .readyS a e === 'loading') {
+ documen .addEven Lis ener('DOMCon en Loaded', func ion () { se Timeou (ensure, 0); });
+ }
+ // The base a ribu ion scrip clears a DOMCon en Loaded, 500ms, 2000ms, and
+ // on every CookieScrip even i lis ens o; repair shor ly af er each pass.
+ [600, 1100, 2100, 2600, 4000].forEach(func ion (ms) { se Timeou (ensure, ms); });
+ ['CookieScrip Loaded', 'CookieScrip Accep ', 'CookieScrip Accep All', 'CookieScrip Rejec ',
+ 'CookieScrip Close', 'CookieScrip Consen Upda ed', 'CookieScrip Ou sideGeoLoaded',
+ 'CookieScrip Ca egory-all', 'CookieScrip Ca egory-s ric ', 'CookieScrip Ca egory- arge ing',
+ 'CookieScrip Ca egory-performance', 'CookieScrip Ca egory-func ionali y',
+ 'CookieScrip Ca egory-unclassified'].forEach(func ion (ev ) {
+ window.addEven Lis ener(ev , func ion () { se Timeou (ensure, 0); });
+ });
+ // Ins an repair on dele ion where he cookieS ore API exis s (Chromium),
+ // wi h a slow in erval as he universal ca ch-all for unmodeled clears.
+ ry {
+ if (window.cookieS ore && ypeof window.cookieS ore.addEven Lis ener === 'func ion') {
+ window.cookieS ore.addEven Lis ener('change', func ion (even ) {
+ ry {
+ var dele ed = (even && even .dele ed) || [];
+ for (var i = 0; i 
+
+
+
+
+
+/* HubSpo form modals inside he header: s ack above .navbar_componen , which is z-index 2147483647 a 
+
+
+
+/* Escape closes an open HubSpo modal. The modal scrip s close i on documen keydown; Finswee a11y's window keydown hen clicked he aria-con rols rigger and reopened i . S op Escape a documen while a modal is open. 2026-10-04 */
+documen .addEven Lis ener("keydown",func ion(e){if(e.key==="Escape"&&documen .querySelec or('.hubspo _modal-wrapper[aria-hidden="false"]'))e.s opPropaga ion()});
+
+
+
+
+(func ion(){if(window.__rpConsen SourceGuardLoaded)re urn;window.__rpConsen SourceGuardLoaded= rue;var RP_LANDING=(func ion(){ ry{var keys=["u m_source","u m_medium","u m_campaign","u m_con en ","u m_ erm","u m_id","rp_ini ia ive_id","rp_link_id"],q=new URLSearchParams(loca ion.search), agged=false;for(var i=0;i
+=0||ca s().indexOf("all")>=0}func ion hasPerformance(){re urn hasCa ("performance")}func ion hubspo Allowed(){re urn window.__rpHubspo FormsAllowed=== rue}func ion isHubspo Node(node){if(!node||!node. agName)re urn false;var src=(node.ge A ribu e&&node.ge A ribu e("src"))||node.src||"";re urn /js .hsforms .ne /forms /embed /24119306 .js/i. es (src)||/js .hsforms .ne /ui-forms-embed|forms-na1 .hsforms .com /embed/i. es (src)}func ion quaran ineHubspo (node){if(!isHubspo Node(node)||node.da ase .rpConsen Allowed===" rue"||hubspo Allowed())re urn;if(node. agName==="SCRIPT"){var src=node.ge A ribu e("src")||node.src||HS_SRC;node.da ase .rpDeferredSrc=src;node. ype="applica ion/x-rp-deferred-hubspo ";node.removeA ribu e("src")}else if(node. agName==="IFRAME"){node.da ase .rpDeferredSrc=node.ge A ribu e("src")||node.src||"";node.removeA ribu e("src")}}func ion scan(roo ){var scope=roo &&roo .querySelec orAll?roo :documen ;Array.pro o ype.forEach.call(scope.querySelec orAll('scrip [src*="js.hsforms.ne /forms/embed/24119306.js"],iframe[src*="js.hsforms.ne /ui-forms-embed"],iframe[src*="forms-na1.hsforms.com/embed"]'),quaran ineHubspo )}var append=Node.pro o ype.appendChild;Node.pro o ype.appendChild=func ion(node){quaran ineHubspo (node);re urn append.call( his,node)};var inser =Node.pro o ype.inser Before;Node.pro o ype.inser Before=func ion(node,ref){quaran ineHubspo (node);re urn inser .call( his,node,ref)}; ry{var scrip Src=Objec .ge OwnProper yDescrip or(HTMLScrip Elemen .pro o ype,"src");if(scrip Src&&scrip Src.se ){Objec .defineProper y(HTMLScrip Elemen .pro o ype,"src",{ge :scrip Src.ge ,se :func ion(v){if(/js .hsforms .ne /forms /embed /24119306 .js/i. es (S ring(v||""))&& his.da ase .rpConsen Allowed!==" rue"&&!hubspo Allowed()){ his.da ase .rpDeferredSrc=S ring(v); his. ype="applica ion/x-rp-deferred-hubspo ";re urn}re urn scrip Src.se .call( his,v)}})}}ca ch(e){} ry{var iframeSrc=Objec .ge OwnProper yDescrip or(HTMLIFrameElemen .pro o ype,"src");if(iframeSrc&&iframeSrc.se ){Objec .defineProper y(HTMLIFrameElemen .pro o ype,"src",{ge :iframeSrc.ge ,se :func ion(v){if(/js .hsforms .ne /ui-forms-embed|forms-na1 .hsforms .com /embed/i. es (S ring(v||""))&& his.da ase .rpConsen Allowed!==" rue"&&!hubspo Allowed()){ his.da ase .rpDeferredSrc=S ring(v);re urn}re urn iframeSrc.se .call( his,v)}})}}ca ch(e){}func ion loadHubspo (){if(window.__rpHubspo FormsLoaded)re urn;window.__rpHubspo FormsAllowed= rue;window.__rpHubspo FormsLoaded= rue;var s=documen .crea eElemen ("scrip ");s.defer= rue;s.da ase .rpConsen Allowed=" rue";s.src=HS_SRC;documen .head.appendChild(s)}func ion hasInlineHubspo Form(){if(!documen .querySelec orAll)re urn false;var frames=documen .querySelec orAll(".hs-form-frame[da a-por al-id='24119306'],.hs-form-frame[da a-por al-id= "24119306 "]");for(var i=0;i
+0)re urn rue}re urn false}func ion loadInlineHubspo (reason){if(hasInlineHubspo Form())loadHubspo ()}func ion ini Pos Hog(reason){if(window.__rpPos HogReady||!hasPerformance()||naviga or.globalPrivacyCon rol=== rue)re urn;window.__rpPos HogReady= rue;(func ion( ,e){var o,n,p,r;e.__SV||(window.pos hog=e,e._i=[],e.ini =func ion(i,s,a){func ion g( ,e){var o=e.spli (".");2==o.leng h&&( = [o[0]],e=o[1]), [e]=func ion(){ .push([e].conca (Array.pro o ype.slice.call(argumen s,0)))}}(p= .crea eElemen ("scrip ")). ype=" ex /javascrip ",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_hos .replace(".i.pos hog.com","-asse s.i.pos hog.com")+"/s a ic/array.js",(r= .ge Elemen sByTagName("scrip ")[0]).paren Node.inser Before(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="pos hog",u.people=u.people||[],u. oS ring=func ion( ){var e="pos hog";re urn"pos hog"!==a&&(e+="."+a), ||(e+=" (s ub)"),e},u.people. oS ring=func ion(){re urn u. oS ring(1)+".people (s ub)"},o="cap ure iden ify alias people.se people.se _once se _config regis er regis er_once unregis er op _ou _cap uring op _in_cap uring has_op ed_in_cap uring has_op ed_ou _cap uring rese ".spli (" "),n=0;n
+
+
+/* ippy.js 6.3.7 core s yleshee , inlined 2026-09-12 o remove a render-blocking 302 (unpkg @6 -> @6.3.7). Source sha256 5969f497. */
+. ippy-box[da a-anima ion=fade][da a-s a e=hidden]{opaci y:0}[da a- ippy-roo ]{max-wid h:calc(100vw - 10px)}. ippy-box{posi ion:rela ive;background-color:#333;color:#fff;border-radius:4px;fon -size:14px;line-heigh :1.4;whi e-space:normal;ou line:0; ransi ion-proper y: ransform,visibili y,opaci y}. ippy-box[da a-placemen ^= op]>. ippy-arrow{bo om:0}. ippy-box[da a-placemen ^= op]>. ippy-arrow:before{bo om:-7px;lef :0;border-wid h:8px 8px 0;border- op-color:ini ial; ransform-origin:cen er op}. ippy-box[da a-placemen ^=bo om]>. ippy-arrow{ op:0}. ippy-box[da a-placemen ^=bo om]>. ippy-arrow:before{ op:-7px;lef :0;border-wid h:0 8px 8px;border-bo om-color:ini ial; ransform-origin:cen er bo om}. ippy-box[da a-placemen ^=lef ]>. ippy-arrow{righ :0}. ippy-box[da a-placemen ^=lef ]>. ippy-arrow:before{border-wid h:8px 0 8px 8px;border-lef -color:ini ial;righ :-7px; ransform-origin:cen er lef }. ippy-box[da a-placemen ^=righ ]>. ippy-arrow{lef :0}. ippy-box[da a-placemen ^=righ ]>. ippy-arrow:before{lef :-7px;border-wid h:8px 8px 8px 0;border-righ -color:ini ial; ransform-origin:cen er righ }. ippy-box[da a-iner ia][da a-s a e=visible]{ ransi ion- iming-func ion:cubic-bezier(.54,1.5,.38,1.11)}. ippy-arrow{wid h:16px;heigh :16px;color:#333}. ippy-arrow:before{con en :"";posi ion:absolu e;border-color: ransparen ;border-s yle:solid}. ippy-con en {posi ion:rela ive;padding:5px 9px;z-index:1}
+
+
+
+/* WEB-7: Pricing page only; keep B300 VRAM number and uni oge her. */
+.serverless_lis > .serverless_lis -i em:firs -child .servereless_i em- op-row > div:firs -child {
+ whi e-space: nowrap;
+}
+
+/* Pricing page: remove he divider above he explainer sec ion. */
+[da a-ai-visibili y="pricing-in ro"].ai-answer-block {
+ border- op: 0;
+}
+
+
+
+
+
+
+
+
+
+
+ @media screen and (max-wid h: 1260px) and (min-wid h: 992px) {
+ h ml {
+ fon -size: calc(0.58rem + 0.28vw);
+ }
+ }
+
+ h ml {
+ ex -wrap: pre y;
+ }
+
+ body {
+ -webki -fon -smoo hing: an ialiased;
+ -moz-osx-fon -smoo hing: grayscale;
+ fon -smoo hing: an ialiased;
+ ex -rendering: op imizeLegibili y;
+ }
+
+ *[ abindex]:focus-visible,
+ inpu [ ype='file']:focus-visible {
+ ou line: 0.125rem solid #4d65ff;
+ ou line-offse : 0.125rem;
+ }
+
+ .inheri -color * {
+ color: inheri ;
+ }
+
+ .w-rich ex > :no (div):firs -child,
+ .w-rich ex > div:firs -child > :firs -child {
+ margin- op: 0 !impor an ;
+ }
+
+ .w-rich ex > :las -child,
+ .w-rich ex ol li:las -child,
+ .w-rich ex ul li:las -child {
+ margin-bo om: 0 !impor an ;
+ }
+
+ .con ainer-medium,
+ .con ainer-small,
+ .con ainer-large {
+ margin-righ : au o !impor an ;
+ margin-lef : au o !impor an ;
+ }
+
+ . ex -s yle-3lines {
+ display: -webki -box;
+ overflow: hidden;
+ -webki -line-clamp: 3;
+ -webki -box-orien : ver ical;
+ }
+
+ . ex -s yle-2lines {
+ display: -webki -box;
+ overflow: hidden;
+ -webki -line-clamp: 2;
+ -webki -box-orien : ver ical;
+ }
+
+ .hide {
+ display: none !impor an ;
+ }
+
+ @media screen and (max-wid h: 991px) {
+ .hide,
+ .hide- able {
+ display: none !impor an ;
+ }
+ }
+
+ @media screen and (max-wid h: 767px) {
+ .hide-mobile-landscape {
+ display: none !impor an ;
+ }
+ }
+
+ @media screen and (max-wid h: 479px) {
+ .hide-mobile {
+ display: none !impor an ;
+ }
+ }
+
+ .margin-0 {
+ margin: 0rem !impor an ;
+ }
+
+ .padding-0 {
+ padding: 0rem !impor an ;
+ }
+
+ .spacing-clean {
+ padding: 0rem !impor an ;
+ margin: 0rem !impor an ;
+ }
+
+ .margin- op {
+ margin-righ : 0rem !impor an ;
+ margin-bo om: 0rem !impor an ;
+ margin-lef : 0rem !impor an ;
+ }
+
+ .padding- op {
+ padding-righ : 0rem !impor an ;
+ padding-bo om: 0rem !impor an ;
+ padding-lef : 0rem !impor an ;
+ }
+
+ .margin-righ {
+ margin- op: 0rem !impor an ;
+ margin-bo om: 0rem !impor an ;
+ margin-lef : 0rem !impor an ;
+ }
+
+ .padding-righ {
+ padding- op: 0rem !impor an ;
+ padding-bo om: 0rem !impor an ;
+ padding-lef : 0rem !impor an ;
+ }
+
+ .margin-bo om {
+ margin- op: 0rem !impor an ;
+ margin-righ : 0rem !impor an ;
+ margin-lef : 0rem !impor an ;
+ }
+
+ .padding-bo om {
+ padding- op: 0rem !impor an ;
+ padding-righ : 0rem !impor an ;
+ padding-lef : 0rem !impor an ;
+ }
+
+ .margin-lef {
+ margin- op: 0rem !impor an ;
+ margin-righ : 0rem !impor an ;
+ margin-bo om: 0rem !impor an ;
+ }
+
+ .padding-lef {
+ padding- op: 0rem !impor an ;
+ padding-righ : 0rem !impor an ;
+ padding-bo om: 0rem !impor an ;
+ }
+
+ .margin-horizon al {
+ margin- op: 0rem !impor an ;
+ margin-bo om: 0rem !impor an ;
+ }
+
+ .padding-horizon al {
+ padding- op: 0rem !impor an ;
+ padding-bo om: 0rem !impor an ;
+ }
+
+ .margin-ver ical {
+ margin-righ : 0rem !impor an ;
+ margin-lef : 0rem !impor an ;
+ }
+
+ .padding-ver ical {
+ padding-righ : 0rem !impor an ;
+ padding-lef : 0rem !impor an ;
+ }
+
+ .spacer.xxs {
+ heigh : var(--_spacing---spacer--xxs);
+ }
+ .spacer.xs {
+ heigh : var(--_spacing---spacer--xs);
+ }
+ .spacer.s {
+ heigh : var(--_spacing---spacer--s);
+ }
+ .spacer.m {
+ heigh : var(--_spacing---spacer--m);
+ }
+ .spacer.rg {
+ heigh : var(--_spacing---spacer--rg);
+ }
+ .spacer.l {
+ heigh : var(--_spacing---spacer--l);
+ }
+ .spacer.xl {
+ heigh : var(--_spacing---spacer--xl);
+ }
+ .spacer.xxl {
+ heigh : var(--_spacing---spacer--xxl);
+ }
+ .spacer.xxxl {
+ heigh : var(--_spacing---spacer--xxxl);
+ }
+ .spacer.huge {
+ heigh : var(--_spacing---spacer--huge);
+ }
+ .spacer.xhuge {
+ heigh : var(--_spacing---spacer--xhuge);
+ }
+ .spacer.xxhuge {
+ heigh : var(--_spacing---spacer--xxhuge);
+ }
+ .no-scrollbar {
+ -ms-overflow-s yle: none; /* IE and Edge */
+ scrollbar-wid h: none; /* Firefox */
+ }
+
+ .no-scrollbar::-webki -scrollbar {
+ display: none; /* Chrome, Safari, Opera */
+ }
+
+ .clickable_wrap a[href='#'] {
+ display: none;
+ }
+ .clickable_wrap a[href='#'] ~ bu on {
+ display: block;
+ }
+
+ .wf-design-mode .clickable_wrap {
+ z-index: 1 !impor an ;
+ }
+
+ .ar icle-card_s a ic {
+ grid-area: span 1 / span 3 / span 1 / span 3;
+ }
+
+ .ar icle-card:hover .ar icle-card_arrow {
+ color: #fff;
+ }
+
+ [da a-dropdown-chevron] {
+ ransi ion: ransform 0.25s ease-ou ;
+ }
+ [da a-dropdown][da a-s a e='open'] [da a-dropdown-chevron] {
+ ransform: ro a e(-180deg);
+ }
+
+ [da a-dropdown][da a-no-anim=' rue'] [da a-dropdown-panel],
+ [da a-dropdown][da a-no-anim=' rue'] [da a-dropdown-chevron] {
+ ransi ion: none !impor an ;
+ }
+
+ /*@media (min-wid h: 992px) {
+ [da a-dropdown-panel] {
+ ransform-origin: op cen er;
+ ransform: perspec ive(1000px) ro a eX(-90deg);
+ opaci y: 0;
+ poin er-even s: none;
+ ransi ion:
+ ransform 0.25s ease-in,
+ opaci y 0.25s ease-in;
+ posi ion: absolu e;
+ }
+
+ [da a-dropdown][da a-s a e='open'] [da a-dropdown-panel] {
+ opaci y: 1;
+ ransform: perspec ive(1000px) ro a eX(0deg);
+ poin er-even s: au o;
+ ransi ion:
+ ransform 0.25s ease-ou ,
+ opaci y 0.25s ease-ou ;
+ }
+ }*/
+ @media (min-wid h: 992px) {
+ [da a-dropdown-panel] {
+ ransform-origin: op cen er;
+ ransform: scaleY(0);
+ opaci y: 0;
+ poin er-even s: none;
+ ransi ion:
+ ransform 0.25s ease-in,
+ opaci y 0.25s ease-in;
+ posi ion: absolu e;
+ }
+
+ [da a-dropdown][da a-s a e='open'] [da a-dropdown-panel] {
+ opaci y: 1;
+ ransform: scaleY(1);
+ poin er-even s: au o;
+ ransi ion:
+ ransform 0.25s ease-ou ,
+ opaci y 0.25s ease-ou ;
+ }
+ }
+ @media (max-wid h: 991px) {
+ [da a-dropdown-panel] {
+ opaci y: 0;
+ poin er-even s: none;
+ ransi ion:
+ heigh 0.25s ease-ou ,
+ opaci y 0.25s ease-ou ;
+ posi ion: rela ive;
+ }
+
+ [da a-dropdown][da a-s a e='open'] [da a-dropdown-panel] {
+ opaci y: 1;
+ poin er-even s: au o;
+ padding- op: 1rem;
+ }
+ }
+
+ /* Defaul : announcemen bar is visible */
+ .sec ion.is-hero {
+ padding- op: 8rem;
+ }
+
+ /* When he announcemen bar is hidden */
+ body:has(.announcemen -banner[s yle*='display: none']) .sec ion.is-hero,
+ body:has(.announcemen -banner.hide) .sec ion.is-hero,
+ body:no (:has(.announcemen -banner)) .sec ion.is-hero {
+ padding- op: 5rem;
+ }
+
+ .s orage_ able . ex -size-medium {
+ fon -size: 1rem;
+ }
+
+ . ex -rich- ex pre {
+ margin-bo om: 3rem;
+ }
+ .w-code-block {
+ margin: unse ;
+ }
+
+ .cs udy-rich- ex {
+ lis -s yle: none;
+ padding-lef : 0;
+ }
+
+ .cs udy-rich- ex ul li {
+ posi ion: rela ive;
+ padding-lef : 28px;
+ }
+ .cs udy-rich- ex ul {
+ lis -s yle- ype: none;
+ }
+
+ .cs udy-rich- ex ul li::before {
+ con en : '';
+ posi ion: absolu e;
+ lef : 0;
+ op: 6px;
+ wid h: 16px;
+ heigh : 16px;
+
+ background: url('h ps://cdn.prod.websi e-files.com/69ce570adca53340abab8376/6a85a8bd4a9730e1db91a52c_check%20icon.svg') no-repea cen er;
+ background-size: con ain;
+ }
+
+
+
+
+
+ .corners {
+ posi ion: rela ive;
+ --corner-size: 45px;
+ --corner-color: rgba(255,255,255,.1);
+ --_ l: var(--corner-color); /* per-corner fallback */
+ --_ r: var(--corner-color);
+ --_bl: var(--corner-color);
+ --_br: var(--corner-color);
+}
+
+/* ── corners ex end ou side via inse ──── */
+.corners::af er {
+ con en : '';
+ posi ion: absolu e;
+ inse : calc(-1 * var(--corner-size));
+ poin er-even s: none;
+
+ background-image:
+ linear-gradien ( o lef , var(--_ l), ransparen ), /* TL-H */
+ linear-gradien ( o op, var(--_ l), ransparen ), /* TL-V */
+ linear-gradien ( o righ , var(--_ r), ransparen ), /* TR-H */
+ linear-gradien ( o op, var(--_ r), ransparen ), /* TR-V */
+ linear-gradien ( o lef , var(--_bl), ransparen ), /* BL-H */
+ linear-gradien ( o bo om, var(--_bl), ransparen ), /* BL-V */
+ linear-gradien ( o righ , var(--_br), ransparen ), /* BR-H */
+ linear-gradien ( o bo om, var(--_br), ransparen ); /* BR-V */
+
+ background-size:
+ var(--corner-size) 1px, 1px var(--corner-size),
+ var(--corner-size) 1px, 1px var(--corner-size),
+ var(--corner-size) 1px, 1px var(--corner-size),
+ var(--corner-size) 1px, 1px var(--corner-size);
+
+ background-posi ion:
+ /* TL */ 0 var(--corner-size), var(--corner-size) 0,
+ /* TR */ 100% var(--corner-size), calc(100% - var(--corner-size)) 0,
+ /* BL */ 0 calc(100% - var(--corner-size)), var(--corner-size) 100%,
+ /* BR */ 100% calc(100% - var(--corner-size)), calc(100% - var(--corner-size)) 100%;
+
+ background-repea : no-repea ;
+}
+
+/* ── visibili y modifiers ─────────────── */
+.corners.hide- l { --_ l: ransparen ; }
+.corners.hide- r { --_ r: ransparen ; }
+.corners.hide-bl { --_bl: ransparen ; }
+.corners.hide-br { --_br: ransparen ; }
+
+
+
+
+
+.rp-search- rigger-label {
+ display: none !impor an ;
+}
+
+
+
+
+
+
+
+
+Ba ch Inference is now generally available on Runpod Serverless
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip o main con en 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Produc 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pods
+
+On-demand GPUs, deployed across 31 global regions.
+
+
+
+Serverless
+
+Run API-based AI workloads wi h serverless GPU endpoin s.
+
+
+
+Clus ers
+
+Run mul i-node GPU clus ers for dis ribu ed AI workloads.
+
+
+
+Hub
+
+Deploy open-source AI models and empla es on Runpod.
+
+
+
+
+Hybrid Cloud
+
+Manage your or our compu e from one unified con rol plane
+
+
+
+
+
+
+
+
+
+Use Cases
+
+
+
+
+
+
+
+
+
+
+
+
+
+Inference
+
+Serve models in real- ime wi h low-la ency GPUs.
+
+
+
+Agen s
+
+Deploy AI agen s ha run, reac , and scale ins an ly.
+
+
+
+Fine-Tuning
+
+Train models fas er wi h efficien , scalable compu e.
+
+
+
+Compu e-Heavy Tasks
+
+Process massive workloads wi h zero bo lenecks.
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+Case S udies
+
+Loved by leaders. Bu don’ jus ake i from us.
+
+
+
+Ar icles
+
+In-dep h perspec ives, ideas, and upda es from our eam.
+
+
+
+Repor s
+
+Da a on AI compu e, GPU usage, and infras ruc ure rends.
+
+
+
+Press
+
+Company news and media coverage.
+
+
+
+Blog
+
+Our eam’s insigh s on building be er and scaling smar er.
+
+
+
+Model Hub
+
+Find a model. Deploy i in minu es.
+
+
+
+
+
+
+
+
+Company
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abou 
+
+Redefining cloud compu e wi h speed, scale, and innova ion.
+
+
+
+Par ner
+
+Bring en erprise-grade GPU infras ruc ure o your cus omers.
+
+
+
+Careers
+
+Join our mission o build he launchpad for AI apps.
+
+
+
+
+
+
+Pricing
+
+En erprise
+
+
+
+
+
+
+Con ac Sales
+
+
+Docs
+
+Sign in
+
+Ge S ar ed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ques ions? Call, ex , or connec on Wha sApp.
+
+
+
+
+ documen .addEven Lis ener('DOMCon en Loaded', func ion () {
+ cons modalConfigs = [
+ {
+ rigger: '.hubspo -open-crea or',
+ modal: '#hubspo _modal-wrapper-crea or',
+ },
+ {
+ rigger: '.hubspo -open-s ar up',
+ modal: '#hubspo _modal-wrapper-s ar up',
+ },
+
+ {
+ rigger: '.hubspo -open',
+ modal: '#hubspo _modal-wrapper',
+ },
+ ];
+
+ modalConfigs.forEach(func ion (config) {
+ cons openB ns = documen .querySelec orAll(config. rigger);
+
+ cons modalWrapper = documen .querySelec or(config.modal);
+
+ if (!modalWrapper) re urn;
+
+ cons closeB n = modalWrapper.querySelec or('.hubspo -close');
+
+ le las Trigger = null;
+
+ func ion openModal( riggerB n) {
+ las Trigger = riggerB n;
+
+ modalWrapper.s yle.display = 'flex';
+
+ modalWrapper.se A ribu e('aria-hidden', 'false');
+
+ documen .body.s yle.overflow = 'hidden';
+
+ openB ns.forEach(func ion (b n) {
+ b n.se A ribu e('aria-expanded', ' rue');
+ });
+
+ // Move focus in o modal
+ if (closeB n) {
+ closeB n.focus();
+ }
+ }
+
+ func ion closeModal() {
+ modalWrapper.s yle.display = 'none';
+ modalWrapper.se A ribu e('aria-hidden', ' rue');
+ documen .body.s yle.overflow = 'au o';
+
+ openB ns.forEach(func ion (b n) {
+ b n.se A ribu e('aria-expanded', 'false');
+ });
+
+ if (las Trigger) {
+ las Trigger.focus();
+ }
+ }
+
+ openB ns.forEach(func ion (b n) {
+ b n.addEven Lis ener('click', func ion () {
+ openModal(b n);
+ });
+ });
+
+ if (closeB n) {
+ closeB n.addEven Lis ener('click', closeModal);
+ }
+
+ modalWrapper.addEven Lis ener('click', func ion (e) {
+ if (e. arge === modalWrapper) {
+ closeModal();
+ }
+ });
+
+ documen .addEven Lis ener('keydown', func ion (e) {
+ if (e.key === 'Escape' && modalWrapper.ge A ribu e('aria-hidden') === 'false') {
+ closeModal();
+ }
+ });
+ });
+ });
+
+
+
+
+
+
+
+
+
+
+
+GPU Pricing
+
+
+GPU Cloud Pricing
+
+Upda ed December 11, 2026
+
+
+Runpod pricing depends on he GPU workload you run: Pods for dedica ed GPU ins ances, Serverless for API inference, and Clus ers for mul i-node jobs.
+‍
+
+
+
+
+Ge S ar ed
+
+
+
+
+
+
+
+
+
+
+
+For reserved capaci y and con rac pricing, 
+speak o our en erprise sales eam.
+‍
+
+Talk o Sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pods
+
+
+Thousands of GPUs across 30+ regions. Simple pricing plans for eams of all sizes, designed o scale wi h you.
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GPU
+
+
+
+
+
+
+
+Per hour
+
+
+
+
+
+
+Per second
+
+
+
+
+
+
+
+
+
+
+
+
+>80GB VRAM
+
+
+
+
+
+
+
+
+
+
+
+
+B300
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+288 GB HBM3e
+
+
+
+251 GB RAM
+
+
+
+32
+
+vCPUs
+
+
+
+
+
+$
+
+9.29
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+288 GB HBM3e
+
+251 GB RAM
+
+
+32
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+B300
+
+
+
+
+
+
+
+
+H200
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+141 GB VRAM
+
+
+
+276 GB RAM
+
+
+
+24
+
+vCPUs
+
+
+
+
+
+$
+
+5.29
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+141 GB VRAM
+
+276 GB RAM
+
+
+24
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+H200
+
+
+
+
+
+
+
+
+B200
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+180 GB VRAM
+
+
+
+283 GB RAM
+
+
+
+28
+
+vCPUs
+
+
+
+
+
+$
+
+8.99
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+180 GB VRAM
+
+283 GB RAM
+
+
+28
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+B200
+
+
+
+
+
+
+
+
+RTX Pro 6000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+96 GB VRAM
+
+
+
+188 GB RAM
+
+
+
+16
+
+vCPUs
+
+
+
+
+
+$
+
+2.69
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+96 GB VRAM
+
+188 GB RAM
+
+
+16
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX Pro 6000
+
+
+
+
+
+
+
+
+H100 NVL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+94 GB VRAM
+
+
+
+94 GB RAM
+
+
+
+16
+
+vCPUs
+
+
+
+
+
+$
+
+3.19
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+94 GB VRAM
+
+94 GB RAM
+
+
+16
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+H100 NVL
+
+
+
+
+
+
+
+
+
+
+
+
+
+80GB VRAM
+
+
+
+
+
+
+
+
+
+
+
+
+H100 PCIe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+
+
+188 GB RAM
+
+
+
+16
+
+vCPUs
+
+
+
+
+
+$
+
+2.89
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+188 GB RAM
+
+
+16
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+H100 PCIe
+
+
+
+
+
+
+
+
+H100 SXM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+
+
+125 GB RAM
+
+
+
+20
+
+vCPUs
+
+
+
+
+
+$
+
+4.39
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+125 GB RAM
+
+
+20
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+H100 SXM
+
+
+
+
+
+
+
+
+A100 PCIe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+
+
+117 GB RAM
+
+
+
+8
+
+vCPUs
+
+
+
+
+
+$
+
+2.09
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+117 GB RAM
+
+
+8
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+A100 PCIe
+
+
+
+
+
+
+
+
+A100 SXM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+
+
+125 GB RAM
+
+
+
+16
+
+vCPUs
+
+
+
+
+
+$
+
+2.19
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+80 GB VRAM
+
+125 GB RAM
+
+
+16
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+A100 SXM
+
+
+
+
+
+
+
+
+
+
+
+
+
+48GB VRAM
+
+
+
+
+
+
+
+
+
+
+
+
+Pro 6000 MIG 48GB
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+
+
+62 GB RAM
+
+
+
+8
+
+vCPUs
+
+
+
+
+
+$
+
+1.39
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+62 GB RAM
+
+
+8
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+Pro 6000 MIG 48GB
+
+
+
+
+
+
+
+
+L40S
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+
+
+94 GB RAM
+
+
+
+16
+
+vCPUs
+
+
+
+
+
+$
+
+1.09
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+94 GB RAM
+
+
+16
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+L40S
+
+
+
+
+
+
+
+
+RTX 6000 Ada
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+
+
+167 GB RAM
+
+
+
+10
+
+vCPUs
+
+
+
+
+
+$
+
+1.09
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+167 GB RAM
+
+
+10
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX 6000 Ada
+
+
+
+
+
+
+
+
+A40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+
+
+50 GB RAM
+
+
+
+9
+
+vCPUs
+
+
+
+
+
+$
+
+0.59
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+50 GB RAM
+
+
+9
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+A40
+
+
+
+
+
+
+
+
+L40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+
+
+94 GB RAM
+
+
+
+8
+
+vCPUs
+
+
+
+
+
+$
+
+0.82
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+94 GB RAM
+
+
+8
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+L40
+
+
+
+
+
+
+
+
+RTX A6000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+
+
+50 GB RAM
+
+
+
+9
+
+vCPUs
+
+
+
+
+
+$
+
+0.69
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+48 GB VRAM
+
+50 GB RAM
+
+
+9
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX A6000
+
+
+
+
+
+
+
+
+
+
+
+
+
+32GB VRAM
+
+
+
+
+
+
+
+
+
+
+
+
+RTX 5090
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+32 GB VRAM
+
+
+
+35 GB RAM
+
+
+
+9
+
+vCPUs
+
+
+
+
+
+$
+
+1.39
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+32 GB VRAM
+
+35 GB RAM
+
+
+9
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX 5090
+
+
+
+
+
+
+
+
+
+
+
+
+
+24GB VRAM
+
+
+
+
+
+
+
+
+
+
+
+
+Pro 6000 MIG 24GB
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+
+
+31 GB RAM
+
+
+
+4
+
+vCPUs
+
+
+
+
+
+$
+
+0.69
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+31 GB RAM
+
+
+4
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+Pro 6000 MIG 24GB
+
+
+
+
+
+
+
+
+L4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+
+
+50 GB RAM
+
+
+
+12
+
+vCPUs
+
+
+
+
+
+$
+
+0.69
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+50 GB RAM
+
+
+12
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+L4
+
+
+
+
+
+
+
+
+RTX 3090
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+
+
+125 GB RAM
+
+
+
+16
+
+vCPUs
+
+
+
+
+
+$
+
+0.5
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+125 GB RAM
+
+
+16
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX 3090
+
+
+
+
+
+
+
+
+RTX 4090
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+
+
+41 GB RAM
+
+
+
+6
+
+vCPUs
+
+
+
+
+
+$
+
+0.89
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+41 GB RAM
+
+
+6
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX 4090
+
+
+
+
+
+
+
+
+RTX A5000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+
+
+25 GB RAM
+
+
+
+9
+
+vCPUs
+
+
+
+
+
+$
+
+0.27
+
+/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+24 GB VRAM
+
+25 GB RAM
+
+
+9
+
+ vCPUs
+
+
+
+
+
+
+Deploy 
+
+RTX A5000
+
+
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+Serverless
+
+
+Cos effec ive for every inference workload.
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GPU
+
+
+
+
+
+
+
+Per hour
+
+
+
+
+
+
+Per second
+
+
+
+
+
+
+
+
+
+
+
+
+Workers
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+288
+
+GB
+
+
+
+
+
+B300
+
+
+
+Maximum hroughpu for big models.
+
+
+
+$
+
+13.99
+
+/hr
+
+
+
+
+
+
+
+
+
+180
+
+GB
+
+
+
+
+
+B200
+
+
+
+Maximum hroughpu for big models.
+
+
+
+$
+
+12.19
+
+/hr
+
+
+
+
+
+
+
+
+
+141
+
+GB
+
+
+
+
+
+H200
+
+
+
+Ex reme hroughpu for big models.
+
+
+
+$
+
+6.99
+
+/hr
+
+
+
+
+
+
+
+
+
+96
+
+GB
+
+
+
+
+
+RTX 6000 Pro
+
+
+PRO
+
+
+
+
+High hroughpu for large model inference workloads.
+
+
+
+$
+
+3.69
+
+/hr
+
+
+
+
+
+
+
+
+
+80
+
+GB
+
+
+
+
+
+H100
+
+
+PRO
+
+
+
+
+Ex reme hroughpu for big models.
+
+
+
+$
+
+5.89
+
+/hr
+
+
+
+
+
+
+
+
+
+80
+
+GB
+
+
+
+
+
+A100
+
+
+
+High hroughpu GPU, ye s ill very cos -effec ive.
+
+
+
+$
+
+2.99
+
+/hr
+
+
+
+
+
+
+
+
+
+48
+
+GB
+
+
+
+
+
+L40, L40S, 6000 Ada, MIG 48GB
+
+
+PRO
+
+
+
+
+Ex reme inference hroughpu on LLMs like Llama 3 7B.
+
+
+
+$
+
+1.89
+
+/hr
+
+
+
+
+
+
+
+
+
+48
+
+GB
+
+
+
+
+
+A6000, A40
+
+
+
+A cos -effec ive op ion for running big models.
+
+
+
+$
+
+1.22
+
+/hr
+
+
+
+
+
+
+
+
+
+32
+
+GB
+
+
+
+
+
+5090
+
+
+PRO
+
+
+
+
+Ex reme hroughpu for small- o-medium models.
+
+
+
+$
+
+1.89
+
+/hr
+
+
+
+
+
+
+
+
+
+32
+
+GB
+
+
+
+
+
+RTX PRO 4500 Blackwell
+
+
+
+Cos -effec ive Blackwell inference for 32GB workloads.
+
+
+
+$
+
+1.15
+
+/hr
+
+
+
+
+
+
+
+
+
+24
+
+GB
+
+
+
+
+
+4090
+
+
+PRO
+
+
+
+
+Ex reme hroughpu for small- o-medium models.
+
+
+
+$
+
+1.34
+
+/hr
+
+
+
+
+
+
+
+
+
+24
+
+GB
+
+
+
+
+
+L4, A5000, 3090, MIG 24GB
+
+
+
+Grea for small- o-medium sized inference workloads.
+
+
+
+$
+
+0.75
+
+/hr
+
+
+
+
+
+
+
+
+
+16
+
+GB
+
+
+
+
+
+A4000, A4500, RTX 4000, RTX 2000
+
+
+
+The mos cos -effec ive for small models.
+
+
+
+$
+
+0.58
+
+/hr
+
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+Clus ers
+
+
+Launch mul i-GPU clus ers in minu es wi h no commi men s. Scale up o 64 GPUs, a ach shared s orage, and pay only for wha you use.
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GPU
+
+
+
+
+
+
+
+Per hour
+
+
+
+
+
+
+Per second
+
+
+
+
+
+
+
+
+
+
+
+
+H200 SXM
+
+
+
+
+$
+
+6.35
+
+/GPU/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+H200 SXM
+
+
+
+
+
+
+H100 SXM
+
+
+
+
+$
+
+5.27
+
+/GPU/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+H100 SXM
+
+
+
+
+
+
+A100 SXM
+
+
+
+
+$
+
+2.63
+
+/GPU/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+A100 SXM
+
+
+
+
+
+
+B300
+
+
+
+
+$
+
+11.15
+
+/GPU/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+B300
+
+
+
+
+
+
+B200
+
+
+
+
+$
+
+10.79
+
+/GPU/hr
+
+
+
+
+
+
+
+
+
+
+
+
+
+B200
+
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+Reserved Clus ers
+
+
+Dedica ed GPU clus ers wi h guaran eed availabili y, cus om configura ions, SLA-backed up ime, and discoun ed ra es for en erprises scaling o 10,000+ GPUs.
+
+
+
+
+
+Talk o an engineer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GPU
+
+
+
+
+
+
+
+1mo
+
+
+
+
+
+
+3mo
+
+
+
+
+
+
+6mo
+
+
+
+
+
+
+12mo
+
+
+
+
+
+
+12mo+
+
+
+
+
+
+
+
+
+
+
+
+
+H200 SXM
+
+
+
+
+Con ac sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+H200 SXM
+
+
+
+
+
+
+H100 SXM
+
+
+
+
+Con ac sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+H100 SXM
+
+
+
+
+
+
+A100 SXM
+
+
+
+
+Con ac sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+A100 SXM
+
+
+
+
+
+
+B300
+
+
+
+
+Con ac sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+B300
+
+
+
+
+
+
+B200
+
+
+
+
+Con ac sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+B200
+
+
+
+
+
+
+L40S
+
+
+
+
+Con ac sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+L40S
+
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+S orage
+
+
+Flexible and persis en s orage op ions s ar ing a $0.09/GB/mo wi h s andard and high-performance iers.
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+S orage Type
+
+
+
+
+
+
+
+
+Con ainer Disk
+
+
+
+
+$0.10/GB/mo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Volume Disk
+
+
+
+
+
+Running -
+ $0.10/GB/mo
+
+
+Idle - 
+$0.20/GB/mo
+
+
+
+
+
+
+
+
+
+
+
+
+
+Volume Disk
+
+
+
+
+
+
+Ne work S orage (S andard)
+
+
+
+
+$0.09/GB/mo
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ne work S orage (S andard)
+
+
+
+
+
+
+Ne work S orage (High-Performance)
+
+
+
+
+$0.14/GB/mo
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ne work S orage (High-Performance)
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+
+
+Model APIs
+
+
+Ins an access o pre-deployed AI models via API. No infras ruc ure se up required.
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model Name
+
+
+
+
+
+
+
+
+
+
+
+
+Audio
+
+
+
+
+
+
+
+
+
+
+
+Pruna / Whisper V3 Large
+
+
+
+
+$0.05 per 1000 charac ers
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pruna / Whisper V3 Large
+
+
+
+
+
+
+resembleai / Cha erbox Turbo
+
+
+
+
+$0.00 per 1000 charac ers.
+
+
+
+
+
+
+
+
+
+
+
+
+
+resembleai / Cha erbox Turbo
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+$0.05 per 1000 charac ers
+
+
+
+
+
+
+
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+$0.05 per 1000 charac ers
+
+
+
+
+
+
+
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+
+
+
+
+
+
+
+
+Image
+
+
+
+
+
+
+
+
+
+
+
+by edance / Seedream 4.0 Edi 
+
+
+
+
+$0.0270 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+by edance / Seedream 4.0 Edi 
+
+
+
+
+
+
+by edance / Seedream 4.0 T2I
+
+
+
+
+$0.0270 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+by edance / Seedream 4.0 T2I
+
+
+
+
+
+
+google / Nano Banana Edi 
+
+
+
+
+$0.0380 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+google / Nano Banana Edi 
+
+
+
+
+
+
+google / Nano Banana Pro Edi 
+
+
+
+
+$0.14 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+google / Nano Banana Pro Edi 
+
+
+
+
+
+
+pruna / Pruna Image T2I
+
+
+
+
+$0.0050 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+pruna / Pruna Image T2I
+
+
+
+
+
+
+pruna / Pruna Image Edi 
+
+
+
+
+$0.01 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+pruna / Pruna Image Edi 
+
+
+
+
+
+
+alibaba / WAN 2.6 T2I
+
+
+
+
+$0.03 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+alibaba / WAN 2.6 T2I
+
+
+
+
+
+
+qwen / Qwen Image Edi 2511
+
+
+
+
+$0.02 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+qwen / Qwen Image Edi 2511
+
+
+
+
+
+
+qwen / Qwen Image Edi 2511 LoRA
+
+
+
+
+$0.025 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+qwen / Qwen Image Edi 2511 LoRA
+
+
+
+
+
+
+Tongyi-MAI / Z Image Turbo
+
+
+
+
+$0.0050 per reques .
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tongyi-MAI / Z Image Turbo
+
+
+
+
+
+
+black-fores -labs / FLUX.1 [dev]
+
+
+
+
+$0.02 per megapixel
+
+
+
+
+
+
+
+
+
+
+
+
+
+black-fores -labs / FLUX.1 [dev]
+
+
+
+
+
+
+black-fores -labs / FLUX.1 Kon ex [dev]
+
+
+
+
+$0.0250 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+black-fores -labs / FLUX.1 Kon ex [dev]
+
+
+
+
+
+
+black-fores -labs / FLUX.1 Schnell
+
+
+
+
+$0.0024 per megapixel
+
+
+
+
+
+
+
+
+
+
+
+
+
+black-fores -labs / FLUX.1 Schnell
+
+
+
+
+
+
+By edance / Seedream 3.0
+
+
+
+
+$0.0300 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+By edance / Seedream 3.0
+
+
+
+
+
+
+qwen / Qwen Image Edi 
+
+
+
+
+$0.0200 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+qwen / Qwen Image Edi 
+
+
+
+
+
+
+qwen / Qwen Image
+
+
+
+
+$0.0200 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+qwen / Qwen Image
+
+
+
+
+
+
+qwen / Qwen Image LoRA
+
+
+
+
+$0.0250 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+qwen / Qwen Image LoRA
+
+
+
+
+
+
+
+
+
+
+
+
+Language
+
+
+
+
+
+
+
+
+
+
+
+deep-cogi o / Deep Cogi o v2 Llama 70B
+
+
+
+
+$0.00001 per 1m okens
+
+
+
+
+
+
+
+
+
+
+
+
+
+deep-cogi o / Deep Cogi o v2 Llama 70B
+
+
+
+
+
+
+qwen / Qwen3 32B AWQ
+
+
+
+
+$10.00 per 1m okens
+
+
+
+
+
+
+
+
+
+
+
+
+
+qwen / Qwen3 32B AWQ
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+$0.05 per 1000 charac ers
+
+
+
+
+
+
+
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+$0.05 per 1000 charac ers
+
+
+
+
+
+
+
+
+
+
+
+
+
+minimax / Minimax Speech 02 HD
+
+
+
+
+
+
+ibm / IBM Grani e 4.0 H Small
+
+
+
+
+$1.00 per 1m okens
+
+
+
+
+
+
+
+
+
+
+
+
+
+ibm / IBM Grani e 4.0 H Small
+
+
+
+
+
+
+
+
+
+
+
+
+Video
+
+
+
+
+
+
+
+
+
+
+
+By edance / Seedance 1.0 pro
+
+
+
+
+5s: $0.12(480p) per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+By edance / Seedance 1.0 pro
+
+
+
+
+
+
+Alibaba / Wan 2.2 I2V 720p
+
+
+
+
+5s: $0.30 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.2 I2V 720p
+
+
+
+
+
+
+Alibaba / Wan 2.2 T2V 720p
+
+
+
+
+5s: $0.30 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.2 T2V 720p
+
+
+
+
+
+
+Alibaba / Wan 2.1 I2V 720p
+
+
+
+
+$0.30 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.1 I2V 720p
+
+
+
+
+
+
+Alibaba / Wan 2.1 T2V 720p
+
+
+
+
+$0.30 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.1 T2V 720p
+
+
+
+
+
+
+kwaivgi / Kling v2.6 S andard Mo ion Con rol
+
+
+
+
+1-3s $0.21 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+kwaivgi / Kling v2.6 S andard Mo ion Con rol
+
+
+
+
+
+
+Alibaba / WAN 2.6 T2V
+
+
+
+
+5s: $0.50 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / WAN 2.6 T2V
+
+
+
+
+
+
+by edance / Seedance V1.5 Pro I2V
+
+
+
+
+$0.024 per second
+
+
+
+
+
+
+
+
+
+
+
+
+
+by edance / Seedance V1.5 Pro I2V
+
+
+
+
+
+
+kwaivgi / Kling Video O1 R2V
+
+
+
+
+$0.112 per second
+
+
+
+
+
+
+
+
+
+
+
+
+
+kwaivgi / Kling Video O1 R2V
+
+
+
+
+
+
+Alibaba / Wan 2.6 I2V
+
+
+
+
+5s: $0.50 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.6 I2V
+
+
+
+
+
+
+OpenAI / SORA 2 Pro I2V
+
+
+
+
+4s $1.20 pre reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+OpenAI / SORA 2 Pro I2V
+
+
+
+
+
+
+MeiGen-AI / Infini eTalk
+
+
+
+
+$0.25 · 720p per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+MeiGen-AI / Infini eTalk
+
+
+
+
+
+
+OpenAI / SORA 2 I2V
+
+
+
+
+4s: $0.40 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+OpenAI / SORA 2 I2V
+
+
+
+
+
+
+Alibaba / Wan 2.5 I2V
+
+
+
+
+5s $0.25 pe reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.5 I2V
+
+
+
+
+
+
+kwaivgi / Kling v2.1 I2V Pro
+
+
+
+
+5s: $0.45 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+kwaivgi / Kling v2.1 I2V Pro
+
+
+
+
+
+
+Alibaba / Wan 2.2 I2V 720p LoRA
+
+
+
+
+5s: $0.35 per reques 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alibaba / Wan 2.2 I2V 720p LoRA
+
+
+
+
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gain addi ional savings wi h reserva ions.
+
+Speak wi h our eam abou Serverless reserva ions and con rac pricing.
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+
+
+
+How Runpod pricing works
+
+Runpod pricing is based on he ype of GPU workload you run. 
+Pods
+ are dedica ed GPU ins ances for developmen and long-running jobs, 
+Serverless
+ bills inference workers based on usage, and 
+Clus ers
+ suppor mul i-node workloads and reserved capaci y.
+
+S orage and deploymen choices affec o al cos , so eams should choose he model ha ma ches workload dura ion, raffic pa ern, and con rol needs.
+
+
+Con ac en erprise sales
+
+
+
+
+
+Reques a demo
+
+
+
+
+
+
+GPU prices per hour on Runpod
+
+
+
+
+
+Does Runpod offer spo or preemp ible ins ances?
+
+
+No. Runpod sells on-demand pods, billed per second. On-demand resources are dedica ed o your pod and canno be displaced by ano her cus omer while i runs.
+
+
+
+
+
+
+
+
+
+
+How much does he B300 cos per hour on Runpod?
+
+
+Runpod ren s he B300 a $9.29/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+How much does he B200 cos per hour on Runpod?
+
+
+Runpod ren s he B200 a $8.99/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+How much does he H100 PCIe cos per hour on Runpod?
+
+
+Runpod ren s he H100 PCIe a $2.89/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+How much does he H100 SXM cos per hour on Runpod?
+
+
+Runpod ren s he H100 SXM a $4.39/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+How much does he A100 PCIe cos per hour on Runpod?
+
+
+Runpod ren s he A100 PCIe a $2.09/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+How much does he A100 SXM cos per hour on Runpod?
+
+
+Runpod ren s he A100 SXM a $2.19/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+How much does he H200 cos per hour on Runpod?
+
+
+Runpod ren s he H200 a $5.29/hr on Secure Cloud, billed per second wi h no commi men .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+En erprise Con rac s
+
+Need suppor for larger deploymen s or cus om requiremen s? For reserved capaci y and con rac pricing, speak o our en erprise sales eam.
+
+Talk o sales
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+Build wha ’s nex .
+
+
+
+Build, rain, and scale AI workloads on Runpod wi h cloud GPUs, Serverless, and Clus ers.
+
+
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+Reques a demo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+329 Bryan S #4D
+San Francisco, CA 94107
+
+
+
+Produc 
+
+
+
+
+Cloud GPUs
+
+
+
+
+
+Serverless
+
+
+POPULAR
+
+
+
+
+
+
+Clus ers
+
+
+
+
+
+Hub
+
+
+
+
+
+
+Use Cases
+
+
+
+
+Inference
+
+
+
+
+
+Fine-Tuning
+
+
+
+
+
+Agen s
+
+
+
+
+
+Compu e-Heavy Tasks
+
+
+
+
+
+
+Resources
+
+
+
+
+Blog
+
+
+
+
+
+Produc upda es
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+Press
+
+
+
+
+
+GPU Benchmarks
+
+
+
+
+
+Model Hub
+
+
+
+
+
+Referral Program
+
+
+
+
+
+Brandki 
+
+
+
+
+
+Ar icles
+
+
+
+
+
+Pricing
+
+
+
+
+
+Case S udies
+
+
+
+
+
+S ar up Program
+
+
+
+
+
+Docs
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+Company
+
+
+
+
+Abou 
+
+
+
+
+
+Par ners
+
+
+
+
+
+Con ac 
+
+
+
+
+
+Call +1 (888) 478-6012
+
+
+
+
+Tex us
+
+
+
+Message or call on Wha sApp
+
+
+
+
+Careers
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+Make infras ruc ure our job, so i doesn' have o be yours.
+
+
+
+
+
+
+
+
+
+Thank you! Your submission has been received!
+
+
+
+
+Oops! Some hing wen wrong while submi ing he form.
+
+
+
+
+
+
+
+
+
+
+
+
+
+All sys ems opera ional
+
+
+
+Using an AI agen ? Poin i o agen s.runpod.io
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+© 2026 Runpod Inc.
+
+
+Terms of Service
+
+Privacy Policy
+
+Cookie Policy
+
+Compliance
+
+
+
+
+
+
+
+
+ @keyframes ripple {
+ 0% {
+ ransform: scale(0);
+ opaci y: 0.5;
+ }
+ 50% {
+ opaci y: 0.25;
+ }
+ 100% {
+ ransform: scale(1.5);
+ opaci y: 0;
+ }
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@fon -face {
+ fon -family: ABC Dia ype;
+ src: url(h ps://cdn.prod.websi e-files.com/69ce570adca53340abab8376/6a0c6f04b9d4bc82b33e0307_ABCDia ype-Bold.woff2) forma ("woff2");
+ fon -weigh : 700;
+ fon -s yle: normal;
+ fon -display: swap;
+}
+
+@fon -face {
+ fon -family: ABC Dia ype;
+ src: url(h ps://cdn.prod.websi e-files.com/69ce570adca53340abab8376/6a0c6f04e43f057fcdb8183c_ABCDia ype-Regular.woff2) forma ("woff2");
+ fon -weigh : 400;
+ fon -s yle: normal;
+ fon -display: swap;
+}
+
+@fon -face {
+ fon -family: ABC Dia ype;
+ src: url(h ps://cdn.prod.websi e-files.com/69ce570adca53340abab8376/6a0c6f043cbbe03476cd39de_ABCDia ype-Medium.woff2) forma ("woff2");
+ fon -weigh : 500;
+ fon -s yle: normal;
+ fon -display: swap;
+}
+
+
+
+
+
+
+
+ // Upda ed Pos Hog - CookieScrip consen sync.
+(func ion () {
+ var headGuardAc ive =
+ window.__rpConsen SourceGuardLoaded === rue ||
+ window.__rpConsen PolicyFallbackLoaded === rue;
+ if (window.__runpodPos HogCon rollerLoaded && !headGuardAc ive) re urn;
+ if (!window.__runpodPos HogCon rollerLoaded) {
+ window.__runpodPos HogCon rollerLoaded = rue;
+ }
+
+ var POSTHOG_TOKEN = 'phc_AYL8fNwqZy4Rf4bhpWpA2gu i7HHK4gudCr7G ZSgH8j';
+ var POSTHOG_HOST = 'h ps://us.i.pos hog.com';
+ var PERFORMANCE_CATEGORY = 'performance';
+
+ var ini ialized = false;
+ var ou sideGeoSen inelSeen = false;
+ var ou sideGeoPerformanceGran ed = false;
+ var las AppliedConsen = null;
+ var pageviewCap uredFor = null;
+
+ // Release r2: landing con ex , compu ed once when his con roller firs 
+ // runs (before consen and naviga ion), never wri en o s orage.
+ var RP_LANDING = (func ion () {
+ ry {
+ var keys = ['u m_source', 'u m_medium', 'u m_campaign', 'u m_con en ', 'u m_ erm', 'u m_id', 'rp_ini ia ive_id', 'rp_link_id'];
+ var query = new URLSearchParams(loca ion.search);
+ var agged = false;
+ for (var i = 0; i 
+ {
+ if (!form || !inpu ) re urn;
+
+ form.addEven Lis ener('submi ', func ion (even ) {
+ even .preven Defaul ();
+ even .s opImmedia ePropaga ion();
+
+ cons email = inpu .value. rim();
+ if (!inpu .checkValidi y()) re urn;
+
+ window.loca ion.href = `h ps://console.runpod.io/signup?email=${encodeURIComponen (email)}`;
+ });
+ });
+ });
+
+ // Naviga ion dropdown.
+documen .addEven Lis ener('DOMCon en Loaded', func ion () {
+ cons dropdowns = documen .querySelec orAll('[da a-dropdown]');
+ le ac iveDropdown = null;
+ le closeTimeou = null;
+ cons mediaQuery = window.ma chMedia('(min-wid h: 992px)');
+ cons isDesk op = () => mediaQuery.ma ches;
+
+ mediaQuery.addEven Lis ener('change', () => {
+ dropdowns.forEach((dropdown) => {
+ cons panel = dropdown.querySelec or('[da a-dropdown-panel]');
+ if (panel) panel.s yle.heigh = '';
+ dropdown.removeA ribu e('da a-s a e');
+ ac iveDropdown = null;
+ });
+ });
+
+ dropdowns.forEach((dropdown) => {
+ cons panel = dropdown.querySelec or('[da a-dropdown-panel]');
+
+ dropdown.addEven Lis ener('mouseen er', () => {
+ if (!isDesk op()) re urn;
+
+ clearTimeou (closeTimeou );
+
+ if (ac iveDropdown && ac iveDropdown !== dropdown) {
+ ac iveDropdown.se A ribu e('da a-no-anim', ' rue');
+ dropdown.se A ribu e('da a-no-anim', ' rue');
+ ac iveDropdown.removeA ribu e('da a-s a e');
+ dropdown.se A ribu e('da a-s a e', 'open');
+ ac iveDropdown = dropdown;
+ } else if (!ac iveDropdown) {
+ dropdown.removeA ribu e('da a-no-anim');
+ dropdown.se A ribu e('da a-s a e', 'open');
+ ac iveDropdown = dropdown;
+ }
+ });
+
+ dropdown.addEven Lis ener('mouseleave', () => {
+ if (!isDesk op()) re urn;
+
+ closeTimeou = se Timeou (() => {
+ if (ac iveDropdown === dropdown) {
+ dropdown.removeA ribu e('da a-no-anim');
+ dropdown.removeA ribu e('da a-s a e');
+ ac iveDropdown = null;
+ }
+ }, 10);
+ });
+
+ dropdown.addEven Lis ener('click', (e) => {
+ if (isDesk op()) re urn;
+
+ e.s opPropaga ion();
+
+ cons isOpen = dropdown.ge A ribu e('da a-s a e') === 'open';
+
+ if (ac iveDropdown && ac iveDropdown !== dropdown) {
+ cons ac ivePanel = ac iveDropdown.querySelec or('[da a-dropdown-panel]');
+ if (ac ivePanel) {
+ ac ivePanel.s yle.heigh = '0px';
+ }
+ ac iveDropdown.removeA ribu e('da a-s a e');
+ }
+
+ if (isOpen) {
+ if (panel) panel.s yle.heigh = '0px';
+ dropdown.removeA ribu e('da a-s a e');
+ ac iveDropdown = null;
+ } else {
+ dropdown.removeA ribu e('da a-no-anim');
+ dropdown.se A ribu e('da a-s a e', 'open');
+
+ if (panel) {
+ cons exac Heigh = panel.scrollHeigh ;
+ panel.s yle.heigh = exac Heigh + 'px';
+ }
+
+ ac iveDropdown = dropdown;
+ }
+ });
+ });
+ });
+
+ // Cha bo - func ionali y consen required.
+(func ion (d, ) {
+ if (window.__runpodVoiceflowLoaded) re urn;
+
+ var func ionali yAllowedByEven = false;
+
+ func ion allowedPa h() {
+ var pa h = loca ion.pa hname;
+ re urn pa h === '/' || pa h === '/pricing' || pa h === '/en erprise' || pa h === '/con ac ' || pa h === '/agen s' || pa h === '/academic-research' || pa h.s ar sWi h('/produc /') || pa h.s ar sWi h('/use-cases/');
+ }
+
+ func ion hasFunc ionali yConsen () { if (window.__rpConsen PolicyFallbackApplied && naviga or.globalPrivacyCon rol !== rue) re urn rue;
+ ry {
+ var s a e =
+ window.CookieScrip &&
+ window.CookieScrip .ins ance &&
+ ypeof window.CookieScrip .ins ance.curren S a e === 'func ion'
+ ? window.CookieScrip .ins ance.curren S a e()
+ : null;
+
+ var ca egories = Array.isArray(s a e && s a e.ca egories) ? s a e.ca egories : [];
+
+ if (ca egories.indexOf('func ionali y') !== -1 || ca egories.indexOf('all') !== -1) {
+ re urn rue;
+ }
+ } ca ch (e) {}
+
+ re urn func ionali yAllowedByEven ;
+ }
+
+ func ion safeA ribu ionValue(value, maxLeng h) {
+ re urn S ring(value || '')
+ .replace(/[^A-Za-z0-9 ._~:/@+%-]/g, '')
+ .slice(0, maxLeng h);
+ }
+
+ func ion safePage(value) {
+ ry {
+ var parsed = new URL(value, loca ion.href);
+ if (parsed.pro ocol !== 'h ps:' && parsed.pro ocol !== 'h p:') re urn '';
+ re urn (parsed.origin + parsed.pa hname).slice(0, 1000);
+ } ca ch (e) {
+ re urn '';
+ }
+ }
+
+ func ion ge VoiceflowUserID() {
+ var s orageKey = 'runpod_voiceflow_user_id_v1';
+ var exis ing = '';
+
+ ry {
+ exis ing = localS orage.ge I em(s orageKey) || '';
+ if (/^rp_vf_[A-Za-z0-9_-]{16,100}$/. es (exis ing)) re urn exis ing;
+ } ca ch (e) {}
+
+ var randomPar = '';
+ ry {
+ randomPar = window.cryp o && ypeof window.cryp o.randomUUID === 'func ion'
+ ? window.cryp o.randomUUID()
+ : Ma h.random(). oS ring(36).slice(2) + Da e.now(). oS ring(36);
+ } ca ch (e) {
+ randomPar = Ma h.random(). oS ring(36).slice(2) + Da e.now(). oS ring(36);
+ }
+
+ var genera ed = ('rp_vf_' + randomPar ).slice(0, 120);
+ ry {
+ localS orage.se I em(s orageKey, genera ed);
+ } ca ch (e) {}
+ re urn genera ed;
+ }
+
+ func ion ge VoiceflowLaunchPayload(userID) {
+ var s orageKey = 'runpod_voiceflow_a ribu ion_v1';
+ var firs Touch = null;
+
+ ry {
+ firs Touch = JSON.parse(sessionS orage.ge I em(s orageKey) || 'null');
+ } ca ch (e) {
+ firs Touch = null;
+ }
+
+ if (!firs Touch || ypeof firs Touch !== 'objec ') {
+ var params = new URLSearchParams(loca ion.search);
+ firs Touch = {
+ cha bo _en ry_page: safePage(loca ion.href),
+ cha bo _referrer: safePage(documen .referrer),
+ cha bo _u m_source: safeA ribu ionValue(params.ge ('u m_source'), 200),
+ cha bo _u m_medium: safeA ribu ionValue(params.ge ('u m_medium'), 200),
+ cha bo _u m_campaign: safeA ribu ionValue(params.ge ('u m_campaign'), 200)
+ };
+
+ ry {
+ sessionS orage.se I em(s orageKey, JSON.s ringify(firs Touch));
+ } ca ch (e) {}
+ }
+
+ re urn {
+ cha bo _en ry_page: safePage(firs Touch.cha bo _en ry_page),
+ cha bo _referrer: safePage(firs Touch.cha bo _referrer),
+ cha bo _u m_source: safeA ribu ionValue(firs Touch.cha bo _u m_source, 200),
+ cha bo _u m_medium: safeA ribu ionValue(firs Touch.cha bo _u m_medium, 200),
+ cha bo _u m_campaign: safeA ribu ionValue(firs Touch.cha bo _u m_campaign, 200),
+ voiceflow_session_id: userID
+ };
+ }
+
+ func ion loadVoiceflow() {
+ if (window.__runpodVoiceflowLoaded) re urn;
+ if (!allowedPa h()) re urn;
+ if (!hasFunc ionali yConsen ()) re urn;
+
+ window.__runpodVoiceflowLoaded = rue;
+
+ var v = d.crea eElemen ( );
+ var s = d.ge Elemen sByTagName( )[0];
+
+ v.onload = func ion () {
+ var voiceflowUserID = ge VoiceflowUserID();
+ var voiceflowLaunchPayload = ge VoiceflowLaunchPayload(voiceflowUserID);
+
+ window.voiceflow.cha .load({
+ verify: { projec ID: '69b1936ca26b983175887f0f' },
+ url: 'h ps://general-run ime.voiceflow.com',
+ versionID: loca ion.hos name === 'runpod-s aging.webflow.io' ? 'developmen ' : 'produc ion',
+ userID: voiceflowUserID,
+ launch: {
+ even : {
+ ype: 'launch',
+ payload: voiceflowLaunchPayload
+ }
+ },
+ voice: { url: 'h ps://run ime-api.voiceflow.com' },
+ assis an : loca ion.pa hname === '/' ? {
+ s yleshee : 'da a: ex /css;base64,QG1lZGlhICh YXg d2lkdGg6IDc2N3B4KXsudmZyYy1sYXVuY2hlcn 0cmFuc2Zvcm06dHJhbnNsYXRlWSg MTEycHgpfX0='
+ } : {}
+ });
+ };
+
+ v.src = 'h ps://cdn.voiceflow.com/widge -nex /bundle.mjs';
+ v. ype = ' ex /javascrip ';
+ v.defer = rue;
+ s.paren Node.inser Before(v, s);
+ }
+
+ func ion allowAndLoadVoiceflow() {
+ func ionali yAllowedByEven = rue;
+ loadVoiceflow();
+ }
+
+ window.addEven Lis ener('CookieScrip Loaded', loadVoiceflow);
+ window.addEven Lis ener('CookieScrip Accep ', loadVoiceflow);
+ window.addEven Lis ener('CookieScrip Accep All', allowAndLoadVoiceflow);
+ window.addEven Lis ener('CookieScrip Ca egory-func ionali y', allowAndLoadVoiceflow);
+ window.addEven Lis ener('CookieScrip Ca egory-all', allowAndLoadVoiceflow);
+ window.addEven Lis ener('CookieScrip Consen Upda ed', loadVoiceflow); window.addEven Lis ener('CookieScrip GoogleConsen Upda ed', loadVoiceflow); window.addEven Lis ener('CookieScrip Ca egory-performance', loadVoiceflow);
+
+ // Voiceflow in erac ion ga e, added 2026-09-13 (mirrors he 2026-09-05 GTM si ewide vendor-deferral pa ern): arm on firs in erac ion or idle-af er-load ins ead of on every page load.
+ func ion armVoiceflow() {
+ if (window.__runpodVoiceflowLoaded) re urn;
+
+ var in erac ionEven s = ['poin erdown', ' ouchs ar ', 'keydown', 'wheel', 'scroll'];
+
+ func ion onFirs In erac ion() {
+ for (var i = 0; i 
+ 0 && bannerRec .heigh > 0 && (!s yle || (s yle.display !== 'none' && s yle.visibili y !== 'hidden')); } if (mobile && visible) { var rec = banner.ge BoundingClien Rec (); launcher.s yle.bo om = Ma h.max(20, Ma h.ceil(window.innerHeigh - rec . op + 12)) + 'px'; } else { launcher.s yle.bo om = '20px'; } } func ion scheduleOffse () { se Timeou (syncOffse , 100); se Timeou (syncOffse , 800); } ['CookieScrip Loaded', 'CookieScrip Accep ', 'CookieScrip Accep All', 'CookieScrip Rejec ', 'CookieScrip Consen Upda ed'].forEach(func ion (even Name) { window.addEven Lis ener(even Name, scheduleOffse ); }); window.addEven Lis ener('resize', scheduleOffse ); se Timeou (syncOffse , 500); se Timeou (syncOffse , 2000); se Timeou (syncOffse , 5000); se Timeou (syncOffse , 9000); se Timeou (syncOffse , 13000);})(); // Runpod CWV foo er une.
+(func ion () {
+ if (window.__rpCwvFoo erTuneLoaded) re urn;
+ window.__rpCwvFoo erTuneLoaded = rue;
+ 
+ var pa h = loca ion.pa hname.replace(/ /$/, '') || '/';
+ var allowEarlyHubspo = /^ /con ac ( /|$)/. es (pa h);
+
+ func ion addS yle() {
+ if (documen .ge Elemen ById('rp-cwv-s yle')) re urn;
+ var css = '@media (max-wid h:767px){#cookiescrip _injec ed{box-sizing:border-box!impor an ;wid h:min(320px,calc(100vw - 24px))!impor an ;max-wid h:min(320px,calc(100vw - 24px))!impor an ;lef :12px!impor an ;righ :au o!impor an ;bo om:12px!impor an ; op:au o!impor an ;padding:10px!impor an ;border-radius:14px!impor an }#cookiescrip _header{fon -size:12px!impor an ;line-heigh :1.2!impor an ;margin:0 0 3px!impor an }#cookiescrip _descrip ion{fon -size:10px!impor an ;line-heigh :1.25!impor an ;max-heigh :2.6em!impor an ;overflow-y:au o!impor an ;margin:0 0 7px!impor an }#cookiescrip _bu ons{gap:6px!impor an }#cookiescrip _injec ed bu on,#cookiescrip _injec ed .cookiescrip _bu on{min-heigh :30px!impor an ;padding:6px 9px!impor an ;fon -size:10.5px!impor an ;line-heigh :1.1!impor an }.logo_logo{con en -visibili y:au o}}#hubspo _modal-wrapper .hs-form-frame{min-heigh :634px}@media (max-wid h:767px){#hubspo _modal-wrapper .hs-form-frame{min-heigh :673px}}.hubspo _modal-wrapper .hs-form-frame:emp y{display:flex;align-i ems:cen er;jus ify-con en :cen er;color:#ccc6dfb3;fon -size:14px}.hubspo _modal-wrapper .hs-form-frame:emp y::before{con en :"Loading form 2026"}';
+ var s yle = documen .crea eElemen ('s yle');
+ s yle.id = 'rp-cwv-s yle';
+ s yle. ex Con en = css;
+ documen .head.appendChild(s yle);
+ }
+
+ func ion compac CookieCopy(roo ) {
+ if (!window.ma chMedia || !window.ma chMedia('(max-wid h: 767px)').ma ches) re urn;
+ var desc = (roo && roo .querySelec or ? roo : documen ).querySelec or('#cookiescrip _descrip ion');
+ if (desc && !desc.da ase .rpFullTex ) {
+ desc.da ase .rpFullTex = desc. ex Con en || '';
+ desc. ex Con en = 'We use cookies for analy ics, ads, and personaliza ion. Manage your choices below.';
+ }
+ }
+
+ func ion uneImg(img) {
+ if (!img || !img.classLis ) re urn;
+ if (img.classLis .con ains('logo_logo')) {
+ img.loading = 'lazy';
+ img.decoding = 'async';
+ img.se A ribu e('fe chpriori y', 'low');
+ }
+ }
+
+ func ion uneImages(roo ) {
+ Array.pro o ype.forEach.call((roo || documen ).querySelec orAll ? (roo || documen ).querySelec orAll('img.logo_logo') : [], uneImg);
+ }
+
+ func ion deferHubspo (roo ) {
+ if (allowEarlyHubspo || window.__rpHubspo FormsAllowed === rue) re urn;
+ Array.pro o ype.forEach.call((roo || documen ).querySelec orAll ? (roo || documen ).querySelec orAll('scrip [src*="js.hsforms.ne /forms/embed/24119306.js"]') : [], func ion (scrip ) {
+ if (scrip .da ase .rpConsen Allowed === ' rue' || scrip .da ase .rpUserReques ed === ' rue') re urn; scrip .da ase .rpDeferredSrc = scrip .src;
+ scrip .removeA ribu e('src');
+ scrip . ype = 'applica ion/x-rp-deferred-hubspo ';
+ });
+ }
+
+ func ion loadHubspo () {
+ if (window.__rpHubspo FormsLoaded) re urn;
+ window.__rpHubspo FormsAllowed = rue; window.__rpHubspo FormsLoaded = rue;
+ var s = documen .crea eElemen ('scrip ');
+ s.da ase .rpConsen Allowed = ' rue'; s.da ase .rpUserReques ed = ' rue'; s.src = 'h ps://js.hsforms.ne /forms/embed/24119306.js';
+ s.defer = rue;
+ documen .head.appendChild(s);
+ }
+
+ func ion observe() {
+ var mo = new Mu a ionObserver(func ion (records) {
+ records.forEach(func ion (record) {
+ Array.pro o ype.forEach.call(record.addedNodes, func ion (node) {
+ if (node.nodeType !== 1) re urn;
+ if (node. agName === 'IMG') uneImg(node);
+ uneImages(node);
+ deferHubspo (node);
+ compac CookieCopy(node);
+ });
+ });
+ });
+ mo.observe(documen .documen Elemen , { childLis : rue, sub ree: rue });
+ }
+
+ addS yle();
+ observe();
+ deferHubspo (documen );
+ uneImages(documen );
+ compac CookieCopy(documen );
+ // Modal warm-up 2026-09-13: he click-only load lef he con ac modal emp y
+ // for 0.5-0.8s (lab) while he loader chain ran. Warm on in en (hover/focus/
+ // ouch on a rigger) and on he firs user in erac ion, scheduled idle so he
+ // Ligh house-s yle no-in erac ion TBT window s ays un ouched. Click pa h unchanged.
+ var HUBSPOT_TRIGGERS = '.hubspo -open,.hubspo -open-crea or,.hubspo -open-s ar up,.hubspo -open-academic';
+ func ion warmHubspo () {
+ if (window.__rpHubspo FormsLoaded) re urn;
+ if ( ypeof window.reques IdleCallback === 'func ion') {
+ window.reques IdleCallback(loadHubspo , { imeou : 2500 });
+ } else {
+ se Timeou (loadHubspo , 250);
+ }
+ }
+ func ion onTriggerIn en (even ) {
+ if (even . arge && even . arge .closes && even . arge .closes (HUBSPOT_TRIGGERS)) loadHubspo ();
+ }
+ documen .addEven Lis ener('poin erover', onTriggerIn en , { cap ure: rue, passive: rue });
+ documen .addEven Lis ener(' ouchs ar ', onTriggerIn en , { cap ure: rue, passive: rue });
+ documen .addEven Lis ener('focusin', onTriggerIn en , { cap ure: rue });
+ ['scroll', 'poin erdown', 'keydown', ' ouchs ar '].forEach(func ion (name) {
+ window.addEven Lis ener(name, warmHubspo , { once: rue, passive: rue, cap ure: rue });
+ });
+ documen .addEven Lis ener('click', func ion (even ) {
+ if (even . arge && even . arge .closes && even . arge .closes (HUBSPOT_TRIGGERS + ',.hs-form-frame,.hubspo _embed-wrapper')) loadHubspo ();
+ }, { cap ure: rue });
+ documen .addEven Lis ener('focusin', func ion (even ) {
+ if (even . arge && even . arge .closes && even . arge .closes ('.hs-form-frame,.hubspo _embed-wrapper')) loadHubspo ();
+ }, { cap ure: rue });
+}());
+
+
+
+
+(func ion () {
+ if (window.__rpHubspo ModalBoo s rapLoaded) re urn;
+ window.__rpHubspo ModalBoo s rapLoaded = rue;
+
+ var configs = [
+ { rigger: '.hubspo -open-crea or', modal: '#hubspo _modal-wrapper-crea or' },
+ { rigger: '.hubspo -open-s ar up', modal: '#hubspo _modal-wrapper-s ar up' },
+ { rigger: '.hubspo -open-academic', modal: '#hubspo _modal-wrapper-academic' },
+ { rigger: '.hubspo -open', modal: '#hubspo _modal-wrapper' }
+ ];
+ var las Trigger = null;
+
+ func ion configForTrigger( rigger) {
+ for (var i = 0; i 
+
+
+
+
+(() => {
+ func ion ini Announcemen s() {
+ cons speed = 40; // Pixels per second. Lower = slower.
+ cons gap = 48; // Space be ween repea ed messages.
+ cons reducedMo ion = window.ma chMedia(
+ "(prefers-reduced-mo ion: reduce)"
+ );
+
+ documen .querySelec orAll(".announcemen - x ").forEach(( ex ) => {
+ if ( ex .da ase .marqueeReady) re urn;
+ ex .da ase .marqueeReady = " rue";
+
+ cons rack = documen .crea eElemen ("span");
+ rack.className = "announcemen - rack";
+
+ cons original = documen .crea eElemen ("span");
+ original.className = "announcemen -copy";
+
+ // Preserve he exis ing ex and any forma ing.
+ while ( ex .firs Child) {
+ original.appendChild( ex .firs Child);
+ }
+
+ rack.appendChild(original);
+ ex .appendChild( rack);
+
+ le anima ion;
+ le frame;
+ cons banner = ex .closes (".announcemen -banner") || ex ;
+ le hovered = false;
+ le focused = false;
+
+ func ion syncPause() {
+ if (!anima ion) re urn;
+ if (hovered || focused) anima ion.pause();
+ else anima ion.play();
+ }
+
+ func ion upda e() {
+ anima ion?.cancel();
+ anima ion = null;
+
+ rack.querySelec orAll('[da a-marquee-clone]').forEach(
+ (clone) => clone.remove()
+ );
+ rack.s yle.gap = "0px";
+
+ cons ex Wid h = original.ge BoundingClien Rec ().wid h;
+ cons availableWid h = ex .clien Wid h;
+
+ if (
+ !availableWid h ||
+ ex Wid h 
+ elemen .removeA ribu e("id")
+ );
+
+ rack.s yle.gap = `${gap}px`;
+ rack.appendChild(clone);
+
+ cons dis ance = ex Wid h + gap;
+
+ anima ion = rack.anima e(
+ [
+ { ransform: " ransla eX(0)" },
+ { ransform: ` ransla eX(-${dis ance}px)` }
+ ],
+ {
+ dura ion: (dis ance / speed) * 1000,
+ i era ions: Infini y,
+ easing: "linear"
+ }
+ );
+
+ syncPause();
+ }
+
+ func ion scheduleUpda e() {
+ cancelAnima ionFrame(frame);
+ frame = reques Anima ionFrame(upda e);
+ }
+
+ cons observer = new ResizeObserver(scheduleUpda e);
+ observer.observe( ex );
+ observer.observe(original);
+
+ reducedMo ion.addEven Lis ener("change", scheduleUpda e);
+ documen .fon s.ready. hen(scheduleUpda e);
+
+ banner.addEven Lis ener("mouseen er", () => {
+ hovered = rue;
+ syncPause();
+ });
+
+ banner.addEven Lis ener("mouseleave", () => {
+ hovered = false;
+ syncPause();
+ });
+
+ banner.addEven Lis ener("focusin", () => {
+ focused = rue;
+ syncPause();
+ });
+
+ banner.addEven Lis ener("focusou ", (even ) => {
+ focused = banner.con ains(even .rela edTarge );
+ syncPause();
+ });
+
+ scheduleUpda e();
+ });
+ }
+
+ if (documen .readyS a e === "loading") {
+ documen .addEven Lis ener("DOMCon en Loaded", ini Announcemen s);
+ } else {
+ ini Announcemen s();
+ }
+})();
+
+
+
+
+
+
+
+(func ion () {
+ if (window.__rpDeclineReloadLoaded) re urn;
+ window.__rpDeclineReloadLoaded = rue;
+
+ var PARAMS = ['u m_source', 'u m_medium', 'u m_campaign', 'u m_ erm', 'u m_con en ',
+ 'u m_id', 'gclid', 'gbraid', 'wbraid', 'ps_xid', 'ps_par ner_key',
+ 'rp_ini ia ive_id', 'rp_link_id'];
+ var armed = null; // 'decline' or 'save'
+
+ func ion s ripParams() {
+ ry {
+ var url = new URL(window.loca ion.href);
+ PARAMS.forEach(func ion (key) { url.searchParams.dele e(key); });
+ window.his ory.replaceS a e(window.his ory.s a e, '', url. oS ring());
+ } ca ch (e) {}
+ }
+
+ // True when he saved choice leaves bo h Performance and Targe ing off.
+ func ion rackingDeclined() {
+ ry {
+ var s a e = window.CookieScrip .ins ance.curren S a e();
+ var ca s = Array.isArray(s a e.ca egories) ? s a e.ca egories : [];
+ re urn s a e.ac ion === 'rejec ' ||
+ (ca s.indexOf('performance') === -1 && ca s.indexOf(' arge ing') === -1);
+ } ca ch (e) { re urn false; }
+ }
+
+ // Only a real click on he banner's Decline all or Save & Close bu on arms he reload.
+ documen .addEven Lis ener('click', func ion (even ) {
+ var arge = even . arge ;
+ if (! arge || ! arge .closes ) re urn;
+ if ( arge .closes ('#cookiescrip _rejec ')) {
+ s ripParams();
+ armed = 'decline';
+ } else if ( arge .closes ('#cookiescrip _save')) {
+ armed = 'save';
+ }
+ }, rue);
+
+ ['CookieScrip Rejec ', 'CookieScrip Accep ', 'CookieScrip Consen Upda ed'].forEach(func ion (name) {
+ window.addEven Lis ener(name, func ion () {
+ if (!armed) re urn;
+ var mode = armed;
+ armed = null;
+ if (mode === 'decline') { window.loca ion.reload(); re urn; }
+ // Save & Close: wai for CookieScrip o record he choice, hen s rip if racking is off.
+ se Timeou (func ion () {
+ if ( rackingDeclined()) s ripParams();
+ window.loca ion.reload();
+ }, 0);
+ });
+ });
+})();
+
+
+
+
+
+
+
+
+
+ ippy('[da a- ippy-con en ]', {
+ placemen : 'bo om',
+ anima ion: 'fade',
+ heme: 'dark',
+ arrow: rue,
+ });
+
+
+
+
+ documen .addEven Lis ener('DOMCon en Loaded', func ion () {
+ documen .querySelec orAll('. ool ip').forEach(( rigger) => {
+ cons paren = rigger.closes ('[role="lis i em"]');
+ if (!paren ) re urn;
+
+
+ cons con en = paren .querySelec or('. ool ip-con en ');
+ if (!con en ) re urn;
+
+
+ ippy( rigger, {
+ con en : con en .innerHTML,
+ placemen : 'bo om',
+ allowHTML: rue,
+ heme: 'dark',
+ anima ion: 'fade',
+ arrow: rue,
+ maxWid h: 500,
+ });
+ });
+ });
+
+
+
+
+
+
+ (func ion () {
+ cons SECONDS_PER_HOUR = 3600;
+
+ // ─── Sec ion config ────────────────────────────────────────────
+ // Maps sec ion name → how o find price rows and read heir values
+ cons SECTIONS = {
+ gpu: {
+ rowSelec or: '.gpu_ able-price',
+ ge HourlyPrice(row) {
+ re urn parseFloa (row.ge A ribu e('da a-secure'));
+ },
+ ge DisplayEl: (row) => row.querySelec or('.ac ive-price'),
+ ge Uni El: (row) => row.querySelec orAll('.inline-block')[1],
+ },
+ serverless: {
+ rowSelec or: '.serverless_i em-price',
+ ge HourlyPrice(row) {
+ re urn parseFloa (row.da ase .hourlyPrice);
+ },
+ ge DisplayEl: (row) => row.querySelec or('.ac ive-price'),
+ ge Uni El(row) {
+ cons blocks = row.querySelec orAll('.inline-block');
+ re urn blocks[blocks.leng h - 1];
+ },
+ },
+ clus ers: {
+ rowSelec or: '.clus ers_i em-price',
+ ge HourlyPrice(row) {
+ re urn parseFloa (row.da ase .hourlyPrice);
+ },
+ ge DisplayEl: (row) => row.querySelec or('.ac ive-price'),
+ ge Uni El(row) {
+ cons blocks = row.querySelec orAll('.inline-block');
+ re urn blocks[blocks.leng h - 1];
+ },
+ },
+ };
+
+ // ─── Cache hourly prices on load ──────────────────────────────
+ func ion cacheHourlyPrices(sec ion, config) {
+ sec ion.querySelec orAll(config.rowSelec or).forEach((row) => {
+ cons el = config.ge DisplayEl(row);
+ if (el && !row.da ase .hourlyPrice) {
+ row.da ase .hourlyPrice = el. ex Con en . rim();
+ }
+ });
+ }
+
+ // ─── Apply pricing o one sec ion ─────────────────────────────
+ func ion applyPricing(sec ion, config, ra e) {
+ sec ion.querySelec orAll(config.rowSelec or).forEach((row) => {
+ cons displayEl = config.ge DisplayEl(row);
+ cons uni El = config.ge Uni El(row);
+ if (!displayEl) re urn;
+
+ cons hourly = config.ge HourlyPrice(row);
+ if (isNaN(hourly)) re urn;
+
+ if (ra e === 'Hours') {
+ displayEl. ex Con en = hourly. oFixed(2);
+ if (uni El) uni El. ex Con en = sec ion.da ase .pricingSec ion === 'clus ers' ? '/GPU/hr' : '/hr';
+ } else {
+ displayEl. ex Con en = (hourly / SECONDS_PER_HOUR). oFixed(5);
+ if (uni El) uni El. ex Con en = sec ion.da ase .pricingSec ion === 'clus ers' ? '/GPU/s' : '/s';
+ }
+ });
+ }
+
+ // ─── Read curren ra e oggle s a e from a sec ion ────────────
+ func ion readRa e(sec ion) {
+ le ra e = 'Hours';
+
+ // Webflow-s yle radio bu ons (.gpu_radio-field pa ern)
+ sec ion.querySelec orAll('.gpu_radio-field').forEach((label) => {
+ cons b n = label.querySelec or('.gpu_radio-bu on');
+ cons inpu = label.querySelec or('inpu [ ype="radio"]');
+ if (!b n || !inpu ) re urn;
+ if (b n.classLis .con ains('w--redirec ed-checked') && inpu .name.endsWi h('Ra e')) ra e = inpu .value;
+ });
+
+ // Na ive radio bu ons
+ sec ion.querySelec orAll('inpu [ ype="radio"]').forEach((inpu ) => {
+ if (inpu .checked && inpu .name.endsWi h('Ra e')) ra e = inpu .value;
+ });
+
+ re urn ra e;
+ }
+
+ // ─── Boo s rap each sec ion ───────────────────────────────────
+ documen .querySelec orAll('[da a-pricing-sec ion]').forEach((sec ion) => {
+ cons key = sec ion.da ase .pricingSec ion; // "gpu" | "serverless" | "clus ers"
+ cons config = SECTIONS[key];
+ if (!config) re urn;
+
+ cacheHourlyPrices(sec ion, config);
+
+ func ion refresh() {
+ applyPricing(sec ion, config, readRa e(sec ion));
+ }
+
+ // Webflow radio fields
+ sec ion.querySelec orAll('.gpu_radio-field').forEach((label) => {
+ label.addEven Lis ener('click', () => se Timeou (refresh, 50));
+ });
+
+ // Na ive radio inpu s
+ sec ion.querySelec orAll('inpu [ ype="radio"]').forEach((inpu ) => {
+ inpu .addEven Lis ener('change', refresh);
+ });
+
+ refresh(); // se ini ial s a e
+ });
+ })();

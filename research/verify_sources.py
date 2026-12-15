@@ -115,7 +115,7 @@ def best_line(text, expected):
     scored = []
     for line in text.splitlines():
         line = line.strip()
-        if not line:
+        if not line or len(line) > 400:
             continue
         hit = len(expected_words & set(words(line)))
         if hit:
@@ -210,7 +210,7 @@ def pdf_title(blob):
 CAP = 48_000_000
 
 
-def fetch(url, timeout=60, reader=False):
+def fetch(url, timeout=120, reader=False):
     """Ask for the record and read all of it.
 
     A connection that drops part-way through leaves a file that looks
@@ -386,7 +386,7 @@ def check(record, confirmations):
     if best is None:
         return out
     out["status"] = best["status"]
-    out["found_title"] = best["found_title"]
+    out["found_title"] = best["found_title"][:300]
     out["final_url"] = best["final_url"]
     out["title_agrees"] = bool(best["agrees"])
     out["title_way"] = best["way"]

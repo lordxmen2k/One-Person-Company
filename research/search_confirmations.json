@@ -13,7 +13,7 @@
   "confirmations": [
     {
       "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
-      "found_title": "Copyright and Artificial Intelligence, Part 2: Copyrightability — A Report of the Register of Copyrights",
+      "found_title": "Copyright and Artificial Intelligence, Part 2: Copyrightability \u2014 A Report of the Register of Copyrights",
       "note": "the report's own title page: 'A REPORT of the register of copyrights, january 2025'"
     },
     {
@@ -94,17 +94,97 @@
     {
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535177",
       "found_title": "Article L227-1 - Code de commerce",
-      "note": "the official gazette's own record: 'En vigueur depuis le 01 janvier 2025, modifié par Ordonnance n° 2023-1142 du 6 décembre 2023 - art. 5'"
+      "note": "the official gazette's own record: 'En vigueur depuis le 01 janvier 2025, modifi\u00e9 par Ordonnance n\u00b0 2023-1142 du 6 d\u00e9cembre 2023 - art. 5'"
     },
     {
       "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
-      "found_title": "Formal Opinion 512 — Generative Artificial Intelligence Tools",
+      "found_title": "Formal Opinion 512 \u2014 Generative Artificial Intelligence Tools",
       "note": "the opinion's own header: 'AMERICAN BAR ASSOCIATION, STANDING COMMITTEE ON ETHICS AND PROFESSIONAL RESPONSIBILITY, Formal Opinion 512, July 29, 2024'"
     },
     {
       "url": "https://americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
-      "found_title": "Formal Opinion 512 — Generative Artificial Intelligence Tools",
+      "found_title": "Formal Opinion 512 \u2014 Generative Artificial Intelligence Tools",
       "note": "the same opinion as the address above; the two differ only in the presence of 'www.'"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm",
+      "found_title": "Annual Report on Form 20-F for the fiscal year ended December 31, 2025 (Klarna Group plc, CIK 0002003292)",
+      "note": "the filing's own masthead: 'UNITED STATES SECURITIES AND EXCHANGE COMMISSION, Washington, D.C. 20549, FORM 20-F, ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d)'"
+    },
+    {
+      "url": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf",
+      "found_title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "note": "the journal's own record: Science, Vol. 381, No. 6654"
+    },
+    {
+      "url": "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf",
+      "found_title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "note": "the journal's own record: Management Science, Vol. 72, No. 11"
+    },
+    {
+      "url": "https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf",
+      "found_title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "note": "the institute's own publication record: Stanford Institute for Economic Policy Research (SIEPR) working paper; the address now serves the August 2026 revision"
+    },
+    {
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+      "found_title": "The 2026 AI Index Report",
+      "note": "the institute's own page for the report: 'The AI Index report tracks, collates, distills, and visualizes data related to artificial intelligence (AI)'; the PDF is 41.9 MB and the connection dropped part-way through it, three times"
+    },
+    {
+      "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf",
+      "found_title": "The 2025 AI Index Report",
+      "note": "the institute's own page for the report; the PDF is 30.3 MB and the connection dropped part-way through it"
+    },
+    {
+      "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_State_of_AI_Construction_and_Design_Industry.pdf",
+      "found_title": "2026 U.S. Houzz State of AI: Construction & Design Industry",
+      "note": "the file's own metadata title is '2026 U.S. Houzz State of AI - Construction and Design Industry'; the file is 9.7 MB and the connection dropped part-way through it"
+    },
+    {
+      "url": "https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "found_title": "Large Firms With at Least 20 Employees Biggest AI Users",
+      "note": "the page's own masthead: 'AI Use at U.S. Businesses', 'Large Firms With at Least 20 Employees Biggest AI Users', May 26, 2026"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31989L0667",
+      "found_title": "Twelfth Council Company Law Directive 89/667/EEC of 21 December 1989 on single-member private limited-liability companies",
+      "note": "EUR-Lex's own record: 'Official Journal L 395, 30/12/1989, P. 0040 - 0042'; the address answers a scripted request with a challenge page"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0102",
+      "found_title": "Directive 2009/102/EC of the European Parliament and of the Council of 16 September 2009 in the area of company law on single-member private limited liability companies (Codified version)",
+      "note": "EUR-Lex's own record: 'Document 32009L0102'"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+      "found_title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence",
+      "note": "EUR-Lex's own record: 'Document 32024R1689', 12/07/2024; the address answers a scripted request with a challenge page"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+      "found_title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence",
+      "note": "EUR-Lex's own record: 'Document 32024R1689'; the same instrument as the address above, in the CELEX form"
+    },
+    {
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "found_title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "note": "the laboratory's own publication page: 'Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence - Stanford Digital Economy Lab'; the address now serves the August 2026 revision"
+    },
+    {
+      "url": "https://www.science.org/doi/full/10.1126/science.adh2586",
+      "found_title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "note": "the journal's own record: Science, Vol. 381, No. 6654"
+    },
+    {
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+      "found_title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "note": "the journal's own record: Management Science, Volume 72, Issue 12"
+    },
+    {
+      "url": "https://www.nysd.uscourts.gov/sites/default/files/2025-04/yf%2023cv11195%20OpenAI%20MTD%20opinion%20april%204%202025.pdf",
+      "found_title": "The New York Times Co. v. Microsoft Corp. et al, Nos. 23-cv-11195 (SHS), 24-cv-3285 (SHS), 24-cv-4872 (SHS)",
+      "note": "the opinion's own caption: 'UNITED STATES DISTRICT COURT, SOUTHERN DISTRICT OF NEW YORK, THE NEW YORK TIMES COMPANY, Plaintiff, v. MICROSOFT CORPORATION, OPENAI, INC., ... 23-cv-11195 (SHS)'; the court host is slow and the connection dropped part-way through the document on the scripted request"
     }
   ]
 }

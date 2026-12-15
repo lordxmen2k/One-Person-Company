@@ -72,15 +72,22 @@ def code(text):
 def main():
     json.loads(SOURCES.read_text(encoding="utf-8"))
     checked = json.loads(CHECKED.read_text(encoding="utf-8"))
+    held_map = {}
+    held_path = ROOT / "research" / "held.json"
+    if held_path.exists():
+        held_map = json.loads(held_path.read_text(encoding="utf-8"))
 
     ways = collections.Counter()
     by_domain = collections.defaultdict(list)
     for record in checked:
         ways[record.get("title_way") or "-"] += 1
+        record["held"] = held_map.get(record["key"], {"held": False})
         by_domain[record["domain"]].append(record)
 
     confirmed = [r for r in checked if r["status"] == "ok"]
     unconfirmed = [r for r in checked if r["status"] != "ok"]
+    fetched = [r for r in confirmed if r.get("title_way") != "search index"]
+    indexed = [r for r in confirmed if r.get("title_way") == "search index"]
 
     lines = []
     add = lines.append
@@ -119,7 +126,7 @@ def main():
     add("")
     add("| way | what it means | sources |")
     add("|---|---|---|")
-    for way in ("element", "head", "body", "data"):
+    for way in ("element", "head", "body", "data", "search index"):
         if ways.get(way):
             add("| %s | %s | %d |" % (way, WAY_MEANING[way], ways[way]))
     add("")
@@ -127,23 +134,35 @@ def main():
     add("")
     add("| | sources |")
     add("|---|---|")
-    add("| Confirmed against the primary record | %d |" % len(confirmed))
+    add("| Fetched and confirmed against the record itself | %d |"
+        % len(fetched))
+    add("| Confirmed through the search index, the host refusing a script "
+        "| %d |" % len(indexed))
     add("| Cited without full text | %d |" % len(unconfirmed))
     add("| **Total** | **%d** |" % len(checked))
     add("")
     by = collections.Counter(r["domain"] for r in checked)
-    add("| domain | sources | confirmed |")
-    add("|---|---|---|")
+    add("| domain | sources | fetched | by search index |")
+    add("|---|---|---|---|")
     for domain in sorted(by):
-        good = sum(1 for r in by_domain[domain] if r["status"] == "ok")
-        add("| %s | %d | %d |" % (domain, by[domain], good))
+        rows = by_domain[domain]
+        good = sum(1 for r in rows if r["status"] == "ok")
+        via = sum(1 for r in rows if r.get("title_way") == "search index")
+        add("| %s | %d | %d | %d |" % (domain, by[domain], good - via, via))
     add("")
 
     add("## Cited without full text")
     add("")
     if not unconfirmed:
-        add("None. Every source in this ledger was fetched and its title "
-            "confirmed against the record itself.")
+        add("None. Every source in this ledger has had its title confirmed "
+            "against the record itself.")
+        add("")
+        if indexed:
+            add("%d of them could not be fetched by a script and were read "
+                "through the search engine's extraction of the exact "
+                "address instead. Each of those carries its confirmation "
+                "note below, in its own entry." % len(indexed))
+            add("")
     else:
         add("These sources are named in the book, and what the "
             "researchers found in them is used, but nothing is quoted "
@@ -162,6 +181,12 @@ def main():
             add("- Found in: %s, line %d"
                 % (code("research/findings/" + record["file"]),
                    record["line"]))
+            if record.get("held", {}).get("held"):
+                add("- The document is held: %d characters, in %s"
+                    % (record["held"]["chars"], record["held"]["where"]))
+            else:
+                add("- The document is not held as text, so nothing may be "
+                    "quoted from it.")
             add("")
 
     add("## The sources")
@@ -180,7 +205,7 @@ def main():
                        record.get("note", "").replace("address corrected: ",
                                                       "")))
             if record["status"] == "ok":
-                add("- Confirmed: the title was confirmed %s."
+                add("- Confirmed: the title was confirmed — %s."
                     % WAY_MEANING.get(record["title_way"],
                                       record["title_way"]))
                 if record.get("found_title"):
@@ -200,6 +225,12 @@ def main():
             add("- Found in: %s, line %d"
                 % (code("research/findings/" + record["file"]),
                    record["line"]))
+            if record.get("held", {}).get("held"):
+                add("- The document is held: %d characters, in %s"
+                    % (record["held"]["chars"], record["held"]["where"]))
+            else:
+                add("- The document is not held as text, so nothing may be "
+                    "quoted from it.")
             add("")
 
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")

@@ -1,0 +1,264 @@
+1
+This guide explains how to access Nonemployer Statistics (NES) data in Comma Separated files 
+(CSV) or using Data.census.gov. You may also contact the staff at 301-763-2580 or 
+ewd.nonemployer.statistics@census.gov for assistance.
+Data User Guide
+Last updated: 9/29/2026
+Note: Each slide has a unique link here that refers to the 
+subject matter explained.
+Definitions                                2
+Using the Homepage          3
+Using the Data Page           4
+Accessing and Customizing Data using Data.Census.Gov    5-13
+Downloading Data in Data.Census.Gov       14  
+Downloading Data in CSV          15-16
+Accessing API            17-18
+Additional Links           19\n\n2
+Definitions 
+• Nonemployer - A nonemployer business is one that has no paid employees, 
+has annual business receipts of $1,000 or more ($1 or more in the 
+Construction industry), and is subject to federal income taxes.
+• Legal Form of Organization (LFO) – An LFO is the organizational structure 
+a firm chooses to adopt. 
+• North America Industry Classification System (NAICS) – Is the standard 
+used by Federal statistical agencies in classifying business establishments. 
+For more information, visit the NAICS website: https://www.census.gov/naics/
+• Noise Infusion – A method of disclosure. Read more on the Methodology 
+page.
+• Noise Flags– 
+ G - Low Noise Infusion
+ H - Medium Noise Infusion
+ J - High Noise Infusion
+ S - Withheld because estimate did not meet publication standards
+ N - Not available or not comparable 
+Last updated: 9/29/2026
+https://www.census.gov/programs-
+surveys/nonemployer-statistics/about/glossary.html\n\n3
+Using the Homepage
+Last updated: 9/29/2026
+https://www.census.gov/programs-
+surveys/nonemployer-statistics.html
+NES Information, Data, 
+Documentation, and News 
+can be found on the home 
+page.\n\n4
+Using the Data Page
+Last updated: 9/29/2026
+https://www.census.gov/programs-surveys/nonemployer-
+statistics/data.html
+Using the Data Page
+Data is available:
+• Via filterable tables on 
+data.census.gov
+•  Downloadable datasets 
+(in CSV)
+• Open access APIs\n\n5
+Accessing and Customizing Data using Data.Census.Gov
+To access data using 
+data.census.gov, 
+click on the ‘NES 
+Tables XXXX’ link 
+after selecting a 
+desired year on the 
+NES Data Tables 
+page. You will then 
+be directed to 
+data.census.gov.
+Last updated: 9/29/2026
+https://www.census.gov/programs-surveys/nonemployer-
+statistics/data/tables.html
+\n\n6
+Accessing and Customizing Data using Data.Census.Gov
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.NS00NO
+NEMP?q=NS00NONEMP
+The default table will show US data 
+at the 2-digit NAICS level with the 
+‘Filters’ menu open. To close the 
+Filters menu and to go to a full-
+screen table view, click the double 
+arrows at the top right of the Filters 
+menu. 
+To open the Filters menu, click the Filters button at 
+the top left of the screen. You can use the Filters 
+menu to customize your table. 
+The only applicable options to filter on for 
+Nonemployer Statistics are ‘Codes’ , ‘Geographies’, 
+and ‘Years’.\n\n7
+Accessing and Customizing Data using Data.Census.Gov: Selecting a different Geography
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+NOTE: Nation, State, County, 
+Metropolitan/Micropolitan Statistical 
+Areas, or Combined Statistical Area are 
+the only 5 available geographies which 
+you can filter on for Nonemployer 
+Statistics. 
+Click the ‘Filters’ button at the top-left 
+of screen. Select the ‘Geography’ 
+option, and then select the desired 
+geography (this example starts at the 
+County level). \n\n8
+Accessing and Customizing Data using Data.Census.Gov: Selecting a different Geography
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+Scroll to the state that the 
+county you want is in 
+(Colorado in this example). 
+Alternatively, you can 
+select the top box to get 
+‘All Counties within United 
+States and Puerto Rico. 
+(NOTE: Nonemployer 
+Statistics does not have 
+data on Puerto Rico.)\n\n9
+Accessing and Customizing Data using Data.Census.Gov: Selecting a different Geography
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+Within that state, select the county or 
+counties you wish to view. 
+Additionally, you can select the top 
+box in the county to select ‘All 
+Counties’ within that state.
+When you are finished selecting 
+counties, select the double arrow at 
+the top right of the Filters Menu to 
+leave the Filters Menu and return the 
+table viewer with your updated table. \n\n10
+Accessing and Customizing Data using Data.Census.Gov: Selecting a different NAICS Code
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+Click the ‘Filter’ button at 
+the top Left of the screen.
+Select ‘Codes’, then select 
+‘Industry Codes (NAICS)’.
+Select a check box to see all 
+NAICS codes of that level.
+Or navigate through a folder to see 
+Sector-specific codes.\n\n11
+Accessing and Customizing Data using Data.Census.Gov: Selecting a different NAICS Code
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+Selecting the top check box will 
+add that NAICS to the table 
+filter (in this example it will 
+show just data for sector 11).
+Additionally, all X-digit codes 
+within a sector can be selected, or 
+further folders can be navigated 
+through. Once you’re finished 
+selecting NAICS codes, click the 
+double arrows at the top-right to 
+return to your table.\n\n12
+Accessing and Customizing Data using Data.Census.Gov: Selecting a different Year
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+Click the ‘Filters’ button at the top-left 
+of screen. Select the ‘Years’ option, 
+and then select the desired year.\n\n13
+Accessing and Customizing Data using Data.Census.Gov: Hide and Filter Features
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP
+Click ‘Columns’ to 
+hide/show columns, 
+such as noise flags. 
+Click ‘Filter’ to filter 
+a column for a 
+specific value or 
+meaning.\n\n14
+Downloading Data in Data.Census.Gov
+To download the table, 
+select your preferred 
+option to initiate the 
+download.
+Last updated: 9/29/2026
+https://data.census.gov/table/NONEMP2024.N
+S00NONEMP?q=NS00NONEMP\n\n15
+Last updated: 9/29/2026
+https://www.census.gov/programs-surveys/nonemployer-
+statistics/data/datasets.html
+Downloading Data in Comma-Separated Value (CSV)
+Data users can 
+download NES 
+datasets in CSV 
+format by clicking 
+on NES Datasets 
+and selecting the 
+desired year.
+Data files are 
+available from 
+1997 to 2024.
+\n\n16
+Last updated: 9/29/2026
+https://www.census.gov/data/datasets/2024/econ/nonemployer-
+statistics/2024-ns.html
+Downloading Data Comma-Separated Value (CSV)
+Downloading Data in Comma-Separated Value (CSV)
+Datasets are 
+available as .ZIP 
+files which 
+contain a .txt 
+file in CSV 
+format.
+Selecting a 
+year will 
+allow access 
+to all 
+available 
+datasets for 
+that year.
+Record 
+layouts are 
+also available 
+for reference.\n\n17
+Last updated: 9/29/2026
+https://www.census.gov/programs-surveys/nonemployer-
+statistics/data.html
+Downloading Data Comma-Separated Value (CSV)
+Accessing Data in API
+Data users can 
+access the API  
+through the 
+Nonemployer 
+Data page.\n\n18
+Last updated: 9/29/2026
+https://www.census.gov/data/developers/data-sets/nonemp-
+api.html
+Downloading Data Comma-Separated Value (CSV)Accessing Data in API
+Users must request 
+an API key to access 
+the Census Data API.
+Select ‘Request a 
+Key’ on the left side 
+of the page, 
+additional 
+information is 
+provided in the 
+linked video.\n\n19
+Help with Nonemployer Statistics Data
+ FAQ: https://www.census.gov/programs-surveys/nonemployer-statistics/about/faq.html
+ Phone: (301)763-2580
+ E-mail: ewd.nonemployer.statistics@census.gov
+Help with data.census.gov (economic data only)
+ Phone: (301)763-5185
+ E-mail: econ.dissemination@census.gov and cedsci.feedback@census.gov
+Help with non-economic data requests (demographic and other data)
+ Phone: (301)763-INFO(4636)
+ 
+Related links
+ County Business Patterns: http://www.census.gov/programs-surveys/cbp.html
+ Nonemployer Statistics: https://www.census.gov/programs-surveys/nonemployer-statistics.html
+ 2022 Economic Census: https://www.census.gov/programs-surveys/economic-census.html
+ Census Bureau Other Economic Programs: https://www.census.gov/programs-surveys/economic-surveys.html
+ North American Industry Classification System:  https://www.census.gov/naics/ 
+Additional Links
+Last updated: 9/29/2026
+https://www.census.gov/programs-surveys/nonemployer-
+statistics/about.html

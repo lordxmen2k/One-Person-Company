@@ -1,0 +1,730 @@
+In roducing he Model Con ex Pro ocol An hropic
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip o main con en 
+
+
+
+
+
+
+News
+
+Research
+
+
+
+
+
+
+
+Policy
+
+
+
+
+
+
+
+Commi men s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Company
+
+
+
+
+
+
+
+
+
+
+Try Claude
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{"@con ex ":"h ps://schema.org","@ ype":"NewsAr icle","headline":"In roducing he Model Con ex Pro ocol","descrip ion":"MCP is an open s andard for connec ing AI assis an s o he sys ems where da a lives, from con en reposi ories o business ools.","da ePublished":"2024-11-25T00:00:00.000Z","da eModified":"2026-10-06T18:11:42.000Z","au hor":{"@ ype":"Organiza ion","name":"An hropic","url":"h ps://www.an hropic.com"},"publisher":{"@ ype":"Organiza ion","name":"An hropic","url":"h ps://www.an hropic.com"},"mainEn i yOfPage":"h ps://www.an hropic.com/news/model-con ex -pro ocol","url":"h ps://www.an hropic.com/news/model-con ex -pro ocol"}
+
+
+
+
+
+
+
+In roducing he Model Con ex Pro ocol
+
+
+
+
+
+Published
+
+
+Nov 25, 2024
+
+
+
+
+Ca egory
+
+
+Produc 
+
+
+
+
+Topics
+
+
+
+
+Model Con ex Pro ocol
+
+
+
+Open source
+
+
+
+Tool use
+
+
+
+Claude apps
+
+
+
+Par nerships
+
+
+
+See more...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rela ed ar icles
+
+
+
+
+
+
+Produc 
+
+Apr 28, 2026
+
+
+
+
+Claude for Crea ive Work
+
+
+
+
+
+View more
+
+
+
+
+
+
+
+
+
+
+
+Today, we're open-sourcing he 
+Model Con ex Pro ocol
+ (MCP), a new s andard for connec ing AI assis an s o he sys ems where da a lives, including con en reposi ories, business ools, and developmen environmen s. I s aim is o help fron ier models produce be er, more relevan responses.
+
+As AI assis an s gain mains ream adop ion, he indus ry has inves ed heavily in model capabili ies, achieving rapid advances in reasoning and quali y. Ye even he mos sophis ica ed models are cons rained by heir isola ion from da a— rapped behind informa ion silos and legacy sys ems. Every new da a source requires i s own cus om implemen a ion, making ruly connec ed sys ems difficul o scale.
+
+MCP addresses his challenge. I provides a universal, open s andard for connec ing AI sys ems wi h da a sources, replacing fragmen ed in egra ions wi h a single pro ocol. The resul is a simpler, more reliable way o give AI sys ems access o he da a hey need.
+
+Model Con ex Pro ocol
+
+The Model Con ex Pro ocol is an open s andard ha enables developers o build secure, wo-way connec ions be ween heir da a sources and AI-powered ools. The archi ec ure is s raigh forward: developers can ei her expose heir da a hrough MCP servers or build AI applica ions (MCP clien s) ha connec o hese servers.
+
+Today, we're in roducing hree major componen s of he Model Con ex Pro ocol for developers:
+
+
+The Model Con ex Pro ocol 
+specifica ion and SDKs
+
+
+Local MCP server suppor in he 
+Claude Desk op apps
+
+
+An 
+open-source reposi ory
+ of MCP servers
+
+
+Claude 3.5 Sonne is adep a quickly building MCP server implemen a ions, making i easy for organiza ions and individuals o rapidly connec heir mos impor an da ase s wi h a range of AI-powered ools. To help developers s ar exploring, we’re sharing pre-buil MCP servers for popular en erprise sys ems like Google Drive, Slack, Gi Hub, Gi , Pos gres, and Puppe eer.
+
+Early adop ers like Block and Apollo have in egra ed MCP in o heir sys ems, while developmen ools companies including Zed, Repli , Codeium, and Sourcegraph are working wi h MCP o enhance heir pla forms—enabling AI agen s o be er re rieve relevan informa ion o fur her unders and he con ex around a coding ask and produce more nuanced and func ional code wi h fewer a emp s.
+
+"A Block, open source is more han a developmen model—i ’s he founda ion of our work and a commi men o crea ing echnology ha drives meaningful change and serves as a public good for all,” said Dhanji R. Prasanna, Chief Technology Officer a Block. “Open echnologies like he Model Con ex Pro ocol are he bridges ha connec AI o real-world applica ions, ensuring innova ion is accessible, ransparen , and roo ed in collabora ion. We are exci ed o par ner on a pro ocol and use i o build agen ic sys ems, which remove he burden of he mechanical so people can focus on he crea ive.”
+
+Ins ead of main aining separa e connec ors for each da a source, developers can now build agains a s andard pro ocol. As he ecosys em ma ures, AI sys ems will main ain con ex as hey move be ween differen ools and da ase s, replacing oday's fragmen ed in egra ions wi h a more sus ainable archi ec ure.
+
+Ge ing s ar ed
+
+Developers can s ar building and es ing MCP connec ors oday. All 
+Claude.ai
+ plans suppor connec ing MCP servers o he Claude Desk op app.
+
+Claude for Work cus omers can begin es ing MCP servers locally, connec ing Claude o in ernal sys ems and da ase s. We'll soon provide developer oolki s for deploying remo e produc ion MCP servers ha can serve your en ire Claude for Work organiza ion.
+
+To s ar building:
+
+
+Ins all pre-buil MCP servers hrough he 
+Claude Desk op app
+
+
+Follow our 
+quicks ar guide
+ o build your firs MCP server
+
+Con ribu e o our 
+open-source reposi ories
+ of connec ors and implemen a ions
+
+
+An open communi y
+
+MCP was crea ed a An hropic by David Soria Parra and Jus in Spahr-Summers. We’re commi ed o building MCP as a collabora ive, open-source projec and ecosys em, and we’re eager o hear your feedback. Whe her you’re an AI ool developer, an en erprise looking o leverage exis ing da a, or an early adop er exploring he fron ier, we invi e you o build he fu ure of con ex -aware AI oge her.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Research
+
+
+
+
+
+
+
+
+
+
+
+
+
+Policy
+
+
+
+
+
+
+
+
+
+
+
+
+
+Commi men s
+
+
+
+
+
+
+
+
+
+
+
+
+
+Company
+
+
+
+
+
+
+
+
+
+
+
+
+
+Produc s
+
+
+
+
+
+
+
+
+
+
+
+
+
+Models
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solu ions
+
+
+
+
+
+
+
+
+
+
+
+
+
+Help and securi y
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms and policies
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Our mission
+
+
+An hropic is a Public Benefi Corpora ion. Our mission is he responsible developmen and main enance of advanced AI for he long- erm benefi of humani y.
+
+
+
+
+Log in
+
+
+
+
+Claude.ai
+
+
+
+
+
+
+
+Claude console
+
+
+
+
+
+
+
+
+
+
+
+
+© 2026 An hropic PBC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push({"o herChunks":["s a ic/chunks/3uh0o vl5rml7.js","s a ic/chunks/3emarm-z91vph.js","s a ic/chunks/1lvy62ddd8_8l.js","s a ic/chunks/05kxdismp7ugb.js"],"run imeModuleIds":[494553]});
+
+
+
+(self.__nex _f=self.__nex _f||[]).push([0])
+
+self.__nex _f.push([1,"1: "$Sreac .fragmen "\n6: "/_nex /s a ic/chunks/0b0iw9n6rkoee.js "\n7:I[339756,[ "$6 "], "defaul "]\n8:I[837457,[ "$6 "], "defaul "]\n11: "Viewpor Boundary "\n12:I[897367,[ "$6 "], "$11 "]\n14: "Me ada aBoundary "\n15:I[897367,[ "$6 "], "$14 "]\n16: "$Sreac .suspense "\n18:I[168027,[ "$6 "], "defaul ",1]\n:HL[ "/_nex /s a ic/chunks/3l5qsi0ymqnv1.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/29uo69ea53alw.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/3 4x6jrp765wb.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/26-o7gj0l34ve.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/3przuu csjhj5.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/30xp7f_dgn5rm.css ", "s yle "]\n:HL[ "/_nex /s a ic/media/An hropicMono_I alic_Web-s.p.0x1wr-4z1xgw3.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/media/An hropicMono_Roman_Web-s.p.16xh hj2n-pap.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/media/An hropicSans_I alic_Web-s.p.212cqpul8-axk.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/media/An hropicSans_Roman_Web-s.p.1e3n6b 4oqimz.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/media/An hropicSerif_I alic_Web-s.p.1fjksu1uimpf3.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/media/An hropicSerif_Roman_Web-s.p.0 wp0vwi-lncj.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/chunks/3uejgbe03zssr.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/3qhbyu247do51.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/2gs0ure0 89jz.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/1ihqd4pi3r42p.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/0bbl--l-bm72o.css ", "s yle "]\n:HL[ "/_nex /s a ic/chunks/1kgzj-puog6v9.css ", "s yle "]\n9:X\n"])
+
+self.__nex _f.push([1,"b:[[ "children ",{ "s ": "__PAGE__ ", "h ":160, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[ "$Lc ",[[ "$ ", "link ", "0 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/3uejgbe03zssr.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "1 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/3qhbyu247do51.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "2 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/2gs0ure0 89jz.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "3 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/1ihqd4pi3r42p.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "4 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/0bbl--l-bm72o.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "5 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/1kgzj-puog6v9.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -0 ",{ "src ": "/_nex /s a ic/chunks/00zxjc 0h1luv.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -1 ",{ "src ": "/_nex /s a ic/chunks/0l1ej3b1-4s7u.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -2 ",{ "src ": "/_nex /s a ic/chunks/18c 05akze9 a.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -3 ",{ "src ": "/_nex /s a ic/chunks/2lnpjeygsvwf5.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -4 ",{ "src ": "/_nex /s a ic/chunks/2kcxgv3kd4npq.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -5 ",{ "src ": "/_nex /s a ic/chunks/30mnpj2r3vdqx.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -6 ",{ "src ": "/_nex /s a ic/chunks/2k6kqudmqj92y.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -7 ",{ "src ": "/_nex /s a ic/chunks/1p1pxqv4rshmw.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -8 ",{ "src ": "/_nex /s a ic/chunks/2vx1hxbh7e6a3.js ", "async ": rue, "nonce ": "$undefined "}], "$Ld ", "$Le ", "$Lf "], "$L10 "]}], "p ":false, "v ":null}}]]\n"])
+
+self.__nex _f.push([1,"a:[[ "children ",{ "s ":{ "n ": "slug ", " ": "d ", "k ": "model-con ex -pro ocol ", "s ":null}, "h ":96, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[null,[ "$ ", "$L7 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L8 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ": "$undefined ", "forbidden ": "$undefined ", "unau horized ": "$undefined "}]]}], "p ":false, "v ": "$9 "}, "c ": "$Qb "}]]\n5:[[ "children ",{ "s ": "news ", "h ":64, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[null,[ "$ ", "$L7 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L8 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ": "$undefined ", "forbidden ": "$undefined ", "unau horized ": "$undefined "}]]}], "p ":false, "v ": "$9 "}, "c ": "$Qa "}]]\n"])
+
+self.__nex _f.push([1,"3:[[ "children ",{ "s ": "(si e) ", "h ":32, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[[[ "$ ", "link ", "0 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/3 4x6jrp765wb.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "1 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/26-o7gj0l34ve.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "2 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/3przuu csjhj5.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "3 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/30xp7f_dgn5rm.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -0 ",{ "src ": "/_nex /s a ic/chunks/0 91kqek22 pl.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -1 ",{ "src ": "/_nex /s a ic/chunks/27jkdmdu9ngb .js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -2 ",{ "src ": "/_nex /s a ic/chunks/1j_xnzzq1uyln.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -3 ",{ "src ": "/_nex /s a ic/chunks/2db91edqkklnj.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -4 ",{ "src ": "/_nex /s a ic/chunks/2lwkh3m2s2s6j.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -5 ",{ "src ": "/_nex /s a ic/chunks/2b78388wuc3iw.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -6 ",{ "src ": "/_nex /s a ic/chunks/2k5op_nqx1b8w.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -7 ",{ "src ": "/_nex /s a ic/chunks/2s_ y052h6zd.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -8 ",{ "src ": "/_nex /s a ic/chunks/1eu0ywr58im-d.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -9 ",{ "src ": "/_nex /s a ic/chunks/244cfheas3_fg.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -10 ",{ "src ": "/_nex /s a ic/chunks/37py6ki2eoqa .js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -11 ",{ "src ": "/_nex /s a ic/chunks/1cfquhmc2ds_4.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -12 ",{ "src ": "/_nex /s a ic/chunks/0e0pwq 9sm7r0.js ", "async ": rue, "nonce ": "$undefined "}]], "$L4 "]}], "p ":false, "v ":null}, "c ": "$Q5 "}]]\n"])
+
+self.__nex _f.push([1,"0:{ "P ":null, "c ":[ " ", "news ", "model-con ex -pro ocol "], "q ": " ", "i ":false, " ":{ " ":{ "s ": " ", "h ":80, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[[[ "$ ", "link ", "0 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/3l5qsi0ymqnv1.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "1 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/29uo69ea53alw.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -0 ",{ "src ": "/_nex /s a ic/chunks/0b0iw9n6rkoee.js ", "async ": rue, "nonce ": "$undefined "}]], "$L2 "]}], "p ":false, "v ":null}, "c ": "$Q3 "}, "h ":{ "r ":[ "$ ", "$1 ", "h ",{ "children ":[null,[ "$ ", "$L12 ",null,{ "children ": "$L13 "}],[ "$ ", "$L15 ",null,{ "children ":[[ "$ ", "div ",null,{ "hidden ": rue, "children ":[ "$ ", "$16 ",null,{ "name ": "Nex .Me ada a ", "children ": "$L17 "}]}],null]}],[ "$ ", "me a ",null,{ "name ": "nex -size-adjus ", "con en ": " "}]]}], "p ":false, "v ":null}}, "m ": "$undefined ", "G ":[ "$18 ",[[ "$ ", "link ", "0 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/3l5qsi0ymqnv1.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "1 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/chunks/29uo69ea53alw.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}]]], "S ": rue, "r ": "$undefined ", "s ": "$undefined ", "a ": "$undefined ", "p ": "$undefined ", "d ": "$undefined ", "b ": "31aXU1cdNkse5lwERDHMB "}\n"])
+
+self.__nex _f.push([1,"19:I[897367,[ "$6 "], "Ou le Boundary "]\n9:C\nd:[ "$ ", "scrip ", "scrip -9 ",{ "src ": "/_nex /s a ic/chunks/1o0q1aq6y5sa .js ", "async ": rue, "nonce ": "$undefined "}]\ne:[ "$ ", "scrip ", "scrip -10 ",{ "src ": "/_nex /s a ic/chunks/1dmrj_wxbk hq.js ", "async ": rue, "nonce ": "$undefined "}]\nf:[ "$ ", "scrip ", "scrip -11 ",{ "src ": "/_nex /s a ic/chunks/34jjmysy5_k08.js ", "async ": rue, "nonce ": "$undefined "}]\n10:[ "$ ", "$L19 ",null,{ "children ":[ "$ ", "$16 ",null,{ "name ": "Nex .Me ada aOu le ", "children ": "$@1a "}]}]\n"])
+
+self.__nex _f.push([1,"1b: "Fea ureFlagsProvider "\n1c:I[78093,[ "$6 "], "$1b "]\n"])
+
+self.__nex _f.push([1,"2:[ "$ ", "h ml ",null,{ "lang ": "en ", "className ": " EBbKW_variable uImRTq_variable SNqwhG_variable LUYO-a_variable ", "children ":[ "$ ", "body ",null,{ "children ":[null,[ "$ ", "svg ",null,{ "aria-hidden ": rue, "focusable ": "false ", "className ": "hN4zBq_icons ", "children ":[[ "$ ", "symbol ",null,{ "id ": " iny-more-bu on-close ", "viewBox ": "0 0 8 8 ", "children ":[ "$ ", "pa h ",null,{ "d ": "M7.14668 0.146596C7.34188 -0.048598 7.65844 -0.0484601 7.85372 0.146596C8.04899 0.341858 8.04899 0.658366 7.85372 0.853629L4.7072 4.00012L7.85372 7.14662C8.04898 7.34188 8.04898 7.65839 7.85372 7.85365C7.6828 8.02457 7.4189 8.0464 7.22481 7.9181L7.14668 7.85365L4.00016 4.70716L0.853637 7.85365C0.658368 8.04885 0.341842 8.04889 0.146597 7.85365C-0.0484415 7.65839 -0.0485411 7.34181 0.146597 7.14662L3.29312 4.00012L0.146597 0.853629L0.0821432 0.775504C-0.0458462 0.581447 -0.0241979 0.31739 0.146597 0.146596C0.317393 -0.0241977 0.581452 -0.0458458 0.775511 0.0821424L0.853637 0.146596L4.00016 3.29309L7.14668 0.146596Z ", "fill ": "curren Color "}]}],[ "$ ", "symbol ",null,{ "id ": " iny-more-bu on-more ", "viewBox ": "0 0 12 2 ", "children ":[ "$ ", "pa h ",null,{ "d ": "M1 0C1.55228 0 2 0.447715 2 1C2 1.55228 1.55228 2 1 2C0.447715 2 0 1.55228 0 1C0 0.447715 0.447715 0 1 0ZM6 0C6.55228 0 7 0.447715 7 1C7 1.55228 6.55228 2 6 2C5.44772 2 5 1.55228 5 1C5 0.447715 5.44772 0 6 0ZM11 0C11.5523 0 12 0.447715 12 1C12 1.55228 11.5523 2 11 2C10.4477 2 10 1.55228 10 1C10 0.447715 10.4477 0 11 0Z ", "fill ": "curren Color "}]}]]}],[ "$ ", "$L1c ",null,{ "flags ":{ "workingPapers ": rue, "irisOverlay ":false, "an TagManager ": rue, "econSurveyIn ake ": rue, "econSurveyResul s ": rue, "econHubTimeFea ures ": rue, "missionPage ": rue, "ar icleMissionMe ada a ":false, "projec Ariel ":false, "projec Quill ":false, "projec Kazoo ": rue, "dialogues ":false, "sec ionSpacing ":false}, "children ":[ "$ ", "$L7 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L8 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ":[[[ "$ ", " i le ",null,{ "children ": "404: This page could no be found. "}],[ "$ ", "div ",null,{ "s yle ":{ "fon Family ": "sys em-ui, "Segoe UI ",Robo o,Helve ica,Arial,sans-serif, "Apple Color Emoji ", "Segoe UI Emoji " ", "heigh ": "100vh ", " ex Align ": "cen er ", "display ": "flex ", "flexDirec ion ": "column ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er "}, "children ":[ "$ ", "div ",null,{ "children ":[[ "$ ", "s yle ",null,{ "dangerouslySe InnerHTML ":{ "__h ml ": "body{color:#000;background:#fff;margin:0}.nex -error-h1{border-righ :1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.nex -error-h1{border-righ :1px solid rgba(255,255,255,.3)}} "}}],[ "$ ", "h1 ",null,{ "className ": "nex -error-h1 ", "s yle ":{ "display ": "inline-block ", "margin ": "0 20px 0 0 ", "padding ": "0 23px 0 0 ", "fon Size ":24, "fon Weigh ":500, "ver icalAlign ": " op ", "lineHeigh ": "49px "}, "children ":404}],[ "$ ", "div ",null,{ "s yle ":{ "display ": "inline-block "}, "children ":[ "$ ", "h2 ",null,{ "s yle ":{ "fon Size ":14, "fon Weigh ":400, "lineHeigh ": "49px ", "margin ":0}, "children ": "This page could no be found. "}]}]]}]}]],[]], "forbidden ": "$undefined ", "unau horized ": "$undefined "}]}],false]}]}]\n"])
+
+self.__nex _f.push([1,"13:[[ "$ ", "me a ", "0 ",{ "charSe ": "u f-8 "}],[ "$ ", "me a ", "1 ",{ "name ": "viewpor ", "con en ": "wid h=device-wid h, ini ial-scale=1 "}],[ "$ ", "me a ", "2 ",{ "name ": " heme-color ", "con en ": "#141413 "}]]\n"])
+
+self.__nex _f.push([1,"1d: "/_nex /s a ic/chunks/0 91kqek22 pl.js "\n1e: "/_nex /s a ic/chunks/27jkdmdu9ngb .js "\n1f: "/_nex /s a ic/chunks/1j_xnzzq1uyln.js "\n20: "/_nex /s a ic/chunks/2db91edqkklnj.js "\n21: "/_nex /s a ic/chunks/2lwkh3m2s2s6j.js "\n22: "/_nex /s a ic/chunks/2b78388wuc3iw.js "\n23: "/_nex /s a ic/chunks/2k5op_nqx1b8w.js "\n24: "/_nex /s a ic/chunks/2s_ y052h6zd.js "\n25: "/_nex /s a ic/chunks/1eu0ywr58im-d.js "\n26: "/_nex /s a ic/chunks/244cfheas3_fg.js "\n27: "/_nex /s a ic/chunks/37py6ki2eoqa .js "\n28: "/_nex /s a ic/chunks/1cfquhmc2ds_4.js "\n29: "/_nex /s a ic/chunks/0e0pwq 9sm7r0.js "\n2a:I[601009,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n2b:I[96155,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n2c:I[14538,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "An TagManager "]\n2d:I[555511,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n2e:I[606617,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n2f: "/_nex /s a ic/chunks/00zxjc 0h1luv.js "\n30: "/_nex /s a ic/chunks/0l1ej3b1-4s7u.js "\n31: "/_nex /s a ic/chunks/18c 05akze9 a.js "\n32: "/_nex /s a ic/chunks/2lnpjeygsvwf5.js "\n33: "/_nex /s a ic/chunks/2kcxgv3kd4npq.js "\n34: "/_nex /s a ic/chunks/30mnpj2r3vdqx.js "\n35: "/_nex /s a ic/chunks/2k6kqudmqj92y.js "\n36: "/_nex /s a ic/chunks/1p1pxqv4rshmw.js "\n37: "/_nex /s a ic/chunks/2vx1hxbh7e6a3.js "\n38: "/_nex /s a ic/chunks/1o0q1aq6y5sa .js "\n39: "/_nex /s a ic/chunks/1dmrj_wxbk hq.js "\n3a: "/_nex /s a ic/chunks/34jjmysy5_k08.js "\n3b:I[829197,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 ", "$2f ", "$30 ", "$31 ", "$32 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 ", "$39 ", "$3a "], "defaul "]\n3c:I[533414,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n3d:I[394738,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n3e:I[373841,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n3f:I[18483,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n40:I[8035,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n41:I[554716,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n"])
+
+self.__nex _f.push([1,"4:[[ "$ ", "$L2a ",null,{ "children ":[[ "$ ", "$L2b ",null,{}],[ "$ ", "$L2c ",null,{}],[ "$ ", "$L2d ",null,{}],[ "$ ", "$L2e ",null,{ "children ":[ "$ ", "$L3b ",null,{ "children ":[[ "$ ", "$L3c ",null,{ " arge Id ": "main-con en "}],[ "$ ", "$L3d ",null,{ "children ":[ "$ ", "$L3e ",null,{ "children ":[ "$ ", "$L3f ",null,{ "componen ":[ "$ ", "$L40 ",null,{ "s ar ":[{ "kind ": "link ", "id ": "news ", "label ": "News ", "href ": "/news ", "opensInNewTab ":false},{ "kind ": "group ", "id ": "research ", "label ": "Research ", "columns ":[{ "id ": "ourResearch ", "links ":[{ "kind ": "link ", "id ": "8731e58f91ae ", "label ": "Overview ", "href ": "/research ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "alignmen ", "label ": "Alignmen ", "href ": "/research/ eam/alignmen ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "in erpre abili y ", "label ": "In erpre abili y ", "href ": "/research/ eam/in erpre abili y ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "76b4ec4b6a54 ", "label ": "Engineering ", "href ": "/engineering ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "4d049b1fad20 ", "label ": "Science ", "href ": "/science ", "opensInNewTab ":false}]},{ "id ": "ins i u e ", "links ":[{ "kind ": "link ", "id ": "overview ", "label ": "The An hropic Ins i u e ", "href ": "/ins i u e ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "economics ", "label ": "Economics ", "href ": "/research/ eam/economics ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "fron ierRedTeam ", "label ": "Fron ier Red Team ", "href ": "/research/ eam/fron ier-red- eam ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "socie alImpac s ", "label ": "Socie al Impac s ", "href ": "/research/ eam/socie al-impac s ", "opensInNewTab ":false}]}]},{ "kind ": "group ", "id ": "policy ", "label ": "Policy ", "columns ":[{ "id ": "policy ", "links ":[{ "kind ": "link ", "id ": "overview ", "label ": "Overview ", "href ": "/policy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "aiExponen ial ", "label ": "Policy on he AI Exponen ial ", "href ": "/policy-on- he-ai-exponen ial ", "opensInNewTab ":false}]}]},{ "kind ": "group ", "id ": "commi men s ", "label ": "Commi men s ", "columns ":[{ "id ": "commi ", "links ":[{ "kind ": "link ", "id ": "cons i u ion ", "label ": "Claude’s Cons i u ion ", "href ": "/cons i u ion ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "beneficialDeploymen s ", "label ": "Beneficial Deploymen s ", "href ": "/beneficial-deploymen s ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "rsp ", "label ": "Responsible Scaling Policy ", "href ": "/responsible-scaling-policy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "fron ierSafe yRoadmap ", "label ": "Fron ier Safe y Roadmap ", "href ": "/responsible-scaling-policy/roadmap ", "opensInNewTab ":false}]},{ "id ": "disclose ", "links ":[{ "kind ": "link ", "id ": " ransparency ", "label ": "Transparency ", "href ": "/ ransparency ", "opensInNewTab ":false},{ "kind ": "link ", "id ": " hrea In elligence ", "label ": "Threa In elligence ", "href ": "/ hrea -in elligence ", "opensInNewTab ":false}]}]}], "end ":[{ "kind ": "group ", "id ": "company ", "label ": "Company ", "columns ":[{ "id ": "whoWeAre ", "heading ": "Who we are ", "links ":[{ "kind ": "link ", "id ": "abou Us ", "label ": "Abou us ", "href ": "/company ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "leadership ", "label ": "Leadership ", "href ": "/company/leadership ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "2514762255ee ", "label ": "Public benefi repor ", "href ": "/public-benefi -repor ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "c0570e125a01 ", "label ": "Cus omers ", "href ": "h ps://claude.com/cus omers ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "78c246f3b535 ", "label ": "Inside An hropic ", "href ": "/podcas ", "opensInNewTab ":false}]},{ "id ": "joinUs ", "heading ": "Join us ", "links ":[{ "kind ": "link ", "id ": "careers ", "label ": "Careers ", "href ": "/careers ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "even s ", "label ": "Even s ", "href ": "/even s ", "opensInNewTab ":false}]},{ "id ": "programs ", "heading ": "Programs ", "links ":[{ "kind ": "link ", "id ": "claudeCorps ", "label ": "Claude Corps ", "href ": "/claude-corps ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "economicFu ures ", "label ": "Economic Fu ures ", "href ": "/economic-fu ures ", "opensInNewTab ":false}]}]}], "c a ":{ "kind ": "group ", "id ": " ryClaude ", "label ": "Try Claude ", "columns ":[{ "id ": " ryClaude ", "links ":[{ "kind ": "link ", "id ": "claudeAi ", "label ": "Claude AI ", "href ": "h ps://claude.ai/ ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "console ", "label ": "Console ", "href ": "h ps://pla form.claude.com/login?re urnTo=%2F%3F ", "opensInNewTab ": rue}]}]}, "searchPlaceholder ": "En er search... ", "menu ":[ "$ ", "$L41 ",null,{ "main ":[{ "kind ": "link ", "id ": "home ", "label ": "Home ", "href ": "/ ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "news ", "label ": "News ", "href ": "/news ", "opensInNewTab ":false},{ "kind ": "group ", "id ": "research ", "label ": "Research ", "columns ":[{ "id ": "ourResearch ", "links ":[{ "kind ": "link ", "id ": "8731e58f91ae ", "label ": "Overview ", "href ": "/research ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "alignmen ", "label ": "Alignmen ", "href ": "/research/ eam/alignmen ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "in erpre abili y ", "label ": "In erpre abili y ", "href ": "/research/ eam/in erpre abili y ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "76b4ec4b6a54 ", "label ": "Engineering ", "href ": "/engineering ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "4d049b1fad20 ", "label ": "Science ", "href ": "/science ", "opensInNewTab ":false}]},{ "id ": "ins i u e ", "links ":[{ "kind ": "link ", "id ": "overview ", "label ": "The An hropic Ins i u e ", "href ": "/ins i u e ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "economics ", "label ": "Economics ", "href ": "/research/ eam/economics ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "fron ierRedTeam ", "label ": "Fron ier Red Team ", "href ": "/research/ eam/fron ier-red- eam ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "socie alImpac s ", "label ": "Socie al Impac s ", "href ": "/research/ eam/socie al-impac s ", "opensInNewTab ":false}]}]},{ "kind ": "group ", "id ": "policy ", "label ": "Policy ", "columns ":[{ "id ": "policy ", "links ":[{ "kind ": "link ", "id ": "overview ", "label ": "Overview ", "href ": "/policy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "aiExponen ial ", "label ": "Policy on he AI Exponen ial ", "href ": "/policy-on- he-ai-exponen ial ", "opensInNewTab ":false}]}]},{ "kind ": "group ", "id ": "commi men s ", "label ": "Commi men s ", "columns ":[{ "id ": "commi ", "links ":[{ "kind ": "link ", "id ": "cons i u ion ", "label ": "Claude’s Cons i u ion ", "href ": "/cons i u ion ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "beneficialDeploymen s ", "label ": "Beneficial Deploymen s ", "href ": "/beneficial-deploymen s ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "rsp ", "label ": "Responsible Scaling Policy ", "href ": "/responsible-scaling-policy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "fron ierSafe yRoadmap ", "label ": "Fron ier Safe y Roadmap ", "href ": "/responsible-scaling-policy/roadmap ", "opensInNewTab ":false}]},{ "id ": "disclose ", "links ":[{ "kind ": "link ", "id ": " ransparency ", "label ": "Transparency ", "href ": "/ ransparency ", "opensInNewTab ":false},{ "kind ": "link ", "id ": " hrea In elligence ", "label ": "Threa In elligence ", "href ": "/ hrea -in elligence ", "opensInNewTab ":false}]}]},{ "kind ": "group ", "id ": "company ", "label ": "Company ", "columns ":[{ "id ": "whoWeAre ", "heading ": "Who we are ", "links ":[{ "kind ": "link ", "id ": "abou Us ", "label ": "Abou us ", "href ": "/company ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "leadership ", "label ": "Leadership ", "href ": "/company/leadership ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "2514762255ee ", "label ": "Public benefi repor ", "href ": "/public-benefi -repor ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "c0570e125a01 ", "label ": "Cus omers ", "href ": "h ps://claude.com/cus omers ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "78c246f3b535 ", "label ": "Inside An hropic ", "href ": "/podcas ", "opensInNewTab ":false}]},{ "id ": "joinUs ", "heading ": "Join us ", "links ":[{ "kind ": "link ", "id ": "careers ", "label ": "Careers ", "href ": "/careers ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "even s ", "label ": "Even s ", "href ": "/even s ", "opensInNewTab ":false}]},{ "id ": "programs ", "heading ": "Programs ", "links ":[{ "kind ": "link ", "id ": "claudeCorps ", "label ": "Claude Corps ", "href ": "/claude-corps ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "economicFu ures ", "label ": "Economic Fu ures ", "href ": "/economic-fu ures ", "opensInNewTab ":false}]}], "cards ":[{ "id ": "press ", "icon ": "mailbox ", " i le ": "Press ", "link ":{ "id ": "email ", "label ": "press@an hropic.com ", "href ": "mail o:press@an hropic.com ", "opensInNewTab ":false}},{ "id ": "suppor ", "icon ": "help ", " i le ": "Suppor ", "link ":{ "id ": "suppor ", "label ": "suppor .claude.com ", "href ": "h ps://suppor .claude.com/en/ar icles/9015913-how- o-ge -suppor ", "opensInNewTab ": rue}},{ "id ": "mediaAsse s ", "icon ": "download ", " i le ": "Media asse s ", "link ":{ "id ": "pressKi ", "label ": "Download press ki ", "href ": "/press-ki ", "opensInNewTab ":false}}]}], "moreGroups ":[{ "kind ": "group ", "id ": "produc s ", "label ": "Produc s ", "columns ":[{ "id ": "produc s ", "links ":[{ "kind ": "link ", "id ": "claude ", "label ": "Claude ", "href ": "h ps://claude.com/produc /overview ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeCode ", "label ": "Claude Code ", "href ": "h ps://claude.com/produc /claude-code ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeCodeEn erprise ", "label ": "Claude Code En erprise ", "href ": "h ps://claude.com/produc /claude-code/en erprise ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeCowork ", "label ": "Claude Cowork ", "href ": "h ps://claude.com/produc /cowork ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "a Claude ", "label ": "@Claude ", "href ": "h ps://claude.com/produc / ag ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeDesign ", "label ": "Claude Design ", "href ": "h ps://claude.com/produc /design ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "70d314da59b0 ", "label ": "Claude Due ", "href ": "h ps://claude.com/produc /claude-due ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeScience ", "label ": "Claude Science ", "href ": "h ps://claude.com/produc /claude-science ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeSecuri y ", "label ": "Claude Securi y ", "href ": "h ps://claude.com/produc /claude-securi y ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeForChrome ", "label ": "Claude for Chrome ", "href ": "h ps://claude.com/claude-for-chrome ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudeForMicrosof 365 ", "label ": "Claude for Microsof 365 ", "href ": "h ps://claude.com/claude-for-microsof -365 ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "skills ", "label ": "Skills ", "href ": "h ps://www.claude.com/skills ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "pricing ", "label ": "Pricing ", "href ": "h ps://claude.com/pricing#api ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "claudePla form ", "label ": "Claude Pla form ", "href ": "h ps://claude.com/pla form/api ", "opensInNewTab ": rue}]}]},{ "kind ": "group ", "id ": "models ", "label ": "Models ", "columns ":[{ "id ": "models ", "links ":[{ "kind ": "link ", "id ": "my hos ", "label ": "My hos ", "href ": "/claude/my hos ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "fable ", "label ": "Fable ", "href ": "/claude/fable ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "opus ", "label ": "Opus ", "href ": "/claude/opus ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "sonne ", "label ": "Sonne ", "href ": "/claude/sonne ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "haiku ", "label ": "Haiku ", "href ": "/claude/haiku ", "opensInNewTab ":false}]}]},{ "kind ": "group ", "id ": "solu ions ", "label ": "Solu ions ", "columns ":[{ "id ": "solu ions ", "links ":[{ "kind ": "link ", "id ": "aiAgen s ", "label ": "AI agen s ", "href ": "h ps://claude.com/solu ions/agen s ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "codeModerniza ion ", "label ": "Code moderniza ion ", "href ": "h ps://claude.com/solu ions/code-moderniza ion ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "coding ", "label ": "Coding ", "href ": "h ps://claude.com/solu ions/coding ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "cus omerSuppor ", "label ": "Cus omer suppor ", "href ": "h ps://claude.com/solu ions/cus omer-suppor ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "securi y ", "label ": "Cybersecuri y ", "href ": "h ps://claude.com/solu ions/cybersecuri y ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "en erprise ", "label ": "En erprise ", "href ": "h ps://claude.com/solu ions/en erprise ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "3eab460e11ef ", "label ": "Financial advisors ", "href ": "h ps://claude.com/solu ions/financial-advisors ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "financialServices ", "label ": "Financial services ", "href ": "h ps://claude.com/solu ions/financial-services ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "governmen ", "label ": "Governmen ", "href ": "h ps://claude.com/solu ions/governmen ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "heal hcare ", "label ": "Heal hcare ", "href ": "h ps://claude.com/solu ions/heal hcare ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "educa ion ", "label ": "Higher educa ion ", "href ": "h ps://claude.com/solu ions/educa ion ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "a0277bb38f52 ", "label ": "K-12 eachers ", "href ": "h ps://claude.com/solu ions/ eachers ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "legal ", "label ": "Legal ", "href ": "h ps://claude.com/solu ions/legal ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "lifeSciences ", "label ": "Life sciences ", "href ": "h ps://claude.com/solu ions/life-sciences ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "nonprofi s ", "label ": "Nonprofi s ", "href ": "h ps://claude.com/solu ions/nonprofi s ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "061a768dc7b2 ", "label ": "Sales ", "href ": "h ps://claude.com/solu ions/sales ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "smallBusiness ", "label ": "Small business ", "href ": "h ps://claude.com/solu ions/small-business ", "opensInNewTab ": rue}]}]},{ "kind ": "group ", "id ": "help ", "label ": "Help and securi y ", "columns ":[{ "id ": "help ", "links ":[{ "kind ": "link ", "id ": "availabili y ", "label ": "Availabili y ", "href ": "/legal/suppor ed-regions ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "0a3c5b74c2da ", "label ": "Check files ", "href ": "h ps://claude.com/check-files ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "a836d862a08a ", "label ": "Regional compliance ", "href ": "h ps://claude.com/regional-compliance ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "b712c4ec396f ", "label ": "Repor abuse ", "href ": "h ps://claude.com/form/an hropic-con en -repor ing ", "opensInNewTab ": rue}]},{ "id ": "ba0d95119bba ", "links ":[{ "kind ": "link ", "id ": "21921be7c8d5 ", "label ": "Securi y and compliance ", "href ": "h ps:// rus .an hropic.com/ ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "8b8f8a2e9e16 ", "label ": "S a us ", "href ": "h ps://s a us.an hropic.com/ ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "c1a2cb830fc2 ", "label ": "Suppor cen er ", "href ": "h ps://suppor .claude.com/en/ ", "opensInNewTab ": rue}]}]},{ "kind ": "group ", "id ": " erms ", "label ": "Terms and policies ", "columns ":[{ "id ": " erms1 ", "links ":[{ "kind ": "privacyChoices ", "id ": "privacyChoices ", "label ": "Privacy choices "},{ "kind ": "link ", "id ": "privacyPolicy ", "label ": "Privacy policy ", "href ": "/legal/privacy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "responsibleDisclosure ", "label ": "Responsible disclosure policy ", "href ": "/responsible-disclosure-policy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "consumerTerms ", "label ": "Terms of service: Consumer ", "href ": "/legal/consumer- erms ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "6341609c5881 ", "label ": "Terms of service: Commercial ", "href ": "/legal/commercial- erms ", "opensInNewTab ":false}]},{ "id ": " erms2 ", "links ":[{ "kind ": "link ", "id ": "legalCen er ", "label ": "Legal cen er ", "href ": "/legal ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "consumerHeal h ", "label ": "Consumer heal h da a privacy policy ", "href ": "/legal/consumer-heal h-da a-privacy-policy ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "usagePolicy ", "label ": "Usage policy ", "href ": "/legal/aup ", "opensInNewTab ":false},{ "kind ": "link ", "id ": "1830dfa217a2 ", "label ": "Terms of service: US K-12 ", "href ": "/legal/k12- erms ", "opensInNewTab ":false}]}]}], "c as ":[{ "kind ": "group ", "id ": " ryClaude ", "label ": "Try Claude ", "columns ":[{ "id ": " ryClaude ", "links ":[{ "kind ": "link ", "id ": "claudeAi ", "label ": "Claude AI ", "href ": "h ps://claude.ai/ ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "console ", "label ": "Console ", "href ": "h ps://pla form.claude.com/login?re urnTo=%2F%3F ", "opensInNewTab ": rue}]}]},{ "kind ": "link ", "id ": "con ac Sales ", "label ": "Con ac Sales ", "href ": "h ps://claude.com/con ac -sales ", "opensInNewTab ": rue},{ "kind ": "link ", "id ": "downloadApp ", "label ": "Download app ", "href ": "h ps://claude.com/download ", "opensInNewTab ": rue}], "fea ured ":{ "kind ": "ar icles ", "ar icles ":[{ "id ": "75fa6382-1b0c-4659-8b30-e4cdead5a5af-0 ", "href ": "/news/policy-principles-embedded-evalua ors ", " i le ": "Policy principles for embedding independen evalua ors in fron ier AI companies ", "span ":3, "ca egory ": "Policy ", "da e ": "Dec 15, 2026 ", "image ":{ "src ": "h ps://asse s.claude.com/39ead2a4d1467b20d1e887d06df9869a35ae7993.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max ", "srcSe ": "h ps://asse s.claude.com/39ead2a4d1467b20d1e887d06df9869a35ae7993.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max 1080w, h ps://asse s.claude.com/39ead2a4d1467b20d1e887d06df9869a35ae7993.jpg?w=1920 u0026q=70 u0026fm=webp u0026fi =max 1920w ", "al ": " "}},{ "id ": "b6c41d0e-7f25-4a83-9d1b-3e58a2c70f41-1 ", "href ": "/research/economic-index-december-2026-repor ", " i le ": "An hropic Economic Index repor : Undercurren s ", "span ":3, "da e ": "Dec 15, 2026 ", "image ":{ "src ": "h ps://asse s.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max ", "srcSe ": "h ps://asse s.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max 1080w, h ps://asse s.claude.com/312f6c4668a87bf9961e003dfd6dd103f5ba7455.jpg?w=1920 u0026q=70 u0026fm=webp u0026fi =max 1920w ", "al ": " "}},{ "id ": "b6c41d0e-7f25-4a83-9d1b-3e58a2c70f42-2 ", "href ": "/research/economic-index-da a-release-december-2026 ", " i le ": "An hropic Economic Index da a release: December 2026 ", "span ":3, "da e ": "Dec 15, 2026 ", "image ":{ "src ": "h ps://asse s.claude.com/1ea8b007b3f5b91edbc6e65cdf46192563c560b4.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max ", "srcSe ": "h ps://asse s.claude.com/1ea8b007b3f5b91edbc6e65cdf46192563c560b4.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max 1080w, h ps://asse s.claude.com/1ea8b007b3f5b91edbc6e65cdf46192563c560b4.jpg?w=1920 u0026q=70 u0026fm=webp u0026fi =max 1920w ", "al ": " "}},{ "id ": "d5f761e1-60fe-48cf-91b9-b38a793e0204-3 ", "href ": "/news/disrup ing-decep ive-recrui men -russia ", " i le ": "Disrup ing he use of Claude in a decep ive recrui men opera ion for Russia’s war in Ukraine ", "span ":3, "ca egory ": "Securi y ", "da e ": "Dec 15, 2026 ", "image ":{ "src ": "h ps://asse s.claude.com/48033833651b310cc62b0a54b734a2ab7b723d1a.webp?w=1080 u0026q=70 u0026fm=webp u0026fi =max ", "srcSe ": "h ps://asse s.claude.com/48033833651b310cc62b0a54b734a2ab7b723d1a.webp?w=1080 u0026q=70 u0026fm=webp u0026fi =max 1080w, h ps://asse s.claude.com/48033833651b310cc62b0a54b734a2ab7b723d1a.webp?w=1920 u0026q=70 u0026fm=webp u0026fi =max 1920w ", "al ": " "}},{ "id ": "5e0b7a14-3c92-4d68-9f21-a1d7c84e2b03-5 ", "href ": "/news/risk-repor -upda es ", " i le ": "Upda ing he alignmen and AI R u0026D risk assessmen s from our Augus Risk Repor ", "span ":3, "ca egory ": "Announcemen s ", "da e ": "Dec 10, 2026 ", "image ":{ "src ": "h ps://asse s.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max ", "srcSe ": "h ps://asse s.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=1080 u0026q=70 u0026fm=webp u0026fi =max 1080w, h ps://asse s.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=1920 u0026q=70 u0026fm=webp u0026fi =max 1920w ", "al ": "Collage of navy do s joined by gray lines on pink ledger paper, beside yellow paper covered in small handwri en numbers. "}}]}, "socialLinks ":{ "you ube ": "h ps://www.you ube.com/@an hropic-ai ", "ins agram ":null, "x ": "h ps://x.com/An hropicAI ", "linkedin ": "h ps://www.linkedin.com/company/an hropicresearch "}}]}], "children ":[ "$4:0:props:children:3:props:children:props:children:1:props:children:props:children:props:componen ",[ "$L42 ", "$L43 "], "$L44 "]}]}]}]]}]}]]}],null]\n"])
+
+self.__nex _f.push([1,"45: "Consen Con ainer "\n46:I[168875,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "$45 "]\n47: "/_nex /s a ic/chunks/02g21 276penv.js "\n48:I[346047,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 ", "$47 "], "defaul "]\n49:I[807927,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n4a:I[259295,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n4b:I[365499,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n4c:I[537076,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "AccordionRoo "]\n4d:I[814837,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "AccordionI em "]\n4e:I[309023,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "AccordionHeader "]\n4f: "AccordionTrigger "\n50:I[224648,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "$4f "]\n42:[ "$ ", "$L46 ",null,{}]\n43:[ "$ ", "main ",null,{ "id ": "main-con en ", "children ":[ "$ ", "$L7 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L8 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ":[[ "$ ", "$L48 ",null,{}],[]], "forbidden ": "$undefined ", "unau horized ": "$undefined "}]}]\n"])
+
+self.__nex _f.push([1,"44:[ "$ ", "foo er ",null,{ "className ": " heme-sla e dU5k9q_foo er ", "children ":[[ "$ ", "$L49 ",null,{}],[ "$ ", "div ",null,{ "da a-clip-pa h-nav ": rue, "className ": "WXQxba_overlayNav heme-sla e ", "s yle ": "$undefined "}],[ "$ ", "$L4a ",null,{}],[ "$ ", "div ",null,{ "className ": "dU5k9q_foo erLayou ", "children ":[[ "$ ", "div ",null,{ "className ": "dU5k9q_logo ", "children ":[ "$ ", "$L4b ",null,{ "href ": "/ ", "aria-label ": "An hropic home ", "children ":[[ "$ ", "svg ",null,{ "wid h ": "35 ", "heigh ": "24 ", "viewBox ": "0 0 35 24 ", "fill ": "none ", "className ": "dU5k9q_logoAbbrevia ed ", "children ":[ "$ ", "pa h ",null,{ "d ": "M-0.00143743 24L9.56656 -1.90735e-06H15.0546L24.6226 24H19.2626L17.3106 18.96H7.29456L5.34256 24H-0.00143743ZM9.02256 14.496H15.5826L12.3026 6.064L9.02256 14.496ZM29.0386 24L19.4706 -1.90735e-06H24.7186L34.2866 24H29.0386Z ", "fill ": "curren Color "}]}],[ "$ ", "svg ",null,{ "className ": "dU5k9q_logoWordmark ", "wid h ": "570 ", "heigh ": "64 ", "viewBox ": "0 0 570 64 ", "fill ": "none ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "An hropic ", "children ":[[ "$ ", "pa h ",null,{ "d ": "M139.492 12.9945H160.265V62.9392H173.525V12.9945H194.298V1.06077H139.492V12.9945Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M116.066 44.3757L88.221 1.06077H73.1934V62.9392H86.011V19.6243L113.856 62.9392H128.884V1.06077H116.066V44.3757Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M247.337 25.7238H218.166V1.06077H204.906V62.9392H218.166V37.6575H247.337V62.9392H260.597V1.06077H247.337V25.7238Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M24.663 1.06077L0 62.9392H13.7901L18.834 49.9447H44.6365L49.6796 62.9392H63.4696L38.8066 1.06077H24.663ZM23.2946 38.453L31.7348 16.7072L40.175 38.453H23.2946Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M370.475 0C352.619 0 339.978 13.2597 339.978 32.0884C339.978 50.7403 352.619 64 370.475 64C388.243 64 400.796 50.7403 400.796 32.0884C400.796 13.2597 388.243 0 370.475 0ZM370.475 51.6243C360.044 51.6243 353.68 44.1989 353.68 32.0884C353.68 19.8011 360.044 12.3757 370.475 12.3757C380.818 12.3757 387.094 19.8011 387.094 32.0884C387.094 44.1989 380.818 51.6243 370.475 51.6243Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M555.845 42.1657C553.547 48.1768 548.95 51.6243 542.674 51.6243C532.243 51.6243 525.878 44.1989 525.878 32.0884C525.878 19.8011 532.243 12.3757 542.674 12.3757C548.95 12.3757 553.547 15.8232 555.845 21.8343H569.901C566.453 8.57459 556.11 0 542.674 0C524.818 0 512.177 13.2597 512.177 32.0884C512.177 50.7403 524.818 64 542.674 64C556.199 64 566.541 55.337 569.989 42.1657H555.845Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M471.337 1.06077L496 62.9392H509.525L484.862 1.06077H471.337Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M443.403 1.06077H413.171V62.9392H426.431V40.4862H443.403C457.459 40.4862 466.033 33.0608 466.033 20.7735C466.033 8.48619 457.459 1.06077 443.403 1.06077ZM442.784 28.5525H426.431V12.9945H442.784C449.326 12.9945 452.773 15.6464 452.773 20.7735C452.773 25.9006 449.326 28.5525 442.784 28.5525Z ", "fill ": "curren Color "}],[ "$ ", "pa h ",null,{ "d ": "M329.812 19.8895C329.812 8.22099 321.238 1.06077 307.182 1.06077H276.95V62.9392H290.21V38.7182H304.971L318.232 62.9392H332.906L318.223 36.8734C325.593 34.0402 329.812 28.0743 329.812 19.8895ZM290.21 12.9945H306.564C313.105 12.9945 316.552 15.3812 316.552 19.8895C316.552 24.3978 313.105 26.7845 306.564 26.7845H290.21V12.9945Z ", "fill ": "curren Color "}]]}]]}]}],[ "$ ", "div ",null,{ "className ": "dU5k9q_main ", "children ":[ "$ ", "$L4c ",null,{ "className ": "dU5k9q_sec ions ", "children ":[[ "$ ", "$L4d ", "a37fc8514b0e ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Research "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ": "$L51 "}]}]]}]}], "$L52 "]}], "$L53 ", "$L54 ", "$L55 ", "$L56 ", "$L57 ", "$L58 ", "$L59 ", "$L5a "]}]}], "$L5b ", "$L5c "]}]]}]\n"])
+
+self.__nex _f.push([1,"5d:I[166930,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "AccordionPanel "]\n5e:I[678671,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n5f: "PrivacyChoicesBu on "\n60:I[75267,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "$5f "]\n61:I[642847,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n62:I[626656,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "defaul "]\n63:I[645533,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "IconYou ube "]\n64:I[645533,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "IconX "]\n65:I[645533,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 "], "IconLinkedIn "]\n51:[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]\n"])
+
+self.__nex _f.push([1,"52:[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "425b3b6b7a4d ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Research ", "excerp ": "$undefined ", "href ": "/research "}]}],[ "$ ", "li ", "b057d46bb6cf ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Alignmen ", "excerp ": "$undefined ", "href ": "/research/ eam/alignmen "}]}],[ "$ ", "li ", "f157965fdd25 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "In erpre abili y ", "excerp ": "$undefined ", "href ": "/research/ eam/in erpre abili y "}]}],[ "$ ", "li ", "3d652fadc860 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Engineering ", "excerp ": "$undefined ", "href ": "/engineering "}]}],[ "$ ", "li ", "1cea5520f5e6 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Science ", "excerp ": "$undefined ", "href ": "/science "}]}],[ "$ ", "li ", "00cd02185750 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "The An hropic Ins i u e ", "excerp ": "$undefined ", "href ": "/ins i u e "}]}],[ "$ ", "li ", "eacdb7af8b0b ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Economics ", "excerp ": "$undefined ", "href ": "/research/ eam/economics "}]}],[ "$ ", "li ", "e5d2c5369a7a ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Fron ier Red Team ", "excerp ": "$undefined ", "href ": "/research/ eam/fron ier-red- eam "}]}],[ "$ ", "li ", "dc17e4747480 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Socie al Impac s ", "excerp ": "$undefined ", "href ": "/research/ eam/socie al-impac s "}]}]]}]}]\n"])
+
+self.__nex _f.push([1,"53:[ "$ ", "$L4d ", "b1c2d3e4f501 ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Policy "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "overview ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Overview ", "excerp ": "$undefined ", "href ": "/policy "}]}],[ "$ ", "li ", "aiExponen ial ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Policy on he AI Exponen ial ", "excerp ": "$undefined ", "href ": "/policy-on- he-ai-exponen ial "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"54:[ "$ ", "$L4d ", "b1c2d3e4f502 ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Commi men s "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "cons i u ion ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude’s Cons i u ion ", "excerp ": "$undefined ", "href ": "/cons i u ion "}]}],[ "$ ", "li ", "beneficialDeploymen s ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Beneficial Deploymen s ", "excerp ": "$undefined ", "href ": "/beneficial-deploymen s "}]}],[ "$ ", "li ", "rsp ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Responsible Scaling Policy ", "excerp ": "$undefined ", "href ": "/responsible-scaling-policy "}]}],[ "$ ", "li ", "fron ierSafe yRoadmap ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Fron ier Safe y Roadmap ", "excerp ": "$undefined ", "href ": "/responsible-scaling-policy/roadmap "}]}],[ "$ ", "li ", " ransparency ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Transparency ", "excerp ": "$undefined ", "href ": "/ ransparency "}]}],[ "$ ", "li ", " hrea In elligence ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Threa In elligence ", "excerp ": "$undefined ", "href ": "/ hrea -in elligence "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"55:[ "$ ", "$L4d ", "36c16b825f48 ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Company "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "ddda2c0403e9 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Abou us ", "excerp ": "$undefined ", "href ": "/company "}]}],[ "$ ", "li ", "ada58b947b0b ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Leadership ", "excerp ": "$undefined ", "href ": "/company/leadership "}]}],[ "$ ", "li ", "75fefe6a6b8e ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Public benefi repor ", "excerp ": "$undefined ", "href ": "/public-benefi -repor "}]}],[ "$ ", "li ", "c0570e125a02 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Cus omers ", "excerp ": "$undefined ", "href ": "h ps://claude.com/cus omers "}]}],[ "$ ", "li ", "95499f2cdee3 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "News ", "excerp ": "$undefined ", "href ": "/news "}]}],[ "$ ", "li ", "d1454e182939 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Inves or rela ions ", "excerp ": "$undefined ", "href ": "h ps://inves or.an hropic.com/ "}]}],[ "$ ", "li ", "ccd7bae80fd0 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Careers ", "excerp ": "$undefined ", "href ": "/careers "}]}],[ "$ ", "li ", "24b9d842852b ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Policy ", "excerp ": "$undefined ", "href ": "/policy "}]}],[ "$ ", "li ", "7b06f76b370f ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Economic Fu ures ", "excerp ": "$undefined ", "href ": "/economic-fu ures "}]}],[ "$ ", "li ", "a9644ed69d5c ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude's Cons i u ion ", "excerp ": "$undefined ", "href ": "/cons i u ion "}]}],[ "$ ", "li ", "8a28cdfd8572 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Policy on he AI Exponen ial ", "excerp ": "$undefined ", "href ": "/policy-on- he-ai-exponen ial "}]}],[ "$ ", "li ", "a0ac6f7a195a ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Responsible Scaling Policy ", "excerp ": "$undefined ", "href ": "/responsible-scaling-policy "}]}],[ "$ ", "li ", "94afa9832188 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Securi y and compliance ", "excerp ": "$undefined ", "href ": "h ps:// rus .an hropic.com/ "}]}],[ "$ ", "li ", "4517a7394a42 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Transparency ", "excerp ": "$undefined ", "href ": "/ ransparency "}]}],[ "$ ", "li ", "0bbc00c9a178 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Inside An hropic ", "excerp ": "$undefined ", "href ": "/podcas "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"56:[ "$ ", "$L4d ", "3828e0ead99f ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Produc s "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "2eb3c8bff3c0 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /overview "}]}],[ "$ ", "li ", "019896bf84f4 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Code ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /claude-code "}]}],[ "$ ", "li ", "f03782aa7af4 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Code En erprise ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /claude-code/en erprise "}]}],[ "$ ", "li ", "c2dba8b47e18 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Cowork ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /cowork "}]}],[ "$ ", "li ", "ea2dd9f1ed33 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "@Claude ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc / ag "}]}],[ "$ ", "li ", "c7cf1f44f95e ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Design ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /design "}]}],[ "$ ", "li ", "8b6b4be048f3 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Due ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /claude-due "}]}],[ "$ ", "li ", "fd4360d2b525 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Science ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /claude-science "}]}],[ "$ ", "li ", "03ab6cc00817 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Securi y ", "excerp ": "$undefined ", "href ": "h ps://claude.com/produc /claude-securi y "}]}],[ "$ ", "li ", "1646ee221928 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude for Chrome ", "excerp ": "$undefined ", "href ": "h ps://claude.com/claude-for-chrome "}]}],[ "$ ", "li ", "543d57485889 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude for Microsof 365 ", "excerp ": "$undefined ", "href ": "h ps://claude.com/claude-for-microsof -365 "}]}],[ "$ ", "li ", "da6d1cadaf30 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Skills ", "excerp ": "$undefined ", "href ": "h ps://claude.com/skills "}]}],[ "$ ", "li ", "9b273e667a91 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Pricing ", "excerp ": "$undefined ", "href ": "h ps://claude.com/pricing "}]}],[ "$ ", "li ", "daca903791f4 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Claude Pla form ", "excerp ": "$undefined ", "href ": "h ps://claude.com/pla form/api "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"57:[ "$ ", "$L4d ", "7ea0130887a6 ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Models "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "3047d6078aa3 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "My hos ", "excerp ": "$undefined ", "href ": "/claude/my hos "}]}],[ "$ ", "li ", "59be6b557375 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Fable ", "excerp ": "$undefined ", "href ": "/claude/fable "}]}],[ "$ ", "li ", "7943ec60c5fa ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Opus ", "excerp ": "$undefined ", "href ": "/claude/opus "}]}],[ "$ ", "li ", "d4b6b7eea2d7 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Sonne ", "excerp ": "$undefined ", "href ": "/claude/sonne "}]}],[ "$ ", "li ", "0e330b84e1fb ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Haiku ", "excerp ": "$undefined ", "href ": "/claude/haiku "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"58:[ "$ ", "$L4d ", "a1d6f557384d ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Solu ions "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "69ed8fd67e49 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "AI agen s ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/agen s "}]}],[ "$ ", "li ", "47e081170c43 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Code moderniza ion ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/code-moderniza ion "}]}],[ "$ ", "li ", "84c155cbe14e ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Coding ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/coding "}]}],[ "$ ", "li ", "768e6bc8fbbe ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Cus omer suppor ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/cus omer-suppor "}]}],[ "$ ", "li ", "27936d225265 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Cybersecuri y ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/cybersecuri y "}]}],[ "$ ", "li ", "47730ecff611 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "En erprise ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/en erprise "}]}],[ "$ ", "li ", "417f8e7741a1 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Financial advisors ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/financial-advisors "}]}],[ "$ ", "li ", "913adecdaa9a ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Financial services ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/financial-services "}]}],[ "$ ", "li ", "4e8e983019cd ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Governmen ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/governmen "}]}],[ "$ ", "li ", "37b07476da3e ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Heal hcare ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/heal hcare "}]}],[ "$ ", "li ", "e1c25a67608b ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Higher educa ion ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/educa ion "}]}],[ "$ ", "li ", "f150acc16562 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "K-12 eachers ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/ eachers "}]}],[ "$ ", "li ", "521b84bce9ac ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Legal ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/legal "}]}],[ "$ ", "li ", "3011ece54768 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Life sciences ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/life-sciences "}]}],[ "$ ", "li ", "3a1c379eaab6 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Managed Agen s ", "excerp ": "$undefined ", "href ": "h ps://claude.com/pla form/claude-managed-agen s "}]}],[ "$ ", "li ", "73c1729b7d79 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Nonprofi s ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/nonprofi s "}]}],[ "$ ", "li ", "e79ec921f93c ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Small business ", "excerp ": "$undefined ", "href ": "h ps://claude.com/solu ions/small-business "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"59:[ "$ ", "$L4d ", "6d4642d726ed ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Help and securi y "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "898762dec5fb ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Availabili y ", "excerp ": "$undefined ", "href ": "/legal/suppor ed-regions "}]}],[ "$ ", "li ", "bf3d1ab803aa ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Check files ", "excerp ": "$undefined ", "href ": "h ps://claude.com/check-files "}]}],[ "$ ", "li ", "5c4db185d799 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Regional compliance ", "excerp ": "$undefined ", "href ": "h ps://claude.com/regional-compliance "}]}],[ "$ ", "li ", "53c5f0a4698f ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Repor abuse ", "excerp ": "$undefined ", "href ": "h ps://claude.com/form/an hropic-con en -repor ing "}]}],[ "$ ", "li ", "46d072d2229e ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "S a us ", "excerp ": "$undefined ", "href ": "h ps://s a us.claude.com/ "}]}],[ "$ ", "li ", "2d4b4b27c7b0 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Suppor cen er ", "excerp ": "$undefined ", "href ": "h ps://suppor .claude.com/en/ "}]}],[ "$ ", "li ", "c6eacaec6120 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Securi y and compliance ", "excerp ": "$undefined ", "href ": "h ps:// rus .an hropic.com/ "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"5a:[ "$ ", "$L4d ", "caee0266e006 ",{ "className ": "dU5k9q_accordionI em ", "children ":[[ "$ ", "$L4e ",null,{ "children ":[ "$ ", "$L50 ",null,{ "className ": "dU5k9q_ rigger ", "children ":[[ "$ ", "span ",null,{ "className ": "dU5k9q_ riggerTex ", "children ": "Terms and policies "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_icon ", "s yle ":{ "wid h ":20, "heigh ":20, "display ": "flex ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er ", "flexShrink ":0}, "children ":[ "$ ", "svg ",null,{ "wid h ":20, "heigh ":20, "viewBox ": "0 0 20 20 ", "fill ": "curren Color ", "xmlns ": "h p://www.w3.org/2000/svg ", "aria-label ": "$undefined ", "aria-hidden ": rue, "children ":[ "$ ", "pa h ",null,{ "d ": "M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z "}]}]}]]}]}],[ "$ ", "$L5d ",null,{ "className ": "dU5k9q_panel ", "children ":[ "$ ", "ul ",null,{ "className ": "dU5k9q_subsec ions ", "children ":[[ "$ ", "li ", "1e3e6a43be66 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L60 ",null,{ "className ": "body-4 aga e "}]}],[ "$ ", "li ", "ea0ac8fd580b ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Legal cen er ", "excerp ": "$undefined ", "href ": "/legal "}]}],[ "$ ", "li ", "38410bd65a01 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Privacy policy ", "excerp ": "$undefined ", "href ": "/legal/privacy "}]}],[ "$ ", "li ", "7fcd17aa7fd4 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Responsible disclosure policy ", "excerp ": "$undefined ", "href ": "/responsible-disclosure-policy "}]}],[ "$ ", "li ", "1d3df5630a7c ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Terms of service: Commercial ", "excerp ": "$undefined ", "href ": "/legal/commercial- erms "}]}],[ "$ ", "li ", "67b1b20ff244 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Terms of service: Consumer ", "excerp ": "$undefined ", "href ": "/legal/consumer- erms "}]}],[ "$ ", "li ", "5765b9ded112 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Terms of service: US K-12 ", "excerp ": "$undefined ", "href ": "/legal/k12- erms "}]}],[ "$ ", "li ", "4b4acdc80488 ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Consumer heal h da a privacy policy ", "excerp ": "$undefined ", "href ": "/legal/consumer-heal h-da a-privacy-policy "}]}],[ "$ ", "li ", "bc47c7c7d78e ",{ "className ": "dU5k9q_subsec ion ", "children ":[ "$ ", "$L5e ",null,{ " i le ": "Usage policy ", "excerp ": "$undefined ", "href ": "/legal/aup "}]}]]}]}]]}]\n"])
+
+self.__nex _f.push([1,"5b:[ "$ ", "div ",null,{ "className ": "dU5k9q_copySec ions ", "children ":[[ "$ ", "sec ion ", "Our mission0 ",{ "className ": "$undefined ", "children ":[[ "$ ", "h3 ",null,{ "children ": "Our mission "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_copySec ionTex ", "children ":[[ "$ ", "p ", "d1ef594a938c ",{ "children ":[ "An hropic is a Public Benefi Corpora ion. Our mission is he responsible developmen and main enance of advanced AI for he long- erm benefi of humani y. "]}]]}]]}],[ "$ ", "sec ion ", "Log in1 ",{ "className ": "$undefined ", "children ":[[ "$ ", "h3 ",null,{ "children ": "Log in "}],[ "$ ", "div ",null,{ "className ": "dU5k9q_copySec ionTex ", "children ":[ "$ ", "ul ",null,{ "children ":[[ "$ ", "li ", "1a42aa0d0289 ",{ "children ":[ "$ ", "$L61 ",null,{ "in ernalLinkIcon ": rue, "href ": "h ps://claude.ai/ ", "className ": "$undefined ", "children ": "Claude.ai "}]}],[ "$ ", "li ", "fc4c7c24a145 ",{ "children ":[ "$ ", "$L61 ",null,{ "in ernalLinkIcon ": rue, "href ": "h ps://pla form.claude.com/ ", "className ": "$undefined ", "children ": "Claude console "}]}]]}]}]]}]]}]\n5c:[ "$ ", "div ",null,{ "className ": "dU5k9q_sidebar ", "children ":[ "$ ", "div ",null,{ "className ": "dU5k9q_sidebarDe ails ", "children ":[[ "$ ", "$L62 ",null,{ "copyrigh ": "© {year} An hropic PBC ", "copyrigh Eu ": "© {year} An hropic PBC. Services in he EU are provided by An hropic Ireland Limi ed. ", "curren Year ": "2026 "}],[ "$ ", "ul ",null,{ "className ": "dU5k9q_socialIcons ", "children ":[[ "$ ", "li ", "you ube ",{ "children ":[ "$ ", "a ",null,{ "href ": "h ps://www.you ube.com/@an hropic-ai ", " arge ": "_blank ", "rel ": "noopener noreferrer ", "aria-label ": "Link o An hropic's you ube accoun ", "children ":[ "$ ", "$L63 ",null,{ "wid h ":24, "heigh ":24, "fill ": "curren Color "}]}]}],null,[ "$ ", "li ", "x ",{ "children ":[ "$ ", "a ",null,{ "href ": "h ps://x.com/An hropicAI ", " arge ": "_blank ", "rel ": "noopener noreferrer ", "aria-label ": "Link o An hropic's x accoun ", "children ":[ "$ ", "$L64 ",null,{ "wid h ":24, "heigh ":24, "fill ": "curren Color "}]}]}],[ "$ ", "li ", "linkedin ",{ "children ":[ "$ ", "a ",null,{ "href ": "h ps://www.linkedin.com/company/an hropicresearch ", " arge ": "_blank ", "rel ": "noopener noreferrer ", "aria-label ": "Link o An hropic's linkedin accoun ", "children ":[ "$ ", "$L65 ",null,{ "wid h ":24, "heigh ":24, "fill ": "curren Color "}]}]}]]}]]}]}]\n"])
+
+self.__nex _f.push([1,"66:I[27201,[ "$6 "], "IconMark "]\n"])
+
+self.__nex _f.push([1,"17:[[ "$ ", " i le ", "0 ",{ "children ": "In roducing he Model Con ex Pro ocol An hropic "}],[ "$ ", "me a ", "1 ",{ "name ": "descrip ion ", "con en ": "MCP is an open s andard for connec ing AI assis an s o he sys ems where da a lives, from con en reposi ories o business ools. "}],[ "$ ", "me a ", "2 ",{ "name ": "msapplica ion-TileColor ", "con en ": "141413 "}],[ "$ ", "me a ", "3 ",{ "name ": "msapplica ion-config ", "con en ": "/browserconfig.xml "}],[ "$ ", "link ", "4 ",{ "rel ": "canonical ", "href ": "h ps://www.an hropic.com/news/model-con ex -pro ocol "}],[ "$ ", "me a ", "5 ",{ "name ": "google-si e-verifica ion ", "con en ": "BqiAW_sWOg-KrPk-Accxm6ge9d nFEyV6DB6vzVZSGs "}],[ "$ ", "me a ", "6 ",{ "proper y ": "og: i le ", "con en ": "In roducing he Model Con ex Pro ocol "}],[ "$ ", "me a ", "7 ",{ "proper y ": "og:descrip ion ", "con en ": "MCP is an open s andard for connec ing AI assis an s o he sys ems where da a lives, from con en reposi ories o business ools. "}],[ "$ ", "me a ", "8 ",{ "proper y ": "og:url ", "con en ": "h ps://www.an hropic.com/news/model-con ex -pro ocol "}],[ "$ ", "me a ", "9 ",{ "proper y ": "og:image ", "con en ": "h ps://asse s.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rec =0%2C0%2C1200%2C630 u0026w=1200 u0026h=630 u0026fi =crop "}],[ "$ ", "me a ", "10 ",{ "proper y ": "og:image:wid h ", "con en ": "1200 "}],[ "$ ", "me a ", "11 ",{ "proper y ": "og:image:heigh ", "con en ": "630 "}],[ "$ ", "me a ", "12 ",{ "proper y ": "og: ype ", "con en ": "ar icle "}],[ "$ ", "me a ", "13 ",{ "proper y ": "ar icle:published_ ime ", "con en ": "2024-11-25T00:00:00.000Z "}],[ "$ ", "me a ", "14 ",{ "proper y ": "ar icle:modified_ ime ", "con en ": "2026-10-06T18:11:42.000Z "}],[ "$ ", "me a ", "15 ",{ "name ": " wi er:card ", "con en ": "summary_large_image "}],[ "$ ", "me a ", "16 ",{ "name ": " wi er:si e ", "con en ": "@An hropicAI "}],[ "$ ", "me a ", "17 ",{ "name ": " wi er:crea or ", "con en ": "@An hropicAI "}],[ "$ ", "me a ", "18 ",{ "name ": " wi er: i le ", "con en ": "In roducing he Model Con ex Pro ocol "}],[ "$ ", "me a ", "19 ",{ "name ": " wi er:descrip ion ", "con en ": "MCP is an open s andard for connec ing AI assis an s o he sys ems where da a lives, from con en reposi ories o business ools. "}],[ "$ ", "me a ", "20 ",{ "name ": " wi er:image ", "con en ": "h ps://asse s.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rec =0%2C30%2C1200%2C600 u0026w=1200 u0026h=600 u0026fi =crop "}],[ "$ ", "me a ", "21 ",{ "name ": " wi er:image:wid h ", "con en ": "1200 "}],[ "$ ", "me a ", "22 ",{ "name ": " wi er:image:heigh ", "con en ": "600 "}],[ "$ ", "link ", "23 ",{ "rel ": "shor cu icon ", "href ": "/favicon.ico "}],[ "$ ", "link ", "24 ",{ "rel ": "icon ", "href ": "/images/icons/favicon-32x32.png "}],[ "$ ", "link ", "25 ",{ "rel ": "apple- ouch-icon ", "href ": "/images/icons/apple- ouch-icon.png "}],[ "$ ", "link ", "26 ",{ "rel ": "apple- ouch-icon ", "href ": "/images/icons/apple- ouch-icon.png ", "sizes ": "180x180 "}],[ "$ ", "link ", "27 ",{ "rel ": "mask-icon ", "href ": "/images/icons/safari-pinned- ab.svg ", "color ": "141413 "}],[ "$ ", "$L66 ", "28 ",{}]]\n"])
+
+self.__nex _f.push([1,"1a:null\n"])
+
+self.__nex _f.push([1,"67: "Ar icleFocusModeProvider "\n68:I[829197,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 ", "$2f ", "$30 ", "$31 ", "$32 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 ", "$39 ", "$3a "], "$67 "]\n69:I[372684,[ "$6 ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$22 ", "$23 ", "$24 ", "$25 ", "$26 ", "$27 ", "$28 ", "$29 ", "$2f ", "$30 ", "$31 ", "$32 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 ", "$39 ", "$3a "], "defaul "]\n"])
+
+self.__nex _f.push([1,"c:[[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "children ": "{ "@con ex ": "h ps://schema.org ", "@ ype ": "NewsAr icle ", "headline ": "In roducing he Model Con ex Pro ocol ", "descrip ion ": "MCP is an open s andard for connec ing AI assis an s o he sys ems where da a lives, from con en reposi ories o business ools. ", "da ePublished ": "2024-11-25T00:00:00.000Z ", "da eModified ": "2026-10-06T18:11:42.000Z ", "au hor ":{ "@ ype ": "Organiza ion ", "name ": "An hropic ", "url ": "h ps://www.an hropic.com "}, "publisher ":{ "@ ype ": "Organiza ion ", "name ": "An hropic ", "url ": "h ps://www.an hropic.com "}, "mainEn i yOfPage ": "h ps://www.an hropic.com/news/model-con ex -pro ocol ", "url ": "h ps://www.an hropic.com/news/model-con ex -pro ocol "} "}],[ "$ ", "$L68 ",null,{ "children ":[ "$ ", "$L69 ",null,{ "ar icle ":{ "_id ": "ar icle-69fa98f8-e1dc-479f-adaa-ff3943533c9f ", "_crea edA ": "2026-03-02T14:57:56Z ", "_rev ": "a4e9NHoLbPqKOBaA2SRmjz ", "_sys em ":{ "base ":{ "id ": "ar icle-69fa98f8-e1dc-479f-adaa-ff3943533c9f ", "rev ": "a4e9NHoLbPqKOBaA2SRm1f "}}, "_ ype ": "ar icle ", "_upda edA ": "2026-10-06T18:11:42Z ", "ar icleType ": "news ", "body ":[{ "_key ": "1373e467fc47 ", "_ ype ": "block ", "children ":[{ "_key ": "e276672dc9030 ", "_ ype ": "span ", "marks ":[], " ex ": "Today, we're open-sourcing he "},{ "_key ": "8560bc0b7bc3 ", "_ ype ": "span ", "marks ":[ "699840190301 "], " ex ": "Model Con ex Pro ocol "},{ "_key ": "455addd78f66 ", "_ ype ": "span ", "marks ":[], " ex ": " (MCP), a new s andard for connec ing AI assis an s o he sys ems where da a lives, including con en reposi ories, business ools, and developmen environmen s. I s aim is o help fron ier models produce be er, more relevan responses. "}], "markDefs ":[{ "_key ": "699840190301 ", "_ ype ": "link ", "href ": "h ps://modelcon ex pro ocol.io "}], "s yle ": "normal "},{ "_key ": "2dd231978518 ", "_ ype ": "block ", "children ":[{ "_key ": "1633972acb87 ", "_ ype ": "span ", "marks ":[], " ex ": "As AI assis an s gain mains ream adop ion, he indus ry has inves ed heavily in model capabili ies, achieving rapid advances in reasoning and quali y. Ye even he mos sophis ica ed models are cons rained by heir isola ion from da a— rapped behind informa ion silos and legacy sys ems. Every new da a source requires i s own cus om implemen a ion, making ruly connec ed sys ems difficul o scale. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "512611b41ced ", "_ ype ": "block ", "children ":[{ "_key ": "24a6cdfd3121 ", "_ ype ": "span ", "marks ":[], " ex ": "MCP addresses his challenge. I provides a universal, open s andard for connec ing AI sys ems wi h da a sources, replacing fragmen ed in egra ions wi h a single pro ocol. The resul is a simpler, more reliable way o give AI sys ems access o he da a hey need. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "7630c2466b9f ", "_ ype ": "block ", "children ":[{ "_key ": "eca7c157f43c0 ", "_ ype ": "span ", "marks ":[], " ex ": "Model Con ex Pro ocol "}], "markDefs ":[], "s yle ": "h3 "},{ "_key ": "2f6001511e9a ", "_ ype ": "block ", "children ":[{ "_key ": "37db9e73c88a0 ", "_ ype ": "span ", "marks ":[], " ex ": "The Model Con ex Pro ocol is an open s andard ha enables developers o build secure, wo-way connec ions be ween heir da a sources and AI-powered ools. The archi ec ure is s raigh forward: developers can ei her expose heir da a hrough MCP servers or build AI applica ions (MCP clien s) ha connec o hese servers. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "8607a0f09983 ", "_ ype ": "block ", "children ":[{ "_key ": "25c021e6eb61 ", "_ ype ": "span ", "marks ":[], " ex ": "Today, we're in roducing hree major componen s of he Model Con ex Pro ocol for developers: "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "79000c7fbf1a ", "_ ype ": "block ", "children ":[{ "_key ": "8d9f1d6bf9540 ", "_ ype ": "span ", "marks ":[], " ex ": "The Model Con ex Pro ocol "},{ "_key ": "8d9f1d6bf9541 ", "_ ype ": "span ", "marks ":[ "2112dd16f502 "], " ex ": "specifica ion and SDKs "}], "level ":1, "lis I em ": "bulle ", "markDefs ":[{ "_key ": "2112dd16f502 ", "_ ype ": "link ", "href ": "h ps://gi hub.com/modelcon ex pro ocol "}], "s yle ": "normal "},{ "_key ": "ac5a844b7b12 ", "_ ype ": "block ", "children ":[{ "_key ": "0306db47ed300 ", "_ ype ": "span ", "marks ":[], " ex ": "Local MCP server suppor in he "},{ "_key ": "0306db47ed301 ", "_ ype ": "span ", "marks ":[ "73d4bfb17c89 "], " ex ": "Claude Desk op apps "}], "level ":1, "lis I em ": "bulle ", "markDefs ":[{ "_key ": "73d4bfb17c89 ", "_ ype ": "link ", "href ": "h ps://claude.ai/download "}], "s yle ": "normal "},{ "_key ": "176baf47908a ", "_ ype ": "block ", "children ":[{ "_key ": "938cab3896e60 ", "_ ype ": "span ", "marks ":[], " ex ": "An "},{ "_key ": "938cab3896e61 ", "_ ype ": "span ", "marks ":[ "75136baea3fa "], " ex ": "open-source reposi ory "},{ "_key ": "938cab3896e62 ", "_ ype ": "span ", "marks ":[], " ex ": " of MCP servers "}], "level ":1, "lis I em ": "bulle ", "markDefs ":[{ "_key ": "75136baea3fa ", "_ ype ": "link ", "href ": "h ps://gi hub.com/modelcon ex pro ocol/servers "}], "s yle ": "normal "},{ "_key ": "47080d5b0713 ", "_ ype ": "block ", "children ":[{ "_key ": "8b0dae48a5ad0 ", "_ ype ": "span ", "marks ":[], " ex ": "Claude 3.5 Sonne is adep a quickly building MCP server implemen a ions, making i easy for organiza ions and individuals o rapidly connec heir mos impor an da ase s wi h a range of AI-powered ools. To help developers s ar exploring, we’re sharing pre-buil MCP servers for popular en erprise sys ems like Google Drive, Slack, Gi Hub, Gi , Pos gres, and Puppe eer. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "e5526485ba25 ", "_ ype ": "block ", "children ":[{ "_key ": "f16c917fde1c0 ", "_ ype ": "span ", "marks ":[], " ex ": "Early adop ers like Block and Apollo have in egra ed MCP in o heir sys ems, while developmen ools companies including Zed, Repli , Codeium, and Sourcegraph are working wi h MCP o enhance heir pla forms—enabling AI agen s o be er re rieve relevan informa ion o fur her unders and he con ex around a coding ask and produce more nuanced and func ional code wi h fewer a emp s. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "1299ddce9e9f ", "_ ype ": "block ", "children ":[{ "_key ": "48fc032898ae ", "_ ype ": "span ", "marks ":[], " ex ": " "A Block, open source is more han a developmen model—i ’s he founda ion of our work and a commi men o crea ing echnology ha drives meaningful change and serves as a public good for all,” said Dhanji R. Prasanna, Chief Technology Officer a Block. “Open echnologies like he Model Con ex Pro ocol are he bridges ha connec AI o real-world applica ions, ensuring innova ion is accessible, ransparen , and roo ed in collabora ion. We are exci ed o par ner on a pro ocol and use i o build agen ic sys ems, which remove he burden of he mechanical so people can focus on he crea ive.” "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "76ac5393625c ", "_ ype ": "block ", "children ":[{ "_key ": "31994dd9227a ", "_ ype ": "span ", "marks ":[], " ex ": "Ins ead of main aining separa e connec ors for each da a source, developers can now build agains a s andard pro ocol. As he ecosys em ma ures, AI sys ems will main ain con ex as hey move be ween differen ools and da ase s, replacing oday's fragmen ed in egra ions wi h a more sus ainable archi ec ure. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "31770802051f ", "_ ype ": "block ", "children ":[{ "_key ": "6e36d5b03a340 ", "_ ype ": "span ", "marks ":[], " ex ": "Ge ing s ar ed "}], "markDefs ":[], "s yle ": "h3 "},{ "_key ": "0ad021ac51ab ", "_ ype ": "block ", "children ":[{ "_key ": "be67d157ce160 ", "_ ype ": "span ", "marks ":[], " ex ": "Developers can s ar building and es ing MCP connec ors oday. All "},{ "_key ": "032741a2335e ", "_ ype ": "span ", "marks ":[ "0212184e121d "], " ex ": "Claude.ai "},{ "_key ": "7b3e35de7bb5 ", "_ ype ": "span ", "marks ":[], " ex ": " plans suppor connec ing MCP servers o he Claude Desk op app. "}], "markDefs ":[{ "_key ": "0212184e121d ", "_ ype ": "link ", "href ": "h p://claude.ai/ "}], "s yle ": "normal "},{ "_key ": "b228a9cbf4d8 ", "_ ype ": "block ", "children ":[{ "_key ": "6d2a9316b12c ", "_ ype ": "span ", "marks ":[], " ex ": "Claude for Work cus omers can begin es ing MCP servers locally, connec ing Claude o in ernal sys ems and da ase s. We'll soon provide developer oolki s for deploying remo e produc ion MCP servers ha can serve your en ire Claude for Work organiza ion. "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "df7e996e1785 ", "_ ype ": "block ", "children ":[{ "_key ": "1887047aad1b0 ", "_ ype ": "span ", "marks ":[], " ex ": "To s ar building: "}], "markDefs ":[], "s yle ": "normal "},{ "_key ": "d1753f07517f ", "_ ype ": "block ", "children ":[{ "_key ": "c614ad472a3d0 ", "_ ype ": "span ", "marks ":[], " ex ": "Ins all pre-buil MCP servers hrough he "},{ "_key ": "c614ad472a3d1 ", "_ ype ": "span ", "marks ":[ "7c55deeb4cc0 "], " ex ": "Claude Desk op app "}], "level ":1, "lis I em ": "bulle ", "markDefs ":[{ "_key ": "7c55deeb4cc0 ", "_ ype ": "link ", "href ": "h ps://claude.ai/download "}], "s yle ": "normal "},{ "_key ": "bbdfd377ea6c ", "_ ype ": "block ", "children ":[{ "_key ": "78732380a6680 ", "_ ype ": "span ", "marks ":[], " ex ": "Follow our "},{ "_key ": "78732380a6681 ", "_ ype ": "span ", "marks ":[ "9aaaa1a10add "], " ex ": "quicks ar guide "},{ "_key ": "78732380a6682 ", "_ ype ": "span ", "marks ":[], " ex ": " o build your firs MCP server "}], "level ":1, "lis I em ": "bulle ", "markDefs ":[{ "_key ": "9aaaa1a10add ", "_ ype ": "link ", "href ": "h ps://modelcon ex pro ocol.io/quicks ar "}], "s yle ": "normal "},{ "_key ": "8fdf32ded2ca ", "_ ype ": "block ", "children ":[{ "_key ": "82b1c6eeac2e0 ", "_ ype ": "span ", "marks ":[], " ex ": "Con ribu e o our "},{ "_key ": "82b1c6eeac2e1 ", "_ ype ": "span ", "marks ":[ "5d977720726d "], " ex ": "open-source reposi ories "},{ "_key ": "82b1c6eeac2e2 ", "_ ype ": "span ", "marks ":[], " ex ": " of connec ors and implemen a ions "}], "level ":1, "lis I em ": "bulle ", "markDefs ":[{ "_key ": "5d977720726d ", "_ ype ": "link ", "href ": "h ps://gi hub.com/modelcon ex pro ocol "}], "s yle ": "normal "},{ "_key ": "c977db724e8a ", "_ ype ": "block ", "children ":[{ "_key ": "9101c2d17af20 ", "_ ype ": "span ", "marks ":[], " ex ": "An open communi y "}], "markDefs ":[], "s yle ": "h3 "},{ "_key ": "e672d361ab0f ", "_ ype ": "block ", "children ":[{ "_key ": "2ead0a2e0c3d ", "_ ype ": "span ", "marks ":[], " ex ": "MCP was crea ed a An hropic by David Soria Parra and Jus in Spahr-Summers. We’re commi ed o building MCP as a collabora ive, open-source projec and ecosys em, and we’re eager o hear your feedback. Whe her you’re an AI ool developer, an en erprise looking o leverage exis ing da a, or an early adop er exploring he fron ier, we invi e you o build he fu ure of con ex -aware AI oge her. "}], "markDefs ":[], "s yle ": "normal "}], "impor edFrom ":{ "impor edA ": "2026-09-28T03:21:25.453Z ", "pos Id ": "69fa98f8-e1dc-479f-adaa-ff3943533c9f ", "pos Rev ": "bWmVChvE2ZDieGHfjl7BLs "}, "me a ":{ "robo sIndexable ": rue, "seoDescrip ion ": "MCP is an open s andard for connec ing AI assis an s o he sys ems where da a lives, from con en reposi ories o business ools. ", "seoTi le ": "In roducing he Model Con ex Pro ocol ", "socialImage ":null, "socialVideo ":null, "sani yDocumen ":{ "_id ": "ar icle-69fa98f8-e1dc-479f-adaa-ff3943533c9f ", "_ ype ": "ar icle "}}, "newsCa egories ":[ "produc "], "publishedOn ": "2024-11-25 ", "slug ":{ "_ ype ": "slug ", "curren ": "model-con ex -pro ocol "}, " i le ": "In roducing he Model Con ex Pro ocol ", "linkedUrl ":null, "foo no esBody ":null, "showShareMe a ":null, "hideHero ":null, "cardImage ":null, "c a ":null, "workingPaperNumber ":null, "hero ":null, "doorShareImage ":{ "descrip ion ":null, "url ": "h ps://asse s.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg ", "forma Crops ":[{ "forma ": "openGraph ", "rec ": "0,0,1200,630 ", "wid h ":1200, "heigh ":630},{ "forma ": "x ", "rec ": "0,30,1200,600 ", "wid h ":1200, "heigh ":600}]}, "heroVideo ":null, " eams ":null, "acknowledgmen s ":null, "au hors ":[], " ags ":[{ "name ": "Model Con ex Pro ocol ", " opic ": "claude "},{ "name ": "Open source ", " opic ": "an hropic "},{ "name ": "Tool use ", " opic ": "claude "},{ "name ": "Claude apps ", " opic ": "claude "},{ "name ": "Par nerships ", " opic ": "an hropic "}]}, "cons ella ionPanel ":{ "cons ella ionDa a ":{ "ar icles ":[{ "_id ": "ar icle-69fa98f8-e1dc-479f-adaa-ff3943533c9f "},{ "_id ": "ar icle-75746f32-3cff-42bc-aeba-5687cca1473d "},{ "_id ": "ar icle-3e1e4464-f513-48ca-bee0-f78ea25596a0 "},{ "_id ": "ar icle-8762c760-0e9e-4373-8abb-85a24bb71ccb "},{ "_id ": "ar icle-32c21a59-04ca-4a61-9c5c-ca173efef86b "}], "connec ions ":[{ "fromIndex ":0, " oIndex ":1, "similari y ":0.67},{ "fromIndex ":0, " oIndex ":2, "similari y ":0.67},{ "fromIndex ":0, " oIndex ":4, "similari y ":0.67},{ "fromIndex ":1, " oIndex ":2, "similari y ":0.67},{ "fromIndex ":1, " oIndex ":3, "similari y ":0.43},{ "fromIndex ":2, " oIndex ":4, "similari y ":0.43},{ "fromIndex ":3, " oIndex ":4, "similari y ":0.25}]}, "cards ":[{ "ar icleId ": "ar icle-75746f32-3cff-42bc-aeba-5687cca1473d ", "eyebrow ":[ "Produc ", "Apr 28, 2026 "], " ex ": "Claude for Crea ive Work ", "linkHref ": "/news/claude-for-crea ive-work "},{ "ar icleId ": "ar icle-3e1e4464-f513-48ca-bee0-f78ea25596a0 ", "eyebrow ":[ "Announcemen s ", "Dec 9, 2025 "], " ex ": "Dona ing he Model Con ex Pro ocol and es ablishing he Agen ic AI Founda ion ", "linkHref ": "/news/dona ing- he-model-con ex -pro ocol-and-es ablishing-of- he-agen ic-ai-founda ion "},{ "ar icleId ": "ar icle-8762c760-0e9e-4373-8abb-85a24bb71ccb ", "eyebrow ":[ "Produc ", "Jul 9, 2025 "], " ex ": "Advancing Claude for Educa ion ", "linkHref ": "/news/advancing-claude-for-educa ion "},{ "ar icleId ": "ar icle-32c21a59-04ca-4a61-9c5c-ca173efef86b ", "eyebrow ":[ "Engineering ", "Jun 26, 2025 "], " ex ": "Desk op Ex ensions: One-click MCP server ins alla ion for Claude Desk op ", "linkHref ": "/research/desk op-ex ensions "},{ "ar icleId ": "ar icle-69fa98f8-e1dc-479f-adaa-ff3943533c9f ", "eyebrow ": "Curren ly viewing ", " ex ": "In roducing he Model Con ex Pro ocol ", "linkHref ": "/news/model-con ex -pro ocol "}], "c a ":{ "href ": "/search? opic=model-con ex -pro ocol ", " ex ": "View more "}, "curren Ar icleId ": "ar icle-69fa98f8-e1dc-479f-adaa-ff3943533c9f "}, "missionPillar ": "$undefined "}]}]]\n"])

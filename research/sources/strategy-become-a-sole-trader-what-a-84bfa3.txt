@@ -1,0 +1,2214 @@
+Become a sole rader: Wha a sole rader is - GOV.UK
+
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "Ar icle",
+ "mainEn i yOfPage": {
+ "@ ype": "WebPage",
+ "@id": "h ps://www.gov.uk/become-sole- rader"
+ },
+ "name": "Become a sole rader",
+ "da ePublished": "2012-07-03T16:58:57+01:00",
+ "da eModified": "2015-02-09T16:27:17+00:00",
+ " ex ": "Become a sole rader wi h HM Revenue and Cus oms - your legal responsibili ies if you run a business as a self-employed sole rader. ",
+ "publisher": {
+ "@ ype": "Organiza ion",
+ "name": "GOV.UK",
+ "url": "h ps://www.gov.uk",
+ "logo": {
+ "@ ype": "ImageObjec ",
+ "url": "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-logo-b8553f688131fad665e52a8c2df7633f9cd1c0fffb9f69703cc68c728e7b3b74.png"
+ }
+ },
+ "image": [
+ "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
+ "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-4x3-194fde4197f00e669f6f52c182df2ed707bfb2024c9ef39f7a2ed20da62b90eb.png",
+ "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-16x9-30e6c0e035636ee6b9dc72ae254bcd4a925182805afe7c5b7170cf2394894b28.png"
+ ],
+ "au hor": {
+ "@ ype": "Organiza ion",
+ "name": "Governmen Digi al Service",
+ "url": "h ps://www.gov.uk/governmen /organisa ions/governmen -digi al-service"
+ },
+ "isPar Of": [
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "Crea iveWork",
+ "sameAs": "h ps://www.gov.uk/governmen /collec ions/self-employmen -de ailed-informa ion"
+ }
+ ],
+ "abou ": [
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "Thing",
+ "sameAs": "h ps://www.gov.uk/employmen /self-employed"
+ }
+ ],
+ "headLine": "Become a sole rader",
+ "descrip ion": "Become a sole rader wi h HM Revenue and Cus oms - your legal responsibili ies if you run a business as a self-employed sole rader. ",
+ "ar icleBody": " u003cp u003eA sole rader is a ype of business. I ’s he simples business s ruc ure o se up and keep records for. u003c/p u003e\nu003cp u003eAs a sole rader you: u003c/p u003e\nu003cul u003e\nu003cli u003ework for yourself u003c/li u003e\nu003cli u003eare classed as self-employed u003c/li u003e\nu003cli u003emake all he business decisions u003c/li u003e\nu003c/ul u003e\nu003cdiv role= "no e " aria-label= "Informa ion " class= "applica ion-no ice info-no ice " u003e\nu003cp u003eThere are o her ways o u003ca href= "/se -up-business " u003ese up a business u003c/a u003e. u003c/p u003e\nu003c/div u003e\nu003cp u003eYou can be a sole rader as your only job or be employed and self-employed a he same ime. u003c/p u003e\nu003cp u003eMos people se up as a sole rader when firs s ar ing ou as a business. u003c/p u003e\nu003cdiv role= "no e " aria-label= "Informa ion " class= "applica ion-no ice info-no ice " u003e\nu003cp u003eThis guide is also available u003ca href= "/dod-yn-unig-fasnachwr " u003ein Welsh (Cymraeg) u003c/a u003e. u003c/p u003e\nu003c/div u003e\nu003ch2 id= "sole- rader-responsibili ies " u003eSole rader responsibili ies u003c/h2 u003e\nu003cp u003eYou’ll have some legal, financial and o her responsibili ies when running a sole rader business. u003c/p u003e\nu003ch3 id= "legal-risks-or-liabili y " u003eLegal risks or ‘liabili y’ u003c/h3 u003e\nu003cp u003eSole rader businesses have ‘unlimi ed liabili y’ which means owners are personally responsible for all of he deb s of he business. If some hing goes wrong, you will have less pro ec ion. You may be able o ge more pro ec ion wi h  u003ca rel= "ex ernal " href= "h ps://www.abi.org.uk/produc s-and-issues/choosing- he-righ -insurance/business-insurance/ " u003ebusiness insurance u003c/a u003e. u003c/p u003e\nu003ch3 id= "finances " u003eFinances u003c/h3 u003e\nu003cp u003eYou keep all he profi s af er paying ax. u003c/p u003e\nu003ch3 id= "naming-your-business " u003eNaming your business u003c/h3 u003e\nu003cp u003eAs soon as you s ar working for yourself you should u003ca href= "/become-sole- rader/choose-your-business-name " u003echoose your business name u003c/a u003e - you can choose a rading name or use your own name. u003c/p u003e\nu003ch3 id= "keeping-records-and-accoun s " u003eKeeping records and accoun s u003c/h3 u003e\nu003cp u003eWhen you s ar rading you mus u003ca href= "/self-employed-records " u003ekeep records u003c/a u003e. This will help you work ou your profi or loss for your Self Assessmen ax re urn. u003c/p u003e\nu003ch3 id= "regis ering-as-a-sole- rader " u003eRegis ering as a sole rader u003c/h3 u003e\nu003cp u003eYou can s ar rading s raigh away wi hou regis ering. However, you mus u003ca href= "/become-sole- rader/regis er-sole- rader " u003eregis er for Self Assessmen as a sole rader u003c/a u003e if you earn more han £1,000 in a ax year (from 6 April o 5 April). You can choose o regis er earlier. u003c/p u003e\nu003cp u003eAf er you’ve regis ered you will need o submi   u003ca href= "/self-assessmen - ax-re urns " u003eSelf Assessmen ax re urns u003c/a u003e. u003c/p u003e\nu003ch3 id= " axes " u003eTaxes u003c/h3 u003e\nu003cp u003eWhen you submi your Self Assessmen ax re urn HM Revenue and Cus oms ( u003cabbr i le= "HM Revenue and Cus oms " u003eHMRC u003c/abbr u003e) will work ou if you need o pay  u003ca href= "/income- ax " u003eIncome Tax u003c/a u003e and u003ca href= "/na ional-insurance " u003eNa ional Insurance con ribu ions u003c/a u003e based on your profi s. u003c/p u003e\nu003cp u003eYou need o u003ca href= "/regis er-for-va " u003eregis er for u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e u003c/a u003e if you mee he requiremen s. You can choose o regis er before you mee he requiremen s if you wan o u003ca href= "/charge-reclaim-record-va /reclaim-va -business-expenses " u003ereclaim u003cabbr i le= "Value Added Tax " u003eVAT u003c/abbr u003e on business expenses u003c/a u003e. u003c/p u003e\nu003cp u003eThere may be o her axes you need o regis er for depending on wha you do. u003ca href= "/guidance/check-wha - axes-may-apply- o-you-as-a-sole- rader " u003eCheck wha axes may apply o you as a sole rader u003c/a u003e. u003c/p u003e\nu003cp u003eFind ou abou u003ca href= "/governmen /collec ions/allowances-expenses-and-reliefs-when-you-run-a-business " u003e ax reliefs for sole raders u003c/a u003e o reduce your ax bill. u003c/p u003e\nu003ch3 id= "rules-for-your- ype-of-business " u003eRules for your ype of business u003c/h3 u003e\nu003cp u003eYou may have o her responsibili ies depending on wha your business does. u003c/p u003e\nu003cp u003eCheck if you need: u003c/p u003e\nu003cul u003e\nu003cli u003e\nu003ca href= "/licence-finder " u003elicences or permi s u003c/a u003e, for example o play music, sell food or o rade in he s ree u003c/li u003e\nu003cli u003e u003ca rel= "ex ernal " href= "h ps://www.abi.org.uk/produc s-and-issues/choosing- he-righ -insurance/business-insurance/ " u003ebusiness insurance u003c/a u003e u003c/li u003e\nu003c/ul u003e\nu003cp u003eThere are also rules you mus follow if you: u003c/p u003e\nu003cul u003e\nu003cli u003e u003ca href= "/online-and-dis ance-selling-for-businesses/online-selling " u003esell goods online u003c/a u003e u003c/li u003e\nu003cli u003e\nu003ca href= "/s ar ing- o-impor " u003ebuy goods from abroad u003c/a u003e or  u003ca href= "/s ar ing- o-expor " u003esell goods abroad u003c/a u003e\nu003c/li u003e\nu003cli u003e u003ca href= "/da a-pro ec ion-your-business " u003es ore or use personal informa ion u003c/a u003e u003c/li u003e\nu003c/ul u003e\nu003cp u003eYou may need o ge a criminal record check if working wi h pro ec ed groups, like children or vulnerable adul s. There are differen ways o ge : u003c/p u003e\nu003cul u003e\nu003cli u003e u003ca href= "/governmen /collec ions/dbs-checks-de ailed-guidance " u003ecriminal record checks in England and Wales u003c/a u003e u003c/li u003e\nu003cli u003e u003ca rel= "ex ernal " href= "h ps://www.mygov.sco /disclosure-levels " u003ecriminal record checks in Sco land u003c/a u003e u003c/li u003e\nu003cli u003e u003ca rel= "ex ernal " href= "h p://www.nidirec .gov.uk/ar icles/ ypes-accessni-checks " u003ecriminal record checks in Nor hern Ireland u003c/a u003e u003c/li u003e\nu003c/ul u003e\nu003ch3 id= "where-you-work " u003eWhere you work u003c/h3 u003e\nu003cp u003eCheck wha your responsibili ies are if you: u003c/p u003e\nu003cul u003e\nu003cli u003e u003ca href= "/run-business-from-home " u003erun your business from home u003c/a u003e u003c/li u003e\nu003cli u003e u003ca href= "/ren ing-business-proper y- enan -responsibili ies " u003eren somewhere o run your business from u003c/a u003e u003c/li u003e\nu003c/ul u003e\nu003cp u003eIf you ren or buy a proper y, you may have o pay  u003ca href= "/in roduc ion- o-business-ra es " u003ebusiness ra es u003c/a u003e. Small businesses can  u003ca href= "/apply-for-business-ra e-relief/small-business-ra e-relief " u003eapply for a discoun on business ra es u003c/a u003e and some may pay no hing. u003c/p u003e\nu003cp u003e u003ca href= "/expenses-if-youre-self-employed " u003eCheck if you can claim office, proper y and equipmen as expenses u003c/a u003e. u003c/p u003e\nu003ch3 id= " aking-on-people- o-help " u003eTaking on people o help u003c/h3 u003e\nu003cp u003eThere are  u003ca href= "/ge -ready- o-employ-someone " u003e hings you’ll need o do if you ake on your own employees u003c/a u003e. You’ll have more responsibili ies, including: u003c/p u003e\nu003cul u003e\nu003cli u003erunning payroll u003c/li u003e\nu003cli u003epaying for heir Na ional Insurance - bu you can  u003ca href= "/claim-employmen -allowance " u003eclaim an allowance o reduce your bill u003c/a u003e\nu003c/li u003e\nu003cli u003eproviding workplace pensions o eligible s aff u003c/li u003e\nu003c/ul u003e\nu003cp u003eIf you ake on  u003ca href= "/con rac - ypes-and-employer-responsibili ies/agency-s aff " u003eagency workers u003c/a u003e or  u003ca href= "/con rac - ypes-and-employer-responsibili ies/freelancers-consul an s-and-con rac ors " u003efreelancers u003c/a u003e you have some responsibili ies, for example heir heal h and safe y. u003c/p u003e\nu003ch2 id= "help-and-suppor " u003eHelp and suppor u003c/h2 u003e\nu003cp u003eYou can  u003ca href= "/business-help " u003ege help wi h se ing up your business u003c/a u003e. u003c/p u003e\n"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+//
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Cookies on GOV.UK
+
+ 
+
+ 
+
+We use some essen ial cookies o make his websi e work.
+
+We’d like o se addi ional cookies o unders and how you use GOV.UK, remember your se ings and improve governmen services.
+
+We also use cookies se by o her si es o help us deliver con en from heir services.
+
+
+ 
+You have accep ed addi ional cookies. 
+You can 
+change your cookie se ings
+ a any ime.
+
+
+ 
+You have rejec ed addi ional cookies. 
+You can 
+change your cookie se ings
+ a any ime.
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Accep addi ional cookies
+
+
+
+ 
+
+ 
+Rejec addi ional cookies
+
+
+
+ 
+View cookies
+
+ 
+
+ 
+
+ 
+
+ Hide cookie message
+ 
+
+ 
+
+ 
+
+
+
+ 
+Skip o main con en 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+GOV.UK
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+ Naviga ion menu
+ 
+
+
+
+ 
+
+ 
+
+ Menu
+
+
+
+ 
+
+ 
+Menu
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ Services and informa ion
+ 
+
+ 
+
+ 
+
+ 
+Benefi s
+
+ 
+ 
+
+ 
+
+ 
+Bir hs, dea h, marriages and care
+
+ 
+ 
+
+ 
+
+ 
+Business and self-employed
+
+ 
+ 
+
+ 
+
+ 
+Childcare and paren ing
+
+ 
+ 
+
+ 
+
+ 
+Ci izenship and living in he UK
+
+ 
+ 
+
+ 
+
+ 
+Crime, jus ice and he law
+
+ 
+ 
+
+ 
+
+ 
+Disabled people
+
+ 
+ 
+
+ 
+
+ 
+Driving and ranspor 
+
+ 
+ 
+
+ 
+
+ 
+Educa ion and learning
+
+ 
+ 
+
+ 
+
+ 
+Employing people
+
+ 
+ 
+
+ 
+
+ 
+Environmen and coun ryside
+
+ 
+ 
+
+ 
+
+ 
+Housing and local services
+
+ 
+ 
+
+ 
+
+ 
+Money and ax
+
+ 
+ 
+
+ 
+
+ 
+Passpor s, ravel and living abroad
+
+ 
+ 
+
+ 
+
+ 
+Visas and immigra ion
+
+ 
+ 
+
+ 
+
+ 
+Working, jobs and pensions
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ Governmen ac ivi y
+ 
+
+ 
+
+ 
+
+ 
+Depar men s
+
+ 
+Depar men s, agencies and public bodies
+
+ 
+
+ 
+
+ 
+News
+
+ 
+News s ories, speeches, le ers and no ices
+
+ 
+
+ 
+
+ 
+Guidance and regula ion
+
+ 
+De ailed guidance, regula ions and rules
+
+ 
+
+ 
+
+ 
+Research and s a is ics
+
+ 
+Repor s, analysis and official s a is ics
+
+ 
+
+ 
+
+ 
+Policy papers and consul a ions
+
+ 
+Consul a ions and s ra egy
+
+ 
+
+ 
+
+ 
+Transparency
+
+ 
+Da a, Freedom of Informa ion releases and corpora e repor s
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ Search GOV.UK
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ ×
+ 
+
+
+
+ 
+
+ 
+
+ Search GOV.UK
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Search GOV.UK
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+ 
+ 
+
+ 
+
+
+ 
+
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "BreadcrumbLis ",
+ "i emLis Elemen ": [
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 1,
+ "i em": {
+ "name": "Home",
+ "@id": "h ps://www.gov.uk/"
+ }
+ },
+ {
+ "@ ype": "Lis I em",
+ "posi ion": 2,
+ "i em": {
+ "name": "Se up as a sole rader: s ep by s ep",
+ "@id": "h ps://www.gov.uk/se -up-as-sole- rader"
+ }
+ }
+ ]
+}
+ 
+
+
+ 
+
+ 
+Par of
+
+ 
+
+ Se up as a sole rader: s ep by s ep
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ Wha a sole rader is
+
+
+
+ 
+
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ {
+ "@con ex ": "h p://schema.org",
+ "@ ype": "FAQPage",
+ "headline": "Become a sole rader",
+ "descrip ion": "Become a sole rader wi h HM Revenue and Cus oms - your legal responsibili ies if you run a business as a self-employed sole rader. ",
+ "publisher": {
+ "@ ype": "Organiza ion",
+ "name": "GOV.UK",
+ "url": "h ps://www.gov.uk",
+ "logo": {
+ "@ ype": "ImageObjec ",
+ "url": "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-logo-b8553f688131fad665e52a8c2df7633f9cd1c0fffb9f69703cc68c728e7b3b74.png"
+ }
+ },
+ "mainEn i y": [
+ {
+ "@ ype": "Ques ion",
+ "name": "Wha a sole rader is",
+ "url": "h ps://www.gov.uk/become-sole- rader",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/become-sole- rader",
+ " ex ": "
+A sole rader is a ype of business. I ’s he simples business s ruc ure o se up and keep records for.\nAs a sole rader you:\nwork for yourself\nare classed as self-employed\nmake all he business decisions\nThere are o her ways o 
+se up a business
+.\nYou can be a sole rader as your only job or be employed and self-employed a he same ime.\nMos people se up as a sole rader when firs s ar ing ou as a business.\nThis guide is also available 
+in Welsh (Cymraeg)
+.\nSole rader responsibili ies\nYou’ll have some legal, financial and o her responsibili ies when running a sole rader business.\nLegal risks or ‘liabili y’\nSole rader businesses have ‘unlimi ed liabili y’ which means owners are personally responsible for all of he deb s of he business. If some hing goes wrong, you will have less pro ec ion. You may be able o ge more pro ec ion wi h 
+business insurance
+.\nFinances\nYou keep all he profi s af er paying ax.\nNaming your business\nAs soon as you s ar working for yourself you should 
+choose your business name
+ - you can choose a rading name or use your own name.\nKeeping records and accoun s\nWhen you s ar rading you mus 
+keep records
+. This will help you work ou your profi or loss for your Self Assessmen ax re urn.\nRegis ering as a sole rader\nYou can s ar rading s raigh away wi hou regis ering. However, you mus 
+regis er for Self Assessmen as a sole rader
+ if you earn more han £1,000 in a ax year (from 6 April o 5 April). You can choose o regis er earlier.\nAf er you’ve regis ered you will need o submi  
+Self Assessmen ax re urns
+.\nTaxes\nWhen you submi your Self Assessmen ax re urn HM Revenue and Cus oms (
+HMRC
+) will work ou if you need o pay 
+Income Tax
+ and 
+Na ional Insurance con ribu ions
+ based on your profi s.\nYou need o 
+regis er for 
+VAT
+
+ if you mee he requiremen s. You can choose o regis er before you mee he requiremen s if you wan o 
+reclaim 
+VAT
+ on business expenses
+.\nThere may be o her axes you need o regis er for depending on wha you do. 
+Check wha axes may apply o you as a sole rader
+.\nFind ou abou 
+ ax reliefs for sole raders
+ o reduce your ax bill.\nRules for your ype of business\nYou may have o her responsibili ies depending on wha your business does.\nCheck if you need:\nlicences or permi s
+, for example o play music, sell food or o rade in he s ree\nbusiness insurance\nThere are also rules you mus follow if you:\nsell goods online\nbuy goods from abroad
+ or 
+sell goods abroad\ns ore or use personal informa ion\nYou may need o ge a criminal record check if working wi h pro ec ed groups, like children or vulnerable adul s. There are differen ways o ge :\ncriminal record checks in England and Wales\ncriminal record checks in Sco land\ncriminal record checks in Nor hern Ireland\nWhere you work\nCheck wha your responsibili ies are if you:\nrun your business from home\nren somewhere o run your business from\nIf you ren or buy a proper y, you may have o pay 
+business ra es
+. Small businesses can 
+apply for a discoun on business ra es
+ and some may pay no hing.\nCheck if you can claim office, proper y and equipmen as expenses
+.\nTaking on people o help\nThere are 
+ hings you’ll need o do if you ake on your own employees
+. You’ll have more responsibili ies, including:\nrunning payroll\npaying for heir Na ional Insurance - bu you can 
+claim an allowance o reduce your bill\nproviding workplace pensions o eligible s aff\nIf you ake on 
+agency workers
+ or 
+freelancers
+ you have some responsibili ies, for example heir heal h and safe y.\nHelp and suppor\nYou can 
+ge help wi h se ing up your business
+.\n"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Choose your business name",
+ "url": "h ps://www.gov.uk/become-sole- rader/choose-your-business-name",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/become-sole- rader/choose-your-business-name",
+ " ex ": "
+You can rade under your own name, or you can choose ano her name for your business.\nThis guide is also available 
+in Welsh (Cymraeg)
+.\nSole rader names mus no :\ninclude ‘limi ed’, ‘L d’, ‘limi ed liabili y par nership’, ‘LLP’, ‘public limi ed company’ or ‘plc’\nbe offensive\nbe oo similar o 
+ano her company’s rademarked name
+ (because you may have o change i if someone makes a complain )\nYou mus include your name and business name (if you have one) on official paperwork, for example invoices and le ers.\n"
+ }
+ },
+ {
+ "@ ype": "Ques ion",
+ "name": "Regis er as a sole rader",
+ "url": "h ps://www.gov.uk/become-sole- rader/regis er-sole- rader",
+ "accep edAnswer": {
+ "@ ype": "Answer",
+ "url": "h ps://www.gov.uk/become-sole- rader/regis er-sole- rader",
+ " ex ": "
+You regis er as a sole rader by regis ering for Self Assessmen .\nYou mus regis er as a sole rader if you:\nearn more han £1,000 in a ax year (from 6 April o 5 April)\nneed o prove you’re self-employed, for example o claim Tax-Free Childcare\nwan o make volun ary Class 2 Na ional Insurance paymen s o help you qualify for benefi s and S a e Pension\nneed o regis er as a subcon rac or for he Cons ruc ion Indus ry Scheme (CIS) or as a share fisher\nRead more abou wha a sole rader is
+.\nThis guide is also available 
+in Welsh (Cymraeg)
+.\nIf you have already regis ered for Self Assessmen for ano her reason, you’ll need o regis er again as a sole rader. This is so you are regis ered for Class 2 Na ional Insurance con ribu ions, which will help you qualify for benefi s like he S a e Pension.\nBefore you s ar\nYou’ll need a Na ional Insurance number o regis er for Self Assessmen . You can 
+apply for a Na ional Insurance number
+ if you do no have one.\nCheck how o regis er\nUse his ool o regis er for Self Assessmen as a sole rader wi h HM Revenue and Cus oms (
+HMRC
+). How you regis er depends on your circums ances.\nYou mus ell 
+HMRC
+ by 5 Oc ober 2026 if you need o comple e a ax re urn for he previous year and you have ei her:\nno sen a ax re urn before\nregis ered before bu did no need o send a ax re urn for he ax year 2024 o 2025\nYou can ell 
+HMRC
+ by regis ering for Self Assessmen .\nIf you regis er la e or do no regis er when you need o, you may ge a penal y.\nS ar now\n"
+ }
+ }
+ ]
+}
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+ 
+A sole rader is a ype of business. I ’s he simples business s ruc ure o se up and keep records for.
+
+
+
+As a sole rader you:
+
+
+
+
+ 
+work for yourself
+
+ 
+are classed as self-employed
+
+ 
+make all he business decisions
+
+
+
+
+
+
+ 
+There are o her ways o 
+se up a business
+.
+
+
+
+
+
+You can be a sole rader as your only job or be employed and self-employed a he same ime.
+
+
+
+Mos people se up as a sole rader when firs s ar ing ou as a business.
+
+
+
+
+ 
+This guide is also available 
+in Welsh (Cymraeg)
+.
+
+
+
+
+
+Sole rader responsibili ies
+
+
+
+You’ll have some legal, financial and o her responsibili ies when running a sole rader business.
+
+
+
+Legal risks or ‘liabili y’
+
+
+
+Sole rader businesses have ‘unlimi ed liabili y’ which means owners are personally responsible for all of he deb s of he business. If some hing goes wrong, you will have less pro ec ion. You may be able o ge more pro ec ion wi h 
+business insurance
+.
+
+
+
+Finances
+
+
+
+You keep all he profi s af er paying ax.
+
+
+
+Naming your business
+
+
+
+As soon as you s ar working for yourself you should 
+choose your business name
+ - you can choose a rading name or use your own name.
+
+
+
+Keeping records and accoun s
+
+
+
+When you s ar rading you mus 
+keep records
+. This will help you work ou your profi or loss for your Self Assessmen ax re urn.
+
+
+
+Regis ering as a sole rader
+
+
+
+You can s ar rading s raigh away wi hou regis ering. However, you mus 
+regis er for Self Assessmen as a sole rader
+ if you earn more han £1,000 in a ax year (from 6 April o 5 April). You can choose o regis er earlier.
+
+
+
+Af er you’ve regis ered you will need o submi  
+Self Assessmen ax re urns
+.
+
+
+
+Taxes
+
+
+
+When you submi your Self Assessmen ax re urn HM Revenue and Cus oms (
+HMRC
+) will work ou if you need o pay 
+Income Tax
+ and 
+Na ional Insurance con ribu ions
+ based on your profi s.
+
+
+
+You need o 
+regis er for 
+VAT
+
+ if you mee he requiremen s. You can choose o regis er before you mee he requiremen s if you wan o 
+reclaim 
+VAT
+ on business expenses
+.
+
+
+
+There may be o her axes you need o regis er for depending on wha you do. 
+Check wha axes may apply o you as a sole rader
+.
+
+
+
+Find ou abou 
+ ax reliefs for sole raders
+ o reduce your ax bill.
+
+
+
+Rules for your ype of business
+
+
+
+You may have o her responsibili ies depending on wha your business does.
+
+
+
+Check if you need:
+
+
+
+
+ 
+
+
+licences or permi s
+, for example o play music, sell food or o rade in he s ree 
+
+ 
+
+business insurance
+
+
+
+
+
+
+There are also rules you mus follow if you:
+
+
+
+
+ 
+
+sell goods online
+
+
+ 
+
+
+buy goods from abroad
+ or 
+sell goods abroad
+
+
+
+ 
+
+s ore or use personal informa ion
+
+
+
+
+
+
+You may need o ge a criminal record check if working wi h pro ec ed groups, like children or vulnerable adul s. There are differen ways o ge :
+
+
+
+
+ 
+
+criminal record checks in England and Wales
+
+
+ 
+
+criminal record checks in Sco land
+
+
+ 
+
+criminal record checks in Nor hern Ireland
+
+
+
+
+
+
+Where you work
+
+
+
+Check wha your responsibili ies are if you:
+
+
+
+
+ 
+
+run your business from home
+
+
+ 
+
+ren somewhere o run your business from
+
+
+
+
+
+
+If you ren or buy a proper y, you may have o pay 
+business ra es
+. Small businesses can 
+apply for a discoun on business ra es
+ and some may pay no hing.
+
+
+
+
+Check if you can claim office, proper y and equipmen as expenses
+.
+
+
+
+Taking on people o help
+
+
+
+There are 
+ hings you’ll need o do if you ake on your own employees
+. You’ll have more responsibili ies, including:
+
+
+
+
+ 
+running payroll
+
+ 
+paying for heir Na ional Insurance - bu you can 
+claim an allowance o reduce your bill
+
+
+
+ 
+providing workplace pensions o eligible s aff
+
+
+
+
+
+If you ake on 
+agency workers
+ or 
+freelancers
+ you have some responsibili ies, for example heir heal h and safe y.
+
+
+
+Help and suppor 
+
+
+
+You can 
+ge help wi h se ing up your business
+.
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+This page is
+ Par of
+
+ 
+
+ Se up as a sole rader: s ep by s ep
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 1
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Check if being a sole rader is righ for you
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+You are curren ly viewing: 
+Find ou more abou becoming a sole rader 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 2
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Choose your business name
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+Check he rules for naming your business 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 3
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Check wha records you need o keep
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+When you s ar rading you mus keep records. This will help you work ou your profi or loss for your ax re urn.
+
+
+ 
+
+
+Find ou wha business records you need o keep 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 4
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Regis er as a sole rader
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+Check how o regis er as a sole rader 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 5
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Check wha axes may apply o you
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+There may be o her axes and rules you need o know abou af er you’ve regis ered as a sole rader.
+
+
+ 
+
+
+Check wha axes may apply o you as a sole rader 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 6
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Plan for your ax bill 
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+You may need o pay Income Tax on your profi s and may need o pay Na ional Insurance con ribu ions.
+
+
+ 
+
+
+Ge an es ima e of how much you will need o pay 
+
+
+
+
+ 
+
+
+Find ou more abou Income Tax ra es 
+
+
+
+
+ 
+
+
+Find ou more abou Na ional Insurance ra es 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+S ep
+ 7
+:
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Ge help and suppor 
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+Sign up for business suppor emails 
+
+
+
+
+ 
+
+
+Join a webinar or wa ch a video o learn more abou your responsibili ies 
+
+
+
+
+ 
+
+
+Find ou how o choose a ax agen if you wan o use one 
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Is his page useful?
+
+ 
+
+ 
+
+ 
+
+ Maybe
+
+ 
+
+ 
+
+ 
+
+ Yes 
+ his page is useful
+
+
+ 
+
+ 
+
+
+ 
+
+ No 
+ his page is no useful
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ Thank you for your feedback
+ 
+
+
+ 
+
+ 
+
+ Repor a problem wi h his page
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+Help us improve GOV.UK
+
+ 
+Do no include personal or financial informa ion like your Na ional Insurance number or credi card de ails.
+
+
+ 
+
+ 
+This field is for robo s only. Please leave blank
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+Wha were you doing?
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+ 
+Wha wen wrong?
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+Send
+
+
+
+
+ 
+
+ 
+Cancel
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+//
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+Help us improve GOV.UK
+
+ 
+
+ To help us improve GOV.UK, we’d like o know more abou your visi oday.
+ 
+Please fill in his survey (opens in a new ab
+ and requires JavaScrip 
+)
+.
+ 
+
+
+ 
+
+ 
+
+ 
+Cancel
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Services and informa ion
+
+ 
+
+ 
+
+ 
+Benefi s
+
+ 
+
+ 
+
+ 
+Bir hs, dea h, marriages and care
+
+ 
+
+ 
+
+ 
+Business and self-employed
+
+ 
+
+ 
+
+ 
+Childcare and paren ing
+
+ 
+
+ 
+
+ 
+Ci izenship and living in he UK
+
+ 
+
+ 
+
+ 
+Crime, jus ice and he law
+
+ 
+
+ 
+
+ 
+Disabled people
+
+ 
+
+ 
+
+ 
+Driving and ranspor 
+
+ 
+
+ 
+
+ 
+Educa ion and learning
+
+ 
+
+ 
+
+ 
+Employing people
+
+ 
+
+ 
+
+ 
+Environmen and coun ryside
+
+ 
+
+ 
+
+ 
+Housing and local services
+
+ 
+
+ 
+
+ 
+Money and ax
+
+ 
+
+ 
+
+ 
+Passpor s, ravel and living abroad
+
+ 
+
+ 
+
+ 
+Visas and immigra ion
+
+ 
+
+ 
+
+ 
+Working, jobs and pensions
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Governmen ac ivi y
+
+ 
+
+ 
+
+ 
+Depar men s
+
+ 
+
+ 
+
+ 
+News
+
+ 
+
+ 
+
+ 
+Guidance and regula ion
+
+ 
+
+ 
+
+ 
+Research and s a is ics
+
+ 
+
+ 
+
+ 
+Policy papers and consul a ions
+
+ 
+
+ 
+
+ 
+Transparency
+
+ 
+
+ 
+
+ 
+How governmen works
+
+ 
+
+ 
+
+ 
+Ge involved
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+Suppor links
+
+ 
+
+ 
+
+ 
+Help
+
+ 
+
+ 
+
+ 
+Privacy
+
+ 
+
+ 
+
+ 
+Cookies
+
+ 
+
+ 
+
+ 
+Accessibili y s a emen 
+
+ 
+
+ 
+
+ 
+Con ac 
+
+ 
+
+ 
+
+ 
+Terms and condi ions
+
+ 
+
+ 
+
+ 
+Rhes r o Wasanae hau Cymraeg
+
+ 
+
+ 
+
+ 
+Governmen Digi al Service
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ All con en is available under he 
+Open Governmen Licence v3.0
+, excep where o herwise s a ed
+ 
+
+ 
+
+ 
+
+ 
+© Crown copyrigh

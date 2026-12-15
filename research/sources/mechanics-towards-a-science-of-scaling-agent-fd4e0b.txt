@@ -1,0 +1,1454 @@
+documen .documen Elemen .classLis .add('js');
+ 
+[2512.08296] Towards a Science of Scaling Agen Sys ems
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Skip o main con en 
+
+ 
+ 
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Search
+ 
+
+ 
+Submi 
+
+ 
+Dona e
+
+ 
+
+
+ 
+Log in
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+Search arXiv
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Press En er o search · 
+Advanced search
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+-->
+
+
+ 
+
+ 
+
+ 
+Compu er Science > Ar ificial In elligence
+
+ 
+
+
+ 
+
+ 
+arXiv:2512.08296
+ (cs)
+ 
+
+
+
+
+
+ 
+
+ 
+
+ [Submi ed on 9 Dec 2025 (
+v1
+), las revised 8 Apr 2026 ( his version, v3)]
+
+ 
+
+Ti le:
+Towards a Science of Scaling Agen Sys ems
+
+ 
+
+Au hors:
+
+Yubin Kim
+, 
+Ken Gu
+, 
+Chanwoo Park
+, 
+Chunjong Park
+, 
+Samuel Schmidgall
+, 
+A. Ali Heydari
+, 
+Yao Yan
+, 
+Zhihan Zhang
+, 
+Yuchen Zhuang
+, 
+Yun Liu
+, 
+Mark Malho ra
+, 
+Paul Pu Liang
+, 
+Hae Won Park
+, 
+Yuzhe Yang
+, 
+Xuhai Xu
+, 
+Yilun Du
+, 
+Shwe ak Pa el
+, 
+Tim Al hoff
+, 
+Daniel McDuff
+, 
+Xin Liu
+
+ 
+View a PDF of he paper i led Towards a Science of Scaling Agen Sys ems, by Yubin Kim and 18 o her au hors
+
+ 
+View PDF
+
+ 
+HTML (experimen al)
+
+
+
+
+ 
+
+ 
+Abs rac :
+Agen s, language model-based sys ems capable of reasoning, planning, and ac ing are widely adop ed in real-world asks, ye how heir performance changes as hese sys ems scale across key dimensions remains underexplored. We in roduce quan i a ive scaling principles for agen sys ems as a predic ive model, cap uring how performance varies wi h coordina ion, model capabili y, and measurable sys em and ask fac ors. Across 260 configura ions spanning six agen ic benchmarks, five canonical archi ec ures (Single-Agen and four Mul i-Agen : Independen , Cen ralized, Decen ralized, Hybrid), and hree LLM families, we perform con rolled evalua ions, s andardizing ools, promp s, and compu e o isola e archi ec ural effec s. The resul ing model achieves a cross-valida ed R^2=0.373 across all six benchmarks (R^2=0.413 wi h a ask-grounded capabili y me ric). We iden ify a robus capabili y-sa ura ion effec and addi ional pa erns: (1) a coordina ion yields diminishing re urns once single-agen baselines exceed cer ain performance; (2) ool-heavy asks appear o incur mul i-agen overhead; and (3) archi ec ures wi hou cen ralized verifica ion end o propaga e errors more han hose wi h cen ralized coordina ion. Rela ive performance change compared o single-agen baseline ranges from +80.8% on decomposable financial reasoning o -70.0% on sequen ial planning, demons ra ing ha archi ec ure- ask alignmen de ermines collabora ive success. The framework iden ifies he bes -performing archi ec ure for 87% of held-ou configura ions and shows consis en rela ive archi ec ure preferences on unseen fron ier models. Agen effec iveness depends on alignmen be ween coordina ion and ask s ruc ure, and ha misma ched coordina ion degrades he performance.
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+Subjec s:
+
+ 
+
+ 
+Ar ificial In elligence (cs.AI)
+
+
+ 
+
+
+ 
+Ci e as:
+
+ 
+
+
+arXiv:2512.08296
+ [cs.AI]
+
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+(or 
+
+ 
+arXiv:2512.08296v3
+ [cs.AI]
+ for his version)
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+h ps://doi.org/10.48550/arXiv.2512.08296
+
+
+ 
+
+ 
+
+
+
+
+ 
+Focus o learn more
+
+ 
+
+ 
+
+ 
+
+ 
+
+ arXiv-issued DOI via Da aCi e
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+Submission his ory
+ From: Yubin Kim [
+view email
+] 
+ 
+
+[v1]
+
+
+ Tue, 9 Dec 2025 06:52:21 UTC (1,731 KB)
+
+ 
+
+[v2]
+
+
+ Wed, 17 Dec 2025 02:41:22 UTC (1,773 KB)
+
+ 
+[v3]
+
+ Wed, 8 Apr 2026 21:31:49 UTC (2,523 KB)
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+Full- ex links:
+
+ 
+Access Paper:
+
+ 
+
+ 
+
+View a PDF of he paper i led Towards a Science of Scaling Agen Sys ems, by Yubin Kim and 18 o her au hors
+
+
+View PDF
+
+
+
+HTML (experimen al)
+
+
+
+TeX Source
+ 
+
+
+
+ 
+
+view license
+
+
+ 
+
+ 
+ 
+
+ 
+Curren browse con ex :
+
+ 
+cs.AI
+
+
+ 
+
+
+
+ 
+< prev
+
+ 
+
+ 
+  |  
+ 
+
+ 
+nex  >
+
+ 
+
+
+ 
+
+
+ 
+new
+
+ 
+ | 
+
+ 
+recen 
+
+ 
+ | 
+
+2025-12
+
+ 
+
+
+ Change o browse by:
+ 
+
+ 
+cs
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+References & Ci a ions
+
+ 
+
+ 
+
+NASA ADS
+
+
+
+Google Scholar
+
+
+ 
+
+Seman ic Scholar
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+expor BibTeX ci a ion
+
+ 
+Loading...
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+BibTeX forma ed ci a ion
+
+ 
+×
+
+ 
+
+ 
+
+ 
+loading...
+
+ 
+
+ 
+
+ 
+Da a provided by: 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+Bookmark
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+Bibliographic Tools
+
+ 
+
+ 
+Bibliographic and Ci a ion Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Bibliographic Explorer Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Bibliographic Explorer
+ 
+(
+Wha is he Explorer?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Connec ed Papers Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Connec ed Papers
+ 
+(
+Wha is Connec ed Papers?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Li maps Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Li maps
+ 
+(
+Wha is Li maps?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+sci e.ai Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+sci e Smar Ci a ions
+ 
+(
+Wha are Smar Ci a ions?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Code, Da a, Media
+
+ 
+
+ 
+Code, Da a and Media Associa ed wi h his Ar icle
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+alphaXiv Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+alphaXiv
+ 
+(
+Wha is alphaXiv?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Links o Code Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Ca alyzeX Code Finder for Papers
+ 
+(
+Wha is Ca alyzeX?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+DagsHub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+DagsHub
+ 
+(
+Wha is DagsHub?
+)
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Go i Pub Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Go i .pub
+ 
+(
+Wha is Go i Pub?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Huggingface Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face
+ 
+(
+Wha is Huggingface?
+)
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ScienceCas Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+ScienceCas 
+ 
+(
+Wha is ScienceCas ?
+)
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+Demos
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Replica e Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Replica e
+ 
+(
+Wha is Replica e?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+Hugging Face Spaces
+ 
+(
+Wha is Spaces?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Spaces Toggle
+
+ 
+
+ 
+
+ 
+
+ 
+TXYZ.AI
+ 
+(
+Wha is TXYZ.AI?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+Rela ed Papers
+
+ 
+
+ 
+Recommenders and Search Tools
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Link o Influence Flower
+
+ 
+
+ 
+
+ 
+
+ 
+Influence Flower
+ 
+(
+Wha are Influence Flowers?
+)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+Core recommender oggle
+
+ 
+
+ 
+
+ 
+
+ 
+CORE Recommender
+ 
+(
+Wha is CORE?
+)
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+Au hor
+
+
+ 
+
+Venue
+
+
+ 
+
+Ins i u ion
+
+
+ 
+
+Topic
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ Abou arXivLabs
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+arXivLabs: experimen al projec s wi h communi y collabora ors
+
+ 
+arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
+
+ 
+Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
+
+ 
+Have an idea for a projec ha will add value for arXiv's communi y? 
+
+Learn more abou arXivLabs
+
+.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+Which au hors of his paper are endorsers?
+ |
+ 
+Disable Ma hJax
+ (
+Wha is Ma hJax?
+)
+ 
+
+
+ 
+
+ 
+ma hjaxToggle();
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ We gra efully acknowledge suppor from
+ our 
+major funders
+,
+ 
+
+member ins i u ions
+
+
+, 
+
+
+,
+ and all con ribu ors.
+ 
+
+ 
+
+ 
+Abou 
+
+ 
+·
+
+ 
+Help
+
+ 
+·
+
+ 
+Con ac 
+
+ 
+·
+
+ 
+Subscribe
+
+ 
+·
+
+ 
+Copyrigh 
+
+ 
+·
+
+ 
+Privacy
+
+ 
+·
+
+ 
+Accessibili y
+
+ 
+·
+
+ 
+Opera ional S a us
+ (opens in new ab)
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Major funding suppor from

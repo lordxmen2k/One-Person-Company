@@ -1,0 +1,461 @@
+---
+agen :
+ ins ruc ions: Use his search API o find relevan con en across his si e wi h keywords or na ural-language queries, ins ead of crawling individual pages. Resul s are re urned in Markdown.
+ endpoin : h ps://modelcon ex pro ocol.io/.well-known/search?q={query}
+ me hod: GET
+ documen a ion: h ps://developers.cloudflare.com/ai-search/how- o/search-for-agen s/
+---
+
+> ## Documen a ion Index
+> Fe ch he comple e documen a ion index a : h ps://modelcon ex pro ocol.io/llms. x 
+> Use his file o discover all available pages before exploring fur her.
+
+# Au horiza ion
+
+## In roduc ion
+
+### Purpose and Scope
+
+The Model Con ex Pro ocol provides au horiza ion capabili ies a he ranspor level,
+enabling MCP clien s o make reques s o res ric ed MCP servers on behalf of resource
+owners. This specifica ion defines he au horiza ion flow for HTTP-based ranspor s.
+
+### Pro ocol Requiremen s
+
+Au horiza ion is **OPTIONAL** for MCP implemen a ions. When suppor ed:
+
+* Implemen a ions using an HTTP-based ranspor **SHOULD** conform o his specifica ion.
+* Implemen a ions using an STDIO ranspor **SHOULD NOT** follow his specifica ion, and
+ ins ead re rieve creden ials from he environmen .
+* Implemen a ions using al erna ive ranspor s **MUST** follow es ablished securi y bes 
+ prac ices for heir pro ocol.
+
+### S andards Compliance
+
+This au horiza ion mechanism is based on es ablished specifica ions lis ed below, bu 
+implemen s a selec ed subse of heir fea ures o ensure securi y and in eroperabili y
+while main aining simplici y:
+
+* OAu h 2.1 IETF DRAFT ([draf -ie f-oau h-v2-1-13](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13))
+* OAu h 2.0 Bearer Token Usage
+ ([RFC6750](h ps://da a racker.ie f.org/doc/h ml/rfc6750))
+* OAu h 2.0 Au horiza ion Server Me ada a
+ ([RFC8414](h ps://da a racker.ie f.org/doc/h ml/rfc8414))
+* OAu h 2.0 Dynamic Clien Regis ra ion Pro ocol
+ ([RFC7591](h ps://da a racker.ie f.org/doc/h ml/rfc7591))
+* Resource Indica ors for OAu h 2.0
+ ([RFC8707](h ps://www.rfc-edi or.org/rfc/rfc8707.h ml))
+* OAu h 2.0 Pro ec ed Resource Me ada a ([RFC9728](h ps://da a racker.ie f.org/doc/h ml/rfc9728))
+* OAu h 2.0 Au horiza ion Server Issuer Iden ifica ion ([RFC9207](h ps://da a racker.ie f.org/doc/h ml/rfc9207))
+* OAu h Clien ID Me ada a Documen s ([draf -ie f-oau h-clien -id-me ada a-documen -00](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-clien -id-me ada a-documen -00))
+* [OpenID Connec Discovery 1.0](h ps://openid.ne /specs/openid-connec -discovery-1_0.h ml)
+* OpenID Connec Dynamic Clien Regis ra ion 1.0 ([OpenID Connec Regis ra ion](h ps://openid.ne /specs/openid-connec -regis ra ion-1_0.h ml))
+
+## Roles
+
+A pro ec ed *MCP server* ac s as an [OAu h 2.1 resource server](h ps://www.ie f.org/archive/id/draf -ie f-oau h-v2-1-13.h ml#name-roles),
+capable of accep ing and responding o pro ec ed resource reques s using access okens.
+
+An *MCP clien * ac s as an [OAu h 2.1 clien ](h ps://www.ie f.org/archive/id/draf -ie f-oau h-v2-1-13.h ml#name-roles),
+making pro ec ed resource reques s on behalf of a resource owner.
+
+The *au horiza ion server* is responsible for in erac ing wi h he user (if necessary) and issuing access okens for use a he MCP server.
+The implemen a ion de ails of he au horiza ion server are beyond he scope of his specifica ion. I may be hos ed wi h he
+resource server or a separa e en i y. [Au horiza ion Server Discovery](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/au horiza ion-server-discovery.md)
+specifies how an MCP server indica es he loca ion of i s corresponding au horiza ion server o a clien .
+
+## Overview
+
+1. Au horiza ion servers **MUST** implemen OAu h 2.1 wi h appropria e securi y
+ measures for bo h confiden ial and public clien s.
+
+2. Au horiza ion servers and MCP clien s **SHOULD** suppor [OAu h Clien ID Me ada a Documen s](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/clien -regis ra ion.md#clien -id-me ada a-documen s)
+ ([draf -ie f-oau h-clien -id-me ada a-documen -00](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-clien -id-me ada a-documen -00)).
+
+3. Au horiza ion servers and MCP clien s **MAY** suppor he OAu h 2.0 Dynamic Clien Regis ra ion
+ Pro ocol ([RFC7591](h ps://da a racker.ie f.org/doc/h ml/rfc7591)). No e ha 
+ [Dynamic Clien Regis ra ion](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/clien -regis ra ion.md#dynamic-clien -regis ra ion)
+ is depreca ed and re ained for backwards compa ibili y wi h au horiza ion servers ha do no suppor Clien ID Me ada a Documen s.
+
+4. MCP servers **MUST** implemen OAu h 2.0 Pro ec ed Resource Me ada a ([RFC9728](h ps://da a racker.ie f.org/doc/h ml/rfc9728)).
+ MCP clien s **MUST** use OAu h 2.0 Pro ec ed Resource Me ada a for [au horiza ion server discovery](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/au horiza ion-server-discovery.md).
+
+5. MCP au horiza ion servers **MUST** provide a leas one of he following discovery mechanisms:
+
+ * OAu h 2.0 Au horiza ion Server Me ada a ([RFC8414](h ps://da a racker.ie f.org/doc/h ml/rfc8414))
+ * [OpenID Connec Discovery 1.0](h ps://openid.ne /specs/openid-connec -discovery-1_0.h ml)
+
+ MCP clien s **MUST** suppor bo h [discovery mechanisms](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/au horiza ion-server-discovery.md#au horiza ion-server-me ada a-discovery) o ob ain he informa ion required o in erac wi h he au horiza ion server.
+
+## Au horiza ion Server Discovery
+
+MCP servers adver ise heir associa ed au horiza ion servers hrough OAu h 2.0 Pro ec ed
+Resource Me ada a, and MCP clien s de ermine au horiza ion server endpoin s and suppor ed
+capabili ies hrough au horiza ion server me ada a discovery. Implemen a ions **MUST**
+follow he norma ive discovery requiremen s defined in
+[Au horiza ion Server Discovery](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/au horiza ion-server-discovery.md).
+
+## Clien Regis ra ion
+
+Before ini ia ing he au horiza ion flow, MCP clien s **MUST** ob ain a clien ID hrough
+one of hree regis ra ion mechanisms: Clien ID Me ada a Documen s, pre-regis ra ion, or
+Dynamic Clien Regis ra ion, following he requiremen s and selec ion priori y defined in
+[Clien Regis ra ion](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/clien -regis ra ion.md).
+
+## Scope Selec ion S ra egy
+
+MCP servers **SHOULD** include a `scope` parame er in he `WWW-Au hen ica e` header as defined in
+[RFC 6750 Sec ion 3](h ps://da a racker.ie f.org/doc/h ml/rfc6750#sec ion-3)
+ o indica e he scopes required for accessing he resource. This provides clien s wi h immedia e
+guidance on he appropria e scopes o reques during au horiza ion,
+following he principle of leas privilege and preven ing clien s from reques ing excessive permissions.
+
+The scopes included in he `WWW-Au hen ica e` challenge **MAY** ma ch `scopes_suppor ed`, be a subse 
+or superse of i , or an al erna ive collec ion ha is nei her a s ric subse nor
+superse . Clien s **MUST NOT** assume any par icular se rela ionship be ween he challenged
+scope se and `scopes_suppor ed`. Clien s **MUST** rea he scopes provided in he
+challenge as au hori a ive for he curren opera ion. These scopes are required o
+sa isfy he curren reques . When re-au horizing, clien s **SHOULD** include hese scopes
+alongside any previously gran ed scopes o avoid losing permissions needed for o her opera ions
+(see [S ep-Up Au horiza ion Flow](#s ep-up-au horiza ion-flow)). Servers **SHOULD** s rive for
+consis ency in how hey cons ruc scope se s bu hey are no required o surface every dynamically
+issued scope hrough `scopes_suppor ed`.
+
+Example 401 response wi h scope guidance:
+
+```h p heme={null}
+HTTP/1.1 401 Unau horized
+WWW-Au hen ica e: Bearer resource_me ada a="h ps://mcp.example.com/.well-known/oau h-pro ec ed-resource",
+ scope="files:read"
+```
+
+When implemen ing au horiza ion flows, MCP clien s **SHOULD** follow he principle of leas privilege by reques ing
+only he scopes necessary for heir in ended opera ions. During he ini ial au horiza ion handshake, MCP clien s
+**SHOULD** follow his priori y order for scope selec ion:
+
+1. **Use `scope` parame er** from he ini ial `WWW-Au hen ica e` header in he 401 response, if provided
+2. **If `scope` is no available**, use all scopes defined in `scopes_suppor ed` from he Pro ec ed Resource Me ada a documen , omi ing he `scope` parame er if `scopes_suppor ed` is undefined.
+
+The `scopes_suppor ed` field is in ended o represen he minimal se of scopes necessary
+for basic func ionali y (see [Scope Minimiza ion](h ps://modelcon ex pro ocol.io/docs/2026-07-28/ u orials/securi y/securi y_bes _prac ices.md#scope-minimiza ion)),
+wi h addi ional scopes reques ed incremen ally hrough he s ep-up au horiza ion flow s eps
+described in he [Scope Challenge Handling](#scope-challenge-handling) sec ion.
+
+## Au horiza ion Flow S eps
+
+The regis ra ion s ep shown in he flow uses one of he mechanisms defined in
+[Clien Regis ra ion](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/clien -regis ra ion.md).
+
+The comple e Au horiza ion flow proceeds as follows:
+
+```mermaid heme={null}
+sequenceDiagram
+ par icipan B as User-Agen (Browser)
+ par icipan C as Clien 
+ par icipan M as MCP Server (Resource Server)
+ par icipan A as Au horiza ion Server
+
+ C->>M: MCP reques wi hou oken
+ M->>C: HTTP 401 Unau horized wi h WWW-Au hen ica e header
+ No e over C: Ex rac resource_me ada a URL from WWW-Au hen ica e
+
+ C->>M: Reques Pro ec ed Resource Me ada a
+ M->>C: Re urn me ada a
+
+ No e over C: Parse me ada a and ex rac au horiza ion server(s)
+Clien de ermines AS o use
+
+ C->>A: GET Au horiza ion server me ada a endpoin 
+ No e over C,A: Try OAu h 2.0 and OpenID Connec 
+discovery endpoin s in priori y order
+ A-->>C: Au horiza ion server me ada a
+
+ al Clien ID Me ada a Documen s
+ No e over C: Clien uses HTTPS URL as clien _id
+ No e over A: Server de ec s URL-forma ed clien _id
+ A->>C: Fe ch me ada a from clien _id URL
+ C-->>A: JSON me ada a documen 
+ No e over A: Valida e me ada a and redirec _uris
+ else Dynamic clien regis ra ion
+ C->>A: POST /regis er
+ A->>C: Clien Creden ials
+ else Pre-regis ered clien 
+ No e over C: Use exis ing clien _id
+ end
+
+ No e over C: Genera e PKCE parame ers
+Include resource parame er
+Apply scope selec ion s ra egy
+Record expec ed issuer
+ C->>B: Open browser wi h au horiza ion URL + code_challenge + resource
+ B->>A: Au horiza ion reques wi h resource parame er
+ No e over A: User au horizes
+ A->>B: Redirec o callback wi h au horiza ion code + iss
+ B->>C: Au horiza ion code callback
+ No e over C: Valida e iss agains recorded issuer (RFC 9207)
+ C->>A: Token reques + code_verifier + resource
+ A->>C: Access oken (+ refresh oken)
+ C->>M: MCP reques wi h access oken
+ M-->>C: MCP response
+ No e over C,M: MCP communica ion con inues wi h valid oken
+```
+
+### Au horiza ion Response Valida ion
+
+Before redirec ing he user-agen , he clien **MUST** record he `issuer` value from he selec ed au horiza ion server's valida ed me ada a documen (see [Au horiza ion Server Me ada a Discovery](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/au horiza ion-server-discovery.md#au horiza ion-server-me ada a-discovery)) and associa e i wi h he same per-reques record used o s ore he PKCE code verifier (and he `s a e` value, if used). The valida ion in his sec ion depends on ha recorded value being au hen ic; i provides no pro ec ion if he expec ed issuer was ob ained from an unvalida ed source.
+
+MCP au horiza ion servers **SHOULD** include he `iss` parame er in au horiza ion responses, including error responses, as defined in [RFC9207 Sec ion 2](h ps://da a racker.ie f.org/doc/h ml/rfc9207#sec ion-2). Au horiza ion servers ha include he `iss` parame er **MUST** adver ise his by se ing `au horiza ion_response_iss_parame er_suppor ed` o ` rue` in heir me ada a ([RFC9207 Sec ion 2.3](h ps://da a racker.ie f.org/doc/h ml/rfc9207#sec ion-2.3)).
+
+On receiving he au horiza ion response, MCP clien s **MUST** apply he valida ion in [RFC9207 Sec ion 2.4](h ps://da a racker.ie f.org/doc/h ml/rfc9207#sec ion-2.4) before ransmi ing he au horiza ion code o any oken endpoin :
+
+| `au horiza ion_response_iss_parame er_suppor ed` | `iss` in response | Clien ac ion |
+| - | - | - |
+| ` rue` | presen | Compare o he recorded issuer using simple s ring comparison ([RFC3986 Sec ion 6.2.1][1]) |
+| ` rue` | absen | Rejec he response |
+| `false` or absen | presen | Compare o he recorded issuer using simple s ring comparison ([RFC3986 Sec ion 6.2.1][1]) |
+| `false` or absen | absen | Proceed |
+
+[1]: h ps://da a racker.ie f.org/doc/h ml/rfc3986#sec ion-6.2.1
+
+The hird row applies he local-policy provision in [RFC9207 Sec ion 2.4](h ps://da a racker.ie f.org/doc/h ml/rfc9207#sec ion-2.4): his specifica ion compares a presen `iss` agains he recorded issuer regardless of me ada a adver isemen , o accommoda e au horiza ion servers ha emi `iss` before upda ing heir me ada a.
+
+A fu ure revision of his specifica ion is expec ed o upgrade au horiza ion server inclusion of `iss` from **SHOULD** o **MUST**. Implemen ers are encouraged o emi and valida e `iss` now o ease ha ransi ion; clien rejec ion behavior on `iss` absence will con inue o be keyed on `au horiza ion_response_iss_parame er_suppor ed` un il ha revision defines he upgrade pa h.
+
+Af er decoding he `iss` value from he `applica ion/x-www-form-urlencoded` response per [RFC 9207 Sec ion 2.4](h ps://da a racker.ie f.org/doc/h ml/rfc9207#sec ion-2.4), clien s **MUST NOT** apply scheme or hos case folding, defaul -por elision, railing-slash, or percen -encoding normaliza ion ([RFC 3986 Sec ions 6.2.2-6.2.3](h ps://da a racker.ie f.org/doc/h ml/rfc3986#sec ion-6.2.2)) before comparison.
+
+This valida ion applies equally o error responses - on misma ch he clien **MUST NOT** ac on or display `error`, `error_descrip ion`, or `error_uri`.
+
+## Resource Parame er Implemen a ion
+
+MCP clien s **MUST** implemen Resource Indica ors for OAu h 2.0 as defined in [RFC 8707](h ps://www.rfc-edi or.org/rfc/rfc8707.h ml)
+ o explici ly specify he arge resource for which he oken is being reques ed. The `resource` parame er:
+
+1. **MUST** be included in bo h au horiza ion reques s and oken reques s.
+2. **MUST** iden ify he MCP server ha he clien in ends o use he oken wi h.
+3. **MUST** use he canonical URI of he MCP server as defined in [RFC 8707 Sec ion 2](h ps://www.rfc-edi or.org/rfc/rfc8707.h ml#name-access- oken-reques ).
+
+### Canonical Server URI
+
+For he purposes of his specifica ion, he canonical URI of an MCP server is defined as he resource iden ifier as specified in
+[RFC 8707 Sec ion 2](h ps://www.rfc-edi or.org/rfc/rfc8707.h ml#sec ion-2) and aligns wi h he `resource` parame er in
+[RFC 9728](h ps://da a racker.ie f.org/doc/h ml/rfc9728).
+
+MCP clien s **SHOULD** provide he mos specific URI ha hey can for he MCP server hey in end o access, following he guidance in [RFC 8707](h ps://www.rfc-edi or.org/rfc/rfc8707). While he canonical form uses lowercase scheme and hos componen s, implemen a ions **SHOULD** accep uppercase scheme and hos componen s for robus ness and in eroperabili y.
+
+Examples of valid canonical URIs:
+
+* `h ps://mcp.example.com/mcp`
+* `h ps://mcp.example.com`
+* `h ps://mcp.example.com:8443`
+* `h ps://mcp.example.com/server/mcp` (when pa h componen is necessary o iden ify individual MCP server)
+
+Examples of invalid canonical URIs:
+
+* `mcp.example.com` (missing scheme)
+* `h ps://mcp.example.com#fragmen ` (con ains fragmen )
+
+> **No e:** While bo h `h ps://mcp.example.com/` (wi h railing slash) and `h ps://mcp.example.com` (wi hou railing slash) are echnically valid absolu e URIs according o [RFC 3986](h ps://www.rfc-edi or.org/rfc/rfc3986), implemen a ions **SHOULD** consis en ly use he form wi hou he railing slash for be er in eroperabili y unless he railing slash is seman ically significan for he specific resource.
+
+For example, if accessing an MCP server a `h ps://mcp.example.com`, he au horiza ion reques would include:
+
+```
+&resource=h ps%3A%2F%2Fmcp.example.com
+```
+
+MCP clien s **MUST** send his parame er regardless of whe her au horiza ion servers suppor i .
+
+## Access Token Usage
+
+### Token Requiremen s
+
+Access oken handling when making reques s o MCP servers **MUST** conform o he requiremen s defined in
+[OAu h 2.1 Sec ion 5 "Resource Reques s"](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13#sec ion-5).
+Specifically:
+
+1. MCP clien **MUST** use he Au horiza ion reques header field defined in
+ [OAu h 2.1 Sec ion 5.1.1](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13#sec ion-5.1.1):
+
+```
+Au horiza ion: Bearer 
+
+```
+
+No e ha au horiza ion **MUST** be included in every HTTP reques from clien o server.
+
+2. Access okens **MUST NOT** be included in he URI query s ring
+
+Example reques :
+
+```h p heme={null}
+POST /mcp HTTP/1.1
+Hos : mcp.example.com
+Au horiza ion: Bearer eyJhbGciOiJIUzI1NiIs...
+Con en -Type: applica ion/json
+Accep : applica ion/json, ex /even -s ream
+MCP-Pro ocol-Version: 2026-07-28
+Mcp-Me hod: ools/lis 
+
+{
+ "jsonrpc": "2.0",
+ "id": 1,
+ "me hod": " ools/lis ",
+ "params": {
+ "_me a": {
+ "io.modelcon ex pro ocol/pro ocolVersion": "2026-07-28",
+ "io.modelcon ex pro ocol/clien Info": {
+ "name": "ExampleClien ",
+ "version": "1.0.0"
+ },
+ "io.modelcon ex pro ocol/clien Capabili ies": {}
+ }
+ }
+}
+```
+
+### Token Handling
+
+MCP servers, ac ing in heir role as an OAu h 2.1 resource server, **MUST** valida e access okens as described in
+[OAu h 2.1 Sec ion 5.2](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13#sec ion-5.2).
+MCP servers **MUST** valida e ha access okens were issued specifically for hem as he in ended audience,
+according o [RFC 8707 Sec ion 2](h ps://www.rfc-edi or.org/rfc/rfc8707.h ml#sec ion-2).
+If valida ion fails, servers **MUST** respond according o
+[OAu h 2.1 Sec ion 5.3](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13#sec ion-5.3)
+error handling requiremen s. Invalid or expired okens **MUST** receive an HTTP 401
+response.
+
+MCP clien s **MUST NOT** send okens o he MCP server o her han ones issued by he MCP server's au horiza ion server.
+
+MCP servers **MUST** only accep okens ha are valid for use wi h heir
+own resources.
+
+MCP servers **MUST NOT** accep or ransi any o her okens.
+
+## Refresh Tokens
+
+This sec ion provides guidance for MCP Clien s and MCP Servers when handling or issuing
+refresh okens for bo h OAu h and OpenID Connec .
+
+**MCP Clien s** ha desire refresh okens:
+
+* **MUST** keep refresh okens confiden ial in ransi and s orage as specified in [OAu h 2.1 Sec ion 4.3](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13#sec ion-4.3)
+* **SHOULD** include `refresh_ oken` in heir `gran _ ypes` clien me ada a
+* **MAY** add `offline_access` o he `scope` parame er of he au horiza ion and oken reques s when he Au horiza ion Server me ada a con ains i in `scopes_suppor ed`
+* **MUST NOT** assume refresh okens will be issued; he AS re ains discre ion
+
+**MCP Servers** (Pro ec ed Resources) **SHOULD NOT** include `offline_access` in
+`WWW-Au hen ica e` scope or Pro ec ed Resource Me ada a `scopes_suppor ed`, as refresh
+ okens are no a resource requiremen .
+
+## Error Handling
+
+Servers **MUST** re urn appropria e HTTP s a us codes for au horiza ion errors:
+
+| S a us Code | Descrip ion | Usage |
+| - | - | - |
+| 401 | Unau horized | Au horiza ion required or oken invalid |
+| 403 | Forbidden | Invalid scopes or insufficien permissions |
+| 400 | Bad Reques | Malformed au horiza ion reques |
+
+### Scope Challenge Handling
+
+This sec ion covers handling insufficien scope errors during run ime opera ions when
+a clien already has a oken bu needs addi ional permissions. This follows he error
+handling pa erns defined in [OAu h 2.1 Sec ion 5](h ps://da a racker.ie f.org/doc/h ml/draf -ie f-oau h-v2-1-13#sec ion-5)
+and leverages he me ada a fields from [RFC 9728 (OAu h 2.0 Pro ec ed Resource Me ada a)](h ps://da a racker.ie f.org/doc/h ml/rfc9728).
+
+#### Run ime Insufficien Scope Errors
+
+When a clien makes a reques wi h an access oken wi h insufficien 
+scope during run ime opera ions, he server **SHOULD** respond wi h:
+
+* `HTTP 403 Forbidden` s a us code (per [RFC 6750 Sec ion 3.1](h ps://da a racker.ie f.org/doc/h ml/rfc6750#sec ion-3.1))
+* `WWW-Au hen ica e` header wi h he `Bearer` scheme and addi ional parame ers:
+ * `error="insufficien _scope"` - indica ing he specific ype of au horiza ion failure
+ * `scope="required_scope1 required_scope2"` - specifying he minimum scopes needed for he opera ion
+ * `resource_me ada a` - he URI of he Pro ec ed Resource Me ada a documen (for consis ency wi h 401 responses)
+ * `error_descrip ion` (op ional) - human-readable descrip ion of he error
+
+**Server Scope Managemen **: When responding wi h insufficien scope errors, servers
+**SHOULD** include he scopes needed o sa isfy he curren opera ion in he `scope`
+parame er, consis en wi h
+[RFC 6750 Sec ion 3.1](h ps://da a racker.ie f.org/doc/h ml/rfc6750#sec ion-3.1).
+The `scope` a ribu e describes he scopes necessary o access
+ he reques ed resource — servers are no required o include
+ he clien 's previously gran ed scopes.
+
+Wha ever scope-inclusion s ra egy a server adop s, servers **SHOULD** include all
+scopes required for he curren opera ion in a single challenge.
+Challenging incremen ally (re urning one missing scope, hen ano her
+on he subsequen re ry) forces mul iple au horiza ion round- rips
+for a single opera ion and degrades user experience. The required
+scopes may be de ermined dynamically based on he specific reques 
+argumen s and con ex , bu once de ermined, hey should be emi ed
+ oge her.
+
+Servers **SHOULD** be consis en in heir scope inclusion s ra egy o provide predic able behavior for clien s.
+
+Servers **SHOULD** consider he user experience impac when de ermining which scopes o include in he
+response, as misconfigured scopes may require frequen user in erac ion.
+
+Scope accumula ion across opera ions is a clien -side responsibili y. See he
+[S ep-Up Au horiza ion Flow](#s ep-up-au horiza ion-flow) for he scope-union requiremen .
+
+Example insufficien scope response:
+
+```h p heme={null}
+HTTP/1.1 403 Forbidden
+WWW-Au hen ica e: Bearer error="insufficien _scope",
+ scope="files:wri e",
+ resource_me ada a="h ps://mcp.example.com/.well-known/oau h-pro ec ed-resource",
+ error_descrip ion="File wri e permission required for his opera ion"
+```
+
+#### S ep-Up Au horiza ion Flow
+
+Clien s will receive scope-rela ed errors during ini ial au horiza ion or a run ime (`insufficien _scope`).
+Clien s **SHOULD** respond o hese errors by reques ing a new access oken wi h an increased se of scopes via a s ep-up au horiza ion flow or handle he errors in o her, appropria e ways.
+Clien s ac ing on behalf of a user **SHOULD** a emp he s ep-up au horiza ion flow. Clien s ac ing on heir own behalf (`clien _creden ials` clien s)
+**MAY** a emp he s ep-up au horiza ion flow or abor he reques immedia ely.
+
+The flow is as follows:
+
+1. **Parse error informa ion** from he au horiza ion server response or `WWW-Au hen ica e` header
+2. **De ermine required scopes** by compu ing he union of he
+ clien 's previously reques ed scope se and he scopes from
+ he curren challenge. This ensures previously gran ed
+ permissions are preserved when servers emi per-opera ion
+ scope challenges per
+ [RFC 6750 Sec ion 3.1](h ps://da a racker.ie f.org/doc/h ml/rfc6750#sec ion-3.1).
+ Clien s **MAY** also consul he
+ [Scope Selec ion S ra egy](#scope-selec ion-s ra egy) for
+ ini ial scope selec ion guidance.
+3. **Ini ia e (re-)au horiza ion** wi h he de ermined scope se 
+4. **Re ry he original reques ** wi h he new au horiza ion no more han a few imes. If i s ill fails, rea his as a permanen au horiza ion failure
+
+Clien s **SHOULD** implemen re ry limi s and **SHOULD** rack scope upgrade a emp s o avoid
+repea ed failures for he same resource and opera ion combina ion.
+
+Servers **MUST** accoun for scope hierarchies, where a broader scope implies narrower ones, when
+deciding whe her a oken is sufficien for an opera ion.
+
+## Securi y Considera ions
+
+Implemen a ions of his specifica ion **MUST** follow he norma ive securi y
+requiremen s in [Securi y Considera ions](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic/au horiza ion/securi y-considera ions.md),
+covering oken audience binding and valida ion, oken hef , communica ion securi y,
+au horiza ion code pro ec ion, mix-up and confused depu y a acks, open redirec ion,
+and Clien ID Me ada a Documen securi y.
+
+## MCP Au horiza ion Ex ensions
+
+There are several au horiza ion ex ensions o he core pro ocol ha define addi ional au horiza ion mechanisms. These ex ensions are:
+
+* **Op ional** - Implemen a ions can choose o adop hese ex ensions
+* **Addi ive** - Ex ensions do no modify or break core pro ocol func ionali y; hey add new capabili ies while preserving core pro ocol behavior
+* **Composable** - Ex ensions are modular and designed o work oge her wi hou conflic s, allowing implemen a ions o adop mul iple ex ensions simul aneously
+* **Versioned independen ly** - Ex ensions follow he core MCP versioning cycle bu may adop independen versioning as needed
+
+A lis of suppor ed ex ensions can be found in he [MCP Au horiza ion Ex ensions](h ps://gi hub.com/modelcon ex pro ocol/ex -au h) reposi ory.
+
+
+This documen a ion is buil and hos ed on [Min lify](h ps://min lify.com), a developer documen a ion pla form.

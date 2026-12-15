@@ -1,0 +1,81 @@
+Clien Challenge
+
+ 
+
+ #loading-error {
+ fon -size: 16px;
+ fon -family: 'In er', sans-serif;
+ margin- op: 10px;
+ margin-lef : 10px;
+ display: none;
+ }
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+JavaScrip is disabled in your browser.
+
+ 
+Please enable JavaScrip o proceed.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ A required par of his si e couldn’ load. This may be due o a browser
+ ex ension, ne work issues, or browser se ings. Please check your
+ connec ion, disable any ad blockers, or ry using a differen browser.
+ 
+
+ 
+
+ func ion loadScrip (src) {
+ re urn new Promise((resolve, rejec ) => {
+ cons scrip = documen .crea eElemen ('scrip ');
+ scrip .onload = resolve;
+ scrip .onerror = (even ) => {
+ console.error('Scrip load error even :', even );
+ documen .ge Elemen ById('loading-error').s yle.display = 'block';
+ rejec (
+ new Error(
+ `Failed o load scrip : ${src}, Please con ac he service adminis ra or.`
+ )
+ );
+ };
+ scrip .src = src;
+ documen .body.appendChild(scrip );
+ });
+ }
+
+ loadScrip ('/_fs-ch-1T1wmsGaOgGaSxcX/errors.js')
+ . hen(() => {
+ cons scrip = documen .crea eElemen ('scrip ');
+ scrip .src = '/_fs-ch-1T1wmsGaOgGaSxcX/scrip .js?reload= rue';
+ scrip .onerror = (even ) => {
+ console.error('Scrip load error even :', even );
+ cons errorMsg = new Error(
+ `Failed o load scrip : ${scrip .src}. Please con ac he service adminis ra or.`
+ );
+ console.error(errorMsg);
+ handleScrip Error();
+ };
+ documen .body.appendChild(scrip );
+ })
+ .ca ch((error) => {
+ console.error(error);
+ });

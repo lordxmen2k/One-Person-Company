@@ -1,0 +1,2317 @@
+> ## AI Agen Con ex 
+> - Full documen a ion index: h ps://ais udio.google.com/llms. x 
+> - Gemini Docs MCP server (consis en live info): h ps://gemini-api-docs-mcp.dev
+> - Coding agen skills & se up guide: h ps://ais udio.google.com/docs/coding-agen s.md
+> - S ep-by-s ep agen se up ins ruc ions: h ps://ais udio.google.com/docs/agen -se up-promp .md
+
+# Models
+
+No sure where o s ar ? Read [Choosing a model](/docs/choosing-a-model) o
+compare reasoning dep h, speed, and cos across Gemini models, or see
+[La es Gemini models](/docs/la es -model).
+
+## Gemini 4 {#gemini-4}
+
+Gemini 4 Carbon — Our s ronges reasoning model, buil for complex sof ware engineering, mul imodal knowledge work, scien ific reasoning, and cybersecuri y defense.
+
+* *Model code* **gemini-4-carbon**
+* *Con ex * **1M okens**
+* *Max ou pu * **64K / 1M okens**
+* *Modali ies* **Tex , Image, Audio, Video, Documen s (PDF, Office, OpenDocumen )**
+
+[Try in AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-carbon) [/docs/models/gemini-4-carbon](/docs/models/gemini-4-carbon)
+
+Gemini 4 Neon — Fron ier-level in elligence wi h fas end- o-end ask comple ion across complex sof ware engineering, knowledge work, and science workflows.
+
+* *Model code* **gemini-4-neon**
+* *Con ex * **1M okens**
+* *Max ou pu * **64K / 1M okens**
+* *Modali ies* **Tex , Image, Audio, Video, Documen s (PDF, Office, OpenDocumen )**
+
+[Try in AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-neon) [/docs/models/gemini-4-neon](/docs/models/gemini-4-neon)
+
+Gemini 4 Hydrogen — Brings cu ing-edge in elligence o everyone, wi h speed and efficiency for everyday coding and agen ic workflows.
+
+* *Model code* **gemini-4-hydrogen**
+* *Con ex * **1M okens**
+* *Max ou pu * **64K / 1M okens**
+* *Modali ies* **Tex , Image, Audio, Video, Documen s (PDF, Office, OpenDocumen )**
+
+[Try in AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-hydrogen) [/docs/models/gemini-4-hydrogen](/docs/models/gemini-4-hydrogen)
+
+Gemini 4 Live — Real- ime mul imodal audio model wi h fas defaul responses, op ional configurable hinking levels, over 2,000 expressive voices, and Proac ive Video.
+
+* *Model code* **gemini-4-live**
+* *API* **Live API (WebSocke ) only**
+* *Con ex * **128K okens**
+* *Max ou pu * **64K okens**
+* *Modali ies* **Audio, Video, Image, Tex **
+
+[Try in AI S udio](h ps://ais udio.google.com/live?model=gemini-4-live) [/docs/models/gemini-4-live](/docs/models/gemini-4-live)
+
+Gemini 4 Live Transla e — Real- ime speech- o-speech ransla ion across 70+ languages, s ar ing in under wo seconds wi h ins an voice replica ion or over 2,000 prese voices.
+
+* *Model code* **gemini-4-live- ransla e**
+* *API* **Live API (WebSocke ) only**
+* *Con ex * **16K okens**
+* *Max ou pu * **32K okens**
+* *Modali ies* **Audio inpu (speech); Audio & Tex ( ranscrip ) ou pu **
+
+[Try in AI S udio](h ps://ais udio.google.com/live?model=gemini-4-live- ransla e) [/docs/models/gemini-4-live- ransla e](/docs/models/gemini-4-live- ransla e)
+
+## All Gemini 4 models {#all-gemini-4-models}
+
+> **Cau ion:**
+> 
+> `gemini-4-argon` is [depreca ed](/docs/depreca ions#gemini-4-models). Effec ive
+> December 15, 2026, i will no longer be available o selec in Google AI
+> S udio. API reques s o `gemini-4-argon` will au oma ically rou e o
+> [`gemini-4-carbon`](/docs/models/gemini-4-carbon) a 
+> [Gemini 4 Carbon ra es](/docs/pricing#gemini-4-carbon). Upda e your model s ring
+> o `gemini-4-carbon`, or use [`gemini-4-neon`](/docs/models/gemini-4-neon) for
+> fas er responses. Review he
+> [Gemini 4 Carbon migra ion guide](/docs/wha s-new-gemini-4-carbon#migra e-from-gemini-4-argon)
+> or he
+> [Gemini 4 Neon migra ion guide](/docs/wha s-new-gemini-4-neon#migra e-from-gemini-4)
+> before December 15, 2026.
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Carbon](/docs/models/gemini-4-carbon)
+
+
+
+
+
+
+`gemini-4-carbon`
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Neon](/docs/models/gemini-4-neon)
+
+
+
+
+
+
+`gemini-4-neon`
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Hydrogen](/docs/models/gemini-4-hydrogen)
+
+
+
+
+
+
+`gemini-4-hydrogen`
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Argon](/docs/models/gemini-4-argon) (Depreca ed)
+
+
+
+
+
+
+`gemini-4-argon`
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Live](/docs/models/gemini-4-live) (Live API / WebSocke only)
+
+
+
+
+
+
+`gemini-4-live`
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Live Transla e](/docs/models/gemini-4-live- ransla e) (Live API / WebSocke only; audio inpu )
+
+
+
+
+
+
+`gemini-4-live- ransla e`
+
+
+
+
+
+
+
+
+
+
+## Gemini 3 {#gemini-3}
+
+[Gemini 3.8 Flash](/docs/models/gemini-3.8-flash) — S able — Our previous-genera ion Flash model for sof ware engineering, au onomous agen s, and complex en erprise workflows.
+
+[Gemini 3.8 Live](/docs/models/gemini-3.8-live) — S able — Previous-genera ion Live API model for low-la ency voice agen experiences.
+
+[Gemini 3.8 Live Ex ended Thinking](/docs/models/gemini-3.8-live-ex ended- hinking) — S able — Previous-genera ion Live API model wi h background reasoning for voice in erac ions.
+
+[Gemini 3.8 Flash TTS](/docs/models/gemini-3.8-flash- s) — New — Flagship crea ive ex - o-speech model for s udio-grade voice fideli y, expressive ac ing, Voice design, and Voice replica ion.
+
+[Gemini 3.8 Flash-Li e TTS](/docs/models/gemini-3.8-flash-li e- s) — New — Fas , cos -efficien ex - o-speech model for high-volume produc ion, real- ime voice agen cascades, and Voice replica ion.
+
+[Gemini 3.6 Flash](/docs/models/gemini-3.6-flash) — S able — Our previous-genera ion Flash model, balancing speed and mul imodal capabili ies across general agen ic and everyday asks.
+
+[Gemini 3.5 Flash-Li e](/docs/models/gemini-3.5-flash-li e) — S able — Our fas es , mos cos -effec ive 3.5 model for high- hroughpu execu ion.
+
+[Gemini 3.1 Flash-Li e](/docs/models/gemini-3.1-flash-li e) — S able — Fron ier-class performance rivaling larger models a a frac ion of he cos .
+
+[Nano Banana 3](/docs/models/gemini-nano-banana-3) — New — Image genera ion and edi ing model wi h na ive alpha ransparency, layer decomposi ion, and objec segmen a ion across 1K, 2K, 4K, and 8K resolu ions.
+
+[Nano Banana 2.1](/docs/models/gemini-nano-banana-2.1) — S able — High-efficiency image genera ion and edi ing model wi h improved visual quali y, ypography, and mul i- urn consis ency.
+
+[Nano Banana 2](/docs/models/gemini-3.1-flash-image) — S able — Powerful, high-efficiency image genera ion and edi ing, op imized for speed and high-volume use cases.
+
+[Nano Banana 2 Li e](/docs/models/gemini-3.1-flash-li e-image) — S able — Ul ra-low la ency and cos -effec ive image genera ion and edi ing, designed for high-volume in erac ive use cases.
+
+[Nano Banana Pro](/docs/models/gemini-3-pro-image) — S able — S a e-of- he-ar image genera ion and edi ing models for highly con ex ual na ive image crea ion.
+
+[Gemini Transcribe 1](/docs/models/gemini- ranscribe-1) — New — Speech- o- ex model for pre-recorded audio up o 8 hours wi h word-level imes amps, speaker diariza ion, 1,000- erm cus om vocabulary, and Smar ranscrip ion.
+
+[Gemini Transcribe Live 1](/docs/models/gemini- ranscribe-live-1) — New — Low-la ency real- ime s reaming speech- o- ex model on he Live API wi h 8 kHz elephony suppor , cus om vocabulary, and Smar ranscrip ion.
+
+[Gemini 3.5 Transcribe](/docs/models/gemini-3.5- ranscribe) — S able — Previous-genera ion speech- o- ex model. We recommend upda ing o Gemini Transcribe 1 or Gemini Transcribe Live 1.
+
+[Gemini Omni Flash](/docs/models/gemini-omni-flash) — New — Genera e and edi up o 15 seconds of video wi h na ive audio, keyframe in erpola ion, video ex ension, and charac er consis ency.
+
+[Genie 4](/docs/models/genie-4) — New — S ream real- ime, s eerable 24 fps in erac ive worlds wi h synchronized 48 kHz s ereo audio over WebRTC and WebSocke s.
+
+[Lyria 4](/docs/models/lyria-4) — New — Genera e 48 kHz s ereo songs up o 5 minu es from ex or ins rumen al audio references, and i era ively edi racks and single s ems.
+
+[Gemini 3 Flash](/docs/models/gemini-3-flash-preview) — Preview — Fron ier-class performance rivaling larger models a a frac ion of he cos .
+
+[Gemini 3.5 Live Transla e](/docs/models/gemini-3.5-live- ransla e-preview) — Preview — Previous-genera ion real- ime speech- o-speech ransla ion model. We recommend upda ing o Gemini 4 Live Transla e.
+
+[Gemini 3.1 Flash Live](/docs/models/gemini-3.1-flash-live-preview) — Preview — Legacy Live API preview model. We recommend upda ing o Gemini 4 Live.
+
+[Gemini 3.1 Flash TTS](/docs/models/gemini-3.1-flash- s-preview) — Preview — Legacy TTS preview model. We recommend upda ing o Gemini 3.8 Flash TTS or Gemini 3.8 Flash-Li e TTS.
+
+## All Gemini 3 models {#all-gemini-3-models}
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Flash](/docs/models/gemini-3.8-flash)
+
+
+
+
+
+
+`gemini-3.8-flash`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Live](/docs/models/gemini-3.8-live)
+
+
+
+
+
+
+`gemini-3.8-live`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Live Ex ended Thinking](/docs/models/gemini-3.8-live-ex ended- hinking)
+
+
+
+
+
+
+`gemini-3.8-live-ex ended- hinking`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Flash TTS](/docs/models/gemini-3.8-flash- s)
+
+
+
+
+
+
+`gemini-3.8-flash- s`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Flash-Li e TTS](/docs/models/gemini-3.8-flash-li e- s)
+
+
+
+
+
+
+`gemini-3.8-flash-li e- s`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.6 Flash](/docs/models/gemini-3.6-flash)
+
+
+
+
+
+
+`gemini-3.6-flash`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.5 Flash-Li e](/docs/models/gemini-3.5-flash-li e)
+
+
+
+
+
+
+`gemini-3.5-flash-li e`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Flash-Li e](/docs/models/gemini-3.1-flash-li e)
+
+
+
+
+
+
+`gemini-3.1-flash-li e`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 3](/docs/models/gemini-nano-banana-3)
+
+
+
+
+
+
+`gemini-nano-banana-3`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 2.1](/docs/models/gemini-nano-banana-2.1)
+
+
+
+
+
+
+`gemini-nano-banana-2.1`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 2](/docs/models/gemini-3.1-flash-image)
+
+
+
+
+
+
+`gemini-3.1-flash-image`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 2 Li e](/docs/models/gemini-3.1-flash-li e-image)
+
+
+
+
+
+
+`gemini-3.1-flash-li e-image`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana Pro](/docs/models/gemini-3-pro-image)
+
+
+
+
+
+
+`gemini-3-pro-image`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.5 Transcribe](/docs/models/gemini-3.5- ranscribe)
+
+
+
+
+
+
+`gemini-3.5- ranscribe` 
+`gemini-3.5- ranscribe-live`
+
+
+
+
+
+
+
+
+
+
+[Gemini Omni Flash](/docs/models/gemini-omni-flash)
+
+
+
+
+
+
+`gemini-omni-1.2-flash`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Pro](/docs/models/gemini-3.1-pro-preview)
+
+
+
+
+
+
+`gemini-3.1-pro-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3 Flash](/docs/models/gemini-3-flash-preview)
+
+
+
+
+
+
+`gemini-3-flash-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.5 Live Transla e](/docs/models/gemini-3.5-live- ransla e-preview)
+
+
+
+
+
+
+`gemini-3.5-live- ransla e-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Flash Live](/docs/models/gemini-3.1-flash-live-preview)
+
+
+
+
+
+
+`gemini-3.1-flash-live-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Flash TTS](/docs/models/gemini-3.1-flash- s-preview)
+
+
+
+
+
+
+`gemini-3.1-flash- s-preview`
+
+
+
+
+
+
+
+
+
+
+## Gemini 2.5 Flash {#gemini-25-flash}
+
+> **Cau ion:**
+> 
+> `gemini-2.5-flash` is
+> [depreca ed](/docs/depreca ions#gemini-2.5-flash-models) and no longer available
+> o selec in Google AI S udio. API reques s o `gemini-2.5-flash` au oma ically
+> rou e o i s replacemen ,
+> [`gemini-3.5-flash-li e`](/docs/models/gemini-3.5-flash-li e). Upda e your model
+> s ring o `gemini-3.5-flash-li e` and review he
+> [Gemini 3.5 Flash-Li e migra ion guide](/docs/wha s-new-gemini-3.6#migra e- o-gemini-3-5-flash-li e).
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Nano Banana](/docs/models/gemini-2.5-flash-image)
+
+
+
+
+
+
+S a e-of- he-ar na ive image genera ion and edi ing designed for fas ,
+crea ive workflows.
+
+
+
+
+
+
+`gemini-2.5-flash-image`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Flash Live](/docs/models/gemini-2.5-flash-na ive-audio-preview-12-2025)
+
+
+
+
+
+
+Op imized for real- ime conversa ional agen s wi h sub-second na ive audio
+s reaming.
+
+
+
+
+
+
+`gemini-2.5-flash-na ive-audio-preview-12-2025`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Flash TTS](/docs/models/gemini-2.5-flash-preview- s)
+
+
+
+
+
+
+Con rollable ex - o-speech audio genera ion wi h fine con rol over s yle
+and pacing.
+
+
+
+
+
+
+`gemini-2.5-flash-preview- s`
+
+
+
+
+
+
+
+
+
+
+## Gemini 2.5 Flash-Li e {#gemini-25-flash-li e}
+
+> **No e:**
+> 
+> To ensure reliable performance for everyone, we are
+> limi ing access o he 2.5 models o users who have ac ively used hem in he
+> pas . `gemini-2.5-flash-li e` is no depreca ed and will con inue o be served
+> un il fur her no ice hrough he API. For any new projec s, use our la es 
+> models: Gemini 4 Hydrogen or 3.5 Flash-Li e. This helps us main ain sufficien 
+> capaci y for bo h ongoing legacy workflows and new applica ions.
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Flash-Li e](/docs/models/gemini-2.5-flash-li e)
+
+
+
+
+
+
+The fas es and mos budge -friendly mul imodal model in he 2.5 family.
+
+
+
+
+
+
+`gemini-2.5-flash-li e`
+
+
+
+
+
+
+
+
+
+
+## Gemini 2.5 Pro {#gemini-25-pro}
+
+> **Cau ion:**
+> 
+> `gemini-2.5-pro` is
+> [depreca ed](/docs/depreca ions#gemini-2.5-pro-models) and no longer available
+> o selec in Google AI S udio. API reques s o `gemini-2.5-pro` au oma ically
+> rou e o i s replacemen , [`gemini-3.8-flash`](/docs/models/gemini-3.8-flash).
+> Upda e your model s ring o `gemini-3.8-flash` and review he
+> [Gemini 3.8 Flash migra ion guide](/docs/wha s-new-gemini-3.8#migra e- o-gemini-3-8-flash).
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Pro TTS](/docs/models/gemini-2.5-pro-preview- s)
+
+
+
+
+
+
+High-fideli y speech syn hesis op imized for quali y in s ruc ured workflows
+like podcas s and audiobooks.
+
+
+
+
+
+
+`gemini-2.5-pro-preview- s`
+
+
+
+
+
+
+
+
+
+
+## Audio models {#audio-models}
+
+*This sec ion con ains all audio models, including ones ha may already be
+lis ed in o her sec ions*
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Live](/docs/models/gemini-4-live)
+
+
+
+
+
+
+Unified real- ime mul imodal audio model wi h fas defaul responses,
+configurable hinking levels, over 2,000 expressive voices, and Proac ive
+Video. **Live API (WebSocke ) only** (`BidiGenera eCon en `; does no 
+suppor `genera eCon en ` or he In erac ions API).
+
+
+
+
+
+
+`gemini-4-live`
+
+
+
+
+
+
+
+
+
+
+[Gemini 4 Live Transla e](/docs/models/gemini-4-live- ransla e)
+
+
+
+
+
+
+Real- ime speech- o-speech ransla ion across 70+ languages, s ar ing in
+under wo seconds wi h ins an voice replica ion or over 2,000 prese 
+voices. **Live API (WebSocke ) only** (`BidiGenera eCon en `) wi h
+**audio-only inpu **; does no suppor `genera eCon en ` or he In erac ions
+API.
+
+
+
+
+
+
+`gemini-4-live- ransla e`
+
+
+
+
+
+
+
+
+
+
+[Gemini Transcribe 1](/docs/models/gemini- ranscribe-1)
+
+
+
+
+
+
+Speech- o- ex model for pre-recorded audio up o 8 hours wi h word-level
+ imes amps, 8-speaker diariza ion, 1,000- erm cus om vocabulary, and Smar 
+ ranscrip ion across up o 93 languages.
+
+
+
+
+
+
+`gemini- ranscribe-1`
+
+
+
+
+
+
+
+
+
+
+[Gemini Transcribe Live 1](/docs/models/gemini- ranscribe-live-1)
+
+
+
+
+
+
+Low-la ency s reaming speech- o- ex model on he Live API suppor ing 8 kHz
+and 16 kHz PCM audio, 1,000- erm cus om vocabulary, and Smar ranscrip ion
+across 88 languages.
+
+
+
+
+
+
+`gemini- ranscribe-live-1`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Live](/docs/models/gemini-3.8-live)
+
+
+
+
+
+
+Previous-genera ion Live API model for low-la ency voice agen experiences.
+We recommend upda ing o Gemini 4 Live.
+
+
+
+
+
+
+`gemini-3.8-live`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Live Ex ended Thinking](/docs/models/gemini-3.8-live-ex ended- hinking)
+
+
+
+
+
+
+Previous-genera ion Live API model wi h background reasoning for voice
+in erac ions. We recommend upda ing o Gemini 4 Live.
+
+
+
+
+
+
+`gemini-3.8-live-ex ended- hinking`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Flash TTS](/docs/models/gemini-3.8-flash- s)
+
+
+
+
+
+
+Flagship crea ive ex - o-speech model for s udio-grade voice fideli y,
+expressive ac ing, and regional dialec s across 130 languages.
+
+
+
+
+
+
+`gemini-3.8-flash- s`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.8 Flash-Li e TTS](/docs/models/gemini-3.8-flash-li e- s)
+
+
+
+
+
+
+Fas , cos -efficien ex - o-speech model buil for high- hroughpu 
+produc ion workloads across 101 languages.
+
+
+
+
+
+
+`gemini-3.8-flash-li e- s`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Flash Live](/docs/models/gemini-3.1-flash-live-preview)
+
+
+
+
+
+
+Legacy audio- o-audio preview model. We recommend upda ing o Gemini 4 Live.
+
+
+
+
+
+
+`gemini-3.1-flash-live-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Flash TTS](/docs/models/gemini-3.1-flash- s-preview)
+
+
+
+
+
+
+Legacy ex - o-speech preview model. We recommend upda ing o Gemini 3.8
+Flash TTS or Gemini 3.8 Flash-Li e TTS.
+
+
+
+
+
+
+`gemini-3.1-flash- s-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Flash Live](/docs/models/gemini-2.5-flash-na ive-audio-preview-12-2025)
+
+
+
+
+
+
+Our flagship Live API model for low-la ency, bidirec ional voice and video
+agen s wi h na ive audio reasoning.
+
+
+
+
+
+
+`gemini-2.5-flash-na ive-audio-preview-12-2025`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Flash TTS](/docs/models/gemini-2.5-flash-preview- s)
+
+
+
+
+
+
+Fas and con rollable ex - o-speech for low-la ency, cos -efficien 
+applica ions and real- ime assis an s.
+
+
+
+
+
+
+`gemini-2.5-flash-preview- s`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.5 Pro TTS](/docs/models/gemini-2.5-pro-preview- s)
+
+
+
+
+
+
+High-fideli y speech syn hesis op imized for quali y in s ruc ured workflows
+like podcas s and audiobooks.
+
+
+
+
+
+
+`gemini-2.5-pro-preview- s`
+
+
+
+
+
+
+
+
+
+
+## Genera ive media models {#genera ive-media-models}
+
+*This sec ion con ains all genera ive media models, including ones ha may
+already be lis ed in o her sec ions*
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 3](/docs/models/gemini-nano-banana-3)
+
+
+
+
+
+
+Image genera ion and edi ing model wi h na ive alpha ransparency, layer
+decomposi ion, and objec segmen a ion across 1K, 2K, 4K, and 8K
+resolu ions.
+
+
+
+
+
+
+`gemini-nano-banana-3`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 2.1](/docs/models/gemini-nano-banana-2.1)
+
+
+
+
+
+
+High-efficiency image genera ion and edi ing model wi h improved visual
+quali y, ypography, and mul i- urn consis ency.
+
+
+
+
+
+
+`gemini-nano-banana-2.1`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 2](/docs/models/gemini-3.1-flash-image)
+
+
+
+
+
+
+High-efficiency produc ion-scale visual crea ion, combining he in elligence
+of he Gemini 3 series wi h ligh ning-fas genera ion speeds.
+
+
+
+
+
+
+`gemini-3.1-flash-image`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana 2 Li e](/docs/models/gemini-3.1-flash-li e-image)
+
+
+
+
+
+
+Our fas es and cheapes Gemini image model, engineered for veloci y and
+scale where speed and cos are he primary opera ional cons rain s. No 
+op imized for mul iple reference inpu s or mul i- urn sequen ial edi ing.
+
+
+
+
+
+
+`gemini-3.1-flash-li e-image`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana Pro](/docs/models/gemini-3-pro-image)
+
+
+
+
+
+
+A professional design engine wi h a reasoning core for s udio-quali y 4K
+visuals, complex layou s, and precise ex rendering.
+
+
+
+
+
+
+`gemini-3-pro-image`
+
+
+
+
+
+
+
+
+
+
+[Genie 4](/docs/models/genie-4)
+
+
+
+
+
+
+Real- ime in erac ive world genera ion s reaming 24 fps 16:9 video wi h
+synchronized 48 kHz s ereo audio over WebRTC and WebSocke s.
+
+
+
+
+
+
+`genie-4`
+
+
+
+
+
+
+
+
+
+
+[Gemini Omni Flash](/docs/models/gemini-omni-flash)
+
+
+
+
+
+
+Fas video genera ion and edi ing up o 15 seconds wi h na ive audio,
+keyframe in erpola ion, and video ex ension.
+
+
+
+
+
+
+`gemini-omni-1.2-flash`
+
+
+
+
+
+
+
+
+
+
+[Nano Banana](/docs/models/gemini-2.5-flash-image)
+
+
+
+
+
+
+S a e-of- he-ar na ive image genera ion and edi ing designed for fas ,
+crea ive workflows.
+
+
+
+
+
+
+`gemini-2.5-flash-image`
+
+
+
+
+
+
+
+
+
+
+Imagen 4 (Shu down)
+
+
+
+
+
+
+Tex - o-image model fea uring fas and ul ra-fas genera ion (shu down).
+
+
+
+
+
+
+`imagen-4.0-genera e`
+
+
+
+
+
+
+
+
+
+
+## Music genera ion models {#music-models}
+
+*This sec ion con ains all music genera ion models, including ones ha may
+already be lis ed in o her sec ions*
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Lyria 4](/docs/models/lyria-4)
+
+
+
+
+
+
+Genera e 48 kHz s ereo songs (roughly 45 seconds o 5 minu es) from ex or
+purely ins rumen al audio references, and i era ively edi songs and single
+s ems.
+
+
+
+
+
+
+`lyria-4`
+
+
+
+
+
+
+
+
+
+
+[Lyria 3.5](/docs/models/lyria-3.5)
+
+
+
+
+
+
+Previous-genera ion music genera ion model suppor ing full-leng h songs from
+ ex or image inpu s.
+
+
+
+
+
+
+`lyria-3.5`
+
+
+
+
+
+
+
+
+
+
+[Lyria 3 Clip](/docs/models/lyria-3-clip-preview)
+
+
+
+
+
+
+Op imized for genera ing shor musical clips, loops, and previews up o 30
+seconds.
+
+
+
+
+
+
+`lyria-3-clip-preview`
+
+
+
+
+
+
+
+
+
+
+[Lyria 3 Pro](/docs/models/lyria-3-pro-preview)
+
+
+
+
+
+
+Previous genera ion music genera ion model for full-leng h songs.
+
+
+
+
+
+
+`lyria-3-pro-preview`
+
+
+
+
+
+
+
+
+
+
+## Tool and agen models {# ool-and-agen -models}
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini Deep Research](/docs/models/deep-research-preview-04-2026)
+
+
+
+
+
+
+An agen ic model ha au onomously plans and execu es mul i-s ep research
+across hundreds of sources o produce ci ed, in erac ive repor s.
+
+
+
+
+
+
+`deep-research-preview-04-2026`
+
+
+
+
+
+
+
+
+
+
+[Gemini Deep Research Max](/docs/models/deep-research-max-preview-04-2026)
+
+
+
+
+
+
+Maximum comprehensiveness for au oma ed con ex ga hering and syn hesis
+across hundreds of sources.
+
+
+
+
+
+
+`deep-research-max-preview-04-2026`
+
+
+
+
+
+
+
+
+
+
+[An igravi y Agen ](/docs/models/an igravi y-preview-09-2026)
+
+
+
+
+
+
+A general-purpose managed agen ha au onomously plans, reasons, runs code,
+manages files, and browses he web inside a secure, isola ed Linux sandbox.
+
+
+
+
+
+
+`an igravi y-preview-09-2026`
+
+
+
+
+
+
+
+
+
+
+## Specialized ask models {#specialized- ask-models}
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Gemini Decision 2](/docs/models/gemini-decision-2)
+
+
+
+
+
+
+La es mul imodal decision model for calibra ed yes/no, choice, and score
+decisions wi h zero ou pu okens using he
+[Decisions API](/docs/decisions-api).
+
+
+
+
+
+
+`gemini-decision-2`
+
+
+
+
+
+
+
+
+
+
+[Gemini Decision 1](/docs/models/gemini-decision-1)
+
+
+
+
+
+
+Fas , calibra ed mul imodal yes/no, choice, and score decisions wi h zero
+ou pu okens using he [Decisions API](/docs/decisions-api).
+
+
+
+
+
+
+`gemini-decision-1`
+
+
+
+
+
+
+
+
+
+
+[Gemini Embedding 2](/docs/models/gemini-embedding-2)
+
+
+
+
+
+
+Our firs mul imodal embedding model, mapping ex , images, video, audio,
+and PDFs in o a unified embedding space for advanced seman ic search and RAG
+sys ems.
+
+
+
+
+
+
+`gemini-embedding-2`
+
+
+
+
+
+
+
+
+
+
+[Gemini Embedding](/docs/models/gemini-embedding-001)
+
+
+
+
+
+
+High-dimensional vec or represen a ions for advanced seman ic search, ex 
+classifica ion, and RAG sys ems.
+
+
+
+
+
+
+`gemini-embedding-001`
+
+
+
+
+
+
+
+
+
+
+[Gemini Robo ics ER 2](/docs/robo ics-overview)
+
+
+
+
+
+
+Embodied reasoning model delivering advanced video unders anding, spa ial
+reasoning, mul i-s ep ool orches ra ion, and mul i-robo collabora ion for
+robo ics asks.
+
+
+
+
+
+
+`gemini-robo ics-er-2-preview`
+
+
+
+
+
+
+
+
+
+
+## Previous models {#previous-models}
+
+> **Warning:**
+> 
+> These models are [depreca ed](/docs/depreca ions)
+> and have been shu down. Migra e o suppor ed models or see he
+> [depreca ions page](/docs/depreca ions) for recommended replacemen s.
+
+
+
+
+
+
+
+
+
+
+Model
+
+
+
+
+
+
+Descrip ion
+
+
+
+
+
+
+Endpoin 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Lyria RealTime](/docs/models/lyria-real ime-exp) (Shu down)
+
+
+
+
+
+
+Experimen al real- ime s reaming music genera ion model (shu down on
+December 15, 2026, wi h no au oma ic rerou ing).
+
+
+
+
+
+
+`lyria-real ime-exp`
+
+
+
+
+
+
+
+
+
+
+[Gemini Robo ics ER 1.6](/docs/models/gemini-robo ics-er-1.6-preview) (Shu down)
+
+
+
+
+
+
+Advanced embodied reasoning model ha unders ands physical spaces and plans
+mul i-s ep asks for robo ic agen s wi h new capabili ies like ins rumen 
+reading, improved spa ial and physical reasoning.
+
+
+
+
+
+
+`gemini-robo ics-er-1.6-preview`
+
+
+
+
+
+
+
+
+
+
+[Compu er Use](/docs/models/gemini-2.5-compu er-use-preview-10-2025) (Shu down)
+
+
+
+
+
+
+A specialized model ha can "see" a digi al screen and perform UI ac ions
+like clicking, yping, and naviga ing o au oma e complex browser asks.
+
+
+
+
+
+
+`gemini-2.5-compu er-use-preview-10-2025`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.0 Flash](/docs/models/gemini-2.0-flash) (Shu down)
+
+
+
+
+
+
+Our second genera ion workhorse model, wi h nex -gen fea ures and improved
+capabili ies, including superior speed, na ive ool use, and a 1M oken
+con ex window.
+
+
+
+
+
+
+`gemini-2.0-flash`
+
+
+
+
+
+
+
+
+
+
+[Gemini 2.0 Flash-Li e](/docs/models/gemini-2.0-flash-li e) (Shu down)
+
+
+
+
+
+
+Our fas es second genera ion model, op imized for cos efficiency and low
+la ency.
+
+
+
+
+
+
+`gemini-2.0-flash-li e`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3.1 Flash-Li e Preview](/docs/models/gemini-3.1-flash-li e-preview)
+(Shu down)
+
+
+
+
+
+
+Our mos cos -efficien mul imodal model, offering he fas es performance
+for high-frequency, ligh weigh asks.
+
+
+
+
+
+
+`gemini-3.1-flash-li e-preview`
+
+
+
+
+
+
+
+
+
+
+[Gemini 3 Pro Preview](/docs/models/gemini-3-pro-preview) (Shu down)
+
+
+
+
+
+
+Our s a e-of- he-ar reasoning model, wi h advanced mul imodal
+unders anding.
+
+
+
+
+
+
+`gemini-3-pro-preview`
+
+
+
+
+
+
+
+
+
+
+## Model version name pa erns {#model-versions}
+
+Gemini models are available in ei her *s able*, *preview*, *la es *, or
+*experimen al* versions.
+
+> No e: The following lis refers o he model s ring
+> naming conven ion as of Sep ember, 2025. Models released prior o ha may have
+> differen naming conven ions. Refer o he exac model s ring if you are using
+> an older model.
+
+### S able {#s able .hide-from- oc}
+
+Poin s o a specific s able model. S able models usually don' change. Mos 
+produc ion apps should use a specific s able model.
+
+For example: `gemini-3.6-flash`.
+
+### Preview {#preview .hide-from- oc}
+
+Poin s o a preview model which may be used for produc ion. Preview models will
+ ypically have billing enabled, migh come wi h more res ric ive ra e limi s and
+will be depreca ed wi h a leas 2 weeks no ice.
+
+For example: `gemini-2.5-flash-preview-09-2025`.
+
+### La es {#la es .hide-from- oc}
+
+Poin s o he la es release for a specific model varia ion. This can be a
+s able, preview or experimen al release. This alias will ge ho -swapped wi h
+every new release of a specific model varia ion. A **2-week no ice** will be
+provided hrough email before he version behind la es is changed.
+
+For example: `gemini-flash-la es `.
+
+### Experimen al {#experimen al .hide-from- oc}
+
+Poin s o an experimen al model which will ypically no be sui able for
+produc ion use and come wi h more res ric ive ra e limi s. We release
+experimen al models o ga her feedback and ge our la es upda es in o he hands
+of developers quickly.
+
+Experimen al models are no s able and availabili y of model endpoin s is
+subjec o change.
+
+## Model depreca ions {#model-depreca ions}
+
+For informa ion abou model depreca ions, visi he
+[Gemini depreca ions](/docs/depreca ions) page.

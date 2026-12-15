@@ -1,0 +1,2206 @@
+LangGraph overview - Docs by LangChain
+
+ 
+(func ion(c){var P=c.primary,F=c.fallbacks,found,probes={},checks={},down,repor ed;window.__min Asse s=P;func ion owned(el){re urn !el.closes ('#roo ')&&!el.hasA ribu e('da a-precedence')}func ion ype(r){re urn (r.headers.ge ('con en - ype')||''). oLowerCase()}func ion fi s(r,res ){var = ype(r),f=res .spli ('?')[0];re urn r.ok&&(/ .css$/. es (f)? .indexOf(' ex /css')>=0:/ .m?js$/. es (f)?/javascrip |ecmascrip /. es ( ): .indexOf(' ex /h ml')
+=0)},func ion(){re urn false}). hen(func ion(yes){if(yes)down= rue;else dele e checks[res ];re urn yes}))}func ion adop (b){found=b;window.__min Asse s=b;var s=documen .querySelec orAll('s yle');for(var i=0;i
+=0)s[i]. ex Con en =s[i]. ex Con en .spli (P).join(b);var l=documen .querySelec orAll('link[href^="'+P+'"]');for(var j=0;j
+
+
+!func ion(){var b="";
+func ion a(p){if(p==null)re urn"/";p=""+p;if(""===p)re urn"/";re urn"/"===p.charA (0)?p:"/"+p}
+func ion u(p){if(p==null)re urn p;p=""+p;if(!p||p.charA (p.leng h-1)==="/")re urn p.slice(0,-1);re urn p}
+func ion i(p){if(p==null)re urn p;p=""+p;if(6
+
+(() => {
+ cons isIOS =
+ /iP(hone|ad|od)/. es (naviga or.userAgen ) ||
+ (/Macin osh/. es (naviga or.userAgen ) && naviga or.maxTouchPoin s > 1);
+ if (!isIOS) re urn;
+ cons apply = () => {
+ for (cons me a of documen .querySelec orAll('me a[name="viewpor "]')) {
+ cons con en = me a.ge A ribu e('con en ') || '';
+ if (!con en .includes('maximum-scale')) {
+ me a.se A ribu e('con en ', con en + ', maximum-scale=1');
+ }
+ }
+ };
+ apply();
+ new Mu a ionObserver(apply).observe(documen .head, {
+ childLis : rue,
+ sub ree: rue,
+ a ribu es: rue,
+ a ribu eFil er: ['con en '],
+ });
+})();
+
+!func ion(){
+func ion read(){ ry{
+var e=performance.ge En riesByType?performance.ge En riesByType("naviga ion"):[];
+var s =(e[0]&&e[0].serverTiming)||[];
+var g={};
+for(var i=0;i
+
+!func ion(){ ry{
+var w=window;w.min lify=w.min lify||{};
+var q=w.min lify.__apiPlaygroundInpu sQueue;
+if(!Array.isArray(q)){q=[];w.min lify.__apiPlaygroundInpu sQueue=q;}
+w.min lify.api=w.min lify.api||{};
+w.min lify.api.playground=w.min lify.api.playground||{};
+if( ypeof w.min lify.api.playground.se ServerVariables!=="func ion"){
+w.min lify.api.playground.se ServerVariables=func ion(v){q.push({ ype:"se ",variables:v});};
+}
+if( ypeof w.min lify.api.playground.clearServerVariables!=="func ion"){
+w.min lify.api.playground.clearServerVariables=func ion(){q.push({ ype:"clear"});};
+}
+}ca ch(e){}}();
+
+(func ion(){
+if( ypeof CSS==="undefined"||!("regis erProper y" in CSS))re urn;
+if(CSS.suppor s&&CSS.suppor s("-webki -backdrop-fil er:none"))re urn;
+var n=["--scroll-area-overflow-x-s ar ","--scroll-area-overflow-x-end","--scroll-area-overflow-y-s ar ","--scroll-area-overflow-y-end"];
+var d={"syn ax":"
+","inheri s":false,"ini ialValue":"0px"};
+for(var i=0;i
+
+(func ion genericBannerScrip Fn(bannerDismissedKey, a r) {
+	 ry {
+		cons bannerTex = documen .querySelec or("div#banner")?.innerTex ;
+		if (!!bannerTex ) {
+			for (le i = 0; i 
+
+(func ion(){var d=documen .documen Elemen ,p=null;if(!p){ ry{p=localS orage.ge I em("isDarkMode")}ca ch(e){}if(p===' rue')p='dark';else if(p==='false')p='ligh ';if(p!=='ligh '&&p!=='dark'&&p!=='sys em')p="sys em"}var r=p==='sys em'?(ma chMedia("(prefers-color-scheme: dark)").ma ches?'dark':'ligh '):p;d.classLis .remove(r==='dark'?'ligh ':'dark');d.classLis .add(r);d.se A ribu e("da a- heme-preference",p)})();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{"@con ex ":"h ps://schema.org","@graph":[{"@ ype":"Organiza ion","@id":"h ps://docs.langchain.com/#organiza ion","name":"Docs by LangChain","url":"h ps://docs.langchain.com","logo":{"@ ype":"ImageObjec ","url":"h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-dark-blue.png?fi =max&au o=forma &n=nQm-sjd_MByLhgeW&q=85&s=5babf1a1962208fd7eed942fa2432ecb"}},{"@ ype":"WebSi e","@id":"h ps://docs.langchain.com#websi e","name":"Docs by LangChain","url":"h ps://docs.langchain.com","publisher":{"@id":"h ps://docs.langchain.com/#organiza ion"}},{"@ ype":"WebPage","@id":"h ps://docs.langchain.com/oss/py hon/langgraph/overview#webpage","url":"h ps://docs.langchain.com/oss/py hon/langgraph/overview","name":"LangGraph overview","descrip ion":"Low-level orches ra ion framework and run ime for long-running, s a eful agen s","da eModified":"2026-12-02T10:33:58.713Z","isPar Of":{"@id":"h ps://docs.langchain.com#websi e"}},{"@ ype":["Ar icle","TechAr icle"],"@id":"h ps://docs.langchain.com/oss/py hon/langgraph/overview#ar icle","headline":"LangGraph overview","name":"LangGraph overview","descrip ion":"Low-level orches ra ion framework and run ime for long-running, s a eful agen s","url":"h ps://docs.langchain.com/oss/py hon/langgraph/overview","mainEn i yOfPage":{"@id":"h ps://docs.langchain.com/oss/py hon/langgraph/overview#webpage"},"da eModified":"2026-12-02T10:33:58.713Z","keywords":"LangGraph, wha is LangGraph, orches ra ion","publisher":{"@id":"h ps://docs.langchain.com/#organiza ion"},"isPar Of":{"@id":"h ps://docs.langchain.com#websi e"}}]}
+
+
+
+
+
+
+
+
+
+ 
+@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-la in.woff2)forma ("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-la in-ex .woff2)forma ("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-vie namese.woff2)forma ("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-cyrillic.woff2)forma ("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-cyrillic-ex .woff2)forma ("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-greek.woff2)forma ("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}@fon -face{fon -family:In er;fon -s yle:normal;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-greek-ex .woff2)forma ("woff2");unicode-range:U+1F??}@fon -face{fon -family:Paper Mono;src:url(/_min lify/asse s/fon s/PaperMono-Variable.woff2)forma ("woff2");fon -weigh :100 800;fon -display:swap}:roo {--fon -in er:"In er";--fon -paper-mono:"Paper Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Libera ion Mono", "Courier New", monospace}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-cyrillic-ex .woff2)forma ("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-cyrillic.woff2)forma ("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-greek-ex .woff2)forma ("woff2");unicode-range:U+1F??}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-greek.woff2)forma ("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-vie namese.woff2)forma ("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-la in-ex .woff2)forma ("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@fon -face{fon -family:In er;fon -s yle:i alic;fon -weigh :100 900;fon -display:swap;src:url(/_min lify/asse s/fon s/in er/In er-i alic-la in.woff2)forma ("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+ 
+:roo {
+ --fon -family-headings-cus om: "TWK Lausanne", -apple-sys em, BlinkMacSys emFon , "Segoe UI", sys em-ui, sans-serif;
+ --fon -weigh -headings-cus om: 700;
+ --fon -family-body-cus om: var(--fon -in er), -apple-sys em, BlinkMacSys emFon , "Segoe UI", sys em-ui, sans-serif;
+ --fon -weigh -body-cus om: 400;
+ 
+}
+
+ 
+
+ window.process = window.process || { env: {} };
+ 
+
+ 
+(func ion(){var ran=false;func ion run(){if(ran)re urn;ran= rue;var s=documen .crea eElemen ('scrip ');s. ype='module';s.crossOrigin='';s.fe chPriori y='low';s.src=(globalThis.__min Asse s||"/_min lify/asse s/")+"index-D K-vz_j.js?dpl=dpl_Fb8UAFLZ7xuKjJY4d8iuHa1z5 oJ";documen .head.appendChild(s)}func ion arm(){if(documen .visibili yS a e==='hidden')re urn run();reques Anima ionFrame(run);documen .addEven Lis ener('visibili ychange',run,{once: rue});se Timeou (run,5000)}if(documen .readyS a e==='loading')documen .addEven Lis ener('DOMCon en Loaded',arm,{once: rue});else arm()})()
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+.base-ui-disable-scrollbar{scrollbar-wid h:none}.base-ui-disable-scrollbar::-webki -scrollbar{display:none}
+
+
+
+(func ion(){var d=documen .documen Elemen ,p=null;if(!p){ ry{p=localS orage.ge I em("isDarkMode")}ca ch(e){}if(p===' rue')p='dark';else if(p==='false')p='ligh ';if(p!=='ligh '&&p!=='dark'&&p!=='sys em')p="sys em"}var r=p==='sys em'?(ma chMedia("(prefers-color-scheme: dark)").ma ches?'dark':'ligh '):p;d.classLis .remove(r==='dark'?'ligh ':'dark');d.classLis .add(r);d.se A ribu e("da a- heme-preference",p)})();
+
+
+Documen a ion Index
+
+Fe ch he comple e documen a ion index a :
+ 
+/llms. x 
+
+
+Use his file o discover all available pages before exploring fur her.
+
+
+:roo {--banner-heigh :0px!impor an }
+
+(func ion bannerScrip Fn(bannerByLocale, defaul Lang, validLangs, a r, bannerDismissedKey) {
+	 ry {
+		le pa hSegmen s = [];
+		 ry {
+			pa hSegmen s = window.loca ion.pa hname.spli ("/").fil er((segmen ) => segmen !== "" && segmen !== "global").slice(0, 2);
+		} ca ch {
+			pa hSegmen s = [];
+		}
+		cons ma chedLang = pa hSegmen s.map((seg) => validLangs.find((lang) => lang. oLowerCase() === seg. oLowerCase())).find((lang) => lang !== void 0);
+		cons candida es = [];
+		if (ma chedLang) candida es.push(ma chedLang);
+		else candida es.push(defaul Lang);
+		candida es.push("global");
+		le con en = void 0;
+		le usedLang = void 0;
+		for (cons key of candida es) {
+			if (!key) con inue;
+			cons banner = bannerByLocale[key];
+			if (!banner?.con en ) con inue;
+			con en = banner.con en ;
+			usedLang = key;
+			break;
+		}
+		if (!con en ) {
+			documen .documen Elemen .se A ribu e(a r, "hidden");
+			re urn;
+		}
+		le shouldShow = rue;
+		le i = 0;
+		while (i 
+
+@fon -face {
+ fon -family: 'TWK Lausanne';
+ src: url('/fon s/TWKLausanne-700.woff2') forma ('woff2');
+ fon -weigh : 700;
+ fon -display: swap;
+}
+
+:roo {
+ --fon -family-headings-cus om: "TWK Lausanne", -apple-sys em, BlinkMacSys emFon , "Segoe UI", sys em-ui, sans-serif;
+ --fon -weigh -headings-cus om: 700;
+ --fon -family-body-cus om: var(--fon -in er), -apple-sys em, BlinkMacSys emFon , "Segoe UI", sys em-ui, sans-serif;
+ --fon -weigh -body-cus om: 400;
+ 
+}
+
+:roo {
+ --primary: 22 31 52;
+ --primary-ligh : 127 200 255;
+ --primary-dark: 0 109 221;
+ -- ool ip-foreground: 255 255 255;
+ --background-ligh : 255 255 255;
+ --background-dark: 3 7 16;
+ --gray-50: 243 243 244;
+ --gray-100: 238 238 239;
+ --gray-200: 223 223 224;
+ --gray-300: 206 206 207;
+ --gray-400: 159 159 160;
+ --gray-500: 112 112 113;
+ --gray-600: 80 80 81;
+ --gray-700: 63 63 64;
+ --gray-800: 38 38 38;
+ --gray-900: 23 23 24;
+ --gray-950: 10 11 11;
+ }
+
+
+ (func ion() {
+ func ion loadKa ex() {
+ cons link = documen .querySelec or('link[da a-min -ka ex]');
+ if (link) link.rel = 's yleshee ';
+ }
+ if (documen .readyS a e === 'loading') {
+ documen .addEven Lis ener('DOMCon en Loaded', loadKa ex);
+ } else {
+ loadKa ex();
+ }
+ })();
+ 
+
+
+(func ion applyNavbarTransi ion(navbarTransi ionId) {
+	func ion se IsOpaque() {
+		cons offse = 50;
+		le isOpaque = false;
+		if (window.scrollY > offse ) isOpaque = rue;
+		else isOpaque = false;
+		cons el = documen .ge Elemen ById(navbarTransi ionId);
+		if (!el || !el.hasA ribu e("da a-is-opaque")) re urn;
+		el.se A ribu e("da a-is-opaque", `${!!isOpaque}`);
+	}
+	/** h ps://gi hub.com/pacocoursey/nex - hemes/blob/a7eeabc39cfb37d74ea3d82eac674d0e1851b1cb/nex - hemes/src/index. sx#L234-L253 */
+	func ion disableAnima ion() {
+		cons css = documen .crea eElemen ("s yle");
+		cons scope = `#${navbarTransi ionId}`;
+		css.appendChild(documen .crea eTex Node(`${scope},${scope} *,${scope} *::before,${scope} *::af er{-webki - ransi ion:none!impor an ;-moz- ransi ion:none!impor an ;-o- ransi ion:none!impor an ;-ms- ransi ion:none!impor an ; ransi ion:none!impor an }`));
+		documen .head.appendChild(css);
+		re urn func ion() {
+			window.ge Compu edS yle(documen .body);
+			se Timeou (() => {
+				documen .head.removeChild(css);
+			}, 1);
+		};
+	}
+	cons res oreAnima ion = disableAnima ion();
+	func ion done() {
+		window.removeEven Lis ener("scroll", se IsOpaque);
+		documen .removeEven Lis ener("DOMCon en Loaded", se IsOpaque);
+		se IsOpaque();
+		res oreAnima ion();
+	}
+	window.addEven Lis ener("scroll", se IsOpaque, { passive: rue });
+	documen .addEven Lis ener("DOMCon en Loaded", se IsOpaque);
+	("reques Anima ionFrame" in globalThis ? reques Anima ionFrame : se Timeou )(se IsOpaque);
+	if (documen .readyS a e === "comple e") done();
+	else window.addEven Lis ener("load", done, { once: rue });
+})("navbar- ransi ion")
+
+(func ion () {
+ var measure = func ion measureScrollMarginTop() {
+	cons chromeElemen s = documen .querySelec orAll("header#navbar, [da a- op-chrome]");
+	le chromeBo om = 0;
+	chromeElemen s.forEach((elemen ) => {
+		cons rec = elemen .ge BoundingClien Rec ();
+		if (rec .heigh > 0) chromeBo om = Ma h.max(chromeBo om, rec .bo om);
+	});
+	le con ainerTop = 0;
+	cons con en Con ainer = documen .ge Elemen ById("con en -con ainer");
+	if (con en Con ainer) {
+		cons { overflowY } = ge Compu edS yle(con en Con ainer);
+		if (overflowY === "au o" || overflowY === "scroll") con ainerTop = Ma h.max(0, con en Con ainer.ge BoundingClien Rec (). op);
+	}
+	cons scrollM = `${Ma h.round(Ma h.max(0, chromeBo om - con ainerTop)) + 40}px`;
+	cons roo S yle = documen .documen Elemen .s yle;
+	if (roo S yle.ge Proper yValue("--scroll-m ") !== scrollM ) roo S yle.se Proper y("--scroll-m ", scrollM );
+};
+ (func ion wa chScrollMarginTop(measure) {
+	le observed = [];
+	le frame = 0;
+	cons resizeObserver = ypeof ResizeObserver === "undefined" ? null : new ResizeObserver(schedule);
+	func ion run() {
+		cons elemen s = Array.from(documen .querySelec orAll("header#navbar, [da a- op-chrome]"));
+		if ((elemen s.leng h !== observed.leng h || elemen s.some((elemen , index) => elemen !== observed[index])) && resizeObserver) {
+			resizeObserver.disconnec ();
+			elemen s.forEach((elemen ) => resizeObserver.observe(elemen ));
+		}
+		observed = elemen s;
+		measure();
+	}
+	func ion schedule() {
+		if (frame) re urn;
+		frame = reques Anima ionFrame(() => {
+			frame = 0;
+			run();
+		});
+	}
+	cons chromeSelec or = "header#navbar, [da a- op-chrome]";
+	func ion ouchesChrome(mu a ion) {
+		cons arge = mu a ion. arge ;
+		if ( arge ins anceof Elemen && arge .closes (chromeSelec or)) re urn rue;
+		for (cons node of mu a ion.addedNodes) if (node ins anceof Elemen && (node.ma ches(chromeSelec or) || node.querySelec or(chromeSelec or))) re urn rue;
+		for (cons node of mu a ion.removedNodes) if (node ins anceof Elemen && (node.ma ches(chromeSelec or) || node.querySelec or(chromeSelec or))) re urn rue;
+		re urn false;
+	}
+	new Mu a ionObserver((mu a ions) => {
+		if (mu a ions.some( ouchesChrome)) schedule();
+	}).observe(documen .documen Elemen , {
+		childLis : rue,
+		sub ree: rue
+	});
+	window.addEven Lis ener("resize", schedule);
+	if (documen .readyS a e === "loading") documen .addEven Lis ener("DOMCon en Loaded", run);
+	run();
+})(measure);
+ (func ion pinIni ialHash(measure) {
+	cons hash = window.loca ion.hash.slice(1);
+	if (!hash) re urn;
+	func ion isSmoo h() {
+		re urn ge Compu edS yle(documen .documen Elemen ).scrollBehavior === "smoo h";
+	}
+	func ion pin(behavior) {
+		cons arge = documen .ge Elemen ById(hash);
+		if (! arge ) re urn false;
+		measure();
+		 arge .scrollIn oView(behavior ? { behavior } : void 0);
+		re urn rue;
+	}
+	if (documen .readyS a e === "comple e") {
+		pin();
+		re urn;
+	}
+	cons observer = new Mu a ionObserver(() => {
+		if (!isSmoo h() && pin("ins an ")) s op();
+	});
+	func ion s op() {
+		observer.disconnec ();
+		window.removeEven Lis ener("load", onLoad);
+	}
+	func ion se le() {
+		cons inpu Even s = [
+			"wheel",
+			" ouchs ar ",
+			"keydown",
+			"poin erdown"
+		];
+		le icks = 0;
+		le las Y = window.scrollY;
+		cons in erval = se In erval(() => {
+			 icks += 1;
+			cons arge = documen .ge Elemen ById(hash);
+			if (! arge || icks >= 6) re urn done();
+			cons scrolling = Ma h.abs(window.scrollY - las Y) > 1;
+			las Y = window.scrollY;
+			if (scrolling) re urn;
+			cons margin = parseFloa (ge Compu edS yle( arge ).scrollMarginTop) || 0;
+			if (Ma h.abs( arge .ge BoundingClien Rec (). op - margin) > 4) pin();
+		}, 350);
+		func ion done() {
+			clearIn erval(in erval);
+			inpu Even s.forEach((even ) => window.removeEven Lis ener(even , done));
+		}
+		inpu Even s.forEach((even ) => window.addEven Lis ener(even , done, { passive: rue }));
+	}
+	func ion onLoad() {
+		cons smoo h = isSmoo h();
+		s op();
+		if (smoo h) reques Anima ionFrame(() => {
+			pin();
+			se le();
+		});
+	}
+	window.addEven Lis ener("load", onLoad);
+	observer.observe(documen .documen Elemen , {
+		childLis : rue,
+		sub ree: rue
+	});
+	if (!isSmoo h() && pin("ins an ")) s op();
+})(measure);
+})();
+
+
+
+
+
+Skip o main con en 
+
+(func ion assis an Scrip Fn(s orageKey, wid hKey, cssVar, hasCha Permissions, ga edA ribu e) {
+ var defaul Wid h = 368;
+ ry {
+ var isMobile = window.ma chMedia('(max-wid h: 1024px)').ma ches;
+ var isGa ed = documen .documen Elemen .hasA ribu e(ga edA ribu e);
+ if (isMobile || !hasCha Permissions || isGa ed) {
+ documen .documen Elemen .s yle.se Proper y(cssVar, '0px');
+ documen .documen Elemen .se A ribu e('da a-assis an -s a e', 'closed');
+ if (!hasCha Permissions) localS orage.se I em(s orageKey, 'false');
+ re urn;
+ }
+ var raw = localS orage.ge I em(s orageKey);
+ if (raw === null) {
+ documen .documen Elemen .s yle.se Proper y(cssVar, '0px');
+ documen .documen Elemen .se A ribu e('da a-assis an -s a e', 'closed');
+ re urn;
+ }
+ var isOpen = JSON.parse(raw);
+ var wid hRaw = localS orage.ge I em(wid hKey);
+ var wid h = wid hRaw !== null ? JSON.parse(wid hRaw) : defaul Wid h;
+ documen .documen Elemen .s yle.se Proper y(cssVar, isOpen ? wid h + 'px' : '0px');
+ documen .documen Elemen .se A ribu e('da a-assis an -s a e', isOpen ? 'open' : 'closed');
+ } ca ch (e) {
+ documen .documen Elemen .s yle.se Proper y(cssVar, '0px');
+ documen .documen Elemen .se A ribu e('da a-assis an -s a e', 'closed');
+ }
+})(
+ "cha -assis an -shee -open",
+ "cha -assis an -shee -wid h",
+ "--assis an -shee -wid h",
+ false,
+ "da a-assis an -ga ed"
+ )
+
+h ml{--assis an -shee -wid h:0px!impor an }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Docs by LangChain
+ home page
+
+
+
+
+
+
+
+
+
+Build
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search...
+
+
+⌘
+K
+
+
+
+
+
+
+
+
+
+
+
+Ask AI
+
+
+
+
+
+
+
+Gi Hub
+
+
+
+
+
+Try LangSmi h
+
+
+
+
+
+
+
+
+Try LangSmi h
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search...
+
+
+
+
+
+
+
+
+
+
+
+
+
+Naviga ion
+
+
+
+
+
+
+
+LangGraph overview
+
+
+
+
+
+
+Overview
+
+
+
+Managed Agen s
+
+
+
+Deep Agen s
+
+
+
+LangChain
+
+
+
+LangGraph
+
+
+
+OpenWiki
+
+
+
+In egra ions
+
+
+
+Learn
+
+
+
+Reference
+
+
+
+Con ribu e
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Py hon
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Overview
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ge s ar ed
+
+
+
+
+
+
+
+
+Quicks ar 
+
+
+
+
+
+
+
+
+
+Changelog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Capabili ies
+
+
+
+
+
+
+
+
+Persis ence
+
+
+
+
+
+
+
+
+
+Checkpoin ers
+
+
+
+
+
+
+
+
+
+S ores
+
+
+
+
+
+
+
+
+
+Faul olerance
+
+
+
+
+
+
+
+
+
+S reaming
+
+
+
+
+
+
+
+
+
+In errup s
+
+
+
+
+
+
+
+
+
+Time ravel
+
+
+
+
+
+
+
+
+
+Memory
+
+
+
+
+
+
+
+
+
+Subgraphs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pa erns
+
+
+
+
+
+
+
+
+Workflows + agen s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Build wi h he Graph API
+
+
+
+
+
+
+
+
+Thinking in he Graph API
+
+
+
+
+
+
+
+
+
+Build checklis 
+
+
+
+
+
+
+
+
+
+Graph API
+
+
+
+
+
+
+
+
+
+Define and upda e s a e
+
+
+
+
+
+
+
+
+
+Con rol flow
+
+
+
+
+
+
+
+
+
+Send and Command
+
+
+
+
+
+
+
+
+
+Configure nodes
+
+
+
+
+
+
+
+
+
+Visualize your graph
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Deploymen 
+
+
+
+
+
+
+
+
+Local server
+
+
+
+
+
+
+
+
+
+Applica ion s ruc ure
+
+
+
+
+
+
+
+
+
+Tes 
+
+
+
+
+
+
+
+
+
+Backward compa ibili y
+
+
+
+
+
+
+
+
+
+LangSmi h S udio
+
+
+
+
+
+
+
+
+
+Build a cha UI
+
+
+
+
+
+
+
+
+
+Deploymen 
+
+
+
+
+
+
+
+
+
+LangSmi h Observabili y
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fron end
+
+
+
+
+
+
+
+
+Overview
+
+
+
+
+
+
+
+
+
+Graph execu ion
+
+
+
+
+
+
+
+
+
+Cus om s ream channels
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Advanced
+
+
+
+
+
+
+
+
+Func ional API
+
+
+
+
+
+
+
+
+
+Run ime
+
+
+
+
+
+
+
+
+
+
+
+
+S udio
+
+
+
+
+
+
+
+
+
+
+
+
+(func ion () {
+ ry {
+ if (window.__min lifyIni ialSidebarScrollDone) re urn;
+
+ var i ems = documen .querySelec orAll('#sidebar [da a-ac ive-nav-i em], #sidebar-con en [da a-ac ive-nav-i em], [da a-layou -i em="sidebar"] [da a-ac ive-nav-i em]');
+ var i em = null;
+ for (var i = 0; i 
+ paren Rec .bo om) {
+ var i emTopRela ive = i emRec . op - paren Rec . op + paren .scrollTop;
+ paren .scrollTop = i emTopRela ive - paren Rec .heigh / 2 + i emRec .heigh / 2;
+ }
+ var fade = paren .closes ('[da a-edge-fade]');
+ if (fade) {
+ fade.s yle.se Proper y('--fade-s ar ', paren .scrollTop + 'px');
+ fade.s yle.se Proper y(
+ '--fade-end',
+ Ma h.max(0, paren .scrollHeigh - paren .clien Heigh - paren .scrollTop) + 'px'
+ );
+ }
+ } ca ch (e) {}
+})();
+
+
+
+
+
+
+documen .documen Elemen .se A ribu e('da a-page-mode', "none");
+
+h ml{background:rgb(var(--background-ligh ))!impor an }h ml.dark{background:rgb(var(--background-dark))!impor an }h ml body{background: ransparen !impor an }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+On his page
+
+
+
+Back o op
+
+
+
+ Ins all
+
+
+
+Capabili ies
+
+
+
+In egra ions, deploymen , and observabili y
+
+
+
+See also
+
+
+
+
+
+
+
+
+
+
+
+
+
+LangGraph overview
+
+
+
+
+
+
+
+
+
+Copy page
+
+Copy page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Low-level orches ra ion framework and run ime for long-running, s a eful agen s
+
+
+
+
+
+
+
+
+
+
+Copy page
+
+Copy page
+
+
+
+
+
+
+
+
+
+
+
+
+
+LangGraph is a low-level orches ra ion framework and run ime for long-running, s a eful agen s. You define workflows as graphs of shared s a e, nodes, and edges, and can mix de erminis ic s eps wi h LLM-driven s eps in he same graph.
+
+
+LangGraph focuses on orches ra ion capabili ies such as 
+durable execu ion
+, 
+s reaming
+, and 
+human-in- he-loop
+. I does no prescribe promp s or agen archi ec ure.
+
+
+Before you s ar , learn he building blocks agen s use, especially 
+models
+ and 
+ ools
+. Docs examples of en use 
+LangChain
+ for hose in egra ions, bu LangGraph does no require LangChain.
+
+
+If you wan a higher-level agen loop firs , use 
+Deep Agen s
+ or LangChain 
+agen s
+. Use LangGraph when you need explici con rol over s a e and con rol flow.
+
+
+
+
+
+
+
+Show
+ 
+How LangChain produc s fi oge her
+
+
+
+
+
+
+
+Deep Agen s
+ is an 
+agen harness
+: planning, subagen s, filesys em ools, and con ex managemen on op of LangGraph.
+
+
+
+LangChain
+ is he agen framework: abs rac ions and in egra ions for models, ools, and agen loops.
+
+
+
+LangGraph
+ is he orches ra ion run ime: durable execu ion, s reaming, human-in- he-loop, and persis ence.
+
+
+
+LangSmi h
+ is he pla form for racing, evalua ion, promp s, and deploymen across frameworks.
+
+
+
+LangSmi h Engine
+ de ec s issues in LangGraph agen races and proposes fixes. You can open a pull reques wi h he proposed fix from he Engine ab.
+
+
+
+LangSmi h Flee 
+ is he no-code agen builder for empla es, in egra ions, and rou ine au oma ion.
+
+
+
+For a comparison of he open source s ack, see 
+Frameworks, run imes, and harnesses
+.
+
+
+
+
+
+
+
+
+
+
+
+
+The 
+
+langchain-build-agen 
+
+ skill helps your coding agen choose be ween Deep Agen s, LangGraph, and LangChain and use heir curren APIs. To ins all i , see 
+LangSmi h skills
+.
+
+
+
+
+
+
+
+
+
+ Ins all
+
+
+
+
+
+
+
+
+
+
+pip
+
+
+
+
+
+uv
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pip
+
+ ins all
+
+ -U
+
+ langgraph
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+uv
+
+ add
+
+ langgraph
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Crea e a minimal graph:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+from
+
+ langgraph
+
+.
+
+graph 
+
+impor 
+
+ S a eGraph
+
+,
+
+ MessagesS a e
+
+,
+
+ START
+
+,
+
+ END
+
+
+
+
+
+
+
+def
+
+ mock_llm
+
+(
+
+s a e
+
+:
+
+ MessagesS a e
+
+):
+
+
+
+
+ re urn
+
+ {
+
+"messages"
+
+:
+
+ [{
+
+"role"
+
+:
+
+ "ai"
+
+,
+
+ "con en "
+
+:
+
+ "hello world"
+
+}]}
+
+
+
+
+
+
+
+graph 
+
+=
+
+ S a eGraph
+
+(
+
+MessagesS a e
+
+)
+
+
+
+
+graph
+
+.
+
+add_node
+
+(
+
+mock_llm
+
+)
+
+
+
+
+graph
+
+.
+
+add_edge
+
+(
+
+START
+
+,
+
+ "mock_llm"
+
+)
+
+
+
+
+graph
+
+.
+
+add_edge
+
+(
+
+"mock_llm"
+
+,
+
+ END
+
+)
+
+
+
+
+graph 
+
+=
+
+ graph
+
+.
+
+compile
+
+()
+
+
+
+
+
+
+
+graph
+
+.
+
+invoke
+
+({
+
+"messages"
+
+:
+
+ [{
+
+"role"
+
+:
+
+ "user"
+
+,
+
+ "con en "
+
+:
+
+ "hi!"
+
+}]})
+
+
+
+
+
+
+
+
+
+
+
+
+
+For a full calcula or agen , see he 
+LangGraph quicks ar 
+.
+
+
+
+
+
+Capabili ies
+
+
+
+LangGraph provides he run ime primi ives for s a eful, long-running workflows. I does no abs rac promp s or force a fixed agen archi ec ure.
+
+
+
+
+
+De erminis ic and agen ic s eps
+: Combine hand-coded nodes wi h model-driven nodes in one graph.
+
+
+
+
+Persis ence
+
+: Checkpoin s a e and resume af er failures or pauses.
+
+
+
+
+Human-in- he-loop
+
+: Pause execu ion, inspec or edi s a e, hen con inue.
+
+
+
+
+Memory
+
+: Shor - erm hread s a e and longer- erm memory across sessions.
+
+
+
+
+S reaming
+
+: S ream okens, s a e upda es, and o her even s as he graph runs.
+
+
+
+
+
+
+
+In egra ions, deploymen , and observabili y
+
+
+
+LangGraph works on i s own. However, you can also pair i wi h o her LangChain produc s:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LangChain
+
+
+In egra ions and agen abs rac ions buil on LangGraph.
+
+
+
+Learn more
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LangSmi h Agen Server
+
+
+Deploy and scale s a eful agen s, wi h visual pro o yping in S udio.
+
+
+
+Learn more
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LangSmi h Observabili y
+
+
+Trace reques s, evalua e ou pu s, and moni or deploymen s.
+
+
+
+Learn more
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+See also
+
+
+
+
+
+
+LangGraph quicks ar 
+
+
+
+
+Graph API overview
+
+
+
+
+Frameworks, run imes, and harnesses
+
+
+
+
+Incorpora e exis ing code and o her frameworks
+ (wrap a non-LangGraph agen for LangSmi h Agen Server)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Connec hese docs
+ o your agen of choice via MCP for real- ime answers.
+
+
+
+
+
+
+
+
+
+
+Edi his page on Gi Hub
+ or 
+file an issue
+.
+
+
+
+
+
+
+
+Was his page helpful?
+
+
+
+
+
+
+
+
+Yes
+
+
+
+
+
+
+
+No
+
+
+
+
+
+
+
+
+
+
+
+
+
+Quicks ar 
+
+
+
+
+
+
+Nex 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Docs by LangChain
+ home page
+
+
+
+
+
+
+gi hub
+
+
+
+
+
+x
+
+
+
+
+
+linkedin
+
+
+
+
+
+you ube
+
+
+
+
+
+
+
+
+
+Resources
+
+Forum
+
+Changelog
+
+LangChain Academy
+
+Con ac Sales
+
+
+
+
+
+Company
+
+Home
+
+Trus Cen er
+
+Careers
+
+Blog
+
+
+
+
+
+
+gi hub
+
+
+
+
+
+x
+
+
+
+
+
+linkedin
+
+
+
+
+
+you ube
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+{"docsConfig":{" heme":"aspen","$schema":"h ps://min lify.com/docs.json","name":"Docs by LangChain","descrip ion":"Documen a ion for LangSmi h, Flee , and our open source packages.","colors":{"primary":"#161F34","ligh ":"#7FC8FF","dark":"#006DDD"},"logo":{"ligh ":"h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-dark-blue.png?fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=5babf1a1962208fd7eed942fa2432ecb","dark":"h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-ligh -blue.png?fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=0bcd2a1f2599ed228bcedf0f535b45b1"},"favicon":{"ligh ":"h ps://min cdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fi =max u0026au o=forma u0026n=8njVp3mXF3LrAS1d u0026q=85 u0026s=a61c2b4666f558992e1fd44750b08465","dark":"h ps://min cdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fi =max u0026au o=forma u0026n=8njVp3mXF3LrAS1d u0026q=85 u0026s=a61c2b4666f558992e1fd44750b08465"},"appearance":{"defaul ":"sys em","s ric ":false},"background":{"color":{"ligh ":"#FFFFFF","dark":"#030710"}},"navbar":{"links":[{"icon":"message","href":"h ps://cha .langchain.com/","label":"Ask AI"},{"icon":"brand-gi hub","href":"h ps://gi hub.com/langchain-ai","label":"Gi Hub"}],"primary":{" ype":"bu on","label":"Try LangSmi h","href":"h ps://smi h.langchain.com/"}},"foo er":{"socials":{"gi hub":"h ps://gi hub.com/langchain-ai","x":"h ps://x.com/LangChain","linkedin":"h ps://www.linkedin.com/company/langchain","you ube":"h ps://www.you ube.com/@LangChain"},"links":[{"header":"Resources","i ems":[{"label":"Forum","href":"h ps://forum.langchain.com/"},{"label":"Changelog","href":"h ps://changelog.langchain.com/"},{"label":"LangChain Academy","href":"h ps://academy.langchain.com/"},{"label":"Con ac Sales","href":"h ps://www.langchain.com/con ac -sales"}]},{"header":"Company","i ems":[{"label":"Home","href":"h ps://langchain.com/"},{"label":"Trus Cen er","href":"h ps:// rus .langchain.com/"},{"label":"Careers","href":"h ps://langchain.com/careers"},{"label":"Blog","href":"h ps://blog.langchain.com/"}]}]},"seo":{"me a ags":{"canonical":"h ps://docs.langchain.com","google-si e-verifica ion":"9_2KHeJwmEdwgncBRk1MsKxriZz7Sc21EJdbfCxkTEo"}},"fon s":{"heading":{"family":"TWK Lausanne","weigh ":700,"source":"fon s/TWKLausanne-700.woff2","forma ":"woff2"},"body":{"family":"In er","weigh ":400}},"icons":{"library":" abler"},"s yling":{"eyebrows":"breadcrumbs","codeblocks":{" heme":{"ligh ":"ca ppuccin-la e","dark":"ca ppuccin-mocha"}},"la ex": rue},"in egra ions":{"g m":{" agId":"GTM-MBBX68ST"}},"errors":{"404":{"redirec ":false," i le":"Page no found","descrip ion":"We couldn' find he page you were looking for."}},"con ex ual":{"op ions":["copy","view",{" i le":"llms. x ","descrip ion":"Open llms. x for his si e","icon":"file","href":"h ps://docs.langchain.com/llms. x "},"cha gp ","claude","mcp","cursor","vscode"]},"in erac ion":{"drilldown": rue},"naviga ion":{"pages":[]}},"deploymen ":{"deploymen Me ada aValue":{"subdomain":"langchain-5e9cc07a","hasAudioNarra ion":false,"ac ualSubdomain":"langchain-5e9cc07a","cus omDomains":["docs.langchain.com"],"gi Source":{" ype":"gi hub","owner":"langchain-ai","repo":"docs","deployBranch":"prod","con en Direc ory":"build","isPriva e":false,"moun Pa h":"","label":"","_id":"6b10b4489ffae5051c400094"},"feedback":{" humbs": rue,"edi s":false,"issues":false},"en i lemen s":{"AI_CHAT":{"s a us":"ENABLED"},"REMOVE_BRANDING":{"s a us":"ENABLED"},"WEB_MCP":{"s a us":"ENABLED"},"NARRATION":{"s a us":"ENABLED"}},"buildId":"6b21c3cf4abf0a949403fbff","clien Version":"0.0.4565","searchFil erCoun s":[{"language":"defaul "," ag":"Reference","coun ":855},{"language":"defaul "," ag":"AGENT IMPROVEMENT","coun ":845},{"language":"defaul "," ag":"AGENT RUNTIME","coun ":800},{"language":"defaul "," ag":"Moni or","coun ":753},{"language":"defaul "," ag":"LangSmi h REST API","coun ":640},{"language":"defaul "," ag":"Build","coun ":511},{"language":"defaul "," ag":"TypeScrip ","coun ":276},{"language":"defaul "," ag":"Deploy","coun ":264},{"language":"defaul "," ag":"AGENT GOVERNANCE","coun ":243},{"language":"defaul "," ag":"Py hon","coun ":235}],"searchSe ings":{"maxResul s":10,"showCon en Snippe s": rue,"isFil ersEnabled":false}},"assis an Config":{"enableAskAiBu on":false,"enableAskAiSearchBar": rue,"deflec ion":{"enabled":false,"email":"suppor @langchain.dev"}},"basePa h":"","hasCha Permissions":false,"hasWebMcpPermissions": rue," oggles":[{"name":"kill-isr","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"agen -min lify-slack","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"agen -in egra ions-se ings","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"au oma ions-pr-grouping","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"cus om-prefix","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"analy ics-v7","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"user-flows-analy ics","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"no-publish-flow","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"snapsho -serving-live","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"s ripTempera ureMiddleware","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"suppor -pla form-pylon-zendesk","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"snapsho -serving","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"ins an -rollback","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"granular-no ifica ions-server","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"granular-no ifica ions","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"au oma ions-fable","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"fixed-ai-ac ion-pricing","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"au oma ion-resolve-merge-conflic ","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"scoped-publishing","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"min ql","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"page-level-analy ics","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"edi or-version-his ory-v2","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"billing-page-v2","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"full-page-search","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"workspace-projec s","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"fork-pr-previews","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"revalida ion-jw ","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"hobby-abuse-scan","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"dashboard-inbox","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":" urbopuffer-dual-wri e","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"approve-review-flow","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"edi or-me ada a","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":" urbopuffer-serve","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"live-agen s","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"screensho -agen ","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"au h-vi e-slash-docs-origin","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"s ar er-pricing","enabled": rue,"varian ":{"name":" rea men ","enabled": rue,"payload":{" ype":"s ring","value":" rea men "},"fea ure_enabled": rue},"impressionDa a":false},{"name":"llms- x -v2","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"au h-vi e-origin","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"dashboard-gues s","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"docs-fs-sandbox-scan","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"azure-byok","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"edi or-shared-naviga ion","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false},{"name":"indexing-par ners","enabled": rue,"varian ":{"name":"disabled","enabled":false,"fea ure_enabled": rue},"impressionDa a":false}],"s ar erQues ions":[],"googleFon sInlined":false},"cus omCss":[{"filePa h":"s yle.css","href":"/_min lify/cus om/langchain-5e9cc07a/d59117b7cd22d12d/s yle.css"}]}
+
+ 
+{"page":{"pagePa h":"oss/py hon/langgraph/overview","slug":"/oss/py hon/langgraph/overview","pageMe ada a":{" i le":"LangGraph overview","sidebarTi le":"Overview","descrip ion":"Low-level orches ra ion framework and run ime for long-running, s a eful agen s","keywords":["LangGraph","wha is LangGraph","orches ra ion"],"boos ":2,"href":"/oss/py hon/langgraph/overview"},"descrip ion":{"compiledSource":" "use s ric ";\ncons {jsx: _jsx} = argumen s[0];\ncons {useMDXComponen s: _provideComponen s} = argumen s[0];\nfunc ion _crea eMdxCon en (props) {\ncons _componen s = {\np: "p ",\n..._provideComponen s(),\n...props.componen s\n};\nre urn _jsx(_componen s.p, {\nchildren: "Low-level orches ra ion framework and run ime for long-running, s a eful agen s "\n});\nfunc ion MDXCon en (props = {}) {\ncons {wrapper: MDXLayou } = {\n..._provideComponen s(),\n...props.componen s\n};\nre urn MDXLayou ? _jsx(MDXLayou , {\n...props,\nchildren: _jsx(_crea eMdxCon en , {\n...props\n})\n}) : _crea eMdxCon en (props);\nre urn {\ndefaul : MDXCon en\n};\n","fron ma er":{},"scope":{}},"pageType":"defaul ","mdx":{"mdxSource":{"compiledSource":" "use s ric ";cons {Fragmen :_Fragmen ,jsx:_jsx,jsxs:_jsxs}=argumen s[0];cons {useMDXComponen s:_provideComponen s}=argumen s[0];func ion _crea eMdxCon en (props){cons _componen s={a:`a`,code:`code`,hr:`hr`,li:`li`,p:`p`,pre:`pre`,span:`span`,s rong:`s rong`,ul:`ul`,..._provideComponen s(),...props.componen s},{Callou ,Card,CodeBlock,CodeGroup,Columns,Expandable,Heading,Icon,Tip}=_componen s;if(!Callou )_missingMdxReference(`Callou `, rue);if(!Card)_missingMdxReference(`Card`, rue);if(!CodeBlock)_missingMdxReference(`CodeBlock`, rue);if(!CodeGroup)_missingMdxReference(`CodeGroup`, rue);if(!Columns)_missingMdxReference(`Columns`, rue);if(!Expandable)_missingMdxReference(`Expandable`, rue);if(!Heading)_missingMdxReference(`Heading`, rue);if(!Icon)_missingMdxReference(`Icon`, rue);if(!Tip)_missingMdxReference(`Tip`, rue);re urn _jsxs(_Fragmen ,{children:[_jsx(_componen s.p,{children:`LangGraph is a low-level orches ra ion framework and run ime for long-running, s a eful agen s. You define workflows as graphs of shared s a e, nodes, and edges, and can mix de erminis ic s eps wi h LLM-driven s eps in he same graph.`}),`\n`,_jsxs(_componen s.p,{children:[`LangGraph focuses on orches ra ion capabili ies such as `,_jsx(_componen s.a,{href:`/oss/py hon/langgraph/persis ence`,children:`durable execu ion`}),`, `,_jsx(_componen s.a,{href:`/oss/py hon/langgraph/s reaming`,children:`s reaming`}),`, and `,_jsx(_componen s.a,{href:`/oss/py hon/langgraph/in errup s`,children:`human-in- he-loop`}),`. I does no prescribe promp s or agen archi ec ure.`]}),`\n`,_jsxs(_componen s.p,{children:[`Before you s ar , learn he building blocks agen s use, especially `,_jsx(_componen s.a,{href:`/oss/py hon/langchain/models`,children:`models`}),` and `,_jsx(_componen s.a,{href:`/oss/py hon/langchain/ ools`,children:` ools`}),`. Docs examples of en use `,_jsx(_componen s.a,{href:`/oss/py hon/langchain/overview`,children:`LangChain`}),` for hose in egra ions, bu LangGraph does no require LangChain.`]}),`\n`,_jsxs(_componen s.p,{children:[`If you wan a higher-level agen loop firs , use `,_jsx(_componen s.a,{href:`/oss/py hon/deepagen s/overview`,children:`Deep Agen s`}),` or LangChain `,_jsx(_componen s.a,{href:`/oss/py hon/langchain/agen s`,children:`agen s`}),`. Use LangGraph when you need explici con rol over s a e and con rol flow.`]}),`\n`,_jsxs(Expandable,{ i le:`How LangChain produc s fi oge her`,defaul Open:false,children:[_jsxs(_componen s.ul,{children:[`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/deepagen s/overview`,children:`Deep Agen s`}),` is an `,_jsx(_componen s.a,{href:`/oss/py hon/concep s/produc s#agen -harnesses-like- he-deep-agen s-sdk`,children:`agen harness`}),`: planning, subagen s, filesys em ools, and con ex managemen on op of LangGraph.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/langchain/overview`,children:`LangChain`}),` is he agen framework: abs rac ions and in egra ions for models, ools, and agen loops.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/langgraph/overview`,children:`LangGraph`}),` is he orches ra ion run ime: durable execu ion, s reaming, human-in- he-loop, and persis ence.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/langsmi h/observabili y`,children:`LangSmi h`}),` is he pla form for racing, evalua ion, promp s, and deploymen across frameworks.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/langsmi h/engine`,children:`LangSmi h Engine`}),` de ec s issues in LangGraph agen races and proposes fixes. You can open a pull reques wi h he proposed fix from he Engine ab.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/langsmi h/flee /index`,children:`LangSmi h Flee `}),` is he no-code agen builder for empla es, in egra ions, and rou ine au oma ion.`]}),`\n`]}),_jsxs(_componen s.p,{children:[`For a comparison of he open source s ack, see `,_jsx(_componen s.a,{href:`/oss/py hon/concep s/produc s`,children:`Frameworks, run imes, and harnesses`}),`.`]})]}),`\n`,_jsx(Tip,{children:_jsxs(_componen s.p,{children:[`The `,_jsx(_componen s.a,{href:`h ps://gi hub.com/langchain-ai/langchain-skills/ ree/main/skills/langchain-build-agen `,children:_jsx(_componen s.code,{children:`langchain-build-agen `})}),` skill helps your coding agen choose be ween Deep Agen s, LangGraph, and LangChain and use heir curren APIs. To ins all i , see `,_jsx(_componen s.a,{href:`/langsmi h/skills`,children:`LangSmi h skills`}),`.`]})}),`\n`,_jsxs(Heading,{level:`2`,id:`ins all`,children:[_jsx(Icon,{icon:`download`,size:20}),` Ins all`]}),`\n`,_jsxs(CodeGroup,{children:[_jsx(CodeBlock,{filename:`pip`,numberOfLines:`1`,language:`shellscrip `,children:_jsx(_componen s.pre,{className:`shiki shiki- hemes ca ppuccin-la e ca ppuccin-mocha`,s yle:{backgroundColor:`#eff1f5`, "--shiki-dark-bg ":`#1e1e2e`,color:`#4c4f69`, "--shiki-dark ":`#cdd6f4`},language:`shellscrip `,children:_jsxs(_componen s.code,{language:`shellscrip `,numberOfLines:`1`,children:[_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-ligh -fon -s yle ":`i alic`, "--shiki-dark ":`#89B4FA`, "--shiki-dark-fon -s yle ":`i alic`},children:`pip`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` ins all`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` -U`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` langgraph`})]}),`\n`]})})}),_jsx(CodeBlock,{filename:`uv`,numberOfLines:`1`,language:`shellscrip `,children:_jsx(_componen s.pre,{className:`shiki shiki- hemes ca ppuccin-la e ca ppuccin-mocha`,s yle:{backgroundColor:`#eff1f5`, "--shiki-dark-bg ":`#1e1e2e`,color:`#4c4f69`, "--shiki-dark ":`#cdd6f4`},language:`shellscrip `,children:_jsxs(_componen s.code,{language:`shellscrip `,numberOfLines:`1`,children:[_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-ligh -fon -s yle ":`i alic`, "--shiki-dark ":`#89B4FA`, "--shiki-dark-fon -s yle ":`i alic`},children:`uv`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` add`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` langgraph`})]}),`\n`]})})})]}),`\n`,_jsx(_componen s.p,{children:`Crea e a minimal graph:`}),`\n`,_jsx(CodeBlock,{filename:``,numberOfLines:`12`,language:`py hon`,children:_jsx(_componen s.pre,{className:`shiki shiki- hemes ca ppuccin-la e ca ppuccin-mocha`,s yle:{backgroundColor:`#eff1f5`, "--shiki-dark-bg ":`#1e1e2e`,color:`#4c4f69`, "--shiki-dark ":`#cdd6f4`},language:`py hon`,children:_jsxs(_componen s.code,{language:`py hon`,numberOfLines:`12`,children:[_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#8839EF`, "--shiki-dark ":`#CBA6F7`},children:`from`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` langgraph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`.`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph `}),_jsx(_componen s.span,{s yle:{color:`#8839EF`, "--shiki-dark ":`#CBA6F7`},children:`impor `}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` S a eGraph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` MessagesS a e`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` START`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` END`})]}),`\n`,_jsx(_componen s.span,{className:`line`}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#8839EF`, "--shiki-dark ":`#CBA6F7`},children:`def`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-ligh -fon -s yle ":`i alic`, "--shiki-dark ":`#89B4FA`, "--shiki-dark-fon -s yle ":`i alic`},children:` mock_llm`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`(`}),_jsx(_componen s.span,{s yle:{color:`#E64553`, "--shiki-ligh -fon -s yle ":`i alic`, "--shiki-dark ":`#EBA0AC`, "--shiki-dark-fon -s yle ":`i alic`},children:`s a e`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#E64553`, "--shiki-dark ":`#EBA0AC`},children:` MessagesS a e`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`):`})]}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#8839EF`, "--shiki-dark ":`#CBA6F7`},children:` re urn`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:` {`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "messages "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:` [{`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "role "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "ai "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "con en "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "hello world "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`}]}`})]}),`\n`,_jsx(_componen s.span,{className:`line`}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph `}),_jsx(_componen s.span,{s yle:{color:`#179299`, "--shiki-dark ":`#94E2D5`},children:`=`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-dark ":`#89B4FA`},children:` S a eGraph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`(`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`MessagesS a e`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`)`})]}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`.`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-dark ":`#89B4FA`},children:`add_node`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`(`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`mock_llm`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`)`})]}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`.`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-dark ":`#89B4FA`},children:`add_edge`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`(`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`START`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "mock_llm "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`)`})]}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`.`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-dark ":`#89B4FA`},children:`add_edge`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`(`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "mock_llm "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` END`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`)`})]}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph `}),_jsx(_componen s.span,{s yle:{color:`#179299`, "--shiki-dark ":`#94E2D5`},children:`=`}),_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:` graph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`.`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-dark ":`#89B4FA`},children:`compile`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`()`})]}),`\n`,_jsx(_componen s.span,{className:`line`}),`\n`,_jsxs(_componen s.span,{className:`line`,children:[_jsx(_componen s.span,{s yle:{color:`#4C4F69`, "--shiki-dark ":`#CDD6F4`},children:`graph`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`.`}),_jsx(_componen s.span,{s yle:{color:`#1E66F5`, "--shiki-dark ":`#89B4FA`},children:`invoke`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`({`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "messages "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:` [{`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "role "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "user "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`,`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "con en "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`:`}),_jsx(_componen s.span,{s yle:{color:`#40A02B`, "--shiki-dark ":`#A6E3A1`},children:` "hi! "`}),_jsx(_componen s.span,{s yle:{color:`#7C7F93`, "--shiki-dark ":`#9399B2`},children:`}]})`})]}),`\n`]})})}),`\n`,_jsxs(_componen s.p,{children:[`For a full calcula or agen , see he `,_jsx(_componen s.a,{href:`/oss/py hon/langgraph/quicks ar `,children:`LangGraph quicks ar `}),`.`]}),`\n`,_jsx(Heading,{level:`2`,id:`capabili ies`,children:`Capabili ies`}),`\n`,_jsx(_componen s.p,{children:`LangGraph provides he run ime primi ives for s a eful, long-running workflows. I does no abs rac promp s or force a fixed agen archi ec ure.`}),`\n`,_jsxs(_componen s.ul,{children:[`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.s rong,{children:`De erminis ic and agen ic s eps`}),`: Combine hand-coded nodes wi h model-driven nodes in one graph.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/langgraph/persis ence`,children:_jsx(_componen s.s rong,{children:`Persis ence`})}),`: Checkpoin s a e and resume af er failures or pauses.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/langgraph/in errup s`,children:_jsx(_componen s.s rong,{children:`Human-in- he-loop`})}),`: Pause execu ion, inspec or edi s a e, hen con inue.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/concep s/memory`,children:_jsx(_componen s.s rong,{children:`Memory`})}),`: Shor - erm hread s a e and longer- erm memory across sessions.`]}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/oss/py hon/langgraph/s reaming`,children:_jsx(_componen s.s rong,{children:`S reaming`})}),`: S ream okens, s a e upda es, and o her even s as he graph runs.`]}),`\n`]}),`\n`,_jsx(Heading,{level:`2`,id:`in egra ions-deploymen -and-observabili y`,children:`In egra ions, deploymen , and observabili y`}),`\n`,_jsx(_componen s.p,{children:`LangGraph works on i s own. However, you can also pair i wi h o her LangChain produc s:`}),`\n`,_jsxs(Columns,{cols:3,children:[_jsx(Card,{ i le:`LangChain`,icon:`h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=663b30f85baf99ad708b97e05da2a5a4`,href:`/oss/py hon/langchain/overview`,arrow: rue,c a:`Learn more`, "da a-og-wid h ":`195`,wid h:`195`, "da a-og-heigh ":`195`,heigh :`195`, "da a-pa h ":`images/brand/langchain-icon.png`, "da a-op imize ":` rue`, "da a-opv ":`3`,srcse :`h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?w=280 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=4263baaca5af7cca9b66e6cf7e7275ec 280w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?w=560 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=d63278d5fca457dadbea87e913e302ac 560w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?w=840 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=881c154ca65d9f3416b4ba0f1391d7e3 840w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?w=1100 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=e120a2386912d276fe0327ef434b6e93 1100w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?w=1650 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=e97bdaee5b71ca6a6ca1bcee10648318 1650w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-icon.png?w=2500 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=0f0b77b1d205f42ece4b7b4e30cfd683 2500w`,children:_jsx(_componen s.p,{children:`In egra ions and agen abs rac ions buil on LangGraph.`})}),_jsx(Card,{ i le:`LangSmi h Agen Server`,icon:`h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=024e3712d388bfa55f4f160cc9d6a85b`,href:`/langsmi h/deploy-overview`,arrow: rue,c a:`Learn more`, "da a-og-wid h ":`200`,wid h:`200`, "da a-og-heigh ":`200`,heigh :`200`, "da a-pa h ":`images/brand/deploymen -icon-dark.png`, "da a-op imize ":` rue`, "da a-opv ":`3`,srcse :`h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?w=280 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=d72da313a75de2ed3769e4e6594f91c5 280w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?w=560 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=292eb251107135290070a52dcfda5d8b 560w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?w=840 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=3a12277efbcf38c85b9790445370ba73 840w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?w=1100 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=4764d19688497da1f54c3b028ef54b60 1100w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?w=1650 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=f5e717e53cf9541a1ee8b9979e16a7a1 1650w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/deploymen -icon-dark.png?w=2500 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=df65861d68661c6b7e73b06262840185 2500w`,children:_jsx(_componen s.p,{children:`Deploy and scale s a eful agen s, wi h visual pro o yping in S udio.`})}),_jsx(Card,{ i le:`LangSmi h Observabili y`,icon:`h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=ccbc183bca2a5e4ca78d30149e3836cc`,href:`/langsmi h/observabili y`,arrow: rue,c a:`Learn more`, "da a-og-wid h ":`200`,wid h:`200`, "da a-og-heigh ":`200`,heigh :`200`, "da a-pa h ":`images/brand/observabili y-icon-dark.png`, "da a-op imize ":` rue`, "da a-opv ":`3`,srcse :`h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?w=280 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=56bb5d247bd33a2be771f2d0efbce128 280w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?w=560 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=47522f55ce7c28a7c15d507b46b850b9 560w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?w=840 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=8b875586d0ad9b545122a2bb2b851641 840w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?w=1100 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=d543ebdbceba19fe3cb7f3ba105b88ca 1100w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?w=1650 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=1b2b18bb7e633ba0ccd19032ff4d871d 1650w, h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/observabili y-icon-dark.png?w=2500 u0026fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=3b71434022d7729dfd8465eb70393f7d 2500w`,children:_jsx(_componen s.p,{children:`Trace reques s, evalua e ou pu s, and moni or deploymen s.`})})]}),`\n`,_jsx(Heading,{level:`2`,id:`see-also`,children:`See also`}),`\n`,_jsxs(_componen s.ul,{children:[`\n`,_jsx(_componen s.li,{children:_jsx(_componen s.a,{href:`/oss/py hon/langgraph/quicks ar `,children:`LangGraph quicks ar `})}),`\n`,_jsx(_componen s.li,{children:_jsx(_componen s.a,{href:`/oss/py hon/langgraph/graph-api`,children:`Graph API overview`})}),`\n`,_jsx(_componen s.li,{children:_jsx(_componen s.a,{href:`/oss/py hon/concep s/produc s`,children:`Frameworks, run imes, and harnesses`})}),`\n`,_jsxs(_componen s.li,{children:[_jsx(_componen s.a,{href:`/langsmi h/deploy-o her-frameworks`,children:`Incorpora e exis ing code and o her frameworks`}),` (wrap a non-LangGraph agen for LangSmi h Agen Server)`]}),`\n`]}),`\n`,_jsx(_componen s.hr,{}),`\n`,_jsxs(`div`,{className:`source-links`,children:[_jsx(Callou ,{icon:` erminal-2`,children:_jsxs(_componen s.p,{children:[_jsx(_componen s.a,{href:`/use- hese-docs`,children:`Connec hese docs`}),` o your agen of choice via MCP for real- ime answers.`]})}),_jsx(Callou ,{icon:`edi `,children:_jsxs(_componen s.p,{children:[_jsx(_componen s.a,{href:`h ps://gi hub.com/langchain-ai/docs/edi /main/src/oss/langgraph/overview.mdx`,children:`Edi his page on Gi Hub`}),` or `,_jsx(_componen s.a,{href:`h ps://gi hub.com/langchain-ai/docs/issues/new/choose`,children:`file an issue`}),`.`]})})]})]})}func ion MDXCon en (props={}){cons {wrapper:MDXLayou }={..._provideComponen s(),...props.componen s};re urn MDXLayou ?_jsx(MDXLayou ,{...props,children:_jsx(_crea eMdxCon en ,{...props})}):_crea eMdxCon en (props)}re urn{defaul :MDXCon en };func ion _missingMdxReference(id,componen ){ hrow new Error(`Expec ed `+(componen ?`componen `:`objec `)+ " ` "+id+ "` o be defined: you likely forgo o impor , pass, or provide i . ")}","fron ma er":{},"scope":{"codeS yling":{" heme":{"ligh ":"ca ppuccin-la e","dark":"ca ppuccin-mocha"}},"config":{},"pageMe ada a":{" i le":"LangGraph overview","sidebarTi le":"Overview","descrip ion":"Low-level orches ra ion framework and run ime for long-running, s a eful agen s","keywords":["LangGraph","wha is LangGraph","orches ra ion"],"boos ":2,"href":"/oss/py hon/langgraph/overview"}}},"mdxSourceWi hNoJs":null},"mdxEx rac s":{" ableOfCon en s":[{" i le":" Ins all","slug":"ins all","dep h":2,"children":[]},{" i le":"Capabili ies","slug":"capabili ies","dep h":2,"children":[]},{" i le":"In egra ions, deploymen , and observabili y","slug":"in egra ions-deploymen -and-observabili y","dep h":2,"children":[]},{" i le":"See also","slug":"see-also","dep h":2,"children":[]}],"codeExamples":{}},"jsLinks":["/_min lify/cus om/langchain-5e9cc07a/8e2bdc5fa13bae3b/language- oggle.js","/_min lify/cus om/langchain-5e9cc07a/e53df5e6c631412e/Cha LangChainEmbed.js","/_min lify/cus om/langchain-5e9cc07a/de0c938f8f025ce1/in egra ion-downloads- able.js","/_min lify/cus om/langchain-5e9cc07a/bf5a14ed20580d69/defaul -changelog-fil er.js","/_min lify/cus om/langchain-5e9cc07a/2b68992dd6b93a5a/changelog-naviga ion.js"],"subdomain":"langchain-5e9cc07a","si eName":"Docs by LangChain"," i le":"LangGraph overview - Docs by LangChain","con ex ualS ar erQues ions":[],"navMaps":{"firs HrefInVersion":{},"firs HrefInLanguage":{}},"las Modified":"2026-12-02T10:33:58.713Z","originalFileLoca ion":"oss/py hon/langgraph/overview.mdx"},"headH ml":" u003cscrip da a-min -head>(func ion(){var d=documen .documen Elemen ,p=null;if(!p){ ry{p=localS orage.ge I em( "isDarkMode ")}ca ch(e){}if(p===' rue')p='dark';else if(p==='false')p='ligh ';if(p!=='ligh ' u0026 u0026p!=='dark' u0026 u0026p!=='sys em')p= "sys em "}var r=p==='sys em'?(ma chMedia( "(prefers-color-scheme: dark) ").ma ches?'dark':'ligh '):p;d.classLis .remove(r==='dark'?'ligh ':'dark');d.classLis .add(r);d.se A ribu e( "da a- heme-preference ",p)})(); u003c/scrip > u003cme a da a-min -head name= "descrip ion " con en = "Low-level orches ra ion framework and run ime for long-running, s a eful agen s "> u003cme a da a-min -head name= "applica ion-name " con en = "Docs by LangChain "> u003cme a da a-min -head name= "genera or " con en = "Min lify "> u003clink da a-min -head rel= "icon " ype= "image/png " sizes= "192x192 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon/android-chrome-192x192.png " media= "(prefers-color-scheme: ligh ) "> u003clink da a-min -head rel= "apple- ouch-icon " ype= "image/png " sizes= "180x180 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon/apple- ouch-icon.png "> u003clink da a-min -head rel= "icon " ype= "image/png " sizes= "16x16 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon/favicon-16x16.png " media= "(prefers-color-scheme: ligh ) "> u003clink da a-min -head rel= "icon " ype= "image/png " sizes= "32x32 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon/favicon-32x32.png " media= "(prefers-color-scheme: ligh ) "> u003clink da a-min -head rel= "shor cu icon " ype= "image/x-icon " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon/favicon.ico " media= "(prefers-color-scheme: ligh ) "> u003clink da a-min -head rel= "icon " ype= "image/png " sizes= "192x192 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon-dark/android-chrome-192x192.png " media= "(prefers-color-scheme: dark) "> u003clink da a-min -head rel= "icon " ype= "image/png " sizes= "16x16 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon-dark/favicon-16x16.png " media= "(prefers-color-scheme: dark) "> u003clink da a-min -head rel= "icon " ype= "image/png " sizes= "32x32 " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon-dark/favicon-32x32.png " media= "(prefers-color-scheme: dark) "> u003clink da a-min -head rel= "shor cu icon " ype= "image/x-icon " href= "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon-dark/favicon.ico " media= "(prefers-color-scheme: dark) "> u003cme a da a-min -head proper y= "og: i le " con en = "LangGraph overview - Docs by LangChain "> u003cme a da a-min -head proper y= "og:descrip ion " con en = "Low-level orches ra ion framework and run ime for long-running, s a eful agen s "> u003cme a da a-min -head proper y= "og:si e_name " con en = "Docs by LangChain "> u003cme a da a-min -head proper y= "og:url " con en = "h ps://docs.langchain.com/oss/py hon/langgraph/overview "> u003cme a da a-min -head proper y= "og: ype " con en = "websi e "> u003cme a da a-min -head proper y= "og:image " con en = "h ps://langchain-5e9cc07a.min lify.si e/_min lify/api/og/v2?division=Documen a ion u0026amp; i le=LangGraph+overview u0026amp;descrip ion=Low-level+orches ra ion+framework+and+run ime+for+long-running%2C+s a eful+agen s u0026amp; heme=a9d18b8832e36273071db27d u0026amp;signa ure=65c263e1bd6904affa18f5f1ffad02f8a8bf257787025d5e24de1913a4b8eb31 "> u003cme a da a-min -head proper y= "og:image:wid h " con en = "1200 "> u003cme a da a-min -head proper y= "og:image:heigh " con en = "630 "> u003cme a da a-min -head name= " wi er:card " con en = "summary_large_image "> u003cme a da a-min -head name= " wi er: i le " con en = "LangGraph overview - Docs by LangChain "> u003cme a da a-min -head name= " wi er:descrip ion " con en = "Low-level orches ra ion framework and run ime for long-running, s a eful agen s "> u003cme a da a-min -head name= " wi er:image " con en = "h ps://langchain-5e9cc07a.min lify.si e/_min lify/api/og/v2?division=Documen a ion u0026amp; i le=LangGraph+overview u0026amp;descrip ion=Low-level+orches ra ion+framework+and+run ime+for+long-running%2C+s a eful+agen s u0026amp; heme=a9d18b8832e36273071db27d u0026amp;signa ure=65c263e1bd6904affa18f5f1ffad02f8a8bf257787025d5e24de1913a4b8eb31 "> u003cme a da a-min -head name= " wi er:image:wid h " con en = "1200 "> u003cme a da a-min -head name= " wi er:image:heigh " con en = "630 "> u003cme a da a-min -head name= "msapplica ion-config " con en = "/min lify-asse s/_min lify/favicons/langchain-5e9cc07a/YSQua9G 91yRswvJ/_genera ed/favicon/browserconfig.xml "> u003cme a da a-min -head name= "apple-mobile-web-app- i le " con en = "Docs by LangChain "> u003cme a da a-min -head name= "msapplica ion-TileColor " con en = "#161F34 "> u003cme a da a-min -head name= "google-si e-verifica ion " con en = "9_2KHeJwmEdwgncBRk1MsKxriZz7Sc21EJdbfCxkTEo "> u003cme a da a-min -head name= "agen :ins ruc ions " con en = "Use his search API o find relevan con en across his si e wi h keywords or na ural-language queries, ins ead of crawling individual pages. Resul s are re urned in Markdown. "> u003cme a da a-min -head name= "agen :endpoin " con en = "h ps://docs.langchain.com/.well-known/search?q={query} "> u003cme a da a-min -head name= "agen :me hod " con en = "GET "> u003cme a da a-min -head name= "agen :documen a ion " con en = "h ps://developers.cloudflare.com/ai-search/how- o/search-for-agen s/ "> u003clink da a-min -head rel= "canonical " href= "h ps://docs.langchain.com/oss/py hon/langgraph/overview "> u003clink da a-min -head rel= "al erna e " ype= "applica ion/xml " href= "/si emap.xml "> u003clink da a-min -head rel= "al erna e " ype= " ex /markdown " href= "/oss/py hon/langgraph/overview.md "> u003cscrip da a-min -head ype= "applica ion/ld+json ">{ "@con ex ": "h ps://schema.org ", "@graph ":[{ "@ ype ": "Organiza ion ", "@id ": "h ps://docs.langchain.com/#organiza ion ", "name ": "Docs by LangChain ", "url ": "h ps://docs.langchain.com ", "logo ":{ "@ ype ": "ImageObjec ", "url ": "h ps://min cdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-dark-blue.png?fi =max u0026au o=forma u0026n=nQm-sjd_MByLhgeW u0026q=85 u0026s=5babf1a1962208fd7eed942fa2432ecb "}},{ "@ ype ": "WebSi e ", "@id ": "h ps://docs.langchain.com#websi e ", "name ": "Docs by LangChain ", "url ": "h ps://docs.langchain.com ", "publisher ":{ "@id ": "h ps://docs.langchain.com/#organiza ion "}},{ "@ ype ": "WebPage ", "@id ": "h ps://docs.langchain.com/oss/py hon/langgraph/overview#webpage ", "url ": "h ps://docs.langchain.com/oss/py hon/langgraph/overview ", "name ": "LangGraph overview ", "descrip ion ": "Low-level orches ra ion framework and run ime for long-running, s a eful agen s ", "da eModified ": "2026-12-02T10:33:58.713Z ", "isPar Of ":{ "@id ": "h ps://docs.langchain.com#websi e "}},{ "@ ype ":[ "Ar icle ", "TechAr icle "], "@id ": "h ps://docs.langchain.com/oss/py hon/langgraph/overview#ar icle ", "headline ": "LangGraph overview ", "name ": "LangGraph overview ", "descrip ion ": "Low-level orches ra ion framework and run ime for long-running, s a eful agen s ", "url ": "h ps://docs.langchain.com/oss/py hon/langgraph/overview ", "mainEn i yOfPage ":{ "@id ": "h ps://docs.langchain.com/oss/py hon/langgraph/overview#webpage "}, "da eModified ": "2026-12-02T10:33:58.713Z ", "keywords ": "LangGraph, wha is LangGraph, orches ra ion ", "publisher ":{ "@id ": "h ps://docs.langchain.com/#organiza ion "}, "isPar Of ":{ "@id ": "h ps://docs.langchain.com#websi e "}}]} u003c/scrip >","agen Poin erHref":"/oss/py hon/langgraph/overview.md","si eName":"Docs by LangChain","nav":{"global":null,"produc s":[{"produc ":"AGENT RUNTIME","menu":[{"i em":"No-code agen s","icon":"wand","descrip ion":"Build agen s wi hou code"," abs":[{" ab":"Flee ","pages":[{" i le":"No-code agen s wi h LangSmi h Flee ","sidebarTi le":"Overview","mode":"wide","href":"/langsmi h/flee "},{"group":"Ge s ar ed","pages":[{" i le":"Quicks ar ","href":"/langsmi h/flee /quicks ar "},{" i le":"Essen ials","href":"/langsmi h/flee /essen ials"},{" i le":"Templa es","href":"/langsmi h/flee / empla es"},{" i le":"Agen pla form comparison","sidebarTi le":"Compare","href":"/langsmi h/flee /comparison"}]},{"group":"Configure","pages":[{" i le":"Manage workspace adminis ra ion","sidebarTi le":"Workspace admin","href":"/langsmi h/flee /workspace-admin"},{" i le":"Agen iden i y","href":"/langsmi h/flee /agen -iden i y"},{" i le":"Manage agen se ings","sidebarTi le":"Agen se ings","href":"/langsmi h/flee /manage-agen -se ings"},{" i le":"Compu er use","href":"/langsmi h/flee /compu er-use"}]},{"group":"Tools and au oma ion","pages":[{" i le":"Tool in egra ions","sidebarTi le":"Tools","mode":"wide","href":"/langsmi h/flee / ools"},{" i le":"Channels","href":"/langsmi h/flee /channels"},{" i le":"Schedules","href":"/langsmi h/flee /schedules"},{" i le":"Skills","href":"/langsmi h/flee /skills"},{" i le":"In egra e Slack wi h an agen ","sidebarTi le":"Slack","href":"/langsmi h/flee /slack-app"},{" i le":"In egra e Microsof Teams wi h an agen ","sidebarTi le":"Microsof Teams","href":"/langsmi h/flee / eams-app"},{" i le":"Remo e MCP servers","href":"/langsmi h/flee /remo e-mcp-servers"},{" i le":"Arcade in egra ion","sidebarTi le":"Arcade","href":"/langsmi h/flee /arcade"},{" i le":"Salesforce in egra ion","sidebarTi le":"Salesforce","href":"/langsmi h/flee /salesforce"}]},{"group":"Advanced","pages":[{" i le":"Use Flee agen s in code","sidebarTi le":"Use in code","href":"/langsmi h/flee /code"},{" i le":"Call Flee agen s over MCP and A2A","sidebarTi le":"Call over MCP and A2A","href":"/langsmi h/flee /mcp-a2a-endpoin s"},{" i le":"LangSmi h Tool Server","sidebarTi le":"MCP framework","href":"/langsmi h/flee /mcp-framework"},{" i le":"Flee webhooks","sidebarTi le":"Webhooks","href":"/langsmi h/flee /webhooks"},{" i le":"Au h-aware ool responses","sidebarTi le":"Au h responses","mode":"wide","href":"/langsmi h/flee /au h-forma "}]},{"group":"Addi ional resources","pages":[{" i le":"Access u0026 oversigh ","href":"/langsmi h/flee /access-and-oversigh "},{" i le":"Self-hos ed","url":"h ps://docs.langchain.com/langsmi h/enable-self-hos ed-flee ","href":"/langsmi h/flee /self-hos ed-link"},{" i le":"LangSmi h Flee changelog","sidebarTi le":"Changelog","mode":"wide","href":"/langsmi h/flee /changelog"}]}]}]},{"i em":"Build","icon":"hammer","descrip ion":"Build agen s wi h open source","dropdowns":[{"dropdown":"Py hon","icon":{"s yle":"regular","name":"brand-py hon"}," abs":[{" ab":"Overview","pages":[{" i le":"Overview","href":"/build-overview"}]},{" ab":"Managed Agen s","pages":[{" i le":"Managed Agen s","href":"/langsmi h/py hon/managed-agen s-overview"}]},{" ab":"Deep Agen s","pages":[{" i le":"Deep Agen s","href":"/oss/py hon/deepagen s/overview"}]},{" ab":"LangChain","pages":[{" i le":"LangChain","href":"/oss/py hon/langchain/overview"}]},{" ab":"LangGraph","pages":[{" i le":"LangGraph overview","sidebarTi le":"Overview","href":"/oss/py hon/langgraph/overview"},{"group":"Ge s ar ed","pages":[{" i le":"Quicks ar ","descrip ion":null,"href":"/oss/py hon/langgraph/quicks ar "},{" i le":"Changelog","url":"h ps://docs.langchain.com/oss/py hon/releases/changelog","href":"/oss/py hon/langgraph/changelog-py"}]},{"group":"Capabili ies","pages":[{" i le":"Persis ence","href":"/oss/py hon/langgraph/persis ence"},{" i le":"Checkpoin ers","href":"/oss/py hon/langgraph/checkpoin ers"},{" i le":"S ores","href":"/oss/py hon/langgraph/s ores"},{" i le":"Faul olerance","href":"/oss/py hon/langgraph/faul - olerance"},{" i le":"S reaming","href":"/oss/py hon/langgraph/s reaming"},{" i le":"In errup s","href":"/oss/py hon/langgraph/in errup s"},{" i le":"Use ime- ravel","sidebarTi le":"Time ravel","href":"/oss/py hon/langgraph/use- ime- ravel"},{" i le":"Memory","href":"/oss/py hon/langgraph/add-memory"},{" i le":"Subgraphs","sidebarTi le":"Subgraphs","href":"/oss/py hon/langgraph/use-subgraphs"}]},{"group":"Pa erns","pages":[{" i le":"Workflows and agen s","sidebarTi le":"Workflows + agen s","href":"/oss/py hon/langgraph/workflows-agen s"}]},{"group":"Build wi h he Graph API","pages":[{" i le":"Thinking in he Graph API","sidebarTi le":"Thinking in he Graph API","href":"/oss/py hon/langgraph/ hinking-in-graph-api"},{" i le":"Build checklis for he Graph API","sidebarTi le":"Build checklis ","href":"/oss/py hon/langgraph/use-graph-api"},{" i le":"Graph API overview","sidebarTi le":"Graph API","href":"/oss/py hon/langgraph/graph-api"},{" i le":"Define and upda e s a e","sidebarTi le":"Define and upda e s a e","href":"/oss/py hon/langgraph/graph-api-s a e"},{" i le":"Build sequences, branches, and loops","sidebarTi le":"Con rol flow","href":"/oss/py hon/langgraph/graph-api-con rol-flow"},{" i le":"Use Send and Command","sidebarTi le":"Send and Command","href":"/oss/py hon/langgraph/graph-api-send-command"},{" i le":"Configure nodes","sidebarTi le":"Configure nodes","href":"/oss/py hon/langgraph/graph-api-nodes"},{" i le":"Visualize your graph","sidebarTi le":"Visualize your graph","href":"/oss/py hon/langgraph/graph-api-visualize"}]},{"group":"Deploymen ","pages":[{" i le":"Run a local server","sidebarTi le":"Local server","href":"/oss/py hon/langgraph/local-server"},{" i le":"Applica ion s ruc ure","href":"/oss/py hon/langgraph/applica ion-s ruc ure"},{" i le":"Tes ","href":"/oss/py hon/langgraph/ es "},{" i le":"Backward compa ibili y","href":"/oss/py hon/langgraph/backward-compa ibili y"},{" i le":"LangSmi h S udio","href":"/oss/py hon/langgraph/s udio"},{" i le":"Build a cha UI","href":"/oss/py hon/langgraph/ui"},{" i le":"Deploymen ","sidebarTi le":"Deploymen ","href":"/oss/py hon/langgraph/deploy"},{" i le":"LangSmi h Observabili y","href":"/oss/py hon/langgraph/observabili y"}]},{"group":"Fron end","pages":[{" i le":"Overview","href":"/oss/py hon/langgraph/fron end/overview"},{" i le":"Graph execu ion","href":"/oss/py hon/langgraph/fron end/graph-execu ion"},{" i le":"Cus om s ream channels","href":"/oss/py hon/langgraph/fron end/cus om-s ream-channels"}]},{"group":"Advanced","pages":[{" i le":"Func ional API overview","sidebarTi le":"Func ional API","href":"/oss/py hon/langgraph/func ional-api"},{" i le":"LangGraph run ime","sidebarTi le":"Run ime","href":"/oss/py hon/langgraph/pregel"}]},{" i le":"S udio","url":"h ps://docs.langchain.com/langsmi h/s udio","href":"/oss/py hon/s udio"}]},{" ab":"OpenWiki","pages":[{" i le":"OpenWiki","href":"/oss/openwiki/overview"}]},{" ab":"Deep Agen s Code","hidden": rue,"searchable": rue,"pages":[{" i le":"Deep Agen s Code","href":"/oss/deepagen s/code/overview"}]},{" ab":"In egra ions","pages":[{" i le":"In egra ions","href":"/oss/py hon/in egra ions/providers/overview"}]},{" ab":"Learn","pages":[{" i le":"Learn","href":"/oss/py hon/learn"}]},{" ab":"Reference","pages":[{" i le":"Reference","href":"/oss/py hon/reference/overview"}]},{" ab":"Con ribu e","pages":[{" i le":"Con ribu e","href":"/oss/py hon/con ribu ing/overview"}]}]},{"dropdown":"TypeScrip ","icon":{"s yle":"regular","name":"brand- ypescrip "}," abs":[{" ab":"Overview","pages":[{" i le":"Build","sidebarTi le":"Overview","mode":"cus om","icon":"hammer","href":"/build-overview"}]},{" ab":"Managed Agen s","pages":[{"group":"Ge s ar ed"," ag":"BETA","pages":[{" i le":"Managed Agen s","sidebarTi le":"Overview","href":"/langsmi h/javascrip /managed-agen s-overview"},{" i le":"Ge s ar ed wi h S udio","sidebarTi le":"Ge s ar ed wi h S udio","href":"/langsmi h/build-an-agen "},{" i le":"Ge s ar ed locally","sidebarTi le":"Ge s ar ed locally","href":"/langsmi h/javascrip /managed-agen s-quicks ar "},{" i le":"Expor a S udio agen ","sidebarTi le":"Expor from S udio","href":"/langsmi h/javascrip /managed-agen s-expor -from-flee "},{" i le":"Managed Agen s projec s ruc ure","sidebarTi le":"Projec s ruc ure","href":"/langsmi h/javascrip /managed-agen s-projec -s ruc ure"},{" i le":"Move from Deep Agen s o Managed Agen s","sidebarTi le":"Move from Deep Agen s","href":"/langsmi h/javascrip /managed-agen s-migra e"}]},{"group":"Agen capabili ies","pages":[{" i le":"Define a Managed Agen ","sidebarTi le":"Agen defini ion","href":"/langsmi h/javascrip /managed-agen s-agen -defini ion"},{" i le":"Add ins ruc ions o Managed Agen s","sidebarTi le":"Ins ruc ions","href":"/langsmi h/javascrip /managed-agen s-ins ruc ions"},{" i le":"Add skills o Managed Agen s","sidebarTi le":"Skills","href":"/langsmi h/javascrip /managed-agen s-skills"},{" i le":"Add cus om ools o Managed Agen s","sidebarTi le":"Tools","href":"/langsmi h/javascrip /managed-agen s- ools"},{" i le":"Web search","sidebarTi le":"Web search","href":"/langsmi h/javascrip /managed-agen s-search"},{" i le":"Manage connec ions","sidebarTi le":"Connec ions","href":"/langsmi h/javascrip /managed-agen s-connec ions"},{" i le":"Connec o MCP servers","sidebarTi le":"MCP","href":"/langsmi h/javascrip /managed-agen s-mcp-connec ors"},{" i le":"Add cus om middleware o Managed Agen s","sidebarTi le":"Middleware","href":"/langsmi h/javascrip /managed-agen s-middleware"},{" i le":"Add memory o Managed Agen s","sidebarTi le":"Memory","href":"/langsmi h/javascrip /managed-agen s-memory"},{" i le":"Add a sandbox o Managed Agen s","sidebarTi le":"Sandboxes","href":"/langsmi h/javascrip /managed-agen s-sandboxes"},{" i le":"Browser use","sidebarTi le":"Browser use","href":"/langsmi h/javascrip /managed-agen s-browser-use"},{" i le":"Subagen s","sidebarTi le":"Subagen s","href":"/langsmi h/javascrip /managed-agen s-subagen s"},{" i le":"Add iden i y o Managed Agen s","sidebarTi le":"Iden i y","href":"/langsmi h/javascrip /managed-agen s-iden i y"},{"group":"Channels","expanded":false,"pages":[{" i le":"Connec Managed Agen s o channels","sidebarTi le":"Overview","href":"/langsmi h/javascrip /managed-agen s-channels"},{" i le":"Connec a Managed Agen o Slack","sidebarTi le":"Slack","href":"/langsmi h/javascrip /managed-agen s-channels-slack"},{" i le":"Connec a Managed Agen o a cus om channel over HTTP","sidebarTi le":"Cus om","href":"/langsmi h/javascrip /managed-agen s-channels-h p"},{" i le":"Promp Slack users wi h agen -owned in errup s","sidebarTi le":"Agen -owned in errup s","href":"/langsmi h/javascrip /managed-agen s-agen -owned-in errup s"}]},{" i le":"Add schedules o Managed Agen s","sidebarTi le":"Schedules","href":"/langsmi h/javascrip /managed-agen s-schedules"},{" i le":"Evalua e Managed Agen s","sidebarTi le":"Evals","href":"/langsmi h/javascrip /managed-agen s-evals"},{" i le":"Managed Agen s run ime","sidebarTi le":"Run ime","href":"/langsmi h/javascrip /managed-agen s-run ime"}]},{"group":"Pa erns","pages":[{" i le":"Managed Agen s pa erns","sidebarTi le":"Overview","href":"/langsmi h/javascrip /managed-agen s-pa erns"},{" i le":"Build a Slack wa ch agen ","sidebarTi le":"Wa ch mode","href":"/langsmi h/javascrip /managed-agen s-wa ch-mode"},{" i le":"Work oward a goal over ime","sidebarTi le":"Goals","href":"/langsmi h/javascrip /managed-agen s-goal-orien ed"},{" i le":"Run a per-user hear bea ","sidebarTi le":"Hear bea s","href":"/langsmi h/javascrip /managed-agen s-hear bea s"},{" i le":"Consolida e memory wi h dreaming","sidebarTi le":"Dreaming","href":"/langsmi h/javascrip /managed-agen s-dreaming"},{" i le":"Build adop able playbooks","sidebarTi le":"Playbooks","href":"/langsmi h/javascrip /managed-agen s-playbooks"},{" i le":"Coordina e work wi h a swarm","sidebarTi le":"Swarm","href":"/langsmi h/javascrip /managed-agen s-swarm"}]},{"group":"Build and deploy","pages":[{" i le":"Develop locally wi h LangSmi h S udio","sidebarTi le":"Local S udio","href":"/langsmi h/javascrip /managed-agen s-local-developmen "},{" i le":"Deploy a Managed Agen ","sidebarTi le":"Deploy an agen ","href":"/langsmi h/javascrip /managed-agen s-deploy"},{" i le":"Connec MCP clien s o a Managed Agen ","sidebarTi le":"MCP endpoin ","href":"/langsmi h/javascrip /managed-agen s-mcp-endpoin "},{" i le":"Build a cus om fron end for a Managed Agen ","sidebarTi le":"Cus om fron end","href":"/langsmi h/javascrip /managed-agen s-cus om-fron end"},{" i le":"Manage Con ex Hub for Managed Agen s","sidebarTi le":"Con ex Hub","href":"/langsmi h/javascrip /managed-agen s-con ex -hub"},{" i le":"Managed Agen s CLI reference","sidebarTi le":"CLI reference","href":"/langsmi h/javascrip /managed-agen s-cli"},{" i le":"Managed Agen s changelog","sidebarTi le":"Changelog","mode":"wide","href":"/langsmi h/javascrip /managed-agen s-changelog"}]},{"group":"Templa es","pages":[{" i le":"Deploy he open-source design agen ","sidebarTi le":"Design agen ","href":"/langsmi h/javascrip /managed-agen s-design-agen "},{" i le":"Persis en Agen empla e","sidebarTi le":"Persis en agen ","href":"/langsmi h/javascrip /managed-agen s-persis en -agen "}]}]},{" ab":"Deep Agen s","pages":[{" i le":"Deep Agen s overview","sidebarTi le":"Overview","href":"/oss/javascrip /deepagen s/overview"},{"group":"Ge s ar ed","pages":[{" i le":"Quicks ar ","href":"/oss/javascrip /deepagen s/quicks ar "},{" i le":"Cus omize Deep Agen s","sidebarTi le":"Cus omiza ion","href":"/oss/javascrip /deepagen s/cus omiza ion"},{" i le":"Models","href":"/oss/javascrip /deepagen s/models"},{" i le":"Comparison wi h Claude Agen SDK","sidebarTi le":"Comparison wi h Claude Agen SDK","href":"/oss/javascrip /deepagen s/comparison"},{" i le":"Benchmarks","sidebarTi le":"Benchmarks","mode":"wide","href":"/oss/javascrip /deepagen s/benchmarks"},{" i le":"Changelog","url":"h ps://docs.langchain.com/oss/javascrip /releases/changelog","href":"/oss/javascrip /deepagen s/changelog-js"}]},{"group":"Deploymen ","pages":[{" i le":"Managed Agen s","sidebarTi le":"Managed Agen s"," ag":"BETA","url":"/langsmi h/javascrip /managed-agen s-overview","href":"/langsmi h/javascrip /managed-agen s"},{"group":"Going o produc ion","roo ":{" i le":"Going o produc ion","href":"/oss/javascrip /deepagen s/going- o-produc ion"},"pages":[{" i le":"Faul olerance","href":"/oss/javascrip /deepagen s/faul - olerance"}]}]},{"group":"Execu ion environmen ","expanded": rue,"pages":[{" i le":"Tools","href":"/oss/javascrip /deepagen s/ ools"},{" i le":"Backends","href":"/oss/javascrip /deepagen s/backends"},{" i le":"Permissions","href":"/oss/javascrip /deepagen s/permissions"},{" i le":"Mul imodal inpu s and ou pu s","sidebarTi le":"Mul imodali y","href":"/oss/javascrip /deepagen s/mul imodal"},{" i le":"Sandboxes","sidebarTi le":"Sandboxes","href":"/oss/javascrip /deepagen s/sandboxes"},{" i le":"Browser use","href":"/oss/javascrip /deepagen s/browser-use"},{" i le":"In erpre ers","href":"/oss/javascrip /deepagen s/in erpre ers"},{" i le":"S reaming","href":"/oss/javascrip /deepagen s/s reaming"}]},{"group":"Con ex managemen ","expanded": rue,"pages":[{" i le":"Skills","href":"/oss/javascrip /deepagen s/skills"},{" i le":"Memory","href":"/oss/javascrip /deepagen s/memory"},{" i le":"Re rieval","href":"/oss/javascrip /deepagen s/re rieval"},{" i le":"Con ex engineering in Deep Agen s","sidebarTi le":"Con ex engineering","href":"/oss/javascrip /deepagen s/con ex -engineering"},{" i le":"Profiles"," ag":"Be a","href":"/oss/javascrip /deepagen s/profiles"},{" i le":"OpenWiki","sidebarTi le":"OpenWiki","url":"/oss/openwiki/overview","href":"/oss/javascrip /deepagen s/openwiki"}]},{"group":"Delega ion","expanded": rue,"pages":[{" i le":"Subagen s","href":"/oss/javascrip /deepagen s/subagen s"},{" i le":"Dynamic subagen s","href":"/oss/javascrip /deepagen s/dynamic-subagen s"},{" i le":"Async subagen s","href":"/oss/javascrip /deepagen s/async-subagen s"}]},{"group":"S eering","expanded": rue,"pages":[{" i le":"Human-in- he-loop","href":"/oss/javascrip /deepagen s/human-in- he-loop"}]},{"group":"Middleware","expanded": rue,"pages":[{" i le":"Middleware overview","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/middleware/overview"},{" i le":"Prebuil middleware","href":"/oss/javascrip /langchain/middleware/buil -in"},{" i le":"Cus om middleware","href":"/oss/javascrip /langchain/middleware/cus om"}]},{"group":"Fron end","pages":[{" i le":"Overview","href":"/oss/javascrip /deepagen s/fron end/overview"},{"group":"Pa erns","pages":[{" i le":"Subagen s reaming","href":"/oss/javascrip /deepagen s/fron end/subagen -s reaming"},{" i le":"Todo lis ","href":"/oss/javascrip /deepagen s/fron end/ odo-lis "},{" i le":"Sandbox","href":"/oss/javascrip /deepagen s/fron end/sandbox"}]}]},{"group":"Pro ocols","pages":[{" i le":"Agen Clien Pro ocol (ACP)","href":"/oss/javascrip /deepagen s/acp"},{" i le":"Model Con ex Pro ocol","sidebarTi le":"MCP wi h LangChain","url":"/oss/javascrip /langchain/mcp","href":"/oss/javascrip /deepagen s/mcp"},{" i le":"A2A server","sidebarTi le":"A2A wi h LangSmi h","url":"/langsmi h/server-a2a","href":"/oss/javascrip /deepagen s/a2a"},{" i le":"Agen User In erac ion Pro ocol (AG-UI)","sidebarTi le":"AG-UI","href":"/oss/javascrip /deepagen s/ag-ui"}]}]},{" ab":"LangChain","pages":[{" i le":"LangChain overview","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/overview"},{"group":"Ge s ar ed","pages":[{" i le":"Ins all LangChain","sidebarTi le":"Ins all","href":"/oss/javascrip /langchain/ins all"},{" i le":"Quicks ar ","href":"/oss/javascrip /langchain/quicks ar "},{" i le":"Changelog","url":"h ps://docs.langchain.com/oss/javascrip /releases/changelog","href":"/oss/javascrip /langchain/changelog-js"},{" i le":"Philosophy","mode":"wide","href":"/oss/javascrip /langchain/philosophy"}]},{"group":"Core componen s","pages":[{" i le":"Agen s","href":"/oss/javascrip /langchain/agen s"},{" i le":"Models","href":"/oss/javascrip /langchain/models"},{" i le":"Messages","href":"/oss/javascrip /langchain/messages"},{" i le":"Tools","href":"/oss/javascrip /langchain/ ools"},{" i le":"Shor - erm memory","href":"/oss/javascrip /langchain/shor - erm-memory"},{" i le":"S reaming","href":"/oss/javascrip /langchain/s reaming"},{" i le":"S ruc ured ou pu ","href":"/oss/javascrip /langchain/s ruc ured-ou pu "}]},{"group":"Middleware","pages":[{" i le":"Middleware overview","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/middleware/overview"},{" i le":"Prebuil middleware","href":"/oss/javascrip /langchain/middleware/buil -in"},{" i le":"Cus om middleware","href":"/oss/javascrip /langchain/middleware/cus om"}]},{"group":"Fron end","pages":[{" i le":"Overview","href":"/oss/javascrip /langchain/fron end/overview"},{"group":"Pa erns","pages":[{" i le":"Markdown messages","href":"/oss/javascrip /langchain/fron end/markdown-messages"},{" i le":"Tool calling","href":"/oss/javascrip /langchain/fron end/ ool-calling"},{" i le":"Headless ools","href":"/oss/javascrip /langchain/fron end/headless- ools"},{" i le":"Human-in- he-Loop","href":"/oss/javascrip /langchain/fron end/human-in- he-loop"},{" i le":"Branching cha ","href":"/oss/javascrip /langchain/fron end/branching-cha "},{" i le":"Reasoning okens","href":"/oss/javascrip /langchain/fron end/reasoning- okens"},{" i le":"S ruc ured ou pu ","href":"/oss/javascrip /langchain/fron end/s ruc ured-ou pu "},{" i le":"Message queues","href":"/oss/javascrip /langchain/fron end/message-queues"},{" i le":"Join u0026 rejoin s reams","href":"/oss/javascrip /langchain/fron end/join-rejoin"},{" i le":"Time ravel","href":"/oss/javascrip /langchain/fron end/ ime- ravel"},{"group":"Genera ive UI","pages":[{" i le":"Genera ive UI overview","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/fron end/genera ive-ui-overview"},{" i le":"Con rolled genera ive UI","sidebarTi le":"Con rolled","href":"/oss/javascrip /langchain/fron end/con rolled-genera ive-ui"},{" i le":"Declara ive genera ive UI","sidebarTi le":"Declara ive","href":"/oss/javascrip /langchain/fron end/declara ive-genera ive-ui"},{" i le":"Open-ended genera ive UI","sidebarTi le":"Open-ended","href":"/oss/javascrip /langchain/fron end/open-ended-genera ive-ui"}]}]},{"group":"In egra ions","pages":[{" i le":"Overview","href":"/oss/javascrip /langchain/fron end/in egra ions/overview"},{" i le":"Copilo Ki ","href":"/oss/javascrip /langchain/fron end/in egra ions/copilo ki "},{" i le":"AI Elemen s","href":"/oss/javascrip /langchain/fron end/in egra ions/ai-elemen s"},{" i le":"assis an -ui","href":"/oss/javascrip /langchain/fron end/in egra ions/assis an -ui"},{" i le":"OpenUI","href":"/oss/javascrip /langchain/fron end/in egra ions/openui"}]}]},{"group":"Advanced usage","pages":[{" i le":"Guardrails","href":"/oss/javascrip /langchain/guardrails"},{" i le":"Run ime","href":"/oss/javascrip /langchain/run ime"},{" i le":"Con ex engineering in agen s","sidebarTi le":"Con ex engineering","href":"/oss/javascrip /langchain/con ex -engineering"},{"group":"MCP","pages":[{" i le":"Model Con ex Pro ocol (MCP)","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/mcp/index"},{" i le":"Tools","href":"/oss/javascrip /langchain/mcp/ ools"},{" i le":"Connec ions","href":"/oss/javascrip /langchain/mcp/connec ions"},{" i le":"Au hen ica ion","href":"/oss/javascrip /langchain/mcp/au h"}]},{" i le":"Human-in- he-loop","href":"/oss/javascrip /langchain/human-in- he-loop"},{"group":"Mul i-agen ","pages":[{" i le":"Mul i-agen ","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/mul i-agen /index"},{" i le":"Subagen s","href":"/oss/javascrip /langchain/mul i-agen /subagen s"},{" i le":"Handoffs","href":"/oss/javascrip /langchain/mul i-agen /handoffs"},{" i le":"Skills","href":"/oss/javascrip /langchain/mul i-agen /skills"},{" i le":"Rou er","href":"/oss/javascrip /langchain/mul i-agen /rou er"},{" i le":"Cus om workflow","href":"/oss/javascrip /langchain/mul i-agen /cus om-workflow"}]},{" i le":"Re rieval","href":"/oss/javascrip /deepagen s/re rieval"},{" i le":"Long- erm memory","href":"/oss/javascrip /langchain/long- erm-memory"}]},{"group":"Agen developmen ","pages":[{" i le":"LangSmi h S udio","sidebarTi le":"LangSmi h S udio","href":"/oss/javascrip /langchain/s udio"},{"group":"Tes ","pages":[{" i le":"Tes ","sidebarTi le":"Overview","href":"/oss/javascrip /langchain/ es /index"},{" i le":"Uni es ing","href":"/oss/javascrip /langchain/ es /uni - es ing"},{" i le":"In egra ion es ing","href":"/oss/javascrip /langchain/ es /in egra ion- es ing"},{" i le":"Agen Evals","href":"/oss/javascrip /langchain/ es /evals"}]},{" i le":"Build a cha UI","href":"/oss/javascrip /langchain/ui"}]},{"group":"Produc ion","pages":[{" i le":"Deploymen ","sidebarTi le":"Deploymen ","href":"/oss/javascrip /langchain/deploy"},{" i le":"LangSmi h Observabili y","sidebarTi le":"Observabili y","href":"/oss/javascrip /langchain/observabili y"}]}]},{" ab":"LangGraph","pages":[{" i le":"LangGraph overview","sidebarTi le":"Overview","href":"/oss/javascrip /langgraph/overview"},{"group":"Ge s ar ed","pages":[{" i le":"Quicks ar ","href":"/oss/javascrip /langgraph/quicks ar "},{" i le":"Changelog","url":"h ps://docs.langchain.com/oss/javascrip /releases/changelog","href":"/oss/javascrip /langgraph/changelog-js"}]},{"group":"Capabili ies","pages":[{" i le":"Persis ence","href":"/oss/javascrip /langgraph/persis ence"},{" i le":"Faul olerance","href":"/oss/javascrip /langgraph/faul - olerance"},{" i le":"Checkpoin ers","href":"/oss/javascrip /langgraph/checkpoin ers"},{" i le":"S ores","href":"/oss/javascrip /langgraph/s ores"},{" i le":"S reaming","href":"/oss/javascrip /langgraph/s reaming"},{" i le":"In errup s","href":"/oss/javascrip /langgraph/in errup s"},{" i le":"Use ime- ravel","sidebarTi le":"Time ravel","href":"/oss/javascrip /langgraph/use- ime- ravel"},{" i le":"Memory","href":"/oss/javascrip /langgraph/add-memory"},{" i le":"Subgraphs","sidebarTi le":"Subgraphs","href":"/oss/javascrip /langgraph/use-subgraphs"}]},{"group":"Pa erns","pages":[{" i le":"Workflows and agen s","sidebarTi le":"Workflows + agen s","href":"/oss/javascrip /langgraph/workflows-agen s"}]},{"group":"Build wi h he Graph API","pages":[{" i le":"Thinking in he Graph API","sidebarTi le":"Thinking in he Graph API","href":"/oss/javascrip /langgraph/ hinking-in-graph-api"},{" i le":"Build checklis for he Graph API","sidebarTi le":"Build checklis ","href":"/oss/javascrip /langgraph/use-graph-api"},{" i le":"Graph API overview","sidebarTi le":"Graph API","href":"/oss/javascrip /langgraph/graph-api"},{" i le":"Define and upda e s a e","sidebarTi le":"Define and upda e s a e","href":"/oss/javascrip /langgraph/graph-api-s a e"},{" i le":"Build sequences, branches, and loops","sidebarTi le":"Con rol flow","href":"/oss/javascrip /langgraph/graph-api-con rol-flow"},{" i le":"Use Send and Command","sidebarTi le":"Send and Command","href":"/oss/javascrip /langgraph/graph-api-send-command"},{" i le":"Configure nodes","sidebarTi le":"Configure nodes","href":"/oss/javascrip /langgraph/graph-api-nodes"},{" i le":"Visualize your graph","sidebarTi le":"Visualize your graph","href":"/oss/javascrip /langgraph/graph-api-visualize"}]},{"group":"Deploymen ","pages":[{" i le":"Run a local server","sidebarTi le":"Local server","href":"/oss/javascrip /langgraph/local-server"},{" i le":"Applica ion s ruc ure","href":"/oss/javascrip /langgraph/applica ion-s ruc ure"},{" i le":"Tes ","href":"/oss/javascrip /langgraph/ es "},{" i le":"Backward compa ibili y","href":"/oss/javascrip /langgraph/backward-compa ibili y"},{" i le":"LangSmi h S udio","href":"/oss/javascrip /langgraph/s udio"},{" i le":"Build a cha UI","href":"/oss/javascrip /langgraph/ui"},{" i le":"Deploymen ","sidebarTi le":"Deploymen ","href":"/oss/javascrip /langgraph/deploy"},{" i le":"LangSmi h Observabili y","href":"/oss/javascrip /langgraph/observabili y"}]},{"group":"Fron end","pages":[{" i le":"Overview","href":"/oss/javascrip /langgraph/fron end/overview"},{" i le":"Graph execu ion","href":"/oss/javascrip /langgraph/fron end/graph-execu ion"},{" i le":"Cus om s ream channels","href":"/oss/javascrip /langgraph/fron end/cus om-s ream-channels"}]},{"group":"Advanced","pages":[{" i le":"Func ional API overview","sidebarTi le":"Func ional API","href":"/oss/javascrip /langgraph/func ional-api"},{" i le":"LangGraph run ime","sidebarTi le":"Run ime","href":"/oss/javascrip /langgraph/pregel"}]},{" i le":"S udio","url":"h ps://docs.langchain.com/langsmi h/s udio","href":"/oss/javascrip /s udio"}]},{" ab":"OpenWiki","pages":[{" i le":"OpenWiki","sidebarTi le":"Overview","mode":"wide","href":"/oss/openwiki/overview"},{" i le":"Quicks ar ","sidebarTi le":"Quicks ar ","href":"/oss/openwiki/quicks ar "},{"group":"Modes","pages":[{" i le":"Code mode","sidebarTi le":"Code mode","href":"/oss/openwiki/code-mode"},{" i le":"Personal mode","sidebarTi le":"Personal mode","href":"/oss/openwiki/personal-mode"}]},{" i le":"Coding-agen in egra ions","sidebarTi le":"In egra ions","href":"/oss/openwiki/in egra ions"},{" i le":"Search and link wikis","sidebarTi le":"Search and link","href":"/oss/openwiki/search-and-link"},{" i le":"Visualize your wiki","sidebarTi le":"Visualize","href":"/oss/openwiki/visualize"},{" i le":"Command reference","sidebarTi le":"CLI reference","href":"/oss/openwiki/cli-reference"},{" i le":"Cus omize OpenWiki","sidebarTi le":"Cus omize OpenWiki","href":"/oss/openwiki/cus omize"},{" i le":"Model providers","sidebarTi le":"Providers","href":"/oss/openwiki/providers"},{" i le":"Au oma e upda es","sidebarTi le":"Au oma e upda es","href":"/oss/openwiki/au oma e-upda es"},{" i le":"Changelog","url":"h ps://gi hub.com/langchain-ai/openwiki/releases","href":"/oss/openwiki/changelog"}]},{" ab":"Deep Agen s Code","hidden": rue,"searchable": rue,"pages":[{" i le":"Deep Agen s Code","sidebarTi le":"Overview","mode":"wide","href":"/oss/deepagen s/code/overview"},{" i le":"Quicks ar ","sidebarTi le":"Quicks ar ","href":"/oss/deepagen s/code/quicks ar "},{" i le":"Command reference","sidebarTi le":"CLI reference","href":"/oss/deepagen s/code/cli-reference"},{" i le":"Approval modes","sidebarTi le":"Approval modes","href":"/oss/deepagen s/code/approval-modes"},{" i le":"Goals and rubrics","sidebarTi le":"Goals and rubrics","href":"/oss/deepagen s/code/goals-and-rubrics"},{" i le":"Plugins and marke places","sidebarTi le":"Plugins","href":"/oss/deepagen s/code/plugins"},{" i le":"Py hon ex ensions","sidebarTi le":"Py hon ex ensions","href":"/oss/deepagen s/code/ex ensions"},{" i le":"Memory and Skills","sidebarTi le":"Memory and skills","href":"/oss/deepagen s/code/memory-and-skills"},{" i le":"Use remo e sandboxes","sidebarTi le":"Remo e sandboxes","href":"/oss/deepagen s/code/remo e-sandboxes"},{" i le":"Use subagen s in Deep Agen s Code","sidebarTi le":"Subagen s","href":"/oss/deepagen s/code/subagen s"},{" i le":"Model providers","href":"/oss/deepagen s/code/providers"},{"group":"Configura ion","roo ":{" i le":"Configura ion","sidebarTi le":"Configura ion","href":"/oss/deepagen s/code/configura ion"},"expanded": rue,"pages":[{" i le":"Provider creden ials","sidebarTi le":"Creden ials","href":"/oss/deepagen s/code/creden ials"},{" i le":"Config file","sidebarTi le":"config. oml","href":"/oss/deepagen s/code/config-file"},{" i le":"Hooks","sidebarTi le":"Hooks","href":"/oss/deepagen s/code/hooks"},{" i le":"MCP ools","sidebarTi le":"MCP ools","href":"/oss/deepagen s/code/mcp- ools"}]},{" i le":"Changelog","url":"h ps://gi hub.com/langchain-ai/deepagen s/blob/main/libs/code/CHANGELOG.md","href":"/oss/deepagen s/code/changelog"}]},{" ab":"In egra ions","pages":[{" i le":"LangChain JavaScrip in egra ions","sidebarTi le":"Overview","mode":"wide","href":"/oss/javascrip /in egra ions/providers/overview"},{" i le":"All LangChain JavaScrip in egra ion providers","sidebarTi le":"All providers","mode":"wide","href":"/oss/javascrip /in egra ions/providers/all_providers"},{"group":"Popular Providers","icon":"users-group","pages":[{"group":"OpenAI","pages":[{" i le":"OpenAI in egra ions","sidebarTi le":"Overview","href":"/oss/javascrip /in egra ions/providers/openai"},{" i le":"Cha OpenAI in egra ion","sidebarTi le":"Cha ","href":"/oss/javascrip /in egra ions/cha /openai"},{" i le":"OpenAIEmbeddings in egra ion","sidebarTi le":"Embeddings","href":"/oss/javascrip /in egra ions/embeddings/openai"},{" i le":"OpenAI in egra ion","sidebarTi le":"Tools","href":"/oss/javascrip /in egra ions/ ools/openai"}]},{"group":"An hropic","pages":[{" i le":"An hropic in egra ions","sidebarTi le":"Overview","href":"/oss/javascrip /in egra ions/providers/an hropic"},{" i le":"Cha An hropic in egra ion","sidebarTi le":"Cha ","href":"/oss/javascrip /in egra ions/cha /an hropic"},{" i le":"An hropic in egra ion","sidebarTi le":"Tools","href":"/oss/javascrip /in egra ions/ ools/an hropic"}]},{"group":"Google","pages":[{" i le":"Google in egra ions","sidebarTi le":"Overview","href":"/oss/javascrip /in egra ions/providers/google"},{" i le":"Cha Google in egra ion","sidebarTi le":"Cha ","href":"/oss/javascrip /in egra ions/cha /google"},{" i le":"Google in egra ion","sidebarTi le":"Tools","href":"/oss/javascrip /in egra ions/ ools/google"},{" i le":"Google Gemini Decisions in egra ion","sidebarTi le":"Google Gemini Decisions","href":"/oss/javascrip /in egra ions/decision_models/google_genera ive_ai"},{" i le":"Cha GoogleGenera iveAI in egra ion","sidebarTi le":"Cha GoogleGenera iveAI (Legacy)","href":"/oss/javascrip /in egra ions/cha /google_genera ive_ai"},{" i le":"Cha Ver exAI in egra ion","sidebarTi le":"Cha Ver exAI (Legacy)","href":"/oss/javascrip /in egra ions/cha /google_ver ex_ai"}]},{"group":"AWS","pages":[{" i le":"AWS in egra ions","sidebarTi le":"Overview","href":"/oss/javascrip /in egra ions/providers/aws"},{" i le":"Cha BedrockConverse in egra ion","href":"/oss/javascrip /in egra ions/cha /bedrock_converse"},{" i le":"BedrockEmbeddings in egra ion","sidebarTi le":"Embeddings","href":"/oss/javascrip /in egra ions/embeddings/bedrock"}]},{"group":"Microsof ","pages":[{" i le":"Microsof in egra ions","sidebarTi le":"Overview","href":"/oss/javascrip /in egra ions/providers/microsof "},{" i le":"AzureCha OpenAI in egra ion","sidebarTi le":"Cha ","href":"/oss/javascrip /in egra ions/cha /azure"},{" i le":"AzureOpenAIEmbeddings in egra ion","sidebarTi le":"Embeddings","href":"/oss/javascrip /in egra ions/embeddings/azure_openai"}]},{"group":"Vercel AI Ga eway","pages":[{" i le":"Vercel AI Ga eway in egra ions","sidebarTi le":"Overview","href":"/oss/javascrip /in egra ions/providers/vercel-ai-ga eway"},{" i le":"Vercel AI Ga eway","sidebarTi le":"Cha ","href":"/oss/javascrip /in egra ions/cha /vercel-ai-ga eway"}]}]},{"group":"General in egra ions","icon":"plug","pages":[{" i le":"Cha model in egra ions","sidebarTi le":"Cha models","href":"/oss/javascrip /in egra ions/cha /index"},{" i le":"Tool in egra ions","sidebarTi le":"Tools and Toolki s","href":"/oss/javascrip /in egra ions/ ools/index"},{" i le":"LLM in egra ions","sidebarTi le":"LLMs","href":"/oss/javascrip /in egra ions/llms/index"},{" i le":"Middleware in egra ions","sidebarTi le":"Middleware","href":"/oss/javascrip /in egra ions/middleware/index"},{" i le":"Sandbox in egra ions","sidebarTi le":"Sandboxes","href":"/oss/javascrip /in egra ions/sandboxes/index"},{" i le":"Backend in egra ions","sidebarTi le":"Backends","href":"/oss/javascrip /in egra ions/backends/index"},{" i le":"Checkpoin er in egra ions","sidebarTi le":"Checkpoin ers","href":"/oss/javascrip /in egra ions/checkpoin ers/index"},{" i le":"S ore in egra ions","sidebarTi le":"Key-value s ores","href":"/oss/javascrip /in egra ions/s ores/index"},{" i le":"S ore in egra ions","sidebarTi le":"S ores","href":"/oss/javascrip /in egra ions/long- erm-memory/index"},{" i le":"Documen ransformer in egra ions","sidebarTi le":"Documen ransformers","href":"/oss/javascrip /in egra ions/documen _ ransformers/index"},{" i le":"Cache in egra ions","sidebarTi le":"Model caches","href":"/oss/javascrip /in egra ions/llm_caching/index"}]},{"group":"RAG in egra ions","icon":"da abase","pages":[{" i le":"Re riever in egra ions","sidebarTi le":"Re rievers","href":"/oss/javascrip /in egra ions/re rievers/index"},{" i le":"Tex spli er in egra ions","sidebarTi le":"Tex spli ers","href":"/oss/javascrip /in egra ions/spli ers/index"},{" i le":"Embedding model in egra ions","sidebarTi le":"Embedding models","href":"/oss/javascrip /in egra ions/embeddings/index"},{" i le":"Vec or s ore in egra ions","sidebarTi le":"Vec or s ores","href":"/oss/javascrip /in egra ions/vec ors ores/index"},{" i le":"Documen loader in egra ions","sidebarTi le":"Documen loaders","href":"/oss/javascrip /in egra ions/documen _loaders/index"},{" i le":"S ore in egra ions","sidebarTi le":"Key-value s ores","href":"/oss/javascrip /in egra ions/s ores/index"}]}]},{" ab":"Learn","pages":[{" i le":"Learn","href":"/oss/javascrip /learn"},{"group":"Tu orials","icon":"code","pages":[{"group":"Deep Agen s","expanded": rue,"pages":[{" i le":"Build a deep research agen ","sidebarTi le":"Deep Research","href":"/oss/javascrip /deepagen s/deep-research"},{" i le":"Build a con en builder agen ","sidebarTi le":"Con en Builder","href":"/oss/javascrip /deepagen s/con en -builder"},{" i le":"Re rieval Augmen ed Genera ion (RAG) wi h Deep Agen s","sidebarTi le":"RAG","href":"/oss/javascrip /deepagen s/rag"}]},{"group":"LangChain","expanded": rue,"pages":[{" i le":"Build a da a analysis agen from scra ch","sidebarTi le":"Deep Agen ","href":"/oss/javascrip /langchain/deep-agen -from-scra ch"},{" i le":"Build a seman ic search engine wi h LangChain","sidebarTi le":"Seman ic search","href":"/oss/javascrip /langchain/knowledge-base"},{" i le":"Chunk documen s for re rieval","sidebarTi le":"Chunk documen s","href":"/oss/javascrip /langchain/chunking"},{" i le":"Improve re rieval quali y","href":"/oss/javascrip /langchain/re rieval-op imiza ion"},{" i le":"Build a SQL agen ","sidebarTi le":"SQL agen ","href":"/oss/javascrip /langchain/sql-agen "},{" i le":"Build a voice agen wi h LangChain","sidebarTi le":"Voice agen ","href":"/oss/javascrip /langchain/voice-agen "}]},{"group":"Mul i-agen ","expanded": rue,"pages":[{" i le":"Build a personal assis an wi h subagen s","sidebarTi le":"Subagen s: Personal assis an ","href":"/oss/javascrip /langchain/mul i-agen /subagen s-personal-assis an "},{" i le":"Build cus omer suppor wi h handoffs","sidebarTi le":"Handoffs: Cus omer suppor ","href":"/oss/javascrip /langchain/mul i-agen /handoffs-cus omer-suppor "},{" i le":"Build a mul i-source knowledge base wi h rou ing","sidebarTi le":"Rou er: Knowledge base","href":"/oss/javascrip /langchain/mul i-agen /rou er-knowledge-base"},{" i le":"Build a SQL assis an wi h on-demand skills","sidebarTi le":"Skills: SQL assis an ","href":"/oss/javascrip /langchain/mul i-agen /skills-sql-assis an "}]},{"group":"LangGraph","expanded": rue,"pages":[{" i le":"Build a cus om RAG agen wi h LangGraph","sidebarTi le":"Cus om RAG agen ","href":"/oss/javascrip /langgraph/agen ic-rag"},{" i le":"Build a cus om SQL agen ","sidebarTi le":"Cus om SQL agen ","href":"/oss/javascrip /langgraph/sql-agen "}]}]},{"group":"Concep ual overviews","icon":"book","pages":[{" i le":"Run imes, frameworks, and harnesses","sidebarTi le":"LangChain vs. LangGraph vs. Deep Agen s","href":"/oss/javascrip /concep s/produc s"},{" i le":"Providers and models","href":"/oss/javascrip /concep s/providers-and-models"},{" i le":"Componen archi ec ure","href":"/oss/javascrip /langchain/componen -archi ec ure"},{" i le":"Memory overview","sidebarTi le":"Memory","href":"/oss/javascrip /concep s/memory"},{" i le":"Con ex overview","sidebarTi le":"Con ex ","href":"/oss/javascrip /concep s/con ex "},{" i le":"Human-in- he-loop overview","sidebarTi le":"Human-in- he-loop","href":"/oss/javascrip /concep s/human-in- he-loop"},{" i le":"Graph API overview","sidebarTi le":"Graph API","href":"/oss/javascrip /langgraph/graph-api"},{" i le":"Func ional API overview","sidebarTi le":"Func ional API","href":"/oss/javascrip /langgraph/func ional-api"}]},{"group":"LangChain Academy","icon":"school","pages":[{" i le":"LangChain Academy","url":"h ps://academy.langchain.com/","href":"/oss/javascrip /langchain/academy"}]},{"group":"Addi ional resources","icon":"lis ","pages":[{" i le":"Use docs programma ically","href":"/use- hese-docs"},{" i le":"Case s udies","href":"/oss/javascrip /langgraph/case-s udies"},{" i le":"Ge help","href":"/oss/javascrip /langchain/ge -help"}]}]},{" ab":"Reference","pages":[{" i le":"Reference","sidebarTi le":"Overview","href":"/oss/javascrip /reference/overview"},{"group":"Reference","pages":[{" i le":"Deep Agen s","url":"h ps://reference.langchain.com/javascrip /deepagen s","href":"/oss/javascrip /reference/deepagen s-javascrip "},{" i le":"LangChain SDK","url":"h ps://reference.langchain.com/javascrip /langchain","href":"/oss/javascrip /reference/langchain-javascrip "},{" i le":"LangGraph SDK","url":"h ps://reference.langchain.com/javascrip /langchain-langgraph","href":"/oss/javascrip /reference/langgraph-javascrip "},{" i le":"In egra ions","url":"h ps://reference.langchain.com/javascrip /in egra ions/overview","href":"/oss/javascrip /reference/in egra ions-javascrip "},{" i le":"Errors","sidebarTi le":"Errors","href":"/oss/javascrip /common-errors"}]},{"group":"Releases","pages":[{" i le":"Versioning","href":"/oss/javascrip /versioning"},{" i le":"Changelog","sidebarTi le":"Changelog","href":"/oss/javascrip /releases/changelog"},{"group":"Releases","boos ":0.5,"pages":[{" i le":"Wha 's new in LangChain v1","sidebarTi le":"LangChain v1","href":"/oss/javascrip /releases/langchain-v1"},{" i le":"Wha 's new in LangGraph v1","sidebarTi le":"LangGraph v1","href":"/oss/javascrip /releases/langgraph-v1"}]},{"group":"Migra ion guides","boos ":0.5,"pages":[{" i le":"Migra e o @langchain/reac 2.0","sidebarTi le":"@langchain/reac v2","href":"/oss/javascrip /migra e/reac -v2"},{" i le":"LangChain v1 migra ion guide","sidebarTi le":"LangChain v1","href":"/oss/javascrip /migra e/langchain-v1"},{" i le":"LangGraph v1 migra ion guide","sidebarTi le":"LangGraph v1","href":"/oss/javascrip /migra e/langgraph-v1"},{" i le":"Migra e o @langchain/mcp-adap ers 2.0","sidebarTi le":"MCP adap ers v2","href":"/oss/javascrip /migra e/langchain-mcp-adap ers"},{" i le":"Move from even s reaming o s ream()","sidebarTi le":"Even s reaming","href":"/oss/javascrip /migra e/even -s reaming"}]}]},{"group":"Policies","pages":[{" i le":"Release policy","href":"/oss/javascrip /release-policy"},{" i le":"Securi y policy","sidebarTi le":"Securi y","href":"/oss/javascrip /securi y-policy"}]}]},{" ab":"Con ribu e","pages":[{" i le":"Con ribu ing","sidebarTi le":"Overview","href":"/oss/javascrip /con ribu ing/overview"},{"group":"Con ribu e","boos ":0.5,"icon":"hear -plus","pages":[{" i le":"Con ribu ing o documen a ion","sidebarTi le":"Documen a ion","href":"/oss/javascrip /con ribu ing/documen a ion"},{" i le":"Con ribu ing o code","sidebarTi le":"Code","href":"/oss/javascrip /con ribu ing/code"},{"group":"In egra ions","pages":[{" i le":"Con ribu ing in egra ions","sidebarTi le":"Guide","href":"/oss/javascrip /con ribu ing/in egra ions-langchain"},{" i le":"Implemen a LangChain in egra ion","sidebarTi le":"Implemen ","href":"/oss/javascrip /con ribu ing/implemen -langchain"},{" i le":"Using s andard es s","sidebarTi le":"S andard es s","href":"/oss/javascrip /con ribu ing/s andard- es s-langchain"},{" i le":"Publish an in egra ion","sidebarTi le":"Publish","href":"/oss/javascrip /con ribu ing/publish-langchain"},{" i le":"Co-marke ing","href":"/oss/javascrip /con ribu ing/comarke ing"}]}]}]}]}]},{"i em":"Deploy","icon":"rocke ","descrip ion":"Ship agen s o produc ion"," abs":[{" ab":"Ge s ar ed","pages":[{" i le":"Deploy agen s","sidebarTi le":"Overview","mode":"wide","href":"/langsmi h/deploy-overview"},{" i le":"Deploy your app o cloud","sidebarTi le":"Quicks ar ","icon":"rocke ","href":"/langsmi h/deploymen -quicks ar "},{"group":"Deploymen componen s","pages":[{" i le":"LangSmi h Agen Server componen s","sidebarTi le":"Overview","mode":"wide","href":"/langsmi h/componen s"},{" i le":"LangSmi h da a plane","sidebarTi le":"Da a plane","href":"/langsmi h/da a-plane"},{" i le":"LangSmi h con rol plane","sidebarTi le":"Con rol plane","href":"/langsmi h/con rol-plane"}]},{"group":"Develop u0026 es ","pages":[{" i le":"Local developmen u0026 es ing","icon":"device-lap op","href":"/langsmi h/local-dev- es ing"},{" i le":"S udio","url":"h ps://docs.langchain.com/langsmi h/s udio","href":"/langsmi h/s udio-deploy"}]},{"group":"Frameworks and pla forms","pages":[{" i le":"Deploy Google ADK agen s","sidebarTi le":"Deploy Google ADK","href":"/langsmi h/deploy-google-adk"},{" i le":"Deploy o her frameworks","sidebarTi le":"Claude SDK, S rands, u0026 more","href":"/langsmi h/deploy-o her-frameworks"},{" i le":"Deploy wi h LangSmi h and Vi e","sidebarTi le":"Full-s ack web apps","href":"/langsmi h/deploy-vi e-langsmi h"}]},{"group":"Reference","pages":[{" i le":"Reference","sidebarTi le":"Overview","mode":"wide","href":"/langsmi h/deploy-reference-overview"},{" i le":"LangSmi h Agen Server SDK","url":"h ps://reference.langchain.com/py hon/langsmi h/deploymen /sdk/","href":"/langsmi h/smi h-deploymen s-sdk"},{" i le":"LangGraph CLI","sidebarTi le":"LangGraph CLI","href":"/langsmi h/cli"},{" i le":"Remo eGraph","sidebarTi le":"Remo eGraph","url":"h ps://reference.langchain.com/py hon/langsmi h/deploymen /remo e_graph/","href":"/langsmi h/remo e-graph"},{"group":"Agen Server API","boos ":0.3,"pages":[{" i le":"Agen Server API reference","sidebarTi le":"Overview","href":"/langsmi h/server-api-ref"},{"group":"Assis an s","pages":[{" i le":"Crea e Assis an ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /assis an s","href":"/langsmi h/agen -server-api/assis an s/crea e-assis an "},{" i le":"Search Assis an s","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /assis an s/search","href":"/langsmi h/agen -server-api/assis an s/search-assis an s"},{" i le":"Coun Assis an s","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /assis an s/coun ","href":"/langsmi h/agen -server-api/assis an s/coun -assis an s"},{" i le":"Ge Assis an ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /assis an s/{assis an _id}","href":"/langsmi h/agen -server-api/assis an s/ge -assis an "},{" i le":"Dele e Assis an ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json dele e /assis an s/{assis an _id}","href":"/langsmi h/agen -server-api/assis an s/dele e-assis an "},{" i le":"Pa ch Assis an ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pa ch /assis an s/{assis an _id}","href":"/langsmi h/agen -server-api/assis an s/pa ch-assis an "},{" i le":"Ge Assis an Graph","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /assis an s/{assis an _id}/graph","href":"/langsmi h/agen -server-api/assis an s/ge -assis an -graph"},{" i le":"Ge Assis an Subgraphs","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /assis an s/{assis an _id}/subgraphs","href":"/langsmi h/agen -server-api/assis an s/ge -assis an -subgraphs"},{" i le":"Ge Assis an Subgraphs by Namespace","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /assis an s/{assis an _id}/subgraphs/{namespace}","href":"/langsmi h/agen -server-api/assis an s/ge -assis an -subgraphs-by-namespace"},{" i le":"Ge Assis an Schemas","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /assis an s/{assis an _id}/schemas","href":"/langsmi h/agen -server-api/assis an s/ge -assis an -schemas"},{" i le":"Ge Assis an Versions","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /assis an s/{assis an _id}/versions","href":"/langsmi h/agen -server-api/assis an s/ge -assis an -versions"},{" i le":"Se La es Assis an Version","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /assis an s/{assis an _id}/la es ","href":"/langsmi h/agen -server-api/assis an s/se -la es -assis an -version"}]},{"group":"Threads","pages":[{" i le":"Crea e Thread","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads","href":"/langsmi h/agen -server-api/ hreads/crea e- hread"},{" i le":"Search Threads","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/search","href":"/langsmi h/agen -server-api/ hreads/search- hreads"},{" i le":"Coun Threads","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/coun ","href":"/langsmi h/agen -server-api/ hreads/coun - hreads"},{" i le":"Prune Threads","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/prune","href":"/langsmi h/agen -server-api/ hreads/prune- hreads"},{" i le":"Ge Thread S orage","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/s orage","href":"/langsmi h/agen -server-api/ hreads/ge - hread-s orage"},{" i le":"Ge Thread S a e","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/s a e","href":"/langsmi h/agen -server-api/ hreads/ge - hread-s a e"},{" i le":"Upda e Thread S a e","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/s a e","href":"/langsmi h/agen -server-api/ hreads/upda e- hread-s a e"},{" i le":"Ge Thread S a e A Checkpoin ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/s a e/{checkpoin _id}","href":"/langsmi h/agen -server-api/ hreads/ge - hread-s a e-a -checkpoin "},{" i le":"Ge Thread S a e A Checkpoin ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/s a e/checkpoin ","href":"/langsmi h/agen -server-api/ hreads/ge - hread-s a e-a -checkpoin -1"},{" i le":"Ge Thread His ory","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/his ory","href":"/langsmi h/agen -server-api/ hreads/ge - hread-his ory"},{" i le":"Ge Thread His ory Pos ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/his ory","href":"/langsmi h/agen -server-api/ hreads/ge - hread-his ory-pos "},{" i le":"Copy Thread","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/copy","href":"/langsmi h/agen -server-api/ hreads/copy- hread"},{" i le":"Ge Thread","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}","href":"/langsmi h/agen -server-api/ hreads/ge - hread"},{" i le":"Dele e Thread","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json dele e / hreads/{ hread_id}","href":"/langsmi h/agen -server-api/ hreads/dele e- hread"},{" i le":"Pa ch Thread","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pa ch / hreads/{ hread_id}","href":"/langsmi h/agen -server-api/ hreads/pa ch- hread"},{" i le":"Join Thread S ream","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/s ream","href":"/langsmi h/agen -server-api/ hreads/join- hread-s ream"}]},{"group":"S reaming","pages":[{" i le":"Pro ocol v2 Even S ream (SSE)","depreca ed": rue,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/s ream/even s","href":"/langsmi h/agen -server-api/s reaming/pro ocol-v2-even -s ream-sse"},{" i le":"Pro ocol v2 Command","depreca ed": rue,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/commands","href":"/langsmi h/agen -server-api/s reaming/pro ocol-v2-command"}]},{"group":"Thread Runs","pages":[{" i le":"Lis Runs","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/runs","href":"/langsmi h/agen -server-api/ hread-runs/lis -runs"},{" i le":"Crea e Background Run","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/runs","href":"/langsmi h/agen -server-api/ hread-runs/crea e-background-run"},{" i le":"Crea e Run, S ream Ou pu ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/runs/s ream","href":"/langsmi h/agen -server-api/ hread-runs/crea e-run-s ream-ou pu "},{" i le":"Crea e Run, Wai for Ou pu ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/runs/wai ","href":"/langsmi h/agen -server-api/ hread-runs/crea e-run-wai -for-ou pu "},{" i le":"Ge Run","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/runs/{run_id}","href":"/langsmi h/agen -server-api/ hread-runs/ge -run"},{" i le":"Dele e Run","depreca ed": rue,"version":null,"openapi":"/langsmi h/agen -server-openapi.json dele e / hreads/{ hread_id}/runs/{run_id}","href":"/langsmi h/agen -server-api/ hread-runs/dele e-run"},{" i le":"Join Run","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/runs/{run_id}/join","href":"/langsmi h/agen -server-api/ hread-runs/join-run"},{" i le":"Join Run S ream","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge / hreads/{ hread_id}/runs/{run_id}/s ream","href":"/langsmi h/agen -server-api/ hread-runs/join-run-s ream"},{" i le":"Cancel Run","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/runs/{run_id}/cancel","href":"/langsmi h/agen -server-api/ hread-runs/cancel-run"},{" i le":"Cancel Runs","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/cancel","href":"/langsmi h/agen -server-api/ hread-runs/cancel-runs"}]},{"group":"Crons","pages":[{" i le":"Crea e Thread Cron","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos / hreads/{ hread_id}/runs/crons","href":"/langsmi h/agen -server-api/crons/crea e- hread-cron"},{" i le":"Crea e Cron","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/crons","href":"/langsmi h/agen -server-api/crons/crea e-cron"},{" i le":"Search Crons","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/crons/search","href":"/langsmi h/agen -server-api/crons/search-crons"},{" i le":"Coun Crons","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/crons/coun ","href":"/langsmi h/agen -server-api/crons/coun -crons"},{" i le":"Ge Cron","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /runs/crons/{cron_id}","href":"/langsmi h/agen -server-api/crons/ge -cron"},{" i le":"Dele e Cron","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json dele e /runs/crons/{cron_id}","href":"/langsmi h/agen -server-api/crons/dele e-cron"},{" i le":"Upda e Cron","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pa ch /runs/crons/{cron_id}","href":"/langsmi h/agen -server-api/crons/upda e-cron"}]},{"group":"S a eless Runs","pages":[{" i le":"Crea e Run, S ream Ou pu ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/s ream","href":"/langsmi h/agen -server-api/s a eless-runs/crea e-run-s ream-ou pu "},{" i le":"Crea e Run, Wai for Ou pu ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/wai ","href":"/langsmi h/agen -server-api/s a eless-runs/crea e-run-wai -for-ou pu "},{" i le":"Crea e Background Run","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs","href":"/langsmi h/agen -server-api/s a eless-runs/crea e-background-run"},{" i le":"Crea e Run Ba ch","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /runs/ba ch","href":"/langsmi h/agen -server-api/s a eless-runs/crea e-run-ba ch"}]},{"group":"S ore","pages":[{" i le":"Re rieve a single i em.","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /s ore/i ems","href":"/langsmi h/agen -server-api/s ore/re rieve-a-single-i em"},{" i le":"S ore or upda e an i em.","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pu /s ore/i ems","href":"/langsmi h/agen -server-api/s ore/s ore-or-upda e-an-i em"},{" i le":"Dele e an i em.","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json dele e /s ore/i ems","href":"/langsmi h/agen -server-api/s ore/dele e-an-i em"},{" i le":"Search or lis i ems wi hin a namespace prefix.","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /s ore/i ems/search","href":"/langsmi h/agen -server-api/s ore/search-or-lis -i ems-wi hin-a-namespace-prefix"},{" i le":"Lis namespaces wi h op ional ma ch condi ions.","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /s ore/namespaces","href":"/langsmi h/agen -server-api/s ore/lis -namespaces-wi h-op ional-ma ch-condi ions"}]},{"group":"A2A","pages":[{" i le":"A2A JSON-RPC","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /a2a/{assis an _id}","href":"/langsmi h/agen -server-api/a2a/a2a-json-rpc"}]},{"group":"MCP","pages":[{" i le":"MCP Ge ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /mcp/","href":"/langsmi h/agen -server-api/mcp/mcp-ge "},{" i le":"MCP Pos ","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json pos /mcp/","href":"/langsmi h/agen -server-api/mcp/mcp-pos "},{" i le":"Termina e Session","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json dele e /mcp/","href":"/langsmi h/agen -server-api/mcp/ ermina e-session"}]},{"group":"Sys em","pages":[{" i le":"Roo Heal h Check","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /","href":"/langsmi h/agen -server-api/sys em/roo -heal h-check"},{" i le":"Server Informa ion","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /info","href":"/langsmi h/agen -server-api/sys em/server-informa ion"},{" i le":"Sys em Me rics","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /me rics","href":"/langsmi h/agen -server-api/sys em/sys em-me rics"},{" i le":"API Documen a ion","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /docs","href":"/langsmi h/agen -server-api/sys em/api-documen a ion"},{" i le":"Heal h Check","depreca ed":null,"version":null,"openapi":"/langsmi h/agen -server-openapi.json ge /ok","href":"/langsmi h/agen -server-api/sys em/heal h-check"}]}]},{"group":"Con rol Plane API","boos ":0.3,"pages":[{" i le":"Con rol plane API reference for Agen Server hos ing","sidebarTi le":"Overview","href":"/langsmi h/api-ref-con rol-plane"},{"group":"In egra ions (v1)","pages":[{" i le":"Lis Gi Hub In egra ions","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v1/in egra ions/gi hub/ins all","href":"/api-reference/in egra ions-v1/lis -gi hub-in egra ions"},{" i le":"Lis Gi Hub Reposi ories","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v1/in egra ions/gi hub/{in egra ion_id}/repos","href":"/api-reference/in egra ions-v1/lis -gi hub-reposi ories"},{" i le":"Lis Forge Gi Hub In egra ions","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v1/in egra ions/forge/gi hub/ins all","href":"/api-reference/in egra ions-v1/lis -forge-gi hub-in egra ions"},{" i le":"Lis Forge Gi Hub Reposi ories","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v1/in egra ions/forge/gi hub/{in egra ion_id}/repos","href":"/api-reference/in egra ions-v1/lis -forge-gi hub-reposi ories"}]},{"group":"Deploymen s (v2)","pages":[{" i le":"Lis Deploymen s","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s","href":"/api-reference/deploymen s-v2/lis -deploymen s"},{" i le":"Crea e Deploymen ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/deploymen s","href":"/api-reference/deploymen s-v2/crea e-deploymen "},{" i le":"Dele e Deploymen s","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/deploymen s","href":"/api-reference/deploymen s-v2/dele e-deploymen s"},{" i le":"Ge Deploymen Presence","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/presence","href":"/api-reference/deploymen s-v2/ge -deploymen -presence"},{" i le":"Ge Free Deploymen Coun ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/free-coun ","href":"/api-reference/deploymen s-v2/ge -free-deploymen -coun "},{" i le":"Lis Deploymen Namespaces","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/namespaces","href":"/api-reference/deploymen s-v2/lis -deploymen -namespaces"},{" i le":"Ge Deploymen ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/{deploymen _id}","href":"/api-reference/deploymen s-v2/ge -deploymen "},{" i le":"Dele e Deploymen ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/deploymen s/{deploymen _id}","href":"/api-reference/deploymen s-v2/dele e-deploymen "},{" i le":"Pa ch Deploymen ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pa ch /v2/deploymen s/{deploymen _id}","href":"/api-reference/deploymen s-v2/pa ch-deploymen "},{" i le":"Pa ch Deploymen Tier","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pa ch /v2/deploymen s/{deploymen _id}/deploymen - ier","href":"/api-reference/deploymen s-v2/pa ch-deploymen - ier"},{" i le":"Pa ch Deploymen Resource Tiers","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pa ch /v2/deploymen s/{deploymen _id}/resource- iers","href":"/api-reference/deploymen s-v2/pa ch-deploymen -resource- iers"},{" i le":"Lis Revisions","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/{deploymen _id}/revisions","href":"/api-reference/deploymen s-v2/lis -revisions"},{" i le":"Crea e Deploymen Revision","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/deploymen s/{deploymen _id}/revisions","href":"/api-reference/deploymen s-v2/crea e-deploymen -revision"},{" i le":"Ge Revision","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/{deploymen _id}/revisions/{revision_id}","href":"/api-reference/deploymen s-v2/ge -revision"},{" i le":"Redeploy Revision","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/deploymen s/{deploymen _id}/revisions/{revision_id}/redeploy","href":"/api-reference/deploymen s-v2/redeploy-revision"},{" i le":"Lis Deploymen Logs","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/{deploymen _id}/logs","href":"/api-reference/deploymen s-v2/lis -deploymen -logs"},{" i le":"Lis Revision Logs","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/{deploymen _id}/revisions/{revision_id}/logs","href":"/api-reference/deploymen s-v2/lis -revision-logs"},{" i le":"In errup Deploymen Revision","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/deploymen s/{deploymen _id}/revisions/{revision_id}/in errup ion","href":"/api-reference/deploymen s-v2/in errup -deploymen -revision"},{" i le":"Ge Domain","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen s/{deploymen _id}/cus om-domain","href":"/api-reference/deploymen s-v2/ge -domain"},{" i le":"Add Domain","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/deploymen s/{deploymen _id}/cus om-domain","href":"/api-reference/deploymen s-v2/add-domain"},{" i le":"Dele e Domain","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/deploymen s/{deploymen _id}/cus om-domain","href":"/api-reference/deploymen s-v2/dele e-domain"},{" i le":"Verify Domain","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/deploymen s/{deploymen _id}/cus om-domain/verifica ion","href":"/api-reference/deploymen s-v2/verify-domain"},{" i le":"Lis Deploymen Log En ries","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/deploymen -logs","href":"/api-reference/deploymen s-v2/lis -deploymen -log-en ries"}]},{"group":"Lis eners (v2)","pages":[{" i le":"Lis Lis eners","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/lis eners","href":"/api-reference/lis eners-v2/lis -lis eners"},{" i le":"Crea e Lis ener","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/lis eners","href":"/api-reference/lis eners-v2/crea e-lis ener"},{" i le":"Ge Lis ener","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/lis eners/{lis ener_id}","href":"/api-reference/lis eners-v2/ge -lis ener"},{" i le":"Dele e Lis ener","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/lis eners/{lis ener_id}","href":"/api-reference/lis eners-v2/dele e-lis ener"},{" i le":"Pa ch Lis ener","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pa ch /v2/lis eners/{lis ener_id}","href":"/api-reference/lis eners-v2/pa ch-lis ener"}]},{"group":"In egra ions (v2)","pages":[{" i le":"Lis Gi hub Ins alla ions","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/in egra ions/gi hub/ins alla ions","href":"/api-reference/in egra ions-v2/lis -gi hub-ins alla ions"},{" i le":"Lis Gi hub Ins alla ion Reposi ories","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/in egra ions/gi hub/ins alla ions/{in egra ion_id}/reposi ories","href":"/api-reference/in egra ions-v2/lis -gi hub-ins alla ion-reposi ories"},{" i le":"Lis Gi hub Ins alla ion Refs","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/in egra ions/gi hub/ins alla ions/{in egra ion_id}/refs","href":"/api-reference/in egra ions-v2/lis -gi hub-ins alla ion-refs"},{" i le":"Ge Gi hub Ins all Link Endpoin ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/in egra ions/gi hub/ins alla ion-link","href":"/api-reference/in egra ions-v2/ge -gi hub-ins all-link-endpoin "},{" i le":"Lis Forge Gi hub Ins alla ions","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/in egra ions/forge-gi hub/ins alla ions","href":"/api-reference/in egra ions-v2/lis -forge-gi hub-ins alla ions"},{" i le":"Lis Forge Gi hub Ins alla ion Reposi ories","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/in egra ions/forge-gi hub/ins alla ions/{in egra ion_id}/reposi ories","href":"/api-reference/in egra ions-v2/lis -forge-gi hub-ins alla ion-reposi ories"},{" i le":"Ge Forge Gi hub Ins all Link Endpoin ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/in egra ions/forge-gi hub/ins alla ion-link","href":"/api-reference/in egra ions-v2/ge -forge-gi hub-ins all-link-endpoin "},{" i le":"Ge Engine Picker Session Endpoin ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/in egra ions/forge-gi hub/picker-sessions/{session_id}","href":"/api-reference/in egra ions-v2/ge -engine-picker-session-endpoin "},{" i le":"Crea e Engine Picker Session Selec ion","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/in egra ions/forge-gi hub/picker-sessions/{session_id}/selec ion","href":"/api-reference/in egra ions-v2/crea e-engine-picker-session-selec ion"}]},{"group":"Au h Service (v2)","pages":[{" i le":"Lis Oau h Providers","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/providers","href":"/api-reference/au h-service-v2/lis -oau h-providers"},{" i le":"Crea e Oau h Provider","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/providers","href":"/api-reference/au h-service-v2/crea e-oau h-provider"},{" i le":"Lis Pla form Oau h Providers","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/pla form-providers","href":"/api-reference/au h-service-v2/lis -pla form-oau h-providers"},{" i le":"Ge Pla form Oau h Provider","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/pla form-providers/{provider_id}","href":"/api-reference/au h-service-v2/ge -pla form-oau h-provider"},{" i le":"Oau h Se up Callback","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/se up/{provider_id}","href":"/api-reference/au h-service-v2/oau h-se up-callback"},{" i le":"Oau h Callback Ge ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/callback/{provider_id}","href":"/api-reference/au h-service-v2/oau h-callback-ge "},{" i le":"Oau h Callback","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/callback/{provider_id}","href":"/api-reference/au h-service-v2/oau h-callback"},{" i le":"Au hen ica e","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/au hen ica e","href":"/api-reference/au h-service-v2/au hen ica e"},{" i le":"Wai For Au h Comple ion","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/wai /{au h_id}","href":"/api-reference/au h-service-v2/wai -for-au h-comple ion"},{" i le":"Crea e Mcp Oau h Provider","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/providers/mcp-discover","href":"/api-reference/au h-service-v2/crea e-mcp-oau h-provider"},{" i le":"Ge Oau h Provider","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/providers/{provider_id}","href":"/api-reference/au h-service-v2/ge -oau h-provider"},{" i le":"Dele e Oau h Provider","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/au h/providers/{provider_id}","href":"/api-reference/au h-service-v2/dele e-oau h-provider"},{" i le":"Upda e Oau h Provider","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pa ch /v2/au h/providers/{provider_id}","href":"/api-reference/au h-service-v2/upda e-oau h-provider"},{" i le":"Lis Oau h Tokens For User","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/ okens","href":"/api-reference/au h-service-v2/lis -oau h- okens-for-user"},{" i le":"Dele e Oau h Tokens For User","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/au h/ okens","href":"/api-reference/au h-service-v2/dele e-oau h- okens-for-user"},{" i le":"Lis Token Even s For User","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/ oken-even s","href":"/api-reference/au h-service-v2/lis - oken-even s-for-user"},{" i le":"Upda e Token Label","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pa ch /v2/au h/ okens/{ oken_id}/me ada a","href":"/api-reference/au h-service-v2/upda e- oken-label"},{" i le":"Impor Oau h Token","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/ okens/impor ","href":"/api-reference/au h-service-v2/impor -oau h- oken"},{" i le":"Dele e Single Oau h Token","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/au h/ okens/{ oken_id}","href":"/api-reference/au h-service-v2/dele e-single-oau h- oken"},{" i le":"Check Oau h Token Exis s","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/ okens/exis s","href":"/api-reference/au h-service-v2/check-oau h- oken-exis s"},{" i le":"Check Oau h Tokens Exis Ba ch","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/ okens/exis s/ba ch","href":"/api-reference/au h-service-v2/check-oau h- okens-exis -ba ch"},{" i le":"Check Workspace Slack Tokens Exis ","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/ okens/workspace/slack/exis s","href":"/api-reference/au h-service-v2/check-workspace-slack- okens-exis "},{" i le":"Revoke All Slack Tokens For Workspace","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/au h/ okens/workspace/slack","href":"/api-reference/au h-service-v2/revoke-all-slack- okens-for-workspace"}]},{"group":"Agen Connec ions (v2)","pages":[{" i le":"Lis Connec ions","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json ge /v2/au h/agen s/{agen _id}/connec ions","href":"/api-reference/agen -connec ions-v2/lis -connec ions"},{" i le":"Crea e Connec ion","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/agen s/{agen _id}/connec ions","href":"/api-reference/agen -connec ions-v2/crea e-connec ion"},{" i le":"Remove Connec ion","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json dele e /v2/au h/agen s/{agen _id}/connec ions/{connec ion_id}","href":"/api-reference/agen -connec ions-v2/remove-connec ion"},{" i le":"Upser Agen Provider Token","depreca ed":null,"version":null,"openapi":"h ps://api.hos .langchain.com/openapi.json pos /v2/au h/agen s/{agen _id}/providers/{provider_id}/ okens","href":"/api-reference/agen -connec ions-v2/upser -agen -provider- oken"}]}]},{" i le":"Agen Server changelog","sidebarTi le":"Agen Server changelog","href":"/langsmi h/agen -server-changelog"},{"group":"Rela ed","pages":[{" i le":"LangGraph Py hon SDK","sidebarTi le":"LangGraph Py hon SDK","url":"h ps://reference.langchain.com/py hon/langgraph-sdk","href":"/langsmi h/langgraph-py hon-sdk"},{" i le":"LangGraph JS/TS SDK","sidebarTi le":"LangGraph JS/TS SDK","url":"h ps://reference.langchain.com/javascrip /langchain-langgraph-sdk","href":"/langsmi h/langgraph-js- s-sdk"}]}]}]},{" ab":"Agen Server","pages":[{" i le":"LangSmi h Agen Server","sidebarTi le":"Overview","href":"/langsmi h/agen -server"},{"group":"Develop your applica ion","pages":[{" i le":"Applica ion s ruc ure","sidebarTi le":"Applica ion s ruc ure","href":"/langsmi h/applica ion-s ruc ure"},{"group":"Se up dependencies","pages":[{" i le":"How o se up an applica ion wi h requiremen s. x ","sidebarTi le":"Wi h requiremen s. x ","href":"/langsmi h/se up-app-requiremen s- x "},{" i le":"How o se up an applica ion wi h pyprojec . oml","sidebarTi le":"Wi h pyprojec . oml","href":"/langsmi h/se up-pyprojec "},{" i le":"How o se up a JavaScrip applica ion","sidebarTi le":"Se up a JavaScrip applica ion","href":"/langsmi h/se up-javascrip "},{" i le":"How o cus omize he Dockerfile","sidebarTi le":"Cus omize he Dockerfile","href":"/langsmi h/cus om-docker"},{" i le":"Monorepo suppor ","sidebarTi le":"Monorepo suppor ","href":"/langsmi h/monorepo-suppor "}]},{"group":"Persis ence","pages":[{" i le":"Configure checkpoin er backend","sidebarTi le":"Configure checkpoin er backend","href":"/langsmi h/configure-checkpoin er"},{" i le":"How o add TTLs o your applica ion","sidebarTi le":"Add TTLs o your applica ion","href":"/langsmi h/configure- l"},{" i le":"How o add seman ic search o your agen deploymen ","sidebarTi le":"Add seman ic search o your agen deploymen ","href":"/langsmi h/seman ic-search"}]}]},{"group":"Capabili ies","pages":[{"group":"Assis an s","pages":[{" i le":"Assis an s","sidebarTi le":"Overview","href":"/langsmi h/assis an s"},{" i le":"Manage assis an s","sidebarTi le":"Manage assis an s","href":"/langsmi h/configura ion-cloud"}]},{" i le":"Use hreads","sidebarTi le":"Threads","href":"/langsmi h/use- hreads"},{"group":"Runs","pages":[{" i le":"Runs","sidebarTi le":"Overview","href":"/langsmi h/runs"},{" i le":"How o kick off background runs","sidebarTi le":"Kick off background runs","href":"/langsmi h/background-run"},{" i le":"How o run mul iple assis an s on he same hread","sidebarTi le":"Run mul iple assis an s on he same hread","href":"/langsmi h/same- hread"},{" i le":"S a eless runs","sidebarTi le":"S a eless runs","href":"/langsmi h/s a eless-runs"},{" i le":"How o cancel a run","sidebarTi le":"Cancel a run","href":"/langsmi h/cancel-run"},{" i le":"Priori ize runs","sidebarTi le":"Run priori y","href":"/langsmi h/run-priori y"}]},{" i le":"How o in erac wi h a deploymen using Remo eGraph","sidebarTi le":"In erac wi h a deploymen using Remo eGraph","href":"/langsmi h/use-remo e-graph"},{" i le":"Use cron jobs","sidebarTi le":"Cron jobs","href":"/langsmi h/cron-jobs"},{" i le":"S reaming API","sidebarTi le":"S reaming API","href":"/langsmi h/s reaming"},{" i le":"S reaming behavior changes","sidebarTi le":"S reaming behavior changes","href":"/langsmi h/s reaming-behavior-changes"},{" i le":"Human-in- he-loop using server API","sidebarTi le":"Human-in- he-loop using server API","href":"/langsmi h/add-human-in- he-loop"},{" i le":"Time ravel using he server API","sidebarTi le":"Time ravel using he server API","href":"/langsmi h/human-in- he-loop- ime- ravel"},{"group":"Double- ex ing","pages":[{" i le":"Double ex ing","sidebarTi le":"Overview","href":"/langsmi h/double- ex ing"},{" i le":"In errup concurren ","sidebarTi le":"In errup ","href":"/langsmi h/in errup -concurren "},{" i le":"Rollback Concurren ","sidebarTi le":"Rollback","href":"/langsmi h/rollback-concurren "},{" i le":"Rejec Concurren ","sidebarTi le":"Rejec ","href":"/langsmi h/rejec -concurren "},{" i le":"Enqueue concurren ","sidebarTi le":"Enqueue","href":"/langsmi h/enqueue-concurren "}]},{" i le":"Use webhooks","sidebarTi le":"Webhooks","href":"/langsmi h/use-webhooks"},{" i le":"Dis ribu ed racing wi h Agen Server","sidebarTi le":"Dis ribu ed racing","href":"/langsmi h/agen -server-dis ribu ed- racing"},{" i le":"MCP endpoin in Agen Server","sidebarTi le":"MCP endpoin in Agen Server","href":"/langsmi h/server-mcp"},{" i le":"Human-in- he-loop over MCP","sidebarTi le":"Human-in- he-loop over MCP","href":"/langsmi h/server-mcp-elici a ion"},{" i le":"A2A endpoin in Agen Server","sidebarTi le":"A2A endpoin in Agen Server","href":"/langsmi h/server-a2a"},{" i le":"Agen Server changelog","sidebarTi le":"Changelog","url":"/langsmi h/agen -server-changelog","href":"/langsmi h/agen -server-changelog-link"}]},{"group":"How o build","pages":[{" i le":"How o collec user feedback for Agen Server runs","sidebarTi le":"Collec user feedback for Agen Server runs","href":"/langsmi h/agen -server-feedback"},{" i le":"How o implemen genera ive user in erfaces wi h LangGraph","sidebarTi le":"Implemen genera ive user in erfaces wi h LangGraph","href":"/langsmi h/genera ive-ui-reac "},{" i le":"Implemen a CI/CD pipeline using LangSmi h Agen Server and Evalua ion","sidebarTi le":"Implemen a CI/CD pipeline","href":"/langsmi h/cicd-pipeline-example"}]},{"group":"Au h u0026 access con rol","pages":[{" i le":"Au hen ica ion u0026 access con rol","sidebarTi le":"Overview","href":"/langsmi h/au h"},{" i le":"Add cus om au hen ica ion","sidebarTi le":"Add cus om au hen ica ion","href":"/langsmi h/cus om-au h"},{"group":"Cus om au h u orial","icon":"school","pages":[{" i le":"Se up cus om au hen ica ion","sidebarTi le":"Se up cus om au hen ica ion","href":"/langsmi h/se -up-cus om-au h"},{" i le":"Make conversa ions priva e","sidebarTi le":"Make conversa ions priva e","href":"/langsmi h/resource-au h"},{" i le":"Isola e s ore da a per user","sidebarTi le":"Isola e s ore per user","href":"/langsmi h/s ore-au h"},{" i le":"Connec an au hen ica ion provider","sidebarTi le":"Connec an au hen ica ion provider","href":"/langsmi h/add-au h-server"}]},{" i le":"Documen API au hen ica ion in OpenAPI","sidebarTi le":"Documen API au hen ica ion in OpenAPI","href":"/langsmi h/openapi-securi y"}]},{"group":"Server cus omiza ion","pages":[{" i le":"Use server-side caching","sidebarTi le":"Caching","href":"/langsmi h/caching"},{" i le":"Configure IAM au hen ica ion for da a s ores","sidebarTi le":"Da a s ore IAM au hen ica ion","href":"/langsmi h/configure-iam-au h"},{"group":"Encryp ion a res ","roo ":{" i le":"Encryp ion a res ","sidebarTi le":"Encryp ion a res ","href":"/langsmi h/encryp ion"},"pages":[{" i le":"Configure AES encryp ion a res ","sidebarTi le":"AES encryp ion","href":"/langsmi h/aes-encryp ion"},{" i le":"Configure cus om encryp ion a res ","sidebarTi le":"Cus om encryp ion","href":"/langsmi h/cus om-encryp ion"}]},{" i le":"Rebuild graph a run ime","sidebarTi le":"Rebuild graph a run ime","href":"/langsmi h/graph-rebuild"},{"group":"Replace buil -in backends","pages":[{" i le":"How o use a cus om s ore","sidebarTi le":"Add cus om s ore"," ag":"Alpha","href":"/langsmi h/cus om-s ore"},{" i le":"How o use a cus om checkpoin er","sidebarTi le":"Add cus om checkpoin er"," ag":"Alpha","href":"/langsmi h/cus om-checkpoin er"}]},{"group":"Ex end he HTTP server","pages":[{" i le":"How o add cus om rou es","sidebarTi le":"Add cus om rou es","href":"/langsmi h/cus om-rou es"},{" i le":"How o add cus om server middleware","sidebarTi le":"Add cus om server middleware","href":"/langsmi h/cus om-middleware"},{" i le":"How o add cus om lifespan even s","sidebarTi le":"Add cus om lifespan even s","href":"/langsmi h/cus om-lifespan"}]},{"group":"Headers and logging","pages":[{" i le":"Use HTTP headers for run ime configura ion","sidebarTi le":"Configurable headers","href":"/langsmi h/configurable-headers"},{" i le":"Include HTTP headers in server logs","sidebarTi le":"Logging Headers","href":"/langsmi h/configurable-logs"}]}]}]},{" ab":"Deploy o Cloud","pages":[{" i le":"Deploy o Cloud","sidebarTi le":"Cloud overview","icon":"cloud","iconType":"solid","mode":"wide","href":"/langsmi h/deploy- o-cloud-overview"},{" i le":"Cloud pla form fea ures","sidebarTi le":"Pla form fea ures","icon":"lis -check","href":"/langsmi h/cloud-pla form-fea ures"},{"group":"Deploymen guide","pages":[{" i le":"Crea e an Agen Server","href":"/langsmi h/deploy- o-cloud"},{" i le":"Agen Server revisions","sidebarTi le":"Revisions","href":"/langsmi h/agen -server-revisions"},{" i le":"Moni or an Agen Server","href":"/langsmi h/moni or-agen -server"},{" i le":"Preview builds","href":"/langsmi h/preview-builds"},{" i le":"Manage an Agen Server","href":"/langsmi h/manage-agen -server"},{" i le":"Se up a cus om domain for an Agen Server","sidebarTi le":"Cus om domains","href":"/langsmi h/agen -server-cus om-domain"},{" i le":"Res ric inbound access o an Agen Server","sidebarTi le":"Inbound IP allowlis ","href":"/langsmi h/deploymen -ip-allowlis "}]},{"group":"Reference","pages":[{" i le":"Cloud Agen Server environmen variables","sidebarTi le":"Environmen variables","href":"/langsmi h/env-var-cloud"}]}]},{" ab":"Deploy o BYOC","pages":[{" i le":"Deploy o BYOC","sidebarTi le":"BYOC deploymen overview","icon":"cloud-cog","href":"/langsmi h/deploy- o-byoc"},{"group":"Configure","pages":[{" i le":"Op ional fea ures for BYOC deploymen s","sidebarTi le":"Op ional fea ures","icon":"lis -check","href":"/langsmi h/byoc-op ional-fea ures"},{" i le":"Deploy from Gi Hub on BYOC","sidebarTi le":"Deploy from Gi Hub","href":"/langsmi h/byoc-deploy-from-gi hub"},{" i le":"Serverless and dedica ed deploymen s on BYOC","sidebarTi le":"Serverless and dedica ed","href":"/langsmi h/byoc-serverless-dedica ed"},{" i le":"Moni oring and logs on BYOC","sidebarTi le":"Moni oring and logs","href":"/langsmi h/byoc-moni oring-logs"},{" i le":"Kuberne es namespaces and iden i ies on BYOC","sidebarTi le":"Namespaces and iden i ies","href":"/langsmi h/byoc-namespaces-iden i ies"}]}]},{" ab":"Deploy o Self-hos ed","pages":[{" i le":"Deploy o self-hos ed","sidebarTi le":"Self-hos ed overview","icon":"buildings","mode":"wide","href":"/langsmi h/deploy- o-self-hos ed-overview"},{" i le":"Deploy wi h con rol plane","sidebarTi le":"Wi h con rol plane","icon":"cloud-upload","href":"/langsmi h/deploy-wi h-con rol-plane"},{" i le":"Hybrid","sidebarTi le":"Hybrid","icon":"cloud","href":"/langsmi h/hybrid"},{" i le":"Self-hos s andalone servers","sidebarTi le":"S andalone servers","icon":"server","href":"/langsmi h/deploy-s andalone-server"},{"group":"Configure","pages":[{"group":"Pla form fea ures","roo ":{" i le":"Self-hos ed pla form fea ures","sidebarTi le":"Pla form fea ures","icon":"lis -check","href":"/langsmi h/self-hos ed-pla form-fea ures"},"pages":[{" i le":"Deploymen namespaces for self-hos ed Agen Server","sidebarTi le":"Deploymen namespaces","href":"/langsmi h/self-hos ed-deploymen -namespaces"},{" i le":"Configure per-deploymen iden i ies and Secre ProviderClasses","sidebarTi le":"Per-deploymen iden i ies","href":"/langsmi h/self-hos ed-deploymen -iden i ies"}]},{" i le":"Agen Server me rics","sidebarTi le":"Agen Server me rics","icon":"char -line","href":"/langsmi h/self-hos ed-agen -server-me rics"},{" i le":"Configure Agen Server for scale","sidebarTi le":"Agen Server scaling","icon":"box-mul iple","href":"/langsmi h/agen -server-scale"},{" i le":"Cus omize Agen Server au oscaling","sidebarTi le":"Au oscaling overrides","icon":"adjus men s-horizon al","href":"/langsmi h/self-hos ed-au oscaling-overrides"},{" i le":"Se up a build machine on a res ric ed ne work","sidebarTi le":"Build on a res ric ed ne work","icon":"world-off","href":"/langsmi h/self-hos -res ric ed-ne work-build"},{" i le":"Troubleshoo ing for self-hos ed deploymen s","sidebarTi le":"Troubleshoo ing","icon":"s e hoscope","href":"/langsmi h/diagnos ics-self-hos ed"}]},{"group":"Reference","pages":[{" i le":"Self-hos ed Agen Server environmen variables","sidebarTi le":"Environmen variables","href":"/langsmi h/env-var-self-hos ed"}]}]},{" ab":"Promp u0026 Con ex Hub","pages":[{" i le":"Promp u0026 Con ex Hub","sidebarTi le":"Overview","mode":"wide","href":"/langsmi h/promp -con ex -hub"},{"group":"Promp s","pages":[{" i le":"Promp engineering quicks ar ","sidebarTi le":"Quicks ar ","href":"/langsmi h/promp -engineering-quicks ar "},{" i le":"Promp engineering concep s","sidebarTi le":"Concep s","href":"/langsmi h/promp -engineering-concep s"},{" i le":"Improve promp s wi h Engine","sidebarTi le":"Improve promp s wi h Engine","url":"h ps://docs.langchain.com/langsmi h/ask-engine#promp -engineering","href":"/langsmi h/ask-engine-promp -engineering"},{" i le":"Model providers","sidebarTi le":"Model providers","href":"/langsmi h/playground-model-providers"},{"group":"Crea e and manage promp s","pages":[{" i le":"Crea e a promp ","sidebarTi le":"Crea e a promp ","href":"/langsmi h/crea e-a-promp "},{" i le":"Manage promp s","sidebarTi le":"Manage promp s","href":"/langsmi h/manage-promp s"},{" i le":"Manage promp s programma ically","sidebarTi le":"Manage promp s programma ically","href":"/langsmi h/manage-promp s-programma ically"},{" i le":"Configure promp se ings","sidebarTi le":"Configure promp se ings","href":"/langsmi h/managing-model-configura ions"},{" i le":"Promp empla e forma guide","sidebarTi le":"Promp empla e forma ","href":"/langsmi h/promp - empla e-forma "},{" i le":"Use ools in a promp ","sidebarTi le":"Use ools in a promp ","href":"/langsmi h/use- ools"},{" i le":"Include mul imodal con en in a promp ","sidebarTi le":"Include mul imodal con en in a promp ","href":"/langsmi h/mul imodal-con en "}]},{" i le":"Wri e your promp wi h AI","sidebarTi le":"Wri e your promp wi h AI","href":"/langsmi h/wri e-promp -wi h-ai"},{"group":"Connec o models","pages":[{" i le":"Connec o an OpenAI complian model provider/proxy","sidebarTi le":"OpenAI-complian model provider/proxy","href":"/langsmi h/cus om-openai-complian -model"},{" i le":"Connec o a compa ible decision model provider","sidebarTi le":"Compa ible decision model provider","href":"/langsmi h/compa ible-decision-model-provider"},{" i le":"Connec o a cus om model","sidebarTi le":"Cus om model","href":"/langsmi h/cus om-endpoin "}]}]},{"group":"Con ex Hub","pages":[{" i le":"Con ex engineering concep s","sidebarTi le":"Concep s","href":"/langsmi h/con ex -engineering-concep s"},{" i le":"Use he Con ex Hub","sidebarTi le":"Use he Con ex Hub"," ag":"UI","href":"/langsmi h/use- he-con ex -hub"},{" i le":"Manage con ex s wi h he SDK","sidebarTi le":"Manage con ex s"," ag":"SDK","href":"/langsmi h/manage-con ex s-sdk"},{" i le":"Configure Con ex Hub commi webhooks","sidebarTi le":"Commi webhooks","href":"/langsmi h/con ex -hub-webhooks"}]},{"group":"Tu orials","pages":[{" i le":"Op imize a classifier","sidebarTi le":"Op imize a classifier","href":"/langsmi h/op imize-classifier"},{" i le":"How o sync promp s wi h Gi Hub","sidebarTi le":"Sync promp s wi h Gi Hub","href":"/langsmi h/promp -commi "},{" i le":"Tes mul i- urn conversa ions","sidebarTi le":"Tes mul i- urn conversa ions","href":"/langsmi h/mul iple-messages"}]}]},{" ab":"Sandboxes","pages":[{" i le":"LangSmi h Sandboxes","sidebarTi le":"Overview","href":"/langsmi h/sandboxes"},{" i le":"Sandbox snapsho s","sidebarTi le":"Snapsho s","href":"/langsmi h/sandbox-snapsho s"},{" i le":"Sandbox service URLs","sidebarTi le":"Service URLs","href":"/langsmi h/sandbox-service-urls"},{" i le":"Sandbox download links","sidebarTi le":"Download links","href":"/langsmi h/sandbox-download-links"},{" i le":"Sandbox au h proxy","sidebarTi le":"Au h proxy","href":"/langsmi h/sandbox-au h-proxy"},{" i le":"Sandbox moun s","sidebarTi le":"Moun s","href":"/langsmi h/sandbox-moun s"},{" i le":"Sandbox access permissions","sidebarTi le":"Permissions","href":"/langsmi h/sandbox-permissions"},{" i le":"Sandbox CLI","href":"/langsmi h/sandbox-cli"},{" i le":"Sandbox SDK usage","sidebarTi le":"SDK usage","href":"/langsmi h/sandbox-sdk"},{" i le":"Harbor in egra ions","href":"/langsmi h/harbor-in egra ions"}]}]}]},{"produc ":"AGENT IMPROVEMENT","menu":[{"i em":"Tes ","icon":"flask","descrip ion":"Evalua e and refine agen s"," abs":[{" ab":"Ge s ar ed","pages":[{" i le":"Ge s ar ed","href":"/langsmi h/evalua ion"}]},{" ab":"Da ase s u0026 Experimen s","pages":[{" i le":"Da ase s u0026 Experimen s","href":"/langsmi h/manage-da ase s-in-applica ion"}]},{" ab":"Evalua ors","pages":[{" i le":"Evalua ors","href":"/langsmi h/evalua ion- ypes"}]},{" ab":"Anno a ion Queues","pages":[{" i le":"Anno a ion Queues","href":"/langsmi h/anno a ion-queues"}]},{" ab":"Tes from Playground","pages":[{" i le":"Tes from Playground","href":"/langsmi h/ es -from-playground"}]},{" ab":"Tes from S udio","pages":[{" i le":"Tes from S udio","href":"/langsmi h/s udio"}]}]},{"i em":"Moni or","icon":"char -line","descrip ion":"Trace, debug, and observe agen s"," abs":[{" ab":"Overview","pages":[{" i le":"Overview","href":"/langsmi h/observabili y"}]},{" ab":"Trace","pages":[{" i le":"Trace","href":"/langsmi h/observabili y-quicks ar "}]},{" ab":"Debug","pages":[{" i le":"Debug","href":"/langsmi h/view- races"}]},{" ab":"Observe","pages":[{" i le":"Observe","href":"/langsmi h/dashboards"}]},{" ab":"Reference","pages":[{" i le":"Reference","href":"/langsmi h/reference"}]}]},{"i em":"Engine","icon":"h ps://min lify.s3.us-wes -1.amazonaws.com/langchain-5e9cc07a/images/brand/engine-icon-no-bg-dark.svg","descrip ion":"Find and fix agen issues","pages":[{" i le":"Engine","href":"/langsmi h/engine"}]}],"pages":[{" i le":"AGENT IMPROVEMENT","href":"/langsmi h/evalua ion"}]},{"produc ":"AGENT GOVERNANCE","menu":[{"i em":"LangSmi h se up","icon":"server","descrip ion":"Hos ing and adminis ra ion"," abs":[{" ab":"Overview","pages":[{" i le":"Overview","href":"/langsmi h/langsmi h-se up-overview"}]},{" ab":"Accoun ","pages":[{" i le":"Accoun ","href":"/langsmi h/admin"}]},{" ab":"Cloud","pages":[{" i le":"Cloud","href":"/langsmi h/cloud"}]},{" ab":"BYOC","pages":[{" i le":"BYOC","href":"/langsmi h/byoc"}]},{" ab":"Self-hos ed","pages":[{" i le":"Self-hos ed","href":"/langsmi h/self-hos ed"}]},{" ab":"Govern","pages":[{" i le":"Govern","href":"/langsmi h/govern-overview"}]}]},{"i em":"LLM Ga eway","icon":"rou e","descrip ion":"Rou e, con rol, and observe LLM raffic","pages":[{" i le":"LLM Ga eway","href":"/langsmi h/llm-ga eway"}]},{"i em":"Tool Ga eway","icon":"h ps://min lify.s3.us-wes -1.amazonaws.com/langchain-5e9cc07a/images/ui/ ool-ga eway.svg","descrip ion":"Govern agen ool calls","pages":[{" i le":"Tool Ga eway","href":"/langsmi h/ ool-ga eway"}]}],"pages":[{" i le":"AGENT GOVERNANCE","href":"/langsmi h/langsmi h-se up-overview"}]}]},"basePa h":""," i le":"LangGraph overview - Docs by LangChain","deploymen Id":"dpl_Fb8UAFLZ7xuKjJY4d8iuHa1z5 oJ","buildId":"dpl_Fb8UAFLZ7xuKjJY4d8iuHa1z5 oJ","dynamics":[],"chunks":[]}

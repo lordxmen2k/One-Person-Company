@@ -1,0 +1,2555 @@
+Pricing for Cloud and Vec or Da abase Solu ions Qdran 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{"@con ex ":"h ps://schema.org","@graph":[{"@id":"h ps://qdran . ech/pricing/#organiza ion","@ ype":"Organiza ion","address":{"@ ype":"Pos alAddress","addressCoun ry":"DE","addressLocali y":"Berlin","addressRegion":"Berlin","pos alCode":"10115","s ree Address":"Chaussees raße 86"},"con ac Poin ":{"@ ype":"Con ac Poin ","con ac Type":"cus omer suppor ","email":"info@qdran .com"," elephone":"+49 3040797694"},"descrip ion":"Qdran is an Open-Source Vec or Search Engine wri en in Rus . I provides fas and scalable vec or similari y search service wi h convenien API.","email":"info@qdran .com","founders":[{"@ ype":"Person","name":"Andrey Vasne sov"},{"@ ype":"Person","name":"Andre Zayarni"}],"foundingDa e":"2021","keywords":["vec or search engine","neural ne work","ma ching","SaaS","approxima e neares neighbor search","image search","recommender sys em","vec ors","knn algori hm","hnsw","vec or search","embeddings","similari y","simaes ne works","BERT"," ransformer","word2vec","fas ex ","Qdran "],"legalName":"Qdran Solu ions GmbH","loca ion":"Berlin, Germany","logo":"h ps://qdran . ech/images/logo_wi h_ ex .png","name":"Qdran ","sameAs":["h ps://gi hub.com/qdran /qdran ","h ps://qdran . o/discord","h ps://www.you ube.com/channel/UC6f m8PwH1RU_LM1jwG0LQA","h ps://www.linkedin.com/company/qdran /","h ps:// wi er.com/qdran _engine"],"url":"h ps://qdran . ech"},{"@id":"h ps://qdran . ech/pricing/#produc ","@ ype":"Produc ","brand":{"@id":"h ps://qdran . ech","@ ype":"Organiza ion","name":"Qdran Vec or Da abase"},"descrip ion":"Qdran is an Open-Source Vec or Search Engine wri en in Rus . I provides fas and scalable vec or similari y search service wi h convenien API.","image":"","keywords":["vec or search engine","neural ne work","ma ching","SaaS","approxima e neares neighbor search","image search","recommender sys em","vec ors","knn algori hm","hnsw","vec or search","embeddings","similari y","simaes ne works","BERT"," ransformer","word2vec","fas ex ","Qdran "],"name":"Qdran ","offers":{"@ ype":"Aggrega eOffer","lowPrice":"0","offerCoun ":"3","offers":[{"@ ype":"Offer","priceSpecifica ion":{"@ ype":"PriceSpecifica ion","name":"Communi y","price":"free","priceCurrency":"USD","url":"h ps://qdran . ech/documen a ion/quick-s ar /"}},{"@ ype":"Offer","priceSpecifica ion":{"@ ype":"PriceSpecifica ion","name":"Managed Cloud","price":"from 25$","priceCurrency":"USD","url":"h ps://qdran . o/cloud"}},{"@ ype":"Offer","priceSpecifica ion":{"@ ype":"PriceSpecifica ion","name":"En erprise","price":"on reques ","priceCurrency":"USD","url":"h ps://qdran . o/con ac -us"}}],"priceCurrency":"USD"}}]}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+Lives ream: Produc Search for Agen ic Shoppers | Vec or Re rieval wi h UCP 
+
+RSVP
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Produc s
+
+
+
+
+Deploy
+
+
+
+
+
+
+Qdran Vec or Search Engine
+
+
+
+
+
+
+
+Qdran Managed Cloud
+
+
+
+
+
+
+
+Qdran Hybrid Cloud
+
+
+
+
+
+
+
+Qdran Priva e Cloud
+
+
+
+
+
+
+
+Qdran Edge (Be a)
+
+
+
+
+
+
+
+Qdran Serverless (Wai lis )
+
+
+
+
+
+
+Upda es
+
+
+
+
+
+
+Changelog
+
+
+
+
+
+
+
+Roadmap
+
+
+
+
+
+
+
+Solu ions
+
+
+
+
+Use Cases
+
+
+
+
+
+
+RAG
+
+
+
+
+
+
+
+Recommenda ion Sys ems
+
+
+
+
+
+
+
+Advanced Search
+
+
+
+
+
+
+
+Da a Analysis & Anomaly De ec ion
+
+
+
+
+
+
+
+AI Agen s
+
+
+
+
+
+
+Indus ries
+
+
+
+
+
+
+E-commerce
+
+
+
+
+
+
+
+Legal Tech
+
+
+
+
+
+
+
+Hospi ali y & Travel
+
+
+
+
+
+
+
+HR Tech
+
+
+
+
+
+
+
+Heal hcare Tech
+
+
+
+
+
+
+
+Developers
+
+
+
+
+Build
+
+
+
+
+
+
+Documen a ion
+
+
+
+
+
+
+
+API Reference
+
+
+
+
+
+
+
+Gi Hub
+
+
+
+
+
+
+
+Blog
+
+
+
+
+
+
+Learn
+
+
+
+
+
+
+Guides
+
+
+
+
+
+
+
+Ar icles
+
+
+
+
+
+
+
+Courses
+
+
+
+
+
+
+
+Tu orials
+
+
+
+
+
+
+Join
+
+
+
+
+
+
+Communi y
+
+
+
+
+
+
+
+Even s
+
+
+
+
+
+
+
+Qdran S ars
+
+
+
+
+
+
+
+S ar up Program
+
+
+
+
+
+
+
+Resources
+
+
+
+
+Implemen 
+
+
+
+
+
+
+Par ners
+
+
+
+
+
+
+
+Services
+
+
+
+
+
+
+
+In egra ions
+
+
+
+
+
+
+
+Migra ion
+
+
+
+
+
+
+Trus 
+
+
+
+
+
+
+Securi y
+
+
+
+
+
+
+
+Trus Cen er
+
+
+
+
+
+
+
+Bug Boun y
+
+
+
+
+
+
+
+Inciden s
+
+
+
+
+
+
+
+Pricing
+
+
+
+
+Log in
+
+
+Con ac Us
+
+
+S ar Free
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Produc s
+
+
+
+
+
+
+
+
+
+
+Deploy
+
+
+
+
+
+
+Qdran Vec or Search Engine
+
+
+
+
+
+
+Qdran Managed Cloud
+
+
+
+
+
+
+Qdran Hybrid Cloud
+
+
+
+
+
+
+Qdran Priva e Cloud
+
+
+
+
+
+
+Qdran Edge (Be a)
+
+
+
+
+
+
+Qdran Serverless (Wai lis )
+
+
+
+
+
+Upda es
+
+
+
+
+
+
+Changelog
+
+
+
+
+
+
+Roadmap
+
+
+
+
+
+Solu ions
+
+
+
+
+
+
+
+
+
+
+Use Cases
+
+
+
+
+
+
+RAG
+
+
+
+
+
+
+Recommenda ion Sys ems
+
+
+
+
+
+
+Advanced Search
+
+
+
+
+
+
+Da a Analysis & Anomaly De ec ion
+
+
+
+
+
+
+AI Agen s
+
+
+
+
+
+Indus ries
+
+
+
+
+
+
+E-commerce
+
+
+
+
+
+
+Legal Tech
+
+
+
+
+
+
+Hospi ali y & Travel
+
+
+
+
+
+
+HR Tech
+
+
+
+
+
+
+Heal hcare Tech
+
+
+
+
+
+Developers
+
+
+
+
+
+
+
+
+
+
+Build
+
+
+
+
+
+
+Documen a ion
+
+
+
+
+
+
+API Reference
+
+
+
+
+
+
+Gi Hub
+
+
+
+
+
+
+Blog
+
+
+
+
+
+Learn
+
+
+
+
+
+
+Guides
+
+
+
+
+
+
+Ar icles
+
+
+
+
+
+
+Courses
+
+
+
+
+
+
+Tu orials
+
+
+
+
+
+Join
+
+
+
+
+
+
+Communi y
+
+
+
+
+
+
+Even s
+
+
+
+
+
+
+Qdran S ars
+
+
+
+
+
+
+S ar up Program
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+Implemen 
+
+
+
+
+
+
+Par ners
+
+
+
+
+
+
+Services
+
+
+
+
+
+
+In egra ions
+
+
+
+
+
+
+Migra ion
+
+
+
+
+
+Trus 
+
+
+
+
+
+
+Securi y
+
+
+
+
+
+
+Trus Cen er
+
+
+
+
+
+
+Bug Boun y
+
+
+
+
+
+
+Inciden s
+
+
+
+
+
+
+Pricing
+
+
+
+
+
+Log in
+
+
+Con ac Us
+
+
+S ar Free
+
+
+
+
+
+
+
+
+
+
+
+Qdran Cloud Pricing
+
+S ar free. Scale o produc ion wi h fully managed vec or search. Mee all en erprise securi y and compliance requiremen s.
+
+
+Talk o our Team
+
+
+Try our Pricing Calcula or
+
+
+
+
+
+
+
+
+
+Managed
+
+
+
+
+On-Premise
+
+
+
+
+
+
+Free Tier
+
+
+Free forever
+
+
+
+
+For es ing, and pro o ypes
+
+
+
+
+
+
+
+
+
+Single Node Clus er
+
+
+
+
+
+
+
+0.5 vCPU / 1GB RAM/ 4 GB Disk.
+
+
+
+
+
+
+
+Free Cloud Inference on All Qdran -Hos ed Models
+
+
+
+
+
+S ar Free
+
+
+
+
+
+S andard Tier
+
+
+Usage-based pricing
+
+
+
+
+For produc ion workloads and scaling applica ions
+
+
+
+
+
+
+
+
+
+Dedica ed Resources
+
+
+
+
+
+
+
+Flexible Ver ical and Horizon al Scaling
+
+
+
+
+
+
+
+Highly Available Se ups
+
+
+
+
+
+
+
+Backup & Disas er Recovery
+
+
+
+
+
+
+
+Free Cloud Inference on All Qdran -Hos ed Models
+
+
+
+
+
+
+
+99.5% Up ime SLA
+
+
+
+
+Subscribe on Marke place.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Deploy on Cloud
+
+
+
+
+
+Premium Tier
+
+
+Minimum spend required
+
+
+
+
+For en erprises wi h addi ional securi y and compliance needs
+
+
+
+
+
+
+
+
+
+SSO
+
+
+
+
+
+
+
+Priva e VPC Links
+
+
+
+
+
+
+
+99.9% Up ime SLA
+
+
+
+
+
+
+
+Ex ra Suppor 
+
+
+
+
+
+Talk o Our Engineers
+
+
+
+
+
+
+
+Hybrid Cloud
+
+
+Runs on
+
+
+
+
+
+
+
+
+
+Run managed Qdran clus ers on your own infras ruc ure using your compu e, ne work and s orage.
+
+
+
+Bes for:
+
+
+
+
+
+
+
+Local Da a Residency
+
+
+
+
+
+
+
+Regula ed Workloads
+
+
+
+
+
+
+
+Easy Opera ions in Your Own Cloud
+
+
+
+
+
+Benefi s:
+
+
+
+
+
+
+
+Da a S ays in Your Ne work
+
+
+
+
+
+
+
+Fully Managed Through Qdran Cloud
+
+
+
+
+
+
+
+Produc ion-Grade Up ime
+
+
+
+
+
+Talk o Our Engineers
+
+
+
+
+
+Priva e Cloud
+
+
+Runs on
+
+
+
+
+
+
+
+
+
+Dedica ed, isola ed deploymen for s ric securi y or compliance needs.
+
+
+
+Bes for:
+
+
+
+
+
+
+
+Large En erprises
+
+
+
+
+
+
+
+Sensi ive Workloads
+
+
+
+
+
+
+
+Air-Gapped Se ups
+
+
+
+
+
+Benefi s:
+
+
+
+
+
+
+
+Cus om SLAs
+
+
+
+
+
+
+
+Full Isola ion
+
+
+
+
+
+Talk o Our Engineers
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+No sure how large your clus er needs o be?
+
+
+Try our
+
+
+Pricing Calcula or
+
+
+
+
+
+
+
+
+
+Fea ures by Tier
+
+
+
+
+
+
+OSS
+
+
+
+
+Free Tier
+
+
+
+
+S andard Tier
+
+
+
+
+Premium Tier
+
+
+
+
+
+
+OSS
+
+Free Tier
+
+S andard Tier
+
+Premium Tier
+
+
+
+
+
+Fea ures
+
+
+
+
+
+
+
+
+Cloud Inference
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cloud Providers
+
+
+Depends on chosen infras ruc ure
+
+
+
+AWS, Azure, GCP
+
+
+
+AWS, Azure, GCP
+
+
+
+AWS, Azure, GCP
+
+
+
+
+Up ime SLA
+
+
+
+
+
+
+
+
+
+
+
+
+99.5
+
+
+
+Single AZ: 99.9, Mul i AZ: 99.95
+
+
+
+
+Au oma ion
+
+
+
+
+
+
+
+API, Terraform, Pulumi, CLI
+
+
+
+API, Terraform, Pulumi, CLI
+
+
+
+API, Terraform, Pulumi, CLI
+
+
+
+
+Ver ical Up & Downscaling
+
+
+No resource usage safe guards
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Horizon al Up & Downscaling
+
+
+No au oma ed shard rebalancing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Topology Aware Mul i AZ Se up
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Backup & Disas er Recovery
+
+
+Cus om au oma ion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shard Spli ing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GPU Indexing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Suppor Level
+
+
+Communi y
+
+
+
+Communi y
+
+
+
+S andard
+
+
+
+Premium
+
+
+
+
+Suppor Response Times
+
+
+
+
+
+
+
+Bes effor 
+
+
+
+10x5
+
+
+
+24x7
+
+
+
+
+Encryp ion a Res and in Transi 
+
+
+Depends on chosen infras ruc ure
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Disk Encryp ion wi h Cus om Key
+
+
+Depends on chosen infras ruc ure
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Priva e VPC Links
+
+
+N/A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+En erprise SSO Au hen ica ion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+S ar Free
+
+
+
+S ar Free
+
+
+
+Deploy on Cloud
+
+
+
+Deploy on Cloud
+
+
+
+
+
+
+
+Compare All Fea ures
+
+
+
+
+
+
+
+En erprise Suppor 
+
+Suppor & Reliabili y
+
+
+
+
+
+Communi y
+
+
+
+
+S andard
+
+
+
+
+Premium
+
+
+
+
+En erprise
+
+
+
+
+
+
+Communi y
+
+S andard
+
+Premium
+
+En erprise
+
+
+
+
+
+Pricing
+
+
+
+
+
+
+
+
+Price
+
+
+Free
+
+
+
+Included wi h Paid Tier
+
+
+
+On Reques 
+
+
+
+On Reques 
+
+
+
+
+
+
+
+Availabili y & Up ime
+
+
+
+
+
+
+
+
+Helpdesk Hours
+
+
+Discord Only
+
+
+
+10h/day (Business Hours)
+
+
+
+24/7, 365
+
+
+
+24/7, 365
+
+
+
+
+Up ime SLA
+
+
+
+
+
+
+
+99.5%
+
+
+
+99.9% (99.95% Mul i-AZ)
+
+
+
+Cus om
+
+
+
+
+
+
+
+Response SLA
+
+
+
+
+
+
+
+
+Severi y 1 (Full service ou age)
+
+
+
+
+
+
+
+4h (Business Hours)
+
+
+
+1h (24/7)
+
+
+
+Cus om
+
+
+
+
+
+
+
+Suppor Channels
+
+
+
+
+
+
+
+
+Email / Ticke Por al
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Priva e Slack / Discord / Teams
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Advisory Services
+
+
+
+
+
+
+
+
+Migra ion Suppor 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Archi ec ure Reviews
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Performance Consul ing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Add-Ons
+
+
+
+
+
+
+
+
+Forward Deployed Engineer
+
+
+
+
+
+
+
+
+
+
+
+
+Op ional
+
+
+
+Op ional
+
+
+
+
+
+
+
+Infras ruc ure/Securi y
+
+
+
+
+
+
+
+
+SSO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+VPC Priva e Links
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mul i-AZ Deploymen 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Encryp ion wi h Shared Keys
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Talk o Our Team
+
+
+
+
+
+
+FAQs
+
+
+
+
+Wha Happens if I Exceed Free Tier Limi s?
+
+
+If your da a size grow h exceeds he Free Tier limi s (1GB RAM and 4GB disk), you can easily upgrade o a S andard Tier and scale up your clus er.
+
+
+
+
+How Does Qdran Cloud Pricing Work
+
+
+Qdran Cloud pricing is based on resource usage, if you have a bigger clus er, you pay for more. The free ier includes 1GB RAM and 4GB disk s orage, upgrading will ge you a dedica ed clus er.
+
+
+
+
+Can I Migra e from OSS o Qdran Cloud?
+
+
+Yes, you can easily migra e your exis ing Qdran OSS deploymen o Qdran Cloud. We provide a migra ion ool and documen a ion o help you ransi ion smoo hly.
+
+
+
+
+How Do I Choose Be ween Free Tier and S andard Tier?
+
+
+The Free Tier is ideal for es ing, and pro o ypes being limi ed o 1GB RAM and 4GB disk wi hou high availabili y. Choose he S andard Tier for workloads ha require dedica ed clus ers, higher availabili y, and advanced fea ures.
+
+
+
+
+Wha 's he Difference Be ween Managed, Hybrid, and Priva e Cloud?
+
+
+Managed Cloud is fully managed by Qdran . Hybrid Cloud le s you bring your own infras ruc ure while using Qdran 's managemen plane. Priva e Cloud gives you comple e con rol wi h on-premise deploymen .
+
+
+
+
+How Is Billing Calcula ed Mon h- o-Mon h?
+
+
+Billing is calcula ed based on ac ual resource usage during he billing period. You're charged for compu e (vCPU), memory (GB), s orage (GB) consumed by your clus ers, and s orage (GB) consumed by backups. Usage is billed hourly, and you can moni or i hrough he Qdran Cloud dashboard.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Engines Ready. Awai ing Your Command.
+
+Cloud Quicks ar - spin up a clus er in seconds.
+
+
+S ar Building for Free
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+High-Performance Vec or Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Produc 
+
+
+
+Qdran Vec or Search Engine
+
+
+
+Qdran Managed Cloud
+
+
+
+Qdran Hybrid Cloud
+
+
+
+Qdran Edge (Be a)
+
+
+
+Qdran Serverless (Wai lis )
+
+
+
+
+
+Developers
+
+
+
+Documen a ion
+
+
+
+API Reference
+
+
+
+Gi Hub
+
+
+
+Learn
+
+
+
+S a us Page
+
+
+
+
+
+Communi y
+
+
+
+Communi y
+
+
+
+Blog
+
+
+
+Even s
+
+
+
+Qdran S ars
+
+
+
+S ar up Program
+
+
+
+
+
+Company
+
+
+
+Abou Us
+
+
+
+Cus omers
+
+
+
+Par ners
+
+
+
+Services
+
+
+
+Careers
+
+
+
+
+
+
+
+
+
+
+
+
+Sign up for Qdran upda es
+
+We'll occasionally send you bes prac ices for using vec or da a and similari y search, as well as produc news.
+
+
+
+
+(func ion(){cons ={region:"eu1",por alId:"139603372",formId:"049d96c6-ef65-4e41-ba69-a3335b9334cf",cssClass:"subscribe-form",submi Bu onClass:"bu on bu on_con ained bu on_lg",submi Tex :"Subscribe"},n="weh",s=func ion(){cons e=documen .crea eElemen ("inpu ");re urn e.classLis .add(n),e. ype=" ex ",e.name="my-work-email",e.s yle.display="none",e.placeholder="Email",e.ariaHidden=" rue",e},o=func ion(e){cons =s();e.appendChild( );cons n=e.querySelec or('[ ype="submi "]'); .addEven Lis ener("inpu ",func ion(){ .value.leng h>0&&(n.disabled=!0)})},i=["Argen ina","Belgium","Canada","Czech Republic","Cyprus","Denmark","Germany","Hungary","La via","Liech ens ein","Luxembourg","Ne herlands","Norway","France","Finland","Croa ia","Bulgaria","Belarus","Bosnia and Herzegovina","Aus ria","Es onia","Georgia","Greenland","Hong Kong","Israel","I aly","Maldives","Moldova","Monaco","Por ugal","Russia","Serbia","Slovakia","Slovenia","Sweden","Swi zerland","Türkiye","Ukraine","Macedonia (FYROM)","Uni ed Kingdom"];func ion e(e){cons s=e.querySelec or('selec [name="coun ry"]'), =e.querySelec or("#Legi -in eres - ex -legal-disclaimer"),n=e.querySelec or("#explici - ex -legal-disclaimer");if(!s||! ||!n)re urn;cons o=s.value,r=i.includes(o),a=o&&r; &&( .s yle.display=a?"none":"block"),n&&(n.s yle.display=a?"block":"none")} ry{hbsp .forms.crea e({... ,formIns anceId:"#foo er-subscribe-form",pageId:"", arge :"#foo er-subscribe-form",onFormReady:func ion( ){if(! ){console.warn("Form no found.");re urn}o( ),e( );cons n= .querySelec or('selec [name="coun ry"]');n&&n.addEven Lis ener("change",()=>e( ))}})}ca ch{documen .ge Elemen ById("foo er-subscribe-form").innerHTML='
+Here should be a form bu looks like i was blocked on your side. Please, check your rackers blocking policy.
+'}})()
+
+
+
+
+
+
+
+
+
+
+© 2026 Qdran .
+
+
+
+Terms
+
+
+Privacy Policy
+
+
+Impressum
+
+
+Recrui men Privacy Policy
+
+
+Cookie Consen 
+
+
+
+
+
+
+
+
+
+window._hsq=window._hsq||[],window._hsq.push([" rackPageView"])
+
+
+
+func ion Op anonWrapper(){cons e=new Cus omEven ("one rus _loaded");documen .dispa chEven (e)}
+
+cons isFirs PageView=!localS orage.ge I em("ajs_anonymous_id")&&localS orage.ge I em("isFirs PageView")===null;localS orage.se I em("isFirs PageView",isFirs PageView)
+
+!func ion(){cons o="eQYi1nZE2zQSmnHuxjMRlDd2uLl65oHe";var n,s, ="analy ics",e=window[ ]=window[ ]||[];if(!e.ini ialize)if(e.invoked)window.console&&console.error&&console.error("Segmen snippe included wice.");else{e.invoked=!0,e.me hods=[" rackSubmi "," rackClick"," rackLink"," rackForm","pageview","iden ify","rese ","group"," rack","ready","alias","debug","page","screen","once","off","on","addSourceMiddleware","addIn egra ionMiddleware","se AnonymousId","addDes ina ionMiddleware","regis er"],e.fac ory=func ion(n){re urn func ion(){if(window[ ].ini ialized)re urn window[ ][n].apply(window[ ],argumen s);var o,s=Array.pro o ype.slice.call(argumen s);re urn[" rack","screen","alias","group","page","iden ify"].indexOf(n)>-1&&(o=documen .querySelec or("link[rel='canonical']"),s.push({__ :"bpc",c:o&&o.ge A ribu e("href")||0[0],p:loca ion.pa hname,u:loca ion.href,s:loca ion.search, :documen . i le,r:documen .referrer})),s.unshif (n),e.push(s),e}};for(n=0;n
+
+
+
+
+
+window.addEven Lis ener("message",e=>{if(e.da a. ype==="hsFormCallback"&&e.da a.even Name==="onFormReady"){cons =documen .querySelec or(`form[da a-form-id="${e.da a.id}"]`);if( ){cons e= .querySelec or('[name="las _form_fill_url"]');e&&(e.value=window.loca ion.href);cons n= .querySelec or('[name="referrer_url"]');n&&(n.value=documen .referrer)}}})

@@ -127,11 +127,15 @@ def title_of(text):
     """The title the researcher gave the source."""
     head = first_field(text)
     head = head.strip('"\'\u201c\u201d\u2018\u2019 ')
+    quoted = QUOTED.findall(text)
+    if text.lstrip().startswith((chr(34), chr(0x201c))) and quoted:
+        # The title is the quoted phrase. What follows it in the same field
+        # is a note about the title, not part of it.
+        return quoted[0].strip()
     if (head and not FILE_NAME.fullmatch(head)
             and re.search(r"[A-Za-z]", head)
             and not NOT_A_TITLE.match(head)):
         return head[:140]
-    quoted = QUOTED.findall(text)
     if quoted:
         return quoted[0].strip()
     return title_from_url(text.split()[0] if text.split() else text)

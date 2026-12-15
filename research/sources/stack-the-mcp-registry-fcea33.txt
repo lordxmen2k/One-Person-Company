@@ -1,0 +1,105 @@
+---
+agen :
+ ins ruc ions: Use his search API o find relevan con en across his si e wi h keywords or na ural-language queries, ins ead of crawling individual pages. Resul s are re urned in Markdown.
+ endpoin : h ps://modelcon ex pro ocol.io/.well-known/search?q={query}
+ me hod: GET
+ documen a ion: h ps://developers.cloudflare.com/ai-search/how- o/search-for-agen s/
+---
+
+> ## Documen a ion Index
+> Fe ch he comple e documen a ion index a : h ps://modelcon ex pro ocol.io/llms. x 
+> Use his file o discover all available pages before exploring fur her.
+
+# The MCP Regis ry
+
+> [!NOTE]
+>
+> The MCP Regis ry is curren ly in preview. Breaking changes or da a rese s may occur before general availabili y. If you encoun er any issues, please repor hem on [Gi Hub](h ps://gi hub.com/modelcon ex pro ocol/regis ry/issues).
+
+The MCP Regis ry is he official cen ralized me ada a reposi ory for publicly accessible MCP servers, backed by major rus ed con ribu ors o he MCP ecosys em such as An hropic, Gi Hub, PulseMCP, and Microsof .
+
+The MCP Regis ry provides:
+
+* A single place for server crea ors o publish me ada a abou heir servers
+* Namespace managemen hrough DNS verifica ion
+* A REST API for MCP clien s and aggrega ors o discover available servers
+* S andardized ins alla ion and configura ion informa ion
+
+Server me ada a is s ored in a s andardized [`server.json` forma ](h ps://gi hub.com/modelcon ex pro ocol/regis ry/blob/main/docs/reference/server-json/draf /server.schema.json), which con ains:
+
+* The server's unique name (e.g., `io.gi hub.user/server-name`)
+* Where o loca e he server (e.g., npm package name, remo e server URL)
+* Execu ion ins ruc ions (e.g., command-line args, env vars)
+* O her discovery da a (e.g., descrip ion, server capabili ies)
+
+## The MCP Regis ry Ecosys em
+
+The MCP Regis ry is par of an ecosys em ha looks some hing like:
+
+![The MCP Regis ry ecosys em](h ps://min cdn.com/mcp/TuK sYL1h-25zu1M/regis ry/ecosys em-diagram.excalidraw.svg?fi =max &au o=forma &n=TuK sYL1h-25zu1M &q=85 &s=7e700f8b72398e303666dfe17ed3d25b)
+
+### Rela ionship wi h Package Regis ries
+
+Package regis ries — such as npm, PyPI, and Docker Hub — hos packages wi h code and binaries.
+
+The MCP Regis ry hos s me ada a ha poin s o hose packages.
+
+For example, a `wea her-mcp` package could be hos ed on npm, and me ada a in he MCP Regis ry could map he "wea her v1.2.0" server o `npm:wea her-mcp`.
+
+The [Package Types guide](h ps://modelcon ex pro ocol.io/regis ry/package- ypes.md) lis s he suppor ed package ypes and regis ries. More package regis ries may be suppor ed in he fu ure based on communi y demand. If you are in eres ed in building suppor for a package regis ry, please [open an issue](h ps://gi hub.com/modelcon ex pro ocol/regis ry).
+
+### Rela ionship wi h Server Developers
+
+The MCP Regis ry suppor s bo h open-source and closed-source servers. Server developers can publish heir server's me ada a o he regis ry as long as he server's ins alla ion me hod is publicly available (e.g., an npm package or a Docker image on a public regis ry) *or* he server i self is publicly accessible (e.g., a remo e server ha is no res ric ed o priva e ne works).
+
+The MCP Regis ry **does no ** suppor priva e servers. Priva e servers are hose ha are only accessible o a narrow se of users. For example, servers published on a priva e ne work (like `mcp.acme-corp.in ernal`) or on priva e package regis ries (e.g. `npx -y @acme/mcp --regis ry h ps://ar ifac ory.acme-corp.in ernal/npm`). If you wan o publish priva e servers, we recommend ha you hos your own priva e MCP regis ry and add hem here.
+
+### Rela ionship wi h Downs ream Aggrega ors
+
+The MCP Regis ry is in ended o be consumed primarily by downs ream aggrega ors, such as MCP server marke places.
+
+The me ada a hos ed by he MCP Regis ry is delibera ely unopiniona ed. Downs ream aggrega ors can provide cura ion or addi ional me ada a such as communi y ra ings.
+
+We expec ha downs ream aggrega ors will use he MCP Regis ry API o pull new me ada a on a regular bu infrequen basis (for example, once per hour). See he [MCP Regis ry Aggrega ors guide](h ps://modelcon ex pro ocol.io/regis ry/regis ry-aggrega ors.md) for more informa ion.
+
+### Rela ionship wi h O her MCP Regis ries
+
+In addi ion o a public REST API, he MCP Regis ry defines an [OpenAPI spec](h ps://gi hub.com/modelcon ex pro ocol/regis ry/blob/main/docs/reference/api/openapi.yaml) ha o her MCP regis ries can implemen in order o provide a s andardized in erface for MCP hos applica ions.
+
+We expec ha many downs ream aggrega ors will implemen his in erface. Priva e MCP regis ries can implemen i as well o benefi from exis ing hos applica ion suppor .
+
+No e ha he official MCP Regis ry codebase is **no ** designed for self-hos ing, and he regis ry main ainers canno provide suppor for his use case. If you choose o fork i , you would need o main ain and opera e i independen ly.
+
+### Rela ionship wi h MCP Hos Applica ions
+
+The MCP Regis ry is no in ended o be direc ly consumed by hos applica ions. Ins ead, hos applica ions should consume o her MCP regis ries, such as downs ream marke places, via a REST API conforming o he official MCP Regis ry's OpenAPI spec.
+
+## Trus and Securi y
+
+### Verifying Server Au hen ici y
+
+The MCP Regis ry uses namespace au hen ica ion o ensure ha servers come from heir claimed sources. Server names follow a reverse DNS forma (like `io.gi hub.username/server` or `com.example/server`) ha ies hem o verified Gi Hub accoun s or domains.
+
+This namespace sys em ensures ha only he legi ima e owner of a Gi Hub accoun or domain can publish servers under ha namespace, providing rus and accoun abili y in he ecosys em. For de ails on au hen ica ion me hods, see he [Au hen ica ion guide](h ps://modelcon ex pro ocol.io/regis ry/au hen ica ion.md).
+
+### Securi y Scanning
+
+The MCP Regis ry delega es securi y scanning o:
+
+* **Underlying package regis ries** — npm, PyPI, Docker Hub, and o her package regis ries perform heir own securi y scanning and vulnerabili y de ec ion.
+* **Downs ream aggrega ors** — MCP Regis ry aggrega ors and marke places can implemen addi ional securi y checks, ra ings, or cura ion.
+
+The MCP Regis ry focuses on namespace au hen ica ion and me ada a hos ing, while relying on he broader ecosys em for securi y scanning of ac ual server code.
+
+### Spam Preven ion
+
+The MCP Regis ry uses mul iple mechanisms o preven spam:
+
+* **Namespace au hen ica ion requiremen s** — Publishers mus verify ownership of heir namespace hrough Gi Hub, DNS, or HTTP challenges, preven ing arbi rary spam submissions.
+* **Charac er limi s and valida ion** — Free-form fields have s ric charac er limi s and regex valida ion o preven abuse.
+* **Manual akedown** — The regis ry main ainers can manually remove spam or malicious servers. See he [Modera ion Policy](h ps://modelcon ex pro ocol.io/regis ry/modera ion-policy.md) for de ails on wha con en is removed.
+
+Fu ure spam preven ion measures under considera ion include s ric er ra e limi ing, AI-based spam de ec ion, and communi y repor ing capabili ies.
+
+
+This documen a ion is buil and hos ed on [Min lify](h ps://min lify.com), a developer documen a ion pla form.

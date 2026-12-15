@@ -1,0 +1,184 @@
+# Produc ion bes prac ices
+
+> For he comple e documen a ion index, see [llms. x ](/llms. x ). Markdown versions of documen a ion pages are available by appending `.md` o he page URL.
+
+This guide provides a comprehensive se of bes prac ices o help you ransi ion from pro o ype o produc ion. Whe her you are a seasoned machine learning engineer or a recen en husias , his guide should provide you wi h he ools you need o successfully pu he pla form o work in a produc ion se ing: from securing access o our API o designing a robus archi ec ure ha can handle high raffic volumes. Use his guide o help develop a plan for deploying your applica ion as smoo hly and effec ively as possible.
+
+If you wan o explore bes prac ices for going in o produc ion fur her, please check ou our Developer Day alk:
+
+
+
+
+
+## Se ing up your organiza ion
+
+Once you [log in](h ps://pla form.openai.com/login) o your OpenAI accoun , you can find your organiza ion name and ID in your [organiza ion se ings](h ps://pla form.openai.com/se ings/organiza ion/general). The organiza ion name is he label for your organiza ion, shown in user in erfaces. The organiza ion ID is he unique iden ifier for your organiza ion which can be used in API reques s.
+
+Users who belong o mul iple organiza ions can [pass a header](h ps://developers.openai.com/api/reference/overview#au hen ica ion) o specify which organiza ion is used for an API reques . Usage from hese API reques s will coun agains he specified organiza ion's quo a. If no header is provided, he [defaul organiza ion](h ps://pla form.openai.com/se ings/organiza ion/api-keys) will be billed. You can change your defaul organiza ion in your [user se ings](h ps://pla form.openai.com/se ings/organiza ion/api-keys).
+
+You can invi e new members o your organiza ion from he [Team page](h ps://pla form.openai.com/se ings/organiza ion/ eam). Members can be **readers** or **owners**.
+
+Readers:
+
+- Can make API reques s.
+- Can view basic organiza ion informa ion.
+- Can crea e, upda e, and dele e resources (like Assis an s) in he organiza ion, unless o herwise no ed.
+
+Owners:
+
+- Have all he permissions of readers.
+- Can modify billing informa ion.
+- Can manage members wi hin he organiza ion.
+
+### Managing billing limi s
+
+Once you’ve en ered your billing informa ion, OpenAI se s an approved usage limi for your organiza ion. Your quo a limi will au oma ically increase as your usage on your pla form increases and you move from one [usage ier](h ps://developers.openai.com/api/docs/guides/ra e-limi s.md#usage- iers) o ano her. You can review your curren usage limi in he [limi s](h ps://pla form.openai.com/se ings/organiza ion/limi s) page in your accoun se ings.
+
+Se spend aler s on he [limi s](h ps://pla form.openai.com/se ings/organiza ion/limi s) page o send no ifica ions when usage exceeds a cer ain dollar amoun . To enforce a mon hly cap, se a hard spend limi . Hard spend limi s s op affec ed API raffic when racked spend reaches he limi , so review he [spend limi s guide](h ps://developers.openai.com/api/docs/guides/spend-limi s.md) before enabling one in produc ion.
+
+### API keys
+
+The OpenAI API uses API keys for au hen ica ion. Visi your [API keys](h ps://pla form.openai.com/se ings/organiza ion/api-keys) page o re rieve he API key you'll use in your reques s.
+
+Use a projec service accoun for an applica ion's iden i y ins ead of depending on an individual developer's key. See [API keys and service accoun s](h ps://developers.openai.com/api/docs/guides/api-keys.md) for choosing creden ials and au oma ing projec and key managemen .
+
+This is a rela ively s raigh forward way o con rol access, bu you mus be vigilan abou securing hese keys. Avoid exposing he API keys in your code or in public reposi ories; ins ead, s ore hem in a secure loca ion. You should expose your keys o your applica ion using environmen variables or secre managemen service, so ha you don' need o hard-code hem in your codebase. Read more in our [Bes prac ices for API key safe y](h ps://help.openai.com/en/ar icles/5112595-bes -prac ices-for-api-key-safe y).
+
+We s rongly recommend se ing an expira ion da e when you crea e a projec API key and es ablishing a regular key ro a ion process. Before a key expires, crea e a replacemen , upda e your applica ions o use i , and revoke he old key once you've verified ha he replacemen works.
+
+Adminis ra ors can enforce a maximum API key life ime a he organiza ion or projec level in [Pla form se ings](h ps://pla form.openai.com/se ings/organiza ion/general). New keys mus expire wi hin he configured limi , preven ing hem from remaining valid indefini ely. Projec limi s canno exceed he organiza ion limi .
+
+The **API Key Governance** sec ion in Pla form se ings le s organiza ion and projec adminis ra ors res ric he ypes of API keys ha can be crea ed. Adminis ra ors can allow only service-accoun keys, allow only user-owned projec keys, or disable all new API key crea ion. Organiza ion-level res ric ions always ake precedence: projec se ings can add res ric ions bu canno loosen organiza ion-level res ric ions. These con rols apply only o new key crea ion; exis ing API keys are unaffec ed.
+
+API key usage can be moni ored on he [Usage page](h ps://pla form.openai.com/usage) once racking is enabled. If you are using an API key genera ed prior o Dec 20, 2023 racking will no be enabled by defaul . You can enable racking going forward on he [API key managemen dashboard](h ps://pla form.openai.com/api-keys). All API keys genera ed pas Dec 20, 2023 have racking enabled. Any previous un racked usage will be displayed as `Un racked` in he dashboard.
+
+### S aging projec s
+
+As you scale, you may wan o crea e separa e projec s for your s aging and produc ion environmen s. You can crea e hese projec s in he dashboard, allowing you o isola e your developmen and es ing work, so you don' acciden ally disrup your live applica ion. You can also limi user access o your produc ion projec , and se cus om ra e and spend limi s per projec .
+
+## Scaling your solu ion archi ec ure
+
+When designing your applica ion or service for produc ion ha uses our API, i 's impor an o consider how you will scale o mee raffic demands. You will need o consider a few key areas regardless of he cloud service provider of your choice:
+
+- **Horizon al scaling**: You may wan o scale your applica ion ou horizon ally o accommoda e reques s o your applica ion ha come from mul iple sources. This could involve deploying addi ional servers or con ainers o dis ribu e he load. If you op for his ype of scaling, make sure ha your archi ec ure is designed o handle mul iple nodes and ha you have mechanisms in place o balance he load be ween hem.
+- **Ver ical scaling**: Ano her op ion is o scale your applica ion up ver ically, meaning you can beef up he resources available o a single node. This would involve upgrading your server's capabili ies o handle he addi ional load. If you op for his ype of scaling, make sure your applica ion is designed o ake advan age of hese addi ional resources.
+- **Caching**: By s oring frequen ly accessed da a, you can improve response imes wi hou needing o make repea ed calls o our API. Your applica ion will need o be designed o use cached da a whenever possible and invalida e he cache when new informa ion is added. For example, you could s ore da a in a da abase, filesys em, or in-memory cache, depending on wha makes he mos sense for your applica ion.
+- **Load balancing**: Finally, consider load-balancing echniques o ensure reques s are dis ribu ed evenly across your available servers. This could involve using a load balancer in fron of your servers or using DNS round-robin. Balancing he load will help improve performance and reduce bo lenecks.
+
+### Compress reques bodies
+
+To reduce upload size, compress JSON reques bodies wi h `zs d` when you call `POST /v1/responses`. Se `Con en -Encoding: zs d` and keep `Con en -Type: applica ion/json`.
+
+```bash
+zs d -3 -c reques .json > reques .json.zs 
+
+curl h ps://api.openai.com/v1/responses 
+ -H "Au horiza ion: Bearer $OPENAI_API_KEY" 
+ -H "Con en -Type: applica ion/json" 
+ -H "Con en -Encoding: zs d" 
+ --da a-binary @reques .json.zs 
+```
+
+The API decompresses he body before processing he reques . Compression reduces by es sen over he ne work. I does no change oken usage or model con ex limi s.
+
+Bo h he compressed and decompressed bodies mus be a mos 128 MiB. The decompressed body mus also be a mos 100 imes he compressed size. Reques s ha exceed hese limi s re urn HTTP `413`. The API re urns HTTP `400` for invalid or incomple e `zs d` da a. O her reques limi s s ill apply.
+
+### Compress WebSocke messages
+
+[Responses API WebSocke mode](h ps://developers.openai.com/api/docs/guides/websocke -mode.md) suppor s `permessage-defla e` on `wss://api.openai.com/v1/responses`. This WebSocke ex ension uses DEFLATE o reduce message size. Enable i in your WebSocke clien 's compression se ings before connec ing.
+
+### Managing ra e limi s
+
+When using our API, i 's impor an o unders and and plan for [ra e limi s](h ps://developers.openai.com/api/docs/guides/ra e-limi s.md).
+
+### Moni or API heal h
+
+Use [Heal h aler s](h ps://developers.openai.com/api/docs/guides/heal h-aler s.md) o moni or error ra es, promp cache hi ra es, ra e limi u iliza ion, and service ier spillover. Configure email or webhook no ifica ions for he eam responsible for he affec ed raffic, and review defaul spend aler s and API key expira ion reminders in Aler s se ings.
+
+## Improving la encies
+
+Check ou our mos up- o-da e guide on [la ency
+ op imiza ion](h ps://developers.openai.com/api/docs/guides/la ency-op imiza ion.md).
+
+La ency is he ime i akes for a reques o be processed and a response o be re urned. In his sec ion, we will discuss some fac ors ha influence he la ency of our ex genera ion models and provide sugges ions on how o reduce i .
+
+The la ency of a comple ion reques is mos ly influenced by wo fac ors: he model and he number of okens genera ed. The life cycle of a comple ion reques looks like his:
+
+- End user o API la ency
+- Time o process promp okens
+- Time o sample/genera e okens
+- API o end user la ency
+
+
+
+The bulk of he la ency ypically arises from he oken genera ion s ep.
+
+> **In ui ion**: Promp okens add li le la ency o comple ion calls. Time o genera e comple ion okens is much longer, as okens are genera ed one a a ime. Longer genera ion leng hs will accumula e la ency due o genera ion required for each oken.
+
+### Common fac ors affec ing la ency and possible mi iga ion echniques
+
+Now ha we have looked a he basics of la ency, le ’s ake a look a various fac ors ha can affec la ency, broadly ordered from grea es o leas impac .
+
+#### Model
+
+Our API offers differen models wi h varying levels of complexi y and generali y. The mos capable models, such as `gp -6.3-as ra`, can genera e more complex and diverse comple ions, bu hey also ake longer o process your query.
+Models such as `gp -6.1- erra` and `gp -6-luna` can genera e fas er and cheaper Responses, while `gp -6.3-as ra` is a s ronger defaul when you wan more headroom on complex asks. You can choose he model ha bes sui s your use case and he rade-off be ween speed, cos , and quali y.
+
+#### Number of comple ion okens
+
+Reques ing a large amoun of genera ed okens comple ions can lead o increased la encies:
+
+- **Lower max okens**: for reques s wi h a similar oken genera ion coun , hose ha have a lower `max_ okens` parame er incur less la ency.
+- **Include s op sequences**: o preven genera ing unneeded okens, add a s op sequence. For example, you can use s op sequences o genera e a lis wi h a specific number of i ems. In his case, by using `11.` as a s op sequence, you can genera e a lis wi h only 10 i ems, since he comple ion will s op when `11.` is reached. [Read our help ar icle on s op sequences](h ps://help.openai.com/en/ar icles/5072263-how-do-i-use-s op-sequences) for more con ex on how you can do his.
+- **Genera e fewer comple ions**: lower he values of `n` and `bes _of` when possible where `n` refers o how many comple ions o genera e for each promp and `bes _of` is used o represen he resul wi h he highes log probabili y per oken.
+
+If `n` and `bes _of` bo h equal 1 (which is he defaul ), he number of genera ed okens will be a mos , equal o `max_ okens`.
+
+If `n` ( he number of comple ions re urned) or `bes _of` ( he number of comple ions genera ed for considera ion) are se o `> 1`, each reques will crea e mul iple ou pu s. Here, you can consider he number of genera ed okens as `[ max_ okens * max (n, bes _of) ]`
+
+#### S reaming
+
+Se ing `s ream: rue` in a reques makes he model s ar re urning okens as soon as hey are available, ins ead of wai ing for he full sequence of okens o be genera ed. I does no change he ime o ge all he okens, bu i reduces he ime for firs oken for an applica ion where we wan o show par ial progress or are going o s op genera ions. This can be a be er user experience and a UX improvemen so i ’s wor h experimen ing wi h s reaming.
+
+#### Ba ching
+
+Depending on your use case, ba ching _may help_. If you are sending mul iple reques s o he same endpoin , you can [ba ch he promp s](h ps://developers.openai.com/api/docs/guides/ra e-limi s.md#ba ching-reques s) o be sen in he same reques . This will reduce he number of reques s you need o make. The promp parame er can hold up o 20 unique promp s. We advise you o es ou his me hod and see if i helps. In some cases, you may end up increasing he number of genera ed okens which will slow he response ime.
+
+## Managing cos s
+
+To moni or your cos s, you can se a [no ifica ion hreshold](h ps://pla form.openai.com/se ings/organiza ion/limi s) in your accoun o receive an email aler once you pass a cer ain usage hreshold. Use he [usage racking dashboard](h ps://pla form.openai.com/se ings/organiza ion/usage) o moni or your oken usage during he curren and pas billing cycles.
+
+### Tex genera ion
+
+API usage is billed separa ely from your [Cha GPT subscrip ion](h ps://help.openai.com/en/ar icles/9039756-managing-billing-for-cha gp -and- he-api-pla form). The [API pricing able](h ps://developers.openai.com/api/docs/pricing.md) lis s ex - oken ra es per 1 million okens. Choose he ra es for your model, processing mode, and con ex leng h. For each oken ca egory, mul iply he oken coun by i s ra e and divide by 1,000,000. Add hese cos s and any applicable ool or s orage charges.
+
+For example, a an inpu ra e of $2 per million okens, 1,000 uncached inpu okens cos $0.002. Ou pu oken cos s and o her charges are addi ional. To es ima e your cos s, projec your oken usage. Consider fac ors such as raffic levels, he frequency wi h which users will in erac wi h your applica ion, and he amoun of da a you will be processing.
+
+**One useful framework for hinking abou reducing cos s is o consider cos s as a func ion of he number of okens and he cos per oken.** You can approach cos reduc ion in wo ways using his framework. Firs , you could work o reduce he cos per oken by swi ching o smaller models for some asks in order o reduce cos s. Al erna ively, you could ry o reduce he number of okens required. You could do his in a few ways, such as by using shor er promp s, [fine- uning](h ps://developers.openai.com/api/docs/guides/model-op imiza ion.md) models, or caching common user queries so ha hey don' need o be processed repea edly.
+
+You can experimen wi h our in erac ive [ okenizer ool](h ps://developers.openai.com/api/docs/ okenizer.md) o help you es ima e cos s. The API and playground also re urns oken coun s as par of he response. Once you’ve go hings working wi h our mos capable model, you can see if he o her models can produce he same resul s wi h lower la ency and cos s. Learn more in our [ oken usage help ar icle](h ps://help.openai.com/en/ar icles/6614209-how-do-i-check-my- oken-usage).
+
+## MLOps s ra egy
+
+As you move your pro o ype in o produc ion, you may wan o consider developing an MLOps s ra egy. MLOps (machine learning opera ions) refers o he process of managing he end- o-end life cycle of your machine learning models, including any models you may be fine- uning using our API. Consider he following areas when designing your MLOps s ra egy:
+
+- Da a and model managemen : managing he da a used o rain or fine- une your model and racking versions and changes.
+- Model moni oring: racking your model's performance over ime and de ec ing any po en ial issues or degrada ion.
+- Model re raining: ensuring your model s ays up o da e wi h changes in da a or evolving requiremen s and re raining or fine- uning i as needed.
+- Model deploymen : au oma ing he process of deploying your model and rela ed ar ifac s in o produc ion.
+
+Thinking hrough hese aspec s of your applica ion will help ensure your model s ays relevan and performs well over ime.
+
+## Securi y and compliance
+
+As you move your pro o ype in o produc ion, you will need o assess and address any securi y and compliance requiremen s ha may apply o your applica ion. This will involve examining he da a you are handling, unders anding how our API processes da a, and de ermining wha regula ions you mus adhere o. Our [securi y prac ices](h ps://www.openai.com/securi y) and [ rus and compliance por al](h ps:// rus .openai.com/) provide our mos comprehensive and up- o-da e documen a ion. For reference, here is our [Privacy Policy](h ps://openai.com/privacy/) and [Terms of Use](h ps://openai.com/api/policies/ erms/).
+
+Some common areas you'll need o consider include da a s orage, da a ransmission, and da a re en ion. You migh also need o implemen da a privacy pro ec ions, such as encryp ion or anonymiza ion where possible. In addi ion, you should follow bes prac ices for secure coding, such as inpu sani iza ion and proper error handling.
+
+### Safe y bes prac ices
+
+When crea ing your applica ion wi h our API, consider our [safe y bes prac ices](h ps://developers.openai.com/api/docs/guides/safe y-bes -prac ices.md) o ensure your applica ion is safe and successful. These recommenda ions highligh he impor ance of es ing he produc ex ensively, being proac ive abou addressing po en ial issues, and limi ing oppor uni ies for misuse.
+
+## Business considera ions
+
+As projec s using AI move from pro o ype o produc ion, i is impor an o consider how o build a grea produc wi h AI and how ha ies back o your core business. We cer ainly don' have all he answers bu a grea s ar ing place is a alk from our Developer Day where we dive in o his wi h some of our cus omers:

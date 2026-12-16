@@ -1,77 +1,91 @@
-\chapter{When the recipe fails: the measured capability frontier}
+\chapter{The regulator: what the law asks of a deployer, including you}
 \label{ch:34}
-\recipelead{The frontier is a measured number with a sample and a date; this recipe finds where it sits for the firm's own tasks, so that a job is delegated at the reliability the client was promised.}
+\recipelead{A firm that puts an agent to work on a client's matter is a deployer; this recipe writes the one page recording what the law asked of it, and what it did.}
 
 \begin{recipe}{The situation}
-A job comes in at the length where the operator stops knowing whether the agent can do it alone. The popular answer is a number, and the number in circulation is a year old. The measured position at the end of 2026 is that the best models have a 50 per cent time horizon\idx{time horizon} of about forty hours on a suite of human-timed software and machine-learning research tasks: forty hours for one model on the pooled suite, with a 95 per cent interval running from 13 hours to 2,645, and 39 hours for another, with an interval of 12 to 1,253 \sref{AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure}{METR, 2026}. Across the same tasks the time horizon is doubling roughly every 3.61 months, 95 per cent interval 2.08 to 4.94 \sref{Time Horizon 1.1}{METR, 2026}. The figure still quoted everywhere, 110 minutes and a doubling every seven months, is the March 2025 statement of the same programme \sref{Measuring AI Ability to Complete Long Software Tasks}{Kwa et al., 2026}; it has been revised upward twice.
+Most one-person firms do not build a model; they buy access to one and put it to work on a client's matter. The European Union's regulation has a word for the party that does that. A deployer\idx{deployer} is a natural or legal person using an AI system under its authority, with an exception for use in the course of a personal non-professional activity \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113}{EU, 2026}. The exception is the line between a hobby and a business, and invoicing a client for work an agent did crosses it.
 
-The number is not the operating envelope. The metric's own author published the caveats, and they are the part a firm has to hold: a time horizon is not the length of time an AI can work independently but the amount of serial human labour it can replace at a 50 per cent success rate; a 50 per cent horizon of some number of hours does not mean tasks shorter than that can be delegated; some reliability-critical and poorly verifiable tasks require 98 per cent or better to be worth automating; and doubling the horizon does not double the degree of automation \sref{Clarifying limitations of time horizon}{Kwa, 2026}. The author also says the number is imprecise: the same model could be 3.5 hours or 6.5.
+What the role carries is a calendar. The text in force is the Act as amended by the Digital Omnibus on AI of 8 July 2026, and on that text the Act applies from 2 August 2026; the high-risk chapter for systems classified under Annex III applies from 2 December 2027 and for Annex I from 2 August 2028 \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113}{EU, 2026}. Two duties fall in the early group. Article 4 requires deployers to take measures supporting the development of AI literacy\idx{AI literacy} of their staff and others dealing with the systems on their behalf, and requires no particular level of literacy of any individual. Article 50 requires a deployer of a system that generates or manipulates text published to inform the public on matters of public interest to disclose that the text was artificially generated. Article 53 is a provider's article; a firm that uses a system is not the party it addresses.
 
-The benchmarks are narrower than they look and the published scores are evidence of a capability plus a memory. SWE-bench Verified is a 500-task subset of an original set in which an annotation pass filtered out 68.3 per cent of samples, and it contains 196 tasks taking under fifteen minutes and 45 taking over an hour \sref{Introducing SWE-bench Verified}{OpenAI, 2024}. On that subset the top models cluster in the low-to-mid 70s, led in February 2026 by one at about 76.8 per cent \sref{The 2026 AI Index Report}{Stanford HAI, 2026}. Part of the score is memorisation: accuracy on the curated set (60 to 76 per cent) is higher than on the full set (57 to 71 per cent) and higher again than on newly collected repositories (50 to 68 per cent) \sref{The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason}{Liang et al., 2025}. On a harder 89-task terminal suite frontier agents resolved under 65 per cent at publication, with small models around 15 per cent \sref{Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces}{Merrill et al., 2026}; the AI Index reports 77.3 per cent for early 2026, and the two do not agree, so neither is quoted here as a level. In a simulated small software company, the strongest agent completed 30 per cent of tasks autonomously \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}.
+The perimeter is narrower than the calendar. The high-risk duties bite only for the uses the annexes list, so a firm whose agent drafts proposals, reconciles a ledger or triages an inbox sits outside that perimeter and is still a deployer: the word does not depend on the risk class, and the transparency duty does not depend on the list. The two expensive errors are building an oversight regime for a use no annex lists, and assuming a small firm is excluded.
 
-Two mechanisms explain why the failure is a cliff rather than a slope. The horizon length grows hyperbolically with single-step accuracy, and the growth is sharp beyond 80 per cent accuracy per step; the same paper supplies the knowledge and the plan and still sees its best model fall below 50 per cent within fifteen turns, attributing a large share of failures to the model conditioning on its own earlier mistakes --- roughly 20 per cent on GAIA, 48 per cent on ALFWorld and 33 per cent on WebShop, its own annotated estimates \sref{The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs}{Sinha et al., 2026}. The effect on a worker is measured in both directions: among 758 consultants, work inside the frontier gained 12.2 per cent more tasks done and 25.1 per cent faster at better quality, and a task chosen to sit outside the frontier\idx{capability frontier} left those using the model 19 per cent less likely to be correct \sref{Navigating the Jagged Technological Frontier: Field Experimental Evidence}{Dell'Acqua et al., 2026}.
+The United States answers in a second shape. Colorado's Senate Bill 24-205 was postponed from February 2026 to 1 August 2027 by SB 25B-004, signed on 26 August 2025, which also exempts businesses with fewer than 250 employees and under \$5 million in annual revenue \sref{Colorado SB 25B-004}{Colorado, 2025}. SB 26-189, signed on 12 May 2026, repeals and reenacts those standards and requires from 1 January 2027 disclosures about automated decision-making technology in covered domains --- among them education, employment, real estate, lending, insurance, health care and government services \sref{Colorado SB 26-189}{Colorado, 2026}. The disclosures attach to developers and deployers in those domains, which can reach a small firm that buys the tool and applies it to a hiring decision. Small is a legal category here as well as a market one.
 
-This is not the recipe for choosing a model (Chapter~\ref{ch:17}) or for reading a leaderboard. It is the recipe for the operator who has a job in front of them, a client who expects the answer right, and no measurement of their own.
+The enforcement record says what the regulator actually penalises. The Federal Trade Commission's order against DoNotPay required \$193,000 and bars representations about the service:
 
-\begin{reason}
-That the frontier exists is measured; that it is a 50th percentile is the part firms forget. Forty hours is where the agent finishes half the time, on a suite built from software and machine-learning research work, with an interval from 13 to 2,645 hours for one model, and with the metric's author stating that reliable automation needs 98 per cent \sref{Clarifying limitations of time horizon}{Kwa, 2026} \sref{Time Horizon 1.1}{METR, 2026}. The limit: one group's suite, on one kind of work, naming models that will be superseded --- the shape of the trend transfers, the number does not.
-\end{reason}
+\begin{heldquote}{In the Matter of DoNotPay, Inc., Decision and Order, 2025}
+that such Covered Product or Service operates like a human lawyer
+\end{heldquote}
+
+\noindent The money was for the claim about what the AI did, not for the AI failing \sref{In the Matter of DoNotPay, Inc., Decision and Order}{FTC, 2025}. The Securities and Exchange Commission's first AI-washing order, against Delphia (USA) Inc. on 18 March 2024, was a registered investment adviser that had misrepresented its use of artificial intelligence \sref{In the Matter of Delphia (USA) Inc., Advisers Act Release No. 6573, File No. 3-21894}{SEC, 2024}. The Federal Communications Commission held on 8 February 2024 that the telephone statute reaches a voice an agent generates:
+
+\begin{heldquote}{FCC 24-17, Declaratory Ruling, 2024}
+As a result, calls that use such technologies fall under the TCPA and the Commission’s implementing rules, and therefore require the prior express consent of the called party to initiate such calls absent an emergency purpose or exemption.
+\end{heldquote}
+
+\noindent FINRA's rules run the other way: Notice 23-16 of 27 June 2023 puts model risk, data governance and supervisory control on the agenda of firms that have supervisors \sref{Regulatory Notice 23-16}{FINRA, 2023}, and has no jurisdiction over a one-person company. The pattern is worth copying; the obligation is not.
+
+This is not the recipe for the legal form (Chapter~\ref{ch:29}) or for the code that binds a licence (Chapter~\ref{ch:32}).
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item Twenty tasks from the ledger, drawn at the length of the job you intend to delegate: short tasks pass and tell you nothing about the long one.
-\item The check for each task, written before the run and executable by somebody else. A probe without a check measures the operator's patience.
-\item A quiet window in which nobody intervenes: the intervention is what is being measured.
-\item The model name and version, and the date, written beside every run, because the horizon moves.
-\item Two thresholds written down before the first run: the frontier line, at which the agent alone finishes half the time, and the delegation line\idx{reliability threshold}, which the source puts at 98 per cent for a task that is reliability-critical and poorly verifiable \sref{Clarifying limitations of time horizon}{Kwa, 2026}.
-\item The number the client is promised, which is usually closer to 98 than to 50.
+\item One line per AI system: provider and account, purpose, whose data goes in, what check is applied to what comes out, where the output goes next.
+\item A copy of the amended articles --- 3(4), 4, 26, 50, 53 and 113 --- with the date you read them. The Commission's AI Act Service Desk reproduces the consolidated text as at 27 July 2026; the Official Journal copy could not be downloaded in this book's research, so the date on your copy is the version you rely on.
+\item The annex list of high-risk uses, printed: the perimeter decision is a lookup, and a lookup needs the list in the room.
+\item The engagement letter, the marketing copy, and the ledger of Chapter~\ref{ch:03}, which says what the firm did.
+\item A named person. Article 26 requires the deployer to assign human oversight\idx{human oversight} to natural persons who have the necessary competence, training and authority, as well as the necessary support \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113}{EU, 2026}. In a firm of one the assignment is a short sentence.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Draw the twenty and freeze them.} Pull them from the ledger by length and by type of work\idx{probe}, not by likely success. This is the judgement call in the recipe: whether the twenty look like the production distribution. If they were chosen because the operator remembered them, they are not a sample.
+\item \textbf{Write the deployer line.} Legal name, the sentence that the firm uses AI systems in the course of a professional activity, and the date. If a use is personal, name it and keep it off the client file; the exception turns on the activity, not the size of the business.
 
-\item \textbf{Run them unattended.} No nudges, no re-prompting, the check decides, and a failure is recorded as a failure. The ledger records one line per run.
-
-\begin{handover}{twenty tasks, each with its specification, its check and its length in human hours}{a verdict per task, wall time, tokens, dollars, and the first point in the trace where the run diverged from the check}
-\end{handover}
-
-\item \textbf{Compute the rate and read it honestly.} Divide passes by twenty and write the date beside it. On twenty trials one failure moves the rate five points: twenty of twenty gives a lower 95 per cent limit near 83 per cent and nineteen of twenty near 68 per cent. That is arithmetic on a binomial, not a published interval, and its purpose is to stop a clean twenty being read as 98 per cent. No probe of twenty tasks can show 98.
-
-\item \textbf{Read the failures for their mechanism.} A failure late in the task, after a correct middle, is the shape the execution paper describes: the run conditioned on its own earlier mistake. Where the second error is caused by the first, a retry is not a fix; split the task at the checkpoint and give each half its own check.
-
-\item \textbf{Fix the two lines in the firm's policy.} The frontier line is the length at which the agent alone finishes half the time --- the forty-hour figure at the end of 2026, at the quality the task needs. The delegation line is the reliability a client deliverable must have to go out unattended, which the source puts at 98 per cent for a task that is reliability-critical and poorly verifiable. Between the lines the task is not delegated; it is worked with a check at each step, and the operator reads what the check cannot see.
-
-\item \textbf{Set the re-probe date.} The horizon is moving about every 3.6 months on the pooled suite, and the same programme's longer-established series runs from 196.5 days overall to 88.6 days on tasks from 2024 onward, so the doubling time depends on the window used \sref{Time Horizon 1.1}{METR, 2026}. Re-probe on the date, and again whenever the model in the ledger changes.
+\item \textbf{List the systems and make the perimeter decision.} One line each: provider and account, purpose, data, check, destination, and a mark on every line whose output is published to inform the public on matters of public interest, which is the Article 50 trigger. Then print the annex list; for each line write \emph{outside} or \emph{on the list}. Write separately whether the firm is a provider for anything, which is the question if it builds or repackages the system rather than using it. If a line is on the list, the file stops being one page on the date that chapter applies --- 2 December 2027 for Annex III, 2 August 2028 for Annex I --- and the duties arriving then require an assigned natural person, not a policy.
 
 \begin{judgement}
-A probe rate between the two lines is the operator's call and it turns on one thing: whether the check can catch the failure without a person reading the work. An executable check that catches it turns a 70 per cent rate into a throughput problem. A check that needs an eye turns the same rate into a capacity problem, and the capacity is one person.
+Whether a use falls in a listed category is a lookup, not a feeling, and the lookup is the operator's. Write one dated sentence per line for the reasoning, so the next reader can disagree with the reasoning rather than the assertion.
 \end{judgement}
 
-\item \textbf{Record the probe as a ledger file.} Twenty lines, a rate, a date, a model version, and the three failures with their mechanisms. The next operator --- including the operator six months from now --- needs the failures more than the rate.
+\item \textbf{Write the AI literacy measure.} Article 4 asks for measures supporting the development of AI literacy of staff and others dealing with the operation on the firm's behalf, and requires no guaranteed level. Name the measure for a firm of one: which chapters of this book, which test in the repository, which date, and a clause covering any contractor who touches the systems. A line reading \enquote{the operator keeps up with AI} is not a measure.
+
+\item \textbf{Write the client disclosure.} One sentence in the engagement letter and one on the deliverable: an agent worked on parts of this, and here is who checked it. Article 50 is the European reason, and applies to text published to inform the public on matters of public interest. Separately, the provider's terms forbid representing that output was human-generated when it was not \sref{Terms of Use}{OpenAI, 2026}; silence makes that statement too.
+
+\item \textbf{File the claims.} Beside every sentence in the marketing copy about what an agent does, write the run that supports it. The standard in the order is the one to copy: a representation about performance rests on competent and reliable evidence. A claim the firm cannot test by a run is one it cannot defend by one.
+
+\begin{handover}{the ledger lines, the system list and the current marketing page}{a table pairing each claim with the run that supports it, and a list of claims with no run}
+\end{handover}
+
+\item \textbf{Check the two channels that are separate wrongs.} If an agent makes telephone calls, keep a consent record per number, recorded before the call, and a rule that stops the dialler where there is none. In a covered Colorado domain, from 1 January 2027 write whether the tool decides or supports a decision about a person's employment, credit, housing, insurance, health care or education.
+
+\item \textbf{Sign, date, place.} One copy in the vault of Chapter~\ref{ch:36}, one with the client file, one printed. Re-read at each change to a system or a use, and twice a year whether or not anything has changed.
+
+\begin{reason}
+The law's instrument here is the record, not the capability. Nothing in these instruments tests the model: Article 26 names a natural person, Article 50 names a disclosure, and the Federal Trade Commission's order names a substantiation and a monetary remedy. The limit belongs beside the file: a complete page certifies the arrangement and not the output.
+\end{reason}
 \end{steps}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Four tests, and one number to hold:
+Five tests, most of them taking a minute:
 
 \begin{itemize}
-\item Twenty runs exist, each with a verdict, and the rate and date are written down. A probe whose result is a memory is not a probe.
-\item Production over the following month fails at about the rate the probe showed. If it fails more often, the twenty were not the production distribution; write both numbers and draw again.
-\item Every failure has a named mechanism and a written correction --- split the task, add a check, move it back to the operator --- rather than a count.
-\item The re-probe date is in the calendar and in the ledger, and the delegation policy names the date of the probe it rests on.
+\item A stranger can say which systems the firm uses, which uses were decided to be outside the high-risk list, and when that decision was taken. If the date is missing, the decision was not made.
+\item Every system in the ledger's task lines appears in the list, and every entry names a checker who is a person. The target is zero entries whose checker reads \enquote{the agent}.
+\item Every marketing claim about an agent has a run beside it, and claims with no run have been deleted. Write both counts on the page.
+\item The literacy line names a measure and a date, and the disclosure sentence appears in the engagement letter and on the last five deliverables.
+\item If the firm makes calls, every number an agent has called has a consent record, with exceptions for an emergency purpose named. If it sells into a covered Colorado domain, the file states the 1 January 2027 date and the domain.
 \end{itemize}
 
-The number worth holding is the one that cannot be reached by probing: 98 per cent. Twenty clean runs establish a rate in the high eighties at best, so a firm that promises reliability to a client obtains it from the check that catches failures or from a person reading every item, never from the probe. The probe tells the operator where the edge is; the check is what the promise stands on.
+The number the page is organised around is a date rather than a score: the first duty the firm has so far avoided can arrive on 2 December 2027 under Annex III, and the one that has already arrived did so on 2 August 2026.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{Forty hours is read as forty hours of work done.} The operator parses the headline as capacity and delegates a two-day job whole to a client whose expectation is that it is right. What it costs: at the 50 per cent line the job fails half the time, and a task that fails is not half-done but a wrong deliverable carrying the firm's name --- and the same source says a reliability-critical task needs 98 per cent, not 50. The correction: probe the task's length, apply the two lines, and decompose to units at which the operator can write a check.
+\textbf{The website offers what the tool does.} A landing page says the service acts as a lawyer or applies the law to your situation, and the operator's answer is that the model produced the wording. What it costs: in the order against DoNotPay the remedy was \$193,000 and a bar on the representation that the product operates like a human lawyer --- the claim the small legal or financial product is most tempted by. It is a consent order, so the findings were settled rather than adjudicated. The correction: pair every claim with a run or delete it.
 
-\textbf{A benchmark score is quoted as the firm's capability.} A proposal says the model solves three quarters of coding tasks, because the leaderboard reads 76.8 per cent. What it costs: the claim is about a 500-task subset whose original was 68.3 per cent filtered out by its own annotators, and part of the score is memorisation, which is why accuracy falls to 50 to 68 per cent on repositories the benchmark does not contain. The correction: quote a score beside its suite and its date, and offer the client the firm's own probe.
+\textbf{An agent made the call.} The outreach agent dials a list and a person answers a synthetic voice. What it costs: calls using such technologies fall under the telephone statute and require prior express consent before the call, absent an emergency purpose or exemption, and the firm has no record of consent because nobody thought the statute applied to software. The correction: consent recorded per number, a list the dialler cannot use without a record, and a check that stops rather than asking.
 
-\textbf{The delegation policy was written on the stale figure.} A checklist from last year says an agent can be trusted with about two hours of work because 110 minutes was the last number anyone read, or it says the horizon doubles every seven months and plans capacity on that. What it costs: work decomposed to the wrong unit, in one direction an hour's tasks when the frontier is a working week, in the other a promise built on a trend faster than the measured one. The correction: date the policy, state the figures it uses and their source version, and replace them at the re-probe; the March 2025 numbers were revised twice, moving some models down by 35 and 57 per cent and others up by 55 and 11.
+\textbf{The small-business exemption was assumed to settle it.} An agent screens applicants, and the file's answer is that the firm has four employees and \$200,000 of revenue. What it costs: the size exemption belongs to the first Colorado regime, while from 1 January 2027 the disclosures attach to developers and deployers in the covered domains --- a different test and a different date. The correction: redraw the perimeter against the annex list and the covered-domain list, date it, and write which regime each line falls under.
 
 \end{recipe}

@@ -1,0 +1,16 @@
+{
+  "summary": "A one-page AI use policy for Larkspur & Co, written in plain English for all nine people in the practice, with a short reading list and a note for the insurance broker.",
+  "deliverables": [
+    "a one-page AI use policy in plain English answering the four questions from the Friday meeting: client material in tools, disclosure of AI help, tools barred from client work, and what the broker is told",
+    "a reading list of at most six items, each with one line on why it is there",
+    "a two-paragraph note for the insurance broker naming the controls the policy puts in place",
+    "one hour on a call, on the Friday after delivery, to answer questions from the staff"
+  ],
+  "risks": [
+    "the policy could be read as legal advice on the AI Act or data protection law; it carries a line saying it is a practice policy and not legal advice",
+    "the Friday notes may not contain every question the staff will ask; the policy needs a named person to answer new ones",
+    "the partners may want one rule for client work and another for internal use; the policy keeps those two separate",
+    "the broker note must not claim cover the policy has not bought; it states controls and asks the broker to confirm"
+  ],
+  "estimate_days": 4
+}

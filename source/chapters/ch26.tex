@@ -1,76 +1,80 @@
-\chapter{Recruitment and human resources}
+\chapter{Commerce and retail}
 \label{ch:26}
-\recipelead{A recruiter's output is a decision about a person, so this recipe fixes the rule before the agent reads a CV, tests the outcome for adverse impact, and counts the candidates who never apply.}
+\recipelead{A shop of one can list, price, sell and answer with agents; this recipe keeps the price band and every claim on the listing under a human signature, and counts margin instead of revenue.}
 
 \begin{recipe}{The situation}
-This recipe is for the one-person recruiter, or the solo human-resources consultant, deciding what an agent may do in a search: sourcing, screening\idx{screening} a stack of applications against a specification, drafting the assessment, scheduling and the first message to a candidate. It is not for the payroll and records side of the job. What is produced here is not a document but a decision about a person, and the evidence for the trade measures two different things: what an agent does for a candidate, and what it does to the size of the pool.
+This recipe is for the one-person seller --- a single shop on a marketplace, a print-on-demand store, a reseller with no staff --- deciding what an agent may run. Listings, descriptions, image captions, price moves and the first reply to a customer are agent work; the seller of record is not. It is not the recipe for a warehouse, and not for the platform itself.
 
-In a field experiment at a live recruitment platform, jobseekers given algorithmic writing assistance on their application material experienced an 8 per cent increase in the probability of being hired at all relative to the control group \sref{Algorithmic Writing Assistance on Jobseekers Resumes Increases Hires}{van Inwegen et al., 2023}. It was writing assistance in 2023 at one platform, and it measures a candidate-side outcome, not whether a recruiting business works.
+What is measured about this trade is who sets the price, not who gets a discount. The Federal Trade Commission's initial findings from its surveillance pricing study, drawn from orders to firms issued in July and released on 17 January 2025, report that details like a person's location or browser history can be used to target individual consumers with different prices for the same goods and services, and that behaviour from mouse movements on a page to the products left in a cart can be tracked and used to tailor prices \sref{FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices}{FTC, 2025}. Those are interim staff findings, not a final determination, and they describe large, data-rich retailers rather than a seller of one.
 
-A second pair of field experiments, reported as a preprint in August 2026, tested the other side of the desk. When recruiters were shown an AI interview report, shortlisting rose: the authors print a blind interview at 46 per cent against 29 per cent under screening on the CV alone, a 17.5-percentage-point difference, and the study puts the effect at 17.5 to 20 percentage points. When a 40-minute AI interview became a condition of applying in a live pipeline, participation fell by about 75 per cent, with deterrence concentrated among the most qualified candidates. The caveats are substantial: a preprint from a different platform, standard errors of 8.5 to 11.8 percentage points so the shortlist gain is imprecise, and the two studies must not be netted together.
+\begin{heldquote}{Federal Trade Commission, 2025}
+can be frequently used to target individual consumers with different prices for the same goods and services
+\end{heldquote}
 
-The break-point is the second result. A tool that enlarges the shortlist while removing three applicants in four from the top of the pool is not a capacity gain for a desk paid on placement; the candidates it scores best are the ones it loses. And the file it produces records an employment decision. The Commission's technical assistance of May 2023 asks whether an employer can assess an algorithmic decision-making tool for adverse impact in the same way as a more traditional selection procedure, and says that if use of such a tool has an adverse impact on individuals of a particular race, colour, religion, sex or national origin, the employer may be liable for disparate impact discrimination \sref{EEOC, Select Issues: Assessing Adverse Impact in Software}{EEOC, 2023}. A solo recruiter who screens with an agent is operating an employment decision tool, and the operator who screens on a client's behalf is the party that carries the theory.
+A laboratory experiment in repeated-price oligopoly, with Q-learning agents rather than shops, found that the algorithms consistently learned to charge supracompetitive prices without communicating with one another. It is a laboratory and not observed retail conduct, so it prices a risk rather than proving one, and neither document says that any price is unlawful. What can be said is narrower: automated pricing is a regulator subject, and no primary evidence was found that buyers pay less for agent-made goods. About 14 per cent of retail-trade businesses use AI, below the 19.8 per cent national rate \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}.
+
+The instance usually cited in this trade is one shop. Shannon Davis, a firefighter-paramedic in Kansas, sells AI-made PNG designs on Etsy, and a re-check published on 10 November 2026 reported that she had just crossed 15,000 sales with \$14,000 in revenue over the last three months. The figure is self-reported, it is revenue before Etsy fees, tool costs and taxes, and it covers one seller and three months. No named solo seller's margins were found in any primary source, and this chapter does not treat the instance as a pattern.
+
+The break-points are the platform's terms and the seller of record, the returns promise, and the price. A marketplace's rules on automated pricing and automated messaging bind a shop of one before the law does; a returns reply the agent writes is the shop's term; and the agent may propose a price, while the seller answers for it. Consumer law follows the same line, and a tribunal has put it plainly for a chatbot: it is the company that is liable, not the bot \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. The one completed enforcement in this area was about marketing rather than failure: the Commission ordered DoNotPay to pay \$193,000, barred representations that its product operated like a human lawyer --- applying the law to a subscriber's particular facts, relying on legal expertise to avoid complications in demand letters or small-claims filings, and detecting violations on business websites and advising how to fix them --- and barred claims that it would save consumers legal fees \sref{In the Matter of DoNotPay, Inc., Decision and Order}{FTC, 2025}. That order is a consent order, the respondent neither admitted nor denied the claims, and the company was venture-backed rather than a firm of one; the claim, not the model, was the violation.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The specification, written before the agent sees a CV: requirements, desirables, disqualifiers, and the order in which they are applied.
-\item The record of each decision: the score, the text on the application that produced it, and the rule applied. A candidate who asks why must be answered from the file.
-\item A notice to candidates about what the tool reads and scores and what a person does. New York City requires an annual bias audit, notice to candidates and a published summary for an automated employment decision tool; a state comptroller's audit of that enforcement found employers not posting them.
-\item A version record: model, prompt, rubric, date, and the candidates it was run over. A bias audit cannot be conducted without one.
-\item The size answer in writing, because small is a legal category and not only a market one. Colorado exempted businesses with fewer than 250 employees and less than \$5 million in annual revenue from the standards of Senate Bill 24-205 and moved their start to 1 August 2027 \sref{Colorado SB 25B-004}{Colorado, 2025}; the bill signed in May 2026 repealed and reenacted them and requires, from 1 January 2027, disclosures about automated decision-making technology in covered domains, employment among them \sref{Colorado SB 26-189}{Colorado, 2026}. The exemption is by size; the disclosure duty may reach a firm that buys the tool rather than building it.
-\item The deployer's duty where the European Union's Act applies: human oversight assigned to a natural person with the competence, training and authority for it \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2024}, with the high-risk duties for systems classified under Article 6(2) and Annex III applying from 2 December 2027.
-\item The fee arithmetic written down. No primary evidence was found on what a client pays when screening is agent-driven. A recruiting platform's own report on single-seat accounts puts the arithmetic plainly on a \$110,000 role at a 20 per cent fee: \$22,000, which is about \$367 an hour at 60 hours of work and about \$122 at 180.
-\item The ledger of Chapter~\ref{ch:03}, one line per requisition and one per version change.
+\item The seller of record named: legal entity, the account, the returns address, and the terms of each marketplace that govern automated pricing and automated messages. For a seller of one the binding constraint is usually the platform.
+\item A claim file: for every statement on a listing --- what the item is made of, how long delivery takes, what it does --- the document behind it. A claim that cannot be supported comes off the listing rather than being made vaguer.
+\item A price band: a floor, a ceiling, the most a price may move in a week, and the trigger for a move. The agent proposes inside the band; outside it the operator decides\idx{price band}.
+\item A returns rule: what is refunded, in what period, who pays carriage, and when a return is escalated to the operator. Whatever the agent writes in a reply is the shop's statement.
+\item Consent, if the store calls people. The FCC ruled on 8 February 2024 that AI-generated human voices fall within the telephone rules on artificial or prerecorded voice, so such calls require the prior express consent of the called party \sref{Declaratory Ruling (WC Docket No. 02-278)}{FCC, 2024}.
+\item The ledger of Chapter~\ref{ch:03}, one line per price change and one per return.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Write the rule before the CVs arrive.} Fix requirements, desirables and disqualifiers, and the order they are applied in. Which of the client's wishes is a requirement is the operator's judgement\idx{judgement}; a requirement invented after the stack is read is a post-hoc rule.
+\item \textbf{Write the seller-of-record line.} Legal name, account, returns address, and who is the merchant for each marketplace. The agent is not the party a customer complains about.
 
-\item \textbf{Hand the agent the specification and require the evidence.}
+\item \textbf{Build the listings from the claim file.} The agent drafts; a sentence with no document behind it comes off the listing.
 
-\handover{the specification, the rubric, the applications and the instruction that every score cites the text it came from}{a ranked list with the evidence for each score, the candidates the rubric cannot place, and a reason a rejected candidate could be told}
-
-\item \textbf{Fix the human point.} The agent ranks; the person decides who is put forward; the file records who decided. Whether that decision belongs to the desk or to the client's hiring manager is a judgement call, and the contract should say which.
-
-\item \textbf{Audit the outcome before the pool is closed}: for each requisition, the selection rate by group against the applicant pool\idx{adverse impact}. If the rates differ by a margin the job's requirements do not explain, stop, record it, and change the rule.
+\item \textbf{Set the price band and log every move}: date, old price, new price, trigger, and who approved it. Which prices are strategic is the operator's judgement\idx{judgement}; most price moves are not.
 
 \begin{reason}
-The duty attaches to the decision, not to the model. The Commission's technical assistance treats an algorithmic decision-making tool as something an employer can assess for adverse impact in the same way as a more traditional selection procedure, and says a tool with an adverse impact on a protected group may make the employer liable. The limits: it is guidance rather than regulation, it sets no threshold, and the party that carries it is the one that makes the selection decision, which for a sole recruiter is the desk or its client. The measured 75 per cent dropout says the cheap version of the same tool has a cost on the other side of the ledger.
+The pricing agent is a regulator subject rather than a discount. The Commission's staff found buyers' location, browser history and cart behaviour used to set individual prices, and a laboratory experiment found pricing algorithms that learned supracompetitive prices without communicating with each other. The limits: the first is interim and staff-level and describes large, data-rich retailers, the second is a laboratory in a repeated-price oligopoly, and neither is a finding that a price is unlawful. Nothing found here says buyers pay less for goods made with agents; the measurable thing is who sets the price.
 \end{reason}
 
-\item \textbf{Decide the interview requirement by measuring the loss.} Keep the AI interview optional, or set the mandatory version against a voluntary one and count who disappears. The preprint's number is 75 per cent lost, concentrated among the most qualified.
+\item \textbf{Read the platform's automation terms and record the date.} If automated repricing or automated buyer messages are prohibited, the agent does not do it. A record of the date read is what answers a suspension notice.
 
-\item \textbf{Tell the candidate what reviewed them}, and where an audit is required, produce it from the records.
+\item \textbf{Run one return end to end before selling, and read every word the agent sends.} A term the policy does not contain is a promise the shop has made.
 
-\item \textbf{Keep the version and log every change}: model, prompt, rubric, date. A change of model is a change of the decision rule, and it is dated.
+\item \textbf{Keep customer replies inside the policy}: dispatch, returns, refunds and the escalation rule.
 
-\item \textbf{Price the placement before the tool}: hours worked against the fee, from the two printed cases, \$367 an hour at 60 hours and \$122 at 180.
+\item \textbf{Count margin each month}: revenue less platform fees, tool costs, carriage, returns and the agent's own cost\idx{margin}. Revenue is not the number to report.
 \end{steps}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Five measurements, and one of them is a count of people:
+Five measurements, all of them cheap:
 
 \begin{itemize}
-\item \textbf{Dropout at the gate}: applications started and completed, and the difference between the AI interview required and optional. A loss of 75 per cent is the number to fear, not to accept.
-\item \textbf{The adverse-impact record}: selection rate by group per requisition, with counts, recorded before the shortlist closes. The Commission asks whether this can be done as for traditional procedures; the file is the answer.
-\item \textbf{The explanation test}: for ten rejected candidates, the evidence and the rule stated without opening the model.
-\item \textbf{Yield}: interviews per hundred applications and offers per interview, against the previous quarter. The 8 per cent and the 17.5 to 20 percentage points are measurements at platforms, not a promise for a desk.
-\item \textbf{Fee per hour}: hours worked against the fee received, against the two printed cases.
+\item \textbf{Claims coverage}: sample ten sentences on the live listings and check each against its document. The target is ten.
+\item \textbf{Price band}: the count of changes made outside the band, with the log to show it. The target is zero.
+\item \textbf{Returns}: one test return per quarter, and the count of terms the agent stated that the policy does not contain. The target is zero.
+\item \textbf{Margin per month} after fees and costs, against the month before. The one published instance --- \$14,000 in three months, self-reported, before fees, tool costs and taxes --- is revenue, and no solo seller's margin was found to benchmark against.
+\item \textbf{Platform notices}: any warning about automation, dated and kept.
 \end{itemize}
 
-The number that matters is the one the pool reports, not the one the shortlist reports: offers against applications, and the candidates lost at each gate.
+The number that decides the year is margin, not sales. Sales and revenue are the figures a marketplace reports to the seller and the seller repeats; fees, carriage, returns and the agent's cost are the figures the seller has to assemble, which is why the recipe ends with them.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The shortlist grows and the pool shrinks.} What it costs: when the AI interview was a condition of applying, participation fell by about 75 per cent, concentrated among the most qualified; the candidates the tool scores best are the ones that leave, and a desk paid on placement depends on them. The correction: keep the interview optional, offer a human route, and count the loss at each gate before it is made mandatory.
+\textbf{The listing claims what the shop cannot substantiate.} What it costs: the order above, \$193,000 and a bar on the claims, for a company whose product was misdescribed rather than shown to fail; the regulator acted on the claim, not on the model. The correction: the claim file, and ten listing sentences checked against ten documents before the listing goes live.
 
-\textbf{A rejected candidate asks how the decision was made and the file has a score with no rule.} What it costs: the adverse-impact theory of the Commission's technical assistance, and an audit that cannot be answered from records. The correction: rubric, evidence per score, version log. Do not assume the size exemption settles it: Colorado's 2026 bill puts disclosure duties on developers and deployers of automated decision-making technology in employment from 1 January 2027, and a firm that buys the tool may be a deployer.
+\textbf{The price band disappears because the agent optimises.} What it costs: a price nobody signed for, and a position that is hard to explain if the pricing is sold as a service --- in a laboratory, agents learned to charge supracompetitive prices without communicating, so having never spoken to a competitor is not an account of how the price was reached. The correction: floors, a band, a weekly log and an approval line.
 
-\textbf{The client believes the agent decides.} What it costs: a decision about a person attributed to software, and a dispute over who carries it. The correction: the contract says who decides and the notice says what the tool did; the desk ranks and advises, and a named person decides.
+\textbf{The shop is suspended for automation.} What it costs: the channel, which for a shop of one is the whole business; the platform's terms bind harder than the law. The correction: read the automation terms, record the date, and leave nothing automated where the terms prohibit it.
 
-\textbf{The two studies are quoted as one promise.} The pitch says AI interviewing lifts hires by 8 per cent and shortlists by 18 points. What it costs: a promise no desk can keep. The 8 per cent is writing assistance for candidates at one platform in 2023; the shortlist gain is a preprint of August 2026 at a different platform, with standard errors of 8.5 to 11.8 percentage points. The correction: quote each with its sample and its error, and never net them.
+\textbf{The return reply becomes a warranty.} A refund period the policy never offered, stated in a reply. What it costs: a promise priced at nothing, and the shop is the party to it, because the tribunal's point about a chatbot is that the company answers for what appears on its site. The correction: template the reply, escalate above a stated value, and read what goes out.
+
+\textbf{The instance is sold as the model.} What it costs: a plan built on one seller's self-reported revenue in one three-month window, before fees, tool costs and taxes, when no solo seller's margin was found anywhere in the primary record. The correction: count margin and print the sample behind any figure quoted.
+
+\textbf{The voice agent calls without consent.} What it costs: the calling rules that apply to AI-generated human voices, which the FCC brought into the telephone rules on artificial or prerecorded voice; consent is the condition of the call. The correction: keep a consent record per number before any call is placed.
 \end{recipe}

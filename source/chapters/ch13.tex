@@ -1,78 +1,81 @@
-\chapter{The standard you publish, and the provenance you keep}
+\chapter{Review: the step that cannot be delegated}
 \label{ch:13}
-\recipelead{When the work has a client and the client, an insurer or a court later asks how it was made, the answer is a record written at the time and a standard you can show.}
+\recipelead{The draft exists and somebody has to be accountable for it; this recipe separates the reading, which can be delegated, from the accepting, which cannot.}
 
 \begin{recipe}{The situation}
-The work has a client, the deliverable has been accepted, and later a question arrives: how was this made, who checked it, which model wrote which part. It comes from a client's audit team, an insurer at renewal, or a regulator with a form. This recipe is for the point at which the answer has to exist as a file rather than as a recollection.
+The draft exists, and somebody has to accept it on behalf of the firm. This is the recipe for the step between the draft of Chapter~\ref{ch:12} and the delivery of Chapter~\ref{ch:15}: the draft is read, tested where it can be, and either accepted or sent back. Chapter~\ref{ch:01} called review\idx{review} the fixed cost of the arrangement. This is the recipe that pays it. It is not the recipe for editing prose for style, which is part of production, and it is wrong for a deliverable that nobody will ever be asked about.
 
-It is not the recipe for review (Chapter~\ref{ch:12}), which is the act of checking, nor for ownership (Chapter~\ref{ch:29}), which is who holds the rights. Provenance\idx{provenance} is the record that outlasts both: the task, the inputs, the model, the tool calls, and the name of the person who checked the result. In a firm of one the producer and the checker are plausibly the same name, which is why the record has to say so in writing.
+What review cannot be is a second opinion from the same model. A critic that shares the writer's blind spots is not a critic. The critical survey of self-correction finds no prior work demonstrating successful self-correction with feedback from prompted language models in general tasks, except in tasks that are exceptionally suited to it, and places the bottleneck in the generation of feedback rather than in the correction \sref{When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs}{Kamoi et al., 2024}. The limit: a survey of the literature to mid-2024, with a narrow definition that excludes resampling. It is enough for the shape of the recipe. The reading can be handed to the agent; the accepting cannot.
 
-Two things put the question on a calendar. The European AI Act treats the firm that uses the system as a deployer\idx{deployer} --- a natural or legal person using an AI system under its authority, with a carve-out only for a personal non-professional activity \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113}{EU, 2026}. The duties that arrive first are AI literacy under Art.~4 and transparency under Art.~50; the high-risk duties arrive on 2 December 2027 and 2 August 2028 \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113}{EU, 2026}. Article 53 binds the provider of a general-purpose model, not the firm that buys its output; the duties the firm must be able to show are the deployer's.
+What changes when the feedback comes from a machine is the size of the effect. Reflexion, an agent that writes a test suite, runs it and revises against the result, reports 91 per cent pass@1 on HumanEval against 80 per cent for the GPT-4 of its day, with further gains on two other benchmarks \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}. The condition in the same paper matters more than the headline: the passes are on the agent's own written and self-run suite, and the authors note that the tests must not be the hidden ones.
 
-The second is the insurance market. Of 39 responses in the Lloyd's Market Association survey, representing over 60 per cent of the market's stamp capacity, 93 per cent of respondents had, or were developing, an AI framework, and over 60 per cent explicitly mandated human oversight\idx{human oversight} of AI-generated outputs \sref{LMA press release}{LMA, 2026} \sref{LMA Survey on AI Risk Management}{LMA, 2026}. Over 90 per cent of AI exposure, on Aon's account, falls under \enquote{Silent AI}\idx{silent AI}: the policy neither covers nor excludes AI because it does not mention AI at all \sref{AI Fact Sheet 2026 — Artificial Intelligence Risk Management}{Aon, 2026}. A silent policy is not a defence; it is a question that will be put, and the answer is a document.
+\begin{heldquote}{Reflexion, 2023}
+Reflexion achieves a 91\% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80\%.
+\end{heldquote}
 
-The provider's terms settle less than they appear to: they assign the output to you, then say it may not always be accurate, that you should not rely on it as a sole source of truth, and that you must not represent it as human-generated when it was not \sref{Terms of Use}{OpenAI, 2026}. The assignment is why the firm can sell the work; the disclaimer is why the firm needs its own record, and why the professional bodies put the licensed human back in the position of the one who verifies \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024} \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}.
-
-The recipe is wrong for internal working notes and for an engagement that sells attention with no deliverable. It is right the first time a deliverable carries a client's name, because the record cannot be reconstructed afterwards.
+So the recipe has three moves in a fixed order: the \idx{external check} first, the reading second, and the decision last, by a person.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The ledger from Chapter~\ref{ch:03}, append-only, one line per event, in a file the firm owns.
-\item The repository's provenance recipe, printed beside this chapter. Its check requires the result to be an object containing \texttt{task}, \texttt{inputs}, \texttt{model}, \texttt{tool\_calls} and \texttt{checked\_by}, and it fails with the message \enquote{nobody is recorded as having checked the work} when the last of those is empty.
-\item A naming rule for the checker: a natural person's name, written by that person. A role, a team or the name of the model does not satisfy it.
-\item The firm's written standard, six to ten lines long, in the form given in the first step. One page, one file, dated.
-\item A decision about which of the three audiences is asking: the client gets the record, the insurer the oversight evidence, the regulator the duty and the date it was met.
-\item One finished deliverable kept whole for replay: the inputs, the run and the check together.
+\item The draft and the brief it was written from, side by side.
+\item The acceptance criterion from Chapter~\ref{ch:12}, and at least one check a program can run that returns pass or fail. The documentation is blunt about why: an agent stops when the work looks done, and if nothing it can run tells it otherwise, the operator becomes the test suite, with every mistake sitting there until it is noticed \sref{Best practices for Claude Code}{Anthropic, 2026}.
+\item The review schema: a verdict with three permitted values --- accept, revise or reject --- a list of problems and a list of fixes.
+\item The four settings of Chapter~\ref{ch:02}, and a cap. The shipped review task stops at three steps and 0.40 dollars.
+\item The name of the person who will check the deliverable. In a firm of one it is the operator, and it is written down, not assumed.
+\item Time. Half a day for the first deliverable of a kind, and the review share of the week thereafter.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Write the standard in six to ten lines and publish it.} It is the firm's own document, not a certification. What is checked: every deliverable against the acceptance check in the scope, every cited source against the file it came from, every figure against its record. By whom: a named natural person, who in a firm of one is the operator, signing with a name and not a title. What is recorded: the task, the inputs, the model and its version, the tool calls, the checker and the date. What is disclosed: that agents were used, where, and who checked the result. What is not claimed: that any output is human-generated when it is not. Publish it with the proposal.
+\item \textbf{Review against the brief, not against memory.} Open the brief and the acceptance criterion beside the draft. A review conducted from what you remember being asked for will approve what the draft does rather than what the brief required.
 
-\item \textbf{Record the five fields while the work runs.} The provenance call takes the task name, the inputs, the model, the tool calls and the checker, and returns the record with a verdict. Write it at the end of the run, not at the end of the job: a model is retired, a price changes, and the fields you can no longer fill are the ones the client will ask for.
-
-\item \textbf{Name the checker in the record itself.} The check in the repository is the minimum: it looks for the presence of five fields and the non-emptiness of the fifth, and it cannot tell whether the name is a person. That is the operator's judgement, and the record should survive the question of who that person is and what they looked at.
-
-\begin{judgement}
-How much of the record to keep turns on who is likely to ask. A client who will publish the work, a client who is regulated, or any deliverable that goes to the client's own insurer justifies recording the tool calls in full; a short letter to a private client may need only the task, the inputs, the model and the checker. The asymmetry decides it: a record kept is a few kilobytes, and a record not kept is gone.
-\end{judgement}
-
-\item \textbf{Answer the insurer with the standard and the record.} What the market says it wants is human ownership of outputs, and over 60 per cent of the LMA's respondents mandate human oversight \sref{LMA Survey on AI Risk Management}{LMA, 2026}. The Act says the same in legal form for high-risk systems: deployers shall assign human oversight to natural persons who have the necessary competence, training and authority \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113}{EU, 2026}. A one-person firm answers both with one name and one file, and not with the name of the tool.
-
-\item \textbf{Answer the regulator by article and date.} Article 14 requires high-risk systems to be designed so that they can be effectively overseen by natural persons while in use, and includes the power to decide, in a particular situation, not to use the system or to override or reverse its output \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14 (Human oversight)}{EU, 2024}. It is a duty about high-risk systems, not about invoicing; do not present a regime you are not in. Where Article 50(4) applies --- text generated or manipulated and published to inform the public on matters of public interest --- the deployer discloses that the text was artificially generated. That disclosure goes on the deliverable, not in the file.
-
-\item \textbf{Replay a sample.} Take one finished deliverable, feed its recorded inputs back with the recorded model and prompt, and check that the result reproduces. Where it does not, write down why --- a different version, a changed source --- and treat the difference as a defect in the record.
-\end{steps}
-
-\handover{the task name, the inputs, the model and version, the tool calls made during the run, and the name of the person who checked the output}{a five-field record, the verdict of the check that fails when the checker is empty, and the cost of the run in dollars}
+\item \textbf{Run the external check first.} If there is one, the number is in. If there is none, write one before going further: a test, a build's exit code, a linter, a script that diffs the output against a fixture. A criterion nobody can run is a preference, and a preference is not a test.
 
 \begin{reason}
-The commercial case is measured. Fixed-price budgets for AI-related freelance work ran about 52 per cent higher than comparable non-AI work after controls, with hourly rates only about 1.5 per cent higher \sref{The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)}{arXiv, 2026}, and buyers paid more, not less, for AI-designed work \sref{Creative destruction: Human-AI competition in an experimental market}{Conlon and Schwardmann, 2026}. The limit: the LMA figures are 39 responses from one insurance market and the Aon figure is a broker's estimate, not a policy wording; no statute requires a general firm to keep a record like this, Article 50(4) is narrow and Article 14 concerns high-risk systems. The firm keeps the record because a client, an insurer or a court will ask, and because a record made afterwards is not evidence.
+The check is the ceiling of the recipe, because a check is a verifier and a verifier can be wrong. Where a verifier has a non-zero probability of passing a wrong answer, resampling cannot lower that probability, so it puts an upper bound on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limit: reasoning benchmarks with verifiable answers, and a figure of ten that belongs to two of them. The consequence for this recipe is plain: an executable check that is cheap and objective is worth more than a second reader, and a check that accepts a wrong answer will accept it every time it is run.
 \end{reason}
 
+\item \textbf{Run} \texttt{review} \textbf{for the reading.} It is one function in \texttt{recipes.py}. It takes the draft and the brief, and it asks for a verdict, a list of problems and a list of fixes; the instruction also says not to rewrite the draft. Its check fails a verdict that is not one of the three, and fails a negative verdict that names no problem: a revise or a reject with an empty problem list cannot pass. It returns through the same loop as the other recipes, with a cap of three steps and 0.40 dollars. This is the reading that has been delegated, and it is a triage with a list attached, not a decision.
+
+\begin{judgement}
+A model can be used as a \idx{judge}, and the measured case is real: on a chatbot-arena benchmark a GPT-4 judge reached over 80 per cent agreement with human preference, the same level as agreement between humans. The same paper found a strong position bias --- only GPT-4 gave consistent answers in more than 60 per cent of cases --- and recommends the fix of asking twice with the answers in both orders and declaring a tie when the two disagree; it also reports that few-shot examples raise consistency from 65.0 to 77.5 per cent, that consistency is not accuracy, and that the longer prompts cost four times as much \sref{Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena}{Zheng et al., 2023}. The limit is that these are 2023 judges, and the 80 per cent is agreement about open-ended chat, not correctness on a business task. Use the judge to list problems in both orders; do not use it to accept.
+\end{judgement}
+
+\item \textbf{Decide, and write the reason in one sentence.} Accept, revise or reject is the operator's word. Where the verdict is revise, the reason names the problem the reviewer found or the one it missed.
+
+\item \textbf{Name the checker in the record.} The provenance record of Chapter~\ref{ch:14} has a field for the person who checked the work, and its check fails when the field is empty. The name is not a formality: it is the answer to the question a client's lawyer will ask.
+
+\begin{reason}
+The professional codes put the same sentence in three trades. The American Bar Association's opinion says that regardless of the level of review the lawyer selects, the lawyer is fully responsible for the work on behalf of the client, and that lawyers may not leave it to the tools alone to offer legal advice or perform functions that require a lawyer's personal judgement \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. The American Medical Association's resolution puts the standard of care on the physician \sref{Resolution 246 (A-24)}{AMA, 2024}, and the accountancy body's guidance warns that overreliance on the software can risk a decline in professional competence \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. For a one-person firm the supervision duty cannot be scaled down: the owner is the only supervisor, so review is a fixed cost rather than a variable one, and it does not shrink when the fleet grows. The limit: these are professional bodies, a trade with no professional body answers under the general law of contract and negligence, and a body's opinion binds only its members.
+\end{reason}
+
+\item \textbf{Record the sample and the error rate.} In the ledger, for the period: the number of deliverables a person reviewed, and the number the person changed. The second divided by the first is the \idx{error rate} of whatever the fleet is producing. A review process that cannot state it is a habit.
+\end{steps}
+
+\handover{the draft, the brief it was written from, the acceptance criterion and the review schema}{the verdict, the list of problems with a fix for each, the verdict of the check, the steps and the dollars}
+
 \vspace{2pt}
-\codeinput{recipes_provenance}{The provenance record. From \texttt{code/recipes.py}.}
+\codeinput{recipes_review}{Review: a verdict, the problems and the fixes. From \texttt{code/recipes.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 \begin{itemize}
-\item Every deliverable that left the firm in the quarter has a record, and every record names a checker who is a natural person. The test is a count: records equal deliverables, empty checker fields equal zero.
-\item One record in the sample has been replayed and reproduced, or the difference is written down in the record.
-\item A stranger reads the standard and can say what is checked, by whom, what is recorded and what is disclosed.
-\item Each audience has its answer: the client has the record, the insurer has the standard and the named oversight, the regulator has the article, the duty and the date.
+\item Every deliverable has a named human checker. Count the provenance records whose checker field is blank; the number must be zero.
+\item Every deliverable has an external check, and its result is recorded: an exit code, a diff against a fixture, a test run. A deliverable with no check that a program ran has no evidence, only an opinion.
+\item The sample size and the error rate are both written down: how many deliverables a person reviewed in the period, and how many of them the person changed. A sample of zero leaves the error rate unknown, which is not the same as zero.
+\item The judge's verdict and the operator's verdict are kept apart in the ledger, so the two can be compared over a month. If the operator has never overruled the reviewer, the review was not independent of the acceptance.
+\item The \idx{review share} --- the fraction of the week spent checking rather than producing --- is recorded, because it is the number that decides how much the firm can sell.
 \end{itemize}
-The number to keep is the replay failure rate: the share of sampled records that did not reproduce.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The checker field is empty or says \enquote{the team}.} The record's own check returns it: nobody is recorded as having checked the work. What it costs: the one document that turns a claim into evidence, and with it the answer to the professional duty and the insurance question. The correction: a name, written by that person, on the day.
+\textbf{The reviewer accepts everything.} The verdict comes back accept, the problem list empty, the fixes empty, and the check passes because it only inspects negative verdicts. What it costs: the reading was delegated and the decision went with it. The correction: sample the accepts --- one in five, or the whole of a first month --- and re-read them blind; ask the reviewer for the list of what it checked even when it accepts.
 
-\textbf{The record is written the week the client asks.} It is reconstructed, and reconstruction shows: dates that do not match the ledger, a model version that had been retired, tool calls nobody can list. What it costs: the record becomes a liability, a statement about a past the firm cannot prove. The correction: record at the time; the loop in \texttt{agentkit.py} appends without being asked.
+\textbf{The reviewer shares the writer's blind spots.} Nothing is found in the draft because the same model wrote it. What it costs: an approval with no information in it. The correction: the feedback has to come from outside --- a check that runs, a document, a person; a second model asked the same question is still prompted feedback, not an arbiter.
 
-\textbf{The chat is treated as the record.} The work exists in the provider's interface under the provider's terms, and the export carries the messages and not the tool calls or the version. What it costs: the terms themselves warn that the output should not be relied on as a sole source of truth. The correction: the five fields in a file the firm owns, with the interface as a working surface and not as the archive.
+\textbf{The operator looks good and the client gets worse.} This is the failure that has been measured. In a randomised trial with nearly a thousand high-school mathematics students, unguarded access to GPT-4 raised practice grades by 48 per cent and, once the access was withdrawn, those students scored 17 per cent worse on the unaided exam than students who had never had it; the guarded version of the tool raised practice grades by 127 per cent \sref{Generative AI without guardrails can harm learning: Evidence from high school mathematics}{Bastani et al., 2025}. The limit: one school, one subject, one term, and the effects are grades on the study's own instruments rather than national examinations. The mechanism is the point. What it costs: the product damages the outcome the buyer cares about, and the claim that the buyer got better becomes false. The correction: measure the outcome after the tool is withdrawn, not only while it is present, and hold that measure out of the agent's sight.
 
-\textbf{The firm claims the output was human-made.} The terms forbid it, and the law is exacting: in the United States a work must be authored by a human and the person who operates the model is the candidate author, while the United Kingdom deems the person who set up the arrangements the author of a computer-generated work \sref{Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)}{CDPA 1988}. What it costs: a misrepresentation in a contract, and a copyright claim that does not hold. The correction: disclose the use, and own the human contribution that can be named --- the selection, the arrangement, the check.
-
+\textbf{Review is skipped in a good week.} Deliverables go out with no named checker and a blank provenance field. What it costs: the duty that the codes place on the person; in a firm of one there is nobody to spread it to and no scale at which it becomes variable. The correction: cap the week's output at the number of deliverables that can actually be reviewed, which is the review share applied to the calendar.
 \end{recipe}

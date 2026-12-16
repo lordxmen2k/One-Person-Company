@@ -26,7 +26,7 @@ A single person, working with a fleet of AI agents, can now operate a business
 that used to need a firm. The sentence is common. This book asks what it takes
 to make it true, and where it stops being true.
 
-It is a recipe book. Every one of the thirty-seven chapters is a recipe with the
+It is a recipe book. Every one of the thirty-eight chapters is a recipe with the
 same five parts, in the same order: the situation, what you need, how to
 execute, how you know it worked, and when it goes wrong. The general claims live
 inside the recipes, in boxed reasons that carry the evidence and the limit.

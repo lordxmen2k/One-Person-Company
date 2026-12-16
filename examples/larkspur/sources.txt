@@ -1,0 +1,9 @@
+Source packet supplied with the brief (four items)
+
+1. Friday team meeting notes, Larkspur & Co (the four questions above, plus: two people already use an AI chat tool for email drafts; nobody uses it on drawings yet).
+
+2. Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50 — providers and deployers of certain AI systems must ensure that artificially generated text is marked; a deployer that publishes generated text to inform the public on matters of public interest must disclose that it was generated.
+
+3. Terms of Use, OpenAI, effective 1 January 2026 — output is assigned to the user; output may not always be accurate and should not be relied on as a sole source of truth or as a substitute for professional advice.
+
+4. Copyright, Designs and Patents Act 1988, s. 9(3) — in the case of a literary, dramatic, musical or artistic work which is computer-generated, the author is taken to be the person by whom the arrangements necessary for the creation of the work are undertaken.

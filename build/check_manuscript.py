@@ -29,7 +29,7 @@ RESEARCH = ROOT / "research"
 
 PARTS = ["The situation", "What you need", "How to execute",
          "How you know it worked", "When it goes wrong"]
-NCHAPTERS = 37
+NCHAPTERS = 38
 MIN_WORDS = 950
 MAX_WORDS = 2600
 TOTAL_MIN = 55000
@@ -120,7 +120,7 @@ check("held texts are intact (the extraction did not drop characters)",
 # ---------------------------------------------------------------- chapters
 files = sorted(CH.glob("ch*.tex"))
 names = [f.name for f in files]
-check("37 chapter files exist", len(files) == NCHAPTERS and
+check("%d chapter files exist" % NCHAPTERS, len(files) == NCHAPTERS and
       all(("ch%02d.tex" % i) in names for i in range(1, NCHAPTERS + 1)),
       "%d found" % len(files))
 
@@ -248,6 +248,33 @@ if index_path.exists():
           ", ".join(missing))
 else:
     check("listings index exists", False, "run build/extract_listings.py")
+
+# ---------------------------------------------------------------- transcripts
+# A transcript is a command that was run and the output it gave, captured
+# from the repository by build/capture_samples.py. It has to be there, and
+# it may not print the host's own paths.
+sample_dir = SRC / "samples"
+samples_used = []
+bad_samples = []
+host_paths = []
+for f in files:
+    for name in re.findall(r"\\sampleinput\{([^{}]*)\}\{", read(f)):
+        samples_used.append(name)
+        p = sample_dir / (name + ".txt")
+        if not p.exists():
+            bad_samples.append("%s: no samples/%s.txt" % (f.name, name))
+            continue
+        body = p.read_text(encoding="utf-8")
+        if not body.startswith("$ "):
+            bad_samples.append("%s: does not open with a command" % name)
+        for marker in ("/workspace", "/root", "/home/", "/tmp/"):
+            if marker in body:
+                host_paths.append("%s: %s" % (name, marker))
+check("every printed transcript is a captured run", not bad_samples,
+      "; ".join(bad_samples[:5]) if bad_samples else
+      "%d transcripts printed" % len(samples_used))
+check("no transcript prints a host path", not host_paths,
+      "; ".join(sorted(set(host_paths))[:5]))
 
 # ---------------------------------------------------------------- placeholders
 PLACE = ["TO BE WRITTEN", "TODO", "TBD", "XXX", "PLACEHOLDER", "Lorem ipsum",

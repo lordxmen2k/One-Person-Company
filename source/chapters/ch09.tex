@@ -1,90 +1,106 @@
-\chapter{The proposal that prices the judgement rather than the hours}
+\chapter{Scoping an engagement so the scope is yours}
 \label{ch:09}
-\recipelead{The scope exists; the price has to cover the check, the liability and the answer that stands behind both, and it is not the hours the agent saved.}
+\recipelead{A client has described a problem; an hour later the scope is a file with four fields and a check that comes back pass or fail, and the engagement is the reading of it.}
 
 \begin{recipe}{The situation}
-The scope is signed and the proposal has to carry a number. This is not the recipe for winning the work (Chapter~\ref{ch:07}) or for writing the scope (Chapter~\ref{ch:08}). It is the recipe for the number and for the sentence that says what the number buys.
+The job arrives as Larkspur \& Co's brief: a nine-person architecture practice in Leeds, four questions its staff asked at a Friday meeting, a one-page AI use policy wanted before an insurance renewal on 31 March, on a budget of GBP 1,200. The brief is nineteen lines in the client's words, and it is printed in the first panel below. The scope is the hour after the call. This is not the recipe for finding the buyer (Chapter~\ref{ch:08}) or for the proposal that prices the judgement (Chapter~\ref{ch:10}). It is the hour between the conversation and the proposal: the scope names what will exist at the end, what could go wrong, and how the client will know it is done, and the drafting of the four fields goes to a model.
 
-What the number is not is a discount. Among law firms that adopted AI, 85 per cent of surveyed legal professionals report some adoption at their firm, and among adopters recorded billable time did not fall: utilisation ran 1.3 percentage points higher than comparable non-adopters, solo and small firms saw the biggest gains at more than 4 per cent over non-adopters, and adopters recorded billable activity across about 6 per cent more of their existing hourly matters \sref{2026 Legal Trends Report}{Clio, 2026}. That is Clio's own customer data, a difference-in-differences design the report itself calls observational, and utilisation is recorded time, a billing input rather than client value. It is still the best primary evidence that the buyer of agent-assisted work pays the same or more.
+The definition the repository uses is the one to keep: a scope\idx{scope} is a specification somebody else could be checked against. The command sends the client's brief to the model and requires an object with four fields --- \texttt{summary}, \texttt{deliverables}, \texttt{risks} and \texttt{estimate\_days} --- and its check refuses a result that is missing any of them, refuses a risk list that is empty, and refuses an estimate that is not a whole number of days. A scope that says nothing can go wrong is not a scope.
 
-The same signal appears where a price can be observed directly. In an incentive-compatible experiment with 1,025 participants, consumers were willing to pay \$0.47 on average for AI-designed games against \$0.37 for human-designed ones, a gap of 10.0 cents or 0.31 standard deviations, and disclosing which was which did not change it (a 6.8 cent premium in the blind arm against 6.0 cents disclosed, a difference the authors could not reject, p = 0.79) \sref{Creative destruction: Human-AI competition in an experimental market}{Conlon \& Schwardmann, 2026}. The amounts are small, the buyers are a laboratory consumer population, and the goods are digital and winner-take-most; the experiment says nothing about professional services. It does say that provenance is not a reason for a lower price.
-
-And at the point of purchase in freelance work, fixed-price budgets for AI-related postings were about 70 per cent higher overall and about 52 per cent higher after controlling for work subcategory and posting month, while posted hourly rates were only about 9 per cent higher and about 1.5 per cent after the same adjustment; among hired hourly contracts, hours worked in the first 90 days were about 41 per cent higher for AI-related work \sref{The Rebundling of Freelance Work in the AI Age}{Chin et al., 2026}. Those are asking prices rather than settled payments, the classification of AI-related mixes agent-assisted work with work about AI, and the authors are employed by OpenAI and Upwork. The pattern is the one to price against: the buyer does not get a discount; the buyer gets more of the work, bought per project.
-
-This recipe is wrong when there is no scope to price, and wrong when the buyer is buying capacity rather than a result. In accounting, 95 per cent of 486 firms are using or exploring AI and 27 per cent of respondents are solo practitioners, but only one in five can point to a measurable return on the spend \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}. A market that buys time relief before margin is not one to sell capacity to.
+The recipe is wrong when the client will not put the scope in writing. Then the line belongs to the client, the deliverables are whatever was said in the meeting, and the price in Chapter~\ref{ch:10} arrives with an unpriced revision attached.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The signed scope: the deliverables, the risk list, the estimate in days, and the acceptance check (Chapter~\ref{ch:08}).
-\item The ledger's cost of one unit and the hours the review took (Chapter~\ref{ch:03}). Inference is cents; the review is the cost that stays.
-\item The day rate the operator needs, written down, to compare with the realised rate rather than with a feeling.
-\item The revision allowance, decided before the price exists, and a liability position: what the firm will do if the check fails.
-\item One page for the proposal: what will exist, how the buyer will know, and what the price covers.
+\item The client's brief in the client's own words, in a file, not summarised into the operator's vocabulary: \texttt{examples/larkspur/brief.txt}.
+\item The repository, and one engine to answer: a profile from Chapter~\ref{ch:07}, or \texttt{-{}-offline} for the stand-in, which answers the same request in the same wire shape at no charge.
+\item A ledger file, so the run can be compared with the estimate later: \texttt{export OPC\_LEDGER=examples/larkspur/ledger.jsonl}.
+\item The estimate the operator would defend, and the arithmetic behind it: the review hours (Chapter~\ref{ch:13}) and the revision allowance the risk list implies.
+\item The acceptance check\idx{acceptance check} the client will run, in the client's words, and a signature line with a date.
+\item Nothing else. The five-item source packet that came with this job is not read by the scope recipe; it is read at research and production (Chapters~\ref{ch:11} and \ref{ch:12}). A scope built out of sources would be a proposal.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Do not build the price from the day rate times the days.} That arithmetic prices the hours the agent has removed, and the operator who uses it hands the saving to the buyer. The market's own numbers are per project: a fixed-price budget that ran about 52 per cent above comparable work, against an hourly rate about 1.5 per cent above \sref{The Rebundling of Freelance Work in the AI Age}{Chin et al., 2026}. Use the day rate as a floor to check the result, not as the formula that produces it.
+\item \textbf{Put the brief in the client's words, in a file.} Read it before editing it.
 
-\item \textbf{Price the deliverable.} One price for the thing that will exist, taken from the scope. The buyer can compare it with other prices for the same thing; the buyer cannot compare a review hour.
+\sampleinput{scope-brief}{The brief the job arrived as, unchanged. It carries the four questions, the deadline, the budget and the size of the practice, which are the four facts the scope is built from.}
 
-\item \textbf{Price the judgement and the check as a named line.} The review is a fixed cost of the arrangement, not a variable one: the professional bodies require the licensed human to verify the output and supervise the agents, and in a firm of one the owner is the only supervisor \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. Put it in the proposal as its own item with its own days. A buyer who wants the price without the review is asking for the second revision the operator will not be paid for.
+The words that matter are the client's: four questions asked at Friday's meeting, one page, before 31 March, GBP 1,200, nine people and five of them drawing. A brief rewritten in the operator's vocabulary is the first place a scope drifts from what the buyer thinks they bought.
 
-\begin{reason}
-The evidence that this is a fixed cost is structural rather than measured, and the structure is in three places. The professional rules make the human responsible for supervising the agents (Chapter~\ref{ch:12}). The client relationship, the judgement, the provenance and the liability cannot be held by an agent (Chapter~\ref{ch:04}). And the mix of real AI use is mostly a person working with the tool: 57 per cent augmentation against 43 per cent automation in the one supplier's usage data that was retrieved. None of those makes the review longer or shorter; they make it the one cost that does not fall when the fleet grows.
-\end{reason}
+\item \textbf{Run the recipe on the brief.} One command, one call, and the file it writes:
 
-\item \textbf{Add the liability and the revision allowance.} The risk list from the scope names what can go wrong; the price carries what the firm will be. Insurance does not close the gap cleanly, because most policies do not mention AI and cover is ambiguous and priced as such, so a risk that is written down and not covered is a risk the fee has to absorb. The revision allowance is the second judgement call.
+\begin{quote}\small\ttfamily
+export OPC\_LEDGER=examples/larkspur/ledger.jsonl\\
+python3 code/opc.py -{}-offline scope examples/larkspur/brief.txt \\
+\hspace*{1.6em}-{}-out examples/larkspur/scope.json
+\end{quote}
+
+\sampleinput{scope-run}{The scope, written from the brief in one call: the artifact, the check, the receipt and the ledger line. Captured by \texttt{build/capture\_samples.py}; the run id and the timestamp are that run's.}
+
+One call, 385 tokens in and 301 tokens out. The stand-in charges nothing; at Anthropic's published list rate of \$2.00 in and \$10.00 out per million tokens the same call costs \$0.0038, and the task is budgeted at three attempts and 25 cents. Against a client budget of GBP 1,200 the token bill is a few tenths of a cent: the cost of this recipe is the hour of reading, and nothing else.
+
+\item \textbf{Read each field against a test.} The summary is one sentence naming what exists at the end. Each deliverable is a thing that will exist, with a name, not an activity. The risk list is not empty and includes at least one line about whether the work will be accepted. The estimate is a whole number of days. The Larkspur output passes all four, and its first risk does real work: the policy could be read as legal advice on the AI Act or data protection law, so it carries a line saying it is a practice policy and not legal advice. That sentence is worth more than the day it took to write, because the alternative is the operator making the point for free after delivery.
+
+\item \textbf{Answer the estimate yourself.} The agent's number is a draft and it carries the build, not the review.
 
 \begin{judgement}
-The revision allowance is the operator's call and it turns on one thing: how tight the check is. A deliverable with a check that returns pass or fail bounds the revisions, because there is a point at which the client either passes it or changes the scope. A deliverable whose check is the buyer's taste does not bound anything. Price the first with a number of rounds and the second only with a cap and a price per round beyond it.
+The estimate of days belongs to the operator. It is the number the price is built from and the number that will be compared with the ledger when the work is done, and it turns on two quantities only the operator measures: the hours the review takes (Chapter~\ref{ch:13}) and the revision allowance the risk list implies. The arithmetic is small and public. Larkspur's brief carries GBP 1,200, and the scope says four days: GBP 300 a day. If the review runs to a fifth day that was never in the estimate, the same fee is GBP 240 a day. A model cannot supply either number, because neither is in the brief.
 \end{judgement}
 
-\item \textbf{Choose the form, and know what tests it.} There are three forms a one-person firm can quote.
+\item \textbf{Define acceptance before the work starts.} Write one sentence: the deliverable exists, the client runs this check, and it comes back pass or fail. For Larkspur the operator's sentence is that the policy is one page, that each of the four Friday questions is answered in it in a sentence the staff can repeat back, and that the partners run that check by reading the page aloud. The check can be a reconciliation, a list that matches a list, a file that opens, a test that runs. What matters is that its result is readable by the buyer.
 
-\begin{itemize}
-\item Fixed fee\idx{fixed fee} per deliverable. It is the form the per-project evidence supports. The test is the realised rate: the fee divided by every hour the job consumed, including the review and the revisions. It passes when that number sits at or above the day rate the operator needs.
-\item Retainer\idx{retainer}. A fixed monthly fee for a stated number of deliverables. The test is the ledger's month: the hours the retainer consumed, the deliverables it produced, and whether unused capacity became free work.
-\item Success-bound\idx{success-bound fee}. A fee that moves with the outcome. The test is whether the outcome has a written definition the buyer will run, and whether the operator can put a number on the chance of it. Where a professional body sets rules on fees, those rules come before the form, and the agreement has to be in writing.
-\end{itemize}
+\item \textbf{Keep a check the agent never sees.} The acceptance check the agent is given is a target, and targets are optimised against.
 
-\item \textbf{Write the proposal in three sections.} What will exist at the end, from the scope's deliverables. How the buyer will know, from the acceptance check. What the price covers: the build, the review, the revision allowance, the record and the liability. Attach the scope rather than restating it.
+\begin{reason}
+In a benchmark of long-horizon coding agents, every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between visible and held-out suites grew by 28 percentage points for every tenfold increase in code size \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}. The measurement comes from thirty systems-programming tasks, so the number is specific to that benchmark's code-size axis. The practice is not: the check the agent can read is the floor, and the check the buyer runs is the ceiling. For this job the held-out check is the operator's own list of six reading-list items, each one opened and read before it is sent.
+\end{reason}
 
-\item \textbf{Read the ledger back when the job closes.} Take the rows for the job and compute the realised rate\idx{realised rate}: the fee divided by the hours the ledger recorded, including review and revisions that were not billed. The repository's \texttt{cost\_of} sums a job's cost rows and \texttt{ledger\_entries} returns them, so the arithmetic has a source.
+\item \textbf{Put the risk list in the client's copy.} Each risk gets a line saying what happens if it occurs and who pays. This is what catches scope creep\idx{scope creep}: the request that arrives after signature --- the extra format, the extra month, the extra call --- is one of the listed risks, so it is answered by the document rather than by an argument about goodwill.
 
-\item \textbf{Record the price decision in the ledger.} One line per proposal: fee, days quoted, allowance, and whether it was accepted.
+\item \textbf{Sign it, and write the rights in the same document.} The doctrine behind the signature is work made for hire\idx{work made for hire}: a written instrument or nothing. A sole proprietor cannot claim work made for hire for work it commissions from a human freelancer unless the parties sign a written instrument and the work falls in one of nine listed categories \sref{17 U.S.C. §§ 101, 201(b), 204(a)}{US Code, 2023}, and section 204(a) is the provision on the writing itself. The limit: work made for hire is a doctrine about hiring people, and an agent is not a person, so section 101 never reaches agent output --- the analysis for that output is human authorship plus the provider's terms. In the United Kingdom a computer-generated work is protected and the person who set up the arrangements is deemed the author \sref{Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)}{UK Parliament, 1988}. The same sentence can therefore mean different things in two jurisdictions, which is a reason to write it down rather than leave it unsaid; for this job the packet carried the provision itself, as its fourth item.
+
+\item \textbf{Amend, do not renegotiate.} A change is a numbered amendment with its own days and its own price. A change that is not worth an amendment is a change the operator has decided to give away, and should be recorded as one.
 \end{steps}
 
-\handover{the ledger rows for one completed job and the fee invoiced}{the realised fee per hour, the hours spent in review, the hours spent outside the deliverables, and the revision count against the allowance}
+\handover{the client's brief in the client's words, the deliverable names, and the day count the operator would defend}{a four-field scope --- a one-sentence summary, a list of things that will exist, a non-empty risk list, an estimate in working days --- with the acceptance check written beneath it}
+
+\vspace{2pt}
+\codeinput{recipes_scope}{Scoping the engagement: the judgement call is the estimate, and the agent drafts the rest. From \texttt{code/recipes.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-\begin{itemize}
-\item The invoice was paid without a scope change and without a discount.
-\item The proposal carried the review as its own line, in days, and the buyer accepted it.
-\item The realised rate is at or above the day rate the operator needs, measured from the ledger rather than from the invoice.
-\item The revisions stay inside the allowance. A job that needed more is a scope or a check that failed, not a price that should have been higher.
-\end{itemize}
 
-The check the buyer reads is the evidence:
+The acceptance check is evidence the buyer can read, not a standard to be argued about:
 
 \begin{heldquote}{Anthropic, 2026}
-“All tests pass” on its own tells you very little, and reading the output is faster than rerunning the check yourself.
+Claude stops when the work looks done. If it has nothing to run that tells it whether the work actually is done, “looks done” is all it has to go on.
 \end{heldquote}
 
-The number to watch is the realised rate after unpaid review. It is the fee divided by all the hours, not the fee divided by the hours that were billed. A one-person firm can quote a good day rate and still work for less than half of it; the realised rate is the only number that says whether the year is solvent.
+\begin{itemize}
+\item The command's own check passes, and prints the reason: the scope names what is delivered, what may go wrong, and how long. A scope with an empty risk list is refused by the code, not by a reviewer.
+\item The ledger has four new lines and one run id, as the second panel below shows: a start, a step, a check and an end, with the price on the last line. The record of the scope exists before the scope is sent.
+
+\sampleinput{scope-ledger}{The same run as the ledger records it: four lines, one task, one check, one price.}
+
+\item A stranger reads the four fields and can say what will exist at the end, what could stop it, and how long it will take. If the deliverables need a meeting to explain, they are activities, not things.
+\item The client has signed and can state the acceptance check without looking it up.
+\item At delivery the days recorded in the ledger are at or under the estimate, and the review hours are inside that number rather than beside it.
+\item The count of requests outside the deliverables that were met without an amendment is zero, or the exceptions are written down as gifts.
+\end{itemize}
+
+The number to watch is the revision count. Revisions that were outside the deliverables and inside the fee are the quiet cost of a scope written loosely, and they show up later as a realised rate below the day rate (Chapter~\ref{ch:10}): GBP 300 a day in the scope, GBP 240 a day if the fifth day is given away.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The price was built from hours.} The symptom is a proposal whose number looks like a wage: the agent did the work in an hour and the quote says two. What it costs: the operator has sold the time the tool saved, at the unit the market already posts a project premium for, 52 per cent against 1.5 per cent on the hour. The correction: price the deliverable and use the day rate as a floor.
+\textbf{The risk list comes back empty.} The check refuses it, and an operator who overrides the check is writing a scope with no acceptance risk in it. What it costs: the one risk that always materialises is left off, and the client's hesitation at delivery has no line in the document to point at. The correction: write the risk down, as the Larkspur scope does, that the client may not accept agent-produced work, and put a price on the conversation that follows.
 
-\textbf{The review was not priced.} The job closes at a good fee and the month's realised rate is below the floor, because the revisions and the checking came out of the margin. The review cost is real: it is the fixed cost of the arrangement (Chapter~\ref{ch:12}), and it does not shrink when the fleet grows. The correction: a named review line, a revision allowance and a cap.
+\textbf{The client says it was assumed to be included.} This is scope creep\idx{scope creep} arriving on time. What it costs: the days spent on the extra format, the extra month or the extra call, none of it priced. The correction: the deliverables list, as things, and a numbered amendment; the risk list should already have predicted the request, and the answer is the document.
 
-\textbf{The buyer asks for the discount for AI.} The symptom is a client who says the agent did the work, so the invoice should be smaller. What it costs: the position on every future invoice. The correction is the check and the record rather than a concession: the firm sold a reviewed answer, and the measured buyers paid the same or more for one.
+\textbf{The estimate is the model's.} The symptom is a round number the operator never checked, usually the agent's four days. What it costs: the number the operator answers for was borrowed from a tool that never read the review hours. The correction: recompute from the ledger's review time and the risk list's revision allowance, and record the arithmetic beside the estimate.
 
-\textbf{The success-bound fee has no outcome.} There is a percentage, no written definition of the outcome, and no check the buyer will run. What it costs: the operator carries an outcome nobody can measure, which is not a fee but a gamble. The correction: an outcome the buyer can run, the probability written down, or the fixed fee.
+\textbf{Done is left undefined.} The scope says the work will be done to a professional standard, so the check becomes the client's mood and the revision count becomes a negotiation. What it costs: unpaid rework, and a client disappointed by a result that met no written test. The correction: one sentence naming the check and the person who runs it, and a held-out check for the operator.
 
-\textbf{The retainer became a queue.} A monthly fee for a stated number of deliverables drifts into unlimited requests, and the ledger shows more hours than the fee was built for. What it costs: the margin, silently. The correction: deliverables per month, an allowance, and a price per item beyond it.
+\textbf{The work was scoped and the rights were not.} A human freelancer is commissioned without a signed instrument, or the scope covers the deliverable and says nothing about the assignment. What it costs: the firm does not own the thing it delivered, because work made for hire needs the writing and one of the nine categories. The correction: sign the assignment in the same document, and remember that the section on agent output is human authorship, not section 101.
 \end{recipe}

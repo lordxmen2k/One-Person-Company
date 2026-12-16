@@ -1,85 +1,76 @@
-\chapter{The skilled trades and field services}
+\chapter{Recruitment and human resources}
 \label{ch:27}
-\recipelead{A trades business sells work done by hand and a licence held by a named person; the recipe takes the office recipes into the trade and stops at the site.}
+\recipelead{A recruiter's output is a decision about a person, so this recipe fixes the rule before the agent reads a CV, tests the outcome for adverse impact, and counts the candidates who never apply.}
 
 \begin{recipe}{The situation}
-A skilled trades business --- construction, electrical, plumbing, repair, inspection --- is one operator, a van, tools, a licence and a back office. The recipes of Part II hold in the back office: scope, estimate, schedule, invoice and record are documents, and an agent may draft them. What breaks them is that the work is physical, the licence is held by a person, the software sits in the back office, the customer is on site, and the qualifying-party rule ties the firm's right to trade to a named licensed human.
+This recipe is for the one-person recruiter, or the solo human-resources consultant, deciding what an agent may do in a search: sourcing, screening\idx{screening} a stack of applications against a specification, drafting the assessment, scheduling and the first message to a candidate. It is not for the payroll and records side of the job. What is produced here is not a document but a decision about a person, and the evidence for the trade measures two different things: what an agent does for a candidate, and what it does to the size of the pool.
 
-The measured use is in the office: among 601 US construction and design businesses surveyed in 2026, 41 per cent reported using AI for everyday business tasks; 52 per cent of those users reported saving three or more hours a week, and 37 per cent named reliability and accuracy as a concern \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}. Houzz's respondents are its own users, skewed to design firms and self-reporting the hours.
+In a field experiment at a live recruitment platform, jobseekers given algorithmic writing assistance on their application material experienced an 8 per cent increase in the probability of being hired at all relative to the control group \sref{Algorithmic Writing Assistance on Jobseekers Resumes Increases Hires}{van Inwegen et al., 2023}. It was writing assistance in 2023 at one platform, and it measures a candidate-side outcome, not whether a recruiting business works.
 
-In the Census Bureau's business survey, 1.7 per cent of businesses reported AI in the production of goods, a function the survey defines to include construction and assembly, against 91.0 per cent who said no and 7.4 per cent who did not know \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The agent is in the office, not on the job.
+A second pair of field experiments, reported as a preprint in August 2026, tested the other side of the desk. When recruiters were shown an AI interview report, shortlisting rose: the authors print a blind interview at 46 per cent against 29 per cent under screening on the CV alone, a 17.5-percentage-point difference, and the study puts the effect at 17.5 to 20 percentage points. When a 40-minute AI interview became a condition of applying in a live pipeline, participation fell by about 75 per cent, with deterrence concentrated among the most qualified candidates. The caveats are substantial: a preprint from a different platform, standard errors of 8.5 to 11.8 percentage points so the shortlist gain is imprecise, and the two studies must not be netted together.
 
-The constraint is in the licensing rule: the qualifying party in a licensed contracting business is a licensed human responsible for the work, and safety-critical work --- electrical, gas, structural --- requires licensed people on site \sref{State contractor licensing. The qualifying party in a licensed contracting business is a licensed human who is responsible for the work}{Licensing dossier, 2026}. The research for this book located the licensing statutes and did not read them to clause level, so the rule is recorded as identified, not quoted; read the board's own text. What follows does not depend on the clause: a licence attaches to a person \idx{qualifying party}, and the firm trades on that person's accountability. A job that needs a licence the operator does not hold is a scope problem, not a delegation problem.
+The break-point is the second result. A tool that enlarges the shortlist while removing three applicants in four from the top of the pool is not a capacity gain for a desk paid on placement; the candidates it scores best are the ones it loses. And the file it produces records an employment decision. The Commission's technical assistance of May 2023 asks whether an employer can assess an algorithmic decision-making tool for adverse impact in the same way as a more traditional selection procedure, and says that if use of such a tool has an adverse impact on individuals of a particular race, colour, religion, sex or national origin, the employer may be liable for disparate impact discrimination \sref{EEOC, Select Issues: Assessing Adverse Impact in Software}{EEOC, 2023}. A solo recruiter who screens with an agent is operating an employment decision tool, and the operator who screens on a client's behalf is the party that carries the theory.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The licence in a person's name: the number, the name of the qualifying party, the board that records it, and the classes of work it covers.
-\item The trade's own system of record\idx{system of record}: the job file --- estimate, signed acceptance, drawings and the operator's measurements, permit and inspection record, site photographs, variation log, invoice. This is the file a customer, an insurer or a court reads. The repository's ledger records what the agent did; it sits beside this file and does not replace it.
-\item A working copy of the repository: Python 3.11 or later, the standard library only, and nothing else to install.
-\item The four settings of Chapter~\ref{ch:02} --- address, model, credential in the environment, price and its date --- and a ledger file with a written dollar cap.
-\item The client's written agreement that drawings, photographs and site notes may be sent to a provider: plans are the client's property and often a third party's copyright, and what goes into a prompt leaves the office.
-\item A rate book and a price per job. No primary evidence was found on what buyers pay for agent-assisted quotes, so the price is the operator's.
+\item The specification, written before the agent sees a CV: requirements, desirables, disqualifiers, and the order in which they are applied.
+\item The record of each decision: the score, the text on the application that produced it, and the rule applied. A candidate who asks why must be answered from the file.
+\item A notice to candidates about what the tool reads and scores and what a person does. New York City requires an annual bias audit, notice to candidates and a published summary for an automated employment decision tool; a state comptroller's audit of that enforcement found employers not posting them.
+\item A version record: model, prompt, rubric, date, and the candidates it was run over. A bias audit cannot be conducted without one.
+\item The size answer in writing, because small is a legal category and not only a market one. Colorado exempted businesses with fewer than 250 employees and less than \$5 million in annual revenue from the standards of Senate Bill 24-205 and moved their start to 1 August 2027 \sref{Colorado SB 25B-004}{Colorado, 2025}; the bill signed in May 2026 repealed and reenacted them and requires, from 1 January 2027, disclosures about automated decision-making technology in covered domains, employment among them \sref{Colorado SB 26-189}{Colorado, 2026}. The exemption is by size; the disclosure duty may reach a firm that buys the tool rather than building it.
+\item The deployer's duty where the European Union's Act applies: human oversight assigned to a natural person with the competence, training and authority for it \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2024}, with the high-risk duties for systems classified under Article 6(2) and Annex III applying from 2 December 2027.
+\item The fee arithmetic written down. No primary evidence was found on what a client pays when screening is agent-driven. A recruiting platform's own report on single-seat accounts puts the arithmetic plainly on a \$110,000 role at a 20 per cent fee: \$22,000, which is about \$367 an hour at 60 hours of work and about \$122 at 180.
+\item The ledger of Chapter~\ref{ch:03}, one line per requisition and one per version change.
 \end{itemize}
-
-What else the findings support installing: nothing. The evidence names no trades product with a measured return, and no primary price evidence for agent-assisted estimating exists in the record, so the recipe installs the repository and nothing else.
-
-The commands are:
-
-\begin{quote}\small\ttfamily
-git clone https://github.com/lordxmen2k/One-Person-Company.git\\
-cd One-Person-Company/code\\
-python3 -m unittest discover -s tests
-\end{quote}
-
-The test run should end \texttt{OK} with twelve tests; the stand-in runs with no account and no key.
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Draw the line at the site fence.} The agent's list: extract line items from drawings the operator has marked, draft the estimate from the operator's quantities and rate book, build the schedule, draft invoices and the variation log, draft replies. The operator's list: survey, measurement, the defect call, the signature, the price, and anything said about a permit or safety. Whether a task needs a licensed person is the board's rule, not the model's judgement; look it up rather than asking.
+\item \textbf{Write the rule before the CVs arrive.} Fix requirements, desirables and disqualifiers, and the order they are applied in. Which of the client's wishes is a requirement is the operator's judgement\idx{judgement}; a requirement invented after the stack is read is a post-hoc rule.
 
-\item \textbf{Put the qualifying party on the paper.} The name and licence number of the licensed human go on the quote, the contract, the permit application and the invoice. If the operator is the qualifying party, the calendar is the capacity constraint: the jobs the agent wins cannot exceed the site visits the licence holder can make.
+\item \textbf{Hand the agent the specification and require the evidence.}
 
-\item \textbf{Give the agent the measurements, never the measurement.} The operator measures; the agent takes the marked-up drawings, the rate book, the specification and the acceptance check, and returns estimate lines with the source of each quantity, an exception list of what it could not price, the verdict of the check and the cost. An estimate whose quantities came from a model reading a drawing is a guess the client is asked to sign.
+\handover{the specification, the rubric, the applications and the instruction that every score cites the text it came from}{a ranked list with the evidence for each score, the candidates the rubric cannot place, and a reason a rejected candidate could be told}
 
-\begin{judgement}
-The exception list is the product. A takeoff returning only lines looks complete and hides its assumptions; one returning the lines, the sources and the exceptions lets the operator price the risk in ten minutes. If the check cannot be written --- a second independent takeoff, or a comparison against the last job of the same type --- the estimate stays with the operator.
-\end{judgement}
+\item \textbf{Fix the human point.} The agent ranks; the person decides who is put forward; the file records who decided. Whether that decision belongs to the desk or to the client's hiring manager is a judgement call, and the contract should say which.
 
-\item \textbf{Keep the customer-facing sentence in your own hand.} The agent may draft a reply; the operator sends it. A tribunal considering a company's chatbot held the company responsible for the information on its website and rejected the argument that the chatbot was a separate entity answerable for its own actions \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. A sentence about a pipe, a permit or a price is the firm's promise whether it was typed or generated.
-
-\item \textbf{Record the variation before the work.} One ledger line\idx{provenance} per agent run, filed against the job number; one photograph before the work and one after; the variation in writing, dated and signed, before the extra work starts.
-
-\item \textbf{Price the job, not the drafting.} The office hours the agent returns are measurable; the money is not automatic. Price on the job and the liability\idx{liability}, and use the hours for capacity; a discount given because a machine drafted the quote is one the buyer did not ask for.
-\end{steps}
-
-\handover{the operator's measured quantities, the marked-up drawings, the rate book, the job schema and the acceptance check}{the estimate lines with a source for each quantity, the exception list of what could not be priced, the verdict of the check, the steps taken, the tokens and the cost in dollars}
+\item \textbf{Audit the outcome before the pool is closed}: for each requisition, the selection rate by group against the applicant pool\idx{adverse impact}. If the rates differ by a margin the job's requirements do not explain, stop, record it, and change the rule.
 
 \begin{reason}
-The trade's measurement is of the office, not the job. In the survey of 601 firms, 41 per cent used AI for everyday business tasks and 52 per cent of users saved three or more hours a week \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}; in the Census business survey, 1.7 per cent reported AI in the production of goods \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The first is self-reported; the second is by business function and honest about its don't-know column.
+The duty attaches to the decision, not to the model. The Commission's technical assistance treats an algorithmic decision-making tool as something an employer can assess for adverse impact in the same way as a more traditional selection procedure, and says a tool with an adverse impact on a protected group may make the employer liable. The limits: it is guidance rather than regulation, it sets no threshold, and the party that carries it is the one that makes the selection decision, which for a sole recruiter is the desk or its client. The measured 75 per cent dropout says the cheap version of the same tool has a cost on the other side of the ledger.
 \end{reason}
+
+\item \textbf{Decide the interview requirement by measuring the loss.} Keep the AI interview optional, or set the mandatory version against a voluntary one and count who disappears. The preprint's number is 75 per cent lost, concentrated among the most qualified.
+
+\item \textbf{Tell the candidate what reviewed them}, and where an audit is required, produce it from the records.
+
+\item \textbf{Keep the version and log every change}: model, prompt, rubric, date. A change of model is a change of the decision rule, and it is dated.
+
+\item \textbf{Price the placement before the tool}: hours worked against the fee, from the two printed cases, \$367 an hour at 60 hours and \$122 at 180.
+\end{steps}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Four tests, two of them counts:
+Five measurements, and one of them is a count of people:
 
 \begin{itemize}
-\item \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
-\item \textbf{Hours back, timed.} The ledger's timestamps for one named office task --- estimate, invoicing, chasing --- before and after. The survey's three hours a week is a self-report; yours is a number with a date on it.
-\item \textbf{Source coverage.} Ten lines from the last estimate: each has a measurement or a document the operator made. Ten of ten, or the estimate was priced on a guess.
-\item \textbf{Licence and promise coverage.} Every outgoing document carries the licence number and the qualifying party; zero customer messages sent by the agent; zero unrecorded variations.
+\item \textbf{Dropout at the gate}: applications started and completed, and the difference between the AI interview required and optional. A loss of 75 per cent is the number to fear, not to accept.
+\item \textbf{The adverse-impact record}: selection rate by group per requisition, with counts, recorded before the shortlist closes. The Commission asks whether this can be done as for traditional procedures; the file is the answer.
+\item \textbf{The explanation test}: for ten rejected candidates, the evidence and the rule stated without opening the model.
+\item \textbf{Yield}: interviews per hundred applications and offers per interview, against the previous quarter. The 8 per cent and the 17.5 to 20 percentage points are measurements at platforms, not a promise for a desk.
+\item \textbf{Fee per hour}: hours worked against the fee received, against the two printed cases.
 \end{itemize}
 
-The number that decides whether the recipe is worth keeping is the operator's back-office hours per week, from the ledger, against the previous quarter.
+The number that matters is the one the pool reports, not the one the shortlist reports: offers against applications, and the candidates lost at each gate.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The estimate arrives in an hour and the missing line is the one on site.} The takeoff is fluent, the quantities are plausible, and the item only the site would show has been priced at zero. What it costs: the margin on the job, and a variation the customer disputes. The correction: quantities and measurements stay with the operator; the agent's check is a comparison against the operator's own takeoff.
+\textbf{The shortlist grows and the pool shrinks.} What it costs: when the AI interview was a condition of applying, participation fell by about 75 per cent, concentrated among the most qualified; the candidates the tool scores best are the ones that leave, and a desk paid on placement depends on them. The correction: keep the interview optional, offer a human route, and count the loss at each gate before it is made mandatory.
 
-\textbf{A customer asks a question at six and the agent answers it.} The reply promises something about a permit, a leak or a price that the firm would not have promised. What it costs: the promise, the safety, the licence --- and the company answers for the words, not the tool that produced them \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. The correction: drafts only; the operator sends; nothing on permits, safety or price handled by the agent.
+\textbf{A rejected candidate asks how the decision was made and the file has a score with no rule.} What it costs: the adverse-impact theory of the Commission's technical assistance, and an audit that cannot be answered from records. The correction: rubric, evidence per score, version log. Do not assume the size exemption settles it: Colorado's 2026 bill puts disclosure duties on developers and deployers of automated decision-making technology in employment from 1 January 2027, and a firm that buys the tool may be a deployer.
 
-\textbf{The qualifying party is a name on the letterhead and not a person on the site.} The licence belongs to someone the firm cannot produce at the job when the inspector calls. What it costs: the licence and the right to trade. The correction: read the board's rule for the jurisdiction, write the qualifying party's supervisory role into the contract, and refuse the jobs the licence holder cannot attend.
+\textbf{The client believes the agent decides.} What it costs: a decision about a person attributed to software, and a dispute over who carries it. The correction: the contract says who decides and the notice says what the tool did; the desk ranks and advises, and a named person decides.
 
-\textbf{The office is faster and the week fills with estimates.} The three hours came back, the owner typed more quotes and billed the same amount; the price was set on a vendor case study of a named firm's 80 per cent faster takeoff. What it costs: the capacity the tool bought, and a fixed price set on someone else's arithmetic. The correction: the hours are capacity --- put them into the site work the licence holder is paid for, and price from the ledger's hours and the job's margin.
+\textbf{The two studies are quoted as one promise.} The pitch says AI interviewing lifts hires by 8 per cent and shortlists by 18 points. What it costs: a promise no desk can keep. The 8 per cent is writing assistance for candidates at one platform in 2023; the shortlist gain is a preprint of August 2026 at a different platform, with standard errors of 8.5 to 11.8 percentage points. The correction: quote each with its sample and its error, and never net them.
 \end{recipe}

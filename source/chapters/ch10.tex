@@ -1,86 +1,90 @@
-\chapter{Research: the part that must be read, and the part that may not}
+\chapter{The proposal that prices the judgement rather than the hours}
 \label{ch:10}
-\recipelead{A question that has to be settled against documents is the first work an agent does faster than the operator can; this recipe fixes what it may read and what stays the operator's.}
+\recipelead{The scope exists; the price has to cover the check, the liability and the answer that stands behind both, and it is not the hours the agent saved.}
 
 \begin{recipe}{The situation}
-The scope is written and the question is one of fact: some document, inspectable, settles it. This recipe is for that step, between the scope of Chapter~\ref{ch:08} and the draft of Chapter~\ref{ch:11}. It is not for the question of what a client wants, which an interview settles, and not for a search of the open web: a search returns whatever the index holds, and then there is no list against which a finding can be checked.
+The scope is signed and the proposal has to carry a number. This is not the recipe for winning the work (Chapter~\ref{ch:08}) or for writing the scope (Chapter~\ref{ch:09}). It is the recipe for the number and for the sentence that says what the number buys.
 
-An agent reads at a speed no person can match and the bill is per token, so the fortieth document costs very little. Anthropic reports that agents typically use about 4x more tokens than chat interactions and multi-agent systems about 15x, with token usage explaining 80 per cent of the variance in its own research evaluation \sref{How we built our multi-agent research system}{Anthropic, 2025}. The limit: this is a vendor's internal evaluation of its own product. It supports the pricing, not the reliability.
+What the number is not is a discount. Among law firms that adopted AI, 85 per cent of surveyed legal professionals report some adoption at their firm, and among adopters recorded billable time did not fall: utilisation ran 1.3 percentage points higher than comparable non-adopters, solo and small firms saw the biggest gains at more than 4 per cent over non-adopters, and adopters recorded billable activity across about 6 per cent more of their existing hourly matters \sref{2026 Legal Trends Report}{Clio, 2026}. That is Clio's own customer data, a difference-in-differences design the report itself calls observational, and utilisation is recorded time, a billing input rather than client value. It is still the best primary evidence that the buyer of agent-assisted work pays the same or more.
 
-\idx{long context} Reading more is not reading better. Accuracy over a long input follows a U-shape, highest for information at the start or the end and significantly degraded in the middle \sref{Lost in the Middle: How Language Models Use Long Contexts}{Liu et al., 2023}. On RULER, which tests thirteen tasks rather than a single needle, almost all models drop as the input lengthens, and of those claiming a context of 32K tokens or more only half hold satisfactory performance at 32K \sref{RULER: What's the Real Context Size of Your Long-Context Language Models?}{Hsieh et al., 2024}. NoLiMa removes the literal match between needle and haystack; with it removed, GPT-4o kept over 50 per cent of its base score at 128K while Gemini 2.0 Flash fell to 16.4 per cent \sref{NoLiMa: Long-Context Evaluation Beyond Literal Matching}{Modarressi et al., 2025}. The limits: 2023 to 2025 models, a smaller effect on later ones, and a comparison of two named models rather than a constant. The mechanism stands: a document in the middle of a packet has not been read because it is in the packet.
+The same signal appears where a price can be observed directly. In an incentive-compatible experiment with 1,025 participants, consumers were willing to pay \$0.47 on average for AI-designed games against \$0.37 for human-designed ones, a gap of 10.0 cents or 0.31 standard deviations, and disclosing which was which did not change it (a 6.8 cent premium in the blind arm against 6.0 cents disclosed, a difference the authors could not reject, p = 0.79) \sref{Creative destruction: Human-AI competition in an experimental market}{Conlon \& Schwardmann, 2026}. The amounts are small, the buyers are a laboratory consumer population, and the goods are digital and winner-take-most; the experiment says nothing about professional services. It does say that provenance is not a reason for a lower price.
 
-\begin{heldquote}{RULER, 2024}
-While these models all claim context sizes of 32K tokens or greater, only half of them can maintain satisfactory performance at the length of 32K.
-\end{heldquote}
+And at the point of purchase in freelance work, fixed-price budgets for AI-related postings were about 70 per cent higher overall and about 52 per cent higher after controlling for work subcategory and posting month, while posted hourly rates were only about 9 per cent higher and about 1.5 per cent after the same adjustment; among hired hourly contracts, hours worked in the first 90 days were about 41 per cent higher for AI-related work \sref{The Rebundling of Freelance Work in the AI Age}{Chin et al., 2026}. Those are asking prices rather than settled payments, the classification of AI-related mixes agent-assisted work with work about AI, and the authors are employed by OpenAI and Upwork. The pattern is the one to price against: the buyer does not get a discount; the buyer gets more of the work, bought per project.
 
-So the step is not “put the whole file in”. It is a \idx{research brief} with three fixed fields: the question; the findings, each carrying the claim, the source and the strength of the evidence; and the \idx{gap list} of what the supplied sources do not answer. Two rules come with the shape. A finding with no source is not a finding. An agent that reports no gaps has been asked too softly.
+This recipe is wrong when there is no scope to price, and wrong when the buyer is buying capacity rather than a result. In accounting, 95 per cent of 486 firms are using or exploring AI and 27 per cent of respondents are solo practitioners, but only one in five can point to a measurable return on the spend \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}. A market that buys time relief before margin is not one to sell capacity to.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The question, one sentence, written by the operator, with the quantity in it. “Does AI speed up developers” is not yet a question; “by how much, and in which population” is.
-\item The sources as a list of documents held as text: for each, the file name, the title, the issuer, the date and whether the full text is held.
-\item A working copy of the repository, which is Python and the standard library only. Python 3.11 or later is the whole installation.
-\item The four settings of Chapter~\ref{ch:02}: \texttt{OPC\_BASE\_URL}, \texttt{OPC\_MODEL} and \texttt{OPC\_API\_KEY} in the environment, and the prices in \texttt{config.py}. The local stand-in answers at \texttt{http://127.0.0.1:8099/v1/} without a key.
-\item A dollar cap. The shipped research task stops at three steps and 0.50 dollars, the cap checked before and after each call.
-\item A ledger file, append-only, one line per event: by default \texttt{\textasciitilde/opc-ledger.jsonl}.
-\item A standard for what counts as a source. The book's own \idx{source ledger} is the model: 209 sources, every title confirmed against the record itself, 186 fetched and confirmed directly and 23 read through a search engine's extraction where the host refused a scripted request. Of the 209, 180 are held as full text in the repository and 29 are not held, and for those nothing may be quoted. Nothing is cited from memory.
+\item The signed scope: the deliverables, the risk list, the estimate in days, and the acceptance check (Chapter~\ref{ch:09}).
+\item The ledger's cost of one unit and the hours the review took (Chapter~\ref{ch:03}). Inference is cents; the review is the cost that stays.
+\item The day rate the operator needs, written down, to compare with the realised rate rather than with a feeling.
+\item The revision allowance, decided before the price exists, and a liability position: what the firm will do if the check fails.
+\item One page for the proposal: what will exist, how the buyer will know, and what the price covers.
 \end{itemize}
-
-“Use the web” is a permission, not an ingredient.
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Write the question so that a document can answer it.} Name the quantity and the population, and write in one line what an answer would look like: a number, a date, a rule, a threshold. A question with no shape for its answer comes back as an essay, and an essay can only be checked by reading every word of it.
+\item \textbf{Do not build the price from the day rate times the days.} That arithmetic prices the hours the agent has removed, and the operator who uses it hands the saving to the buyer. The market's own numbers are per project: a fixed-price budget that ran about 52 per cent above comparable work, against an hourly rate about 1.5 per cent above \sref{The Rebundling of Freelance Work in the AI Age}{Chin et al., 2026}. Use the day rate as a floor to check the result, not as the formula that produces it.
 
-\item \textbf{Assemble the corpus and list it.} One line per document: file, title, issuer, date, held or not held. Put the paths in the context, not the titles. A document not held as text may be cited and summarised and may not be quoted, because its words could not be checked against the record.
+\item \textbf{Price the deliverable.} One price for the thing that will exist, taken from the scope. The buyer can compare it with other prices for the same thing; the buyer cannot compare a review hour.
 
-\item \textbf{Set the schema and the cap.} The agent is given the question, the list and the schema, and nothing else. The shipped prompt forbids any source that is not in the material it was given, which is a rule in the prompt rather than a rule the check can enforce.
-
-\item \textbf{Run} \texttt{research\_brief} \textbf{.} It is one function in \texttt{recipes.py}. It wraps the call in a task with three fields: a specification, which is the question and the list; a check; and a budget. It returns through \texttt{run\_task}, so what comes back is a dictionary: the result, the verdict of the check, whether the check passed, the number of steps and the receipt with tokens and dollars. The result is the brief, with three required keys: \texttt{question}, \texttt{findings} and \texttt{gaps}. Each finding has a claim, a source and a strength that the schema constrains to one of three words --- strong, weak or contested. The shipped check fails a brief missing a field and fails any finding whose source is empty; it cannot tell whether the source supports the claim, and it will pass a brief in which every claim cites the same document. The check is a floor.
-
-\item \textbf{Read the gap list first.}
-
-\begin{judgement}
-An empty gap list is a failed run, not a tidy result: the sources were chosen by the operator, so a question they fully answer is either trivial or was asked softly. Where the gaps are real they are written down and carried to the client conversation or to a second pass; they are not deleted because the deliverable looks thinner with them in.
-\end{judgement}
-
-\item \textbf{Mark the contested findings yourself.} Strength is a field, not a measurement. A finding marked contested is one the operator must resolve, or carry with both numbers, and the resolution is not something the agent can be asked for.
+\item \textbf{Price the judgement and the check as a named line.} The review is a fixed cost of the arrangement, not a variable one: the professional bodies require the licensed human to verify the output and supervise the agents, and in a firm of one the owner is the only supervisor \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. Put it in the proposal as its own item with its own days. A buyer who wants the price without the review is asking for the second revision the operator will not be paid for.
 
 \begin{reason}
-The place where the research for this book found the primary record plainly disagreeing with itself is the length of the capability frontier. The January 2026 Terminal-Bench paper reports frontier models and agents resolving less than 65 per cent of its 89 tasks \sref{Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces}{Merrill et al., 2026}, while the 2026 AI Index reports accuracy on Terminal-Bench 2.0 rising from 20 per cent in February 2025 to 77.3 per cent in early 2026 \sref{The 2026 AI Index Report}{Stanford HAI, 2026}. The Index series appears to mix two versions of the benchmark, so the figures neither agree nor contradict, and nobody can say which is right until the setups are compared. The operator can carry both numbers, with their definitions, or leave the claim out.
+The evidence that this is a fixed cost is structural rather than measured, and the structure is in three places. The professional rules make the human responsible for supervising the agents (Chapter~\ref{ch:13}). The client relationship, the judgement, the provenance and the liability cannot be held by an agent (Chapter~\ref{ch:04}). And the mix of real AI use is mostly a person working with the tool: 57 per cent augmentation against 43 per cent automation in the one supplier's usage data that was retrieved. None of those makes the review longer or shorter; they make it the one cost that does not fall when the fleet grows.
 \end{reason}
 
-\item \textbf{Pin the authority for every finding the deliverable will use.} For each one, open the record and write down whether the claim is in it. This \idx{contested claim} step is the part that may not be handed over: the agent can name the document a claim came from, and it cannot decide whether a study of sixteen developers is enough to carry a number into a client's memo.
+\item \textbf{Add the liability and the revision allowance.} The risk list from the scope names what can go wrong; the price carries what the firm will be. Insurance does not close the gap cleanly, because most policies do not mention AI and cover is ambiguous and priced as such, so a risk that is written down and not covered is a risk the fee has to absorb. The revision allowance is the second judgement call.
 
-\item \textbf{Append and pass it on.} The call writes \texttt{task.start}, \texttt{task.step}, \texttt{task.check} and \texttt{task.end} to the ledger, the last with the receipt. The brief, not the documents, is what Chapter~\ref{ch:11} is given.
+\begin{judgement}
+The revision allowance is the operator's call and it turns on one thing: how tight the check is. A deliverable with a check that returns pass or fail bounds the revisions, because there is a point at which the client either passes it or changes the scope. A deliverable whose check is the buyer's taste does not bound anything. Price the first with a number of rounds and the second only with a cap and a price per round beyond it.
+\end{judgement}
+
+\item \textbf{Choose the form, and know what tests it.} There are three forms a one-person firm can quote.
+
+\begin{itemize}
+\item Fixed fee\idx{fixed fee} per deliverable. It is the form the per-project evidence supports. The test is the realised rate: the fee divided by every hour the job consumed, including the review and the revisions. It passes when that number sits at or above the day rate the operator needs.
+\item Retainer\idx{retainer}. A fixed monthly fee for a stated number of deliverables. The test is the ledger's month: the hours the retainer consumed, the deliverables it produced, and whether unused capacity became free work.
+\item Success-bound\idx{success-bound fee}. A fee that moves with the outcome. The test is whether the outcome has a written definition the buyer will run, and whether the operator can put a number on the chance of it. Where a professional body sets rules on fees, those rules come before the form, and the agreement has to be in writing.
+\end{itemize}
+
+\item \textbf{Write the proposal in three sections.} What will exist at the end, from the scope's deliverables. How the buyer will know, from the acceptance check. What the price covers: the build, the review, the revision allowance, the record and the liability. Attach the scope rather than restating it.
+
+\item \textbf{Read the ledger back when the job closes.} Take the rows for the job and compute the realised rate\idx{realised rate}: the fee divided by the hours the ledger recorded, including review and revisions that were not billed. The repository's \texttt{cost\_of} sums a job's cost rows and \texttt{ledger\_entries} returns them, so the arithmetic has a source.
+
+\item \textbf{Record the price decision in the ledger.} One line per proposal: fee, days quoted, allowance, and whether it was accepted.
 \end{steps}
 
-\handover{the question, the list of documents held as text, and the schema}{the brief --- question, findings with claim, source and strength, and the gaps --- with the verdict of the check, the steps, the tokens and the dollars}
-
-\vspace{2pt}
-\codeinput{recipes_research}{Research: every finding carries its source, and the gaps are listed. From \texttt{code/recipes.py}.}
+\handover{the ledger rows for one completed job and the fee invoiced}{the realised fee per hour, the hours spent in review, the hours spent outside the deliverables, and the revision count against the allowance}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 \begin{itemize}
-\item Every finding has a source: findings with an empty source must be zero and the run's \texttt{passed} must be true.
-\item The gap list is non-empty. A brief with no gaps is returned with a harder question or delivered to nobody.
-\item A sample of findings traces to the held text. Take five findings, or one in ten, and locate the sentence in the file. If one cannot be located, the finding is deleted before the deliverable is written. This is the test the code does not run, and it decides whether the brief is evidence.
-\item Every source string in the brief appears in the corpus that was supplied, and the question field matches the question asked. A source you did not supply is a failure even when the citation is real.
-\item The ledger carries the task lines, the passed flag, the number of steps and a cost within the cap.
+\item The invoice was paid without a scope change and without a discount.
+\item The proposal carried the review as its own line, in days, and the buyer accepted it.
+\item The realised rate is at or above the day rate the operator needs, measured from the ledger rather than from the invoice.
+\item The revisions stay inside the allowance. A job that needed more is a scope or a check that failed, not a price that should have been higher.
 \end{itemize}
 
-The number to fix at this stage is the trace rate: of five sampled findings, five must be findable in a document the repository holds.
+The check the buyer reads is the evidence:
+
+\begin{heldquote}{Anthropic, 2026}
+“All tests pass” on its own tells you very little, and reading the output is faster than rerunning the check yourself.
+\end{heldquote}
+
+The number to watch is the realised rate after unpaid review. It is the fee divided by all the hours, not the fee divided by the hours that were billed. A one-person firm can quote a good day rate and still work for less than half of it; the realised rate is the only number that says whether the year is solvent.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The source exists and does not say it.} The source field points at a real paper and the sentence is not in it: the number came from a summary, or from another paper that cites it. What it costs: the number reaches a client, and the first thing a careful client does is look. The correction: trace the finding to the held text; if it is not there, delete it; if the question is re-run, hand over the passage rather than the document and ask for the sentence.
+\textbf{The price was built from hours.} The symptom is a proposal whose number looks like a wage: the agent did the work in an hour and the quote says two. What it costs: the operator has sold the time the tool saved, at the unit the market already posts a project premium for, 52 per cent against 1.5 per cent on the hour. The correction: price the deliverable and use the day rate as a floor.
 
-\textbf{The gap list comes back empty.} The brief is orderly, every finding is strong and nothing is missing. What it costs: you have been told what you asked, and the question the client will actually ask is in the gap list that was never written. The correction: ask the negative question explicitly --- what do these sources not establish about this --- and split a large question into three. One gap is the minimum, and the operator writes it down even when the agent did not.
+\textbf{The review was not priced.} The job closes at a good fee and the month's realised rate is below the floor, because the revisions and the checking came out of the margin. The review cost is real: it is the fixed cost of the arrangement (Chapter~\ref{ch:13}), and it does not shrink when the fleet grows. The correction: a named review line, a revision allowance and a cap.
 
-\textbf{A source that was never supplied.} The title is one you do not recognise, the number is in no file you gave, or the citation is slightly wrong about an author or a date. What it costs: a citation that does not survive checking makes every other reference in the brief suspect, and in litigation counsel have been sanctioned for exactly this \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023), No. 1:22-cv-01461-PKC, Document 54 (Opinion and Order on Sanctions)}{S.D.N.Y., 2023}. The correction: the prompt forbids sources outside the material, and the operator checks every source string against the corpus list, which the check does not do.
+\textbf{The buyer asks for the discount for AI.} The symptom is a client who says the agent did the work, so the invoice should be smaller. What it costs: the position on every future invoice. The correction is the check and the record rather than a concession: the firm sold a reviewed answer, and the measured buyers paid the same or more for one.
 
-\textbf{The middle of a long document was never read.} An answer contradicts a passage further in; a finding matches an abstract and not the body. What it costs: a confident brief built on a summary, and a re-run. The correction: hand over the section, not the document, put the question at the front of what is handed over, and repeat it at the end.
+\textbf{The success-bound fee has no outcome.} There is a percentage, no written definition of the outcome, and no check the buyer will run. What it costs: the operator carries an outcome nobody can measure, which is not a fee but a gamble. The correction: an outcome the buyer can run, the probability written down, or the fixed fee.
+
+\textbf{The retainer became a queue.} A monthly fee for a stated number of deliverables drifts into unlimited requests, and the ledger shows more hours than the fee was built for. What it costs: the margin, silently. The correction: deliverables per month, an allowance, and a price per item beyond it.
 \end{recipe}

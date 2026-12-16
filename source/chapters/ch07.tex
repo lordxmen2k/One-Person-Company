@@ -1,85 +1,128 @@
-\chapter{Finding work you can win alone}
+\chapter{Choose your engine}
 \label{ch:07}
-\recipelead{With the skills and no client, the first sale is a wager on which work one operator can deliver once the checks, the review and the liability are counted.}
+\recipelead{The first bill arrives before the first client: four ways to buy inference, the floor and the ceiling of each account, and the two commands that show which engine you are on.}
 
 \begin{recipe}{The situation}
-You have the skills and no client. The decision is not what you can do but what you can be paid for and checked on. This is not the recipe for choosing a trade (Part III) or for pricing the proposal (Chapter~\ref{ch:09}); it is for the operator whose work is good enough to sell and who has decided that the problem is demand. It is wrong when the buyer cannot yet be named.
+Every recipe in this part ends at the same place: a request to a model and a receipt for what it cost. The request is the book's; the engine that answers it is a setting, and this is the recipe for the setting. Not what a unit costs (Chapter~\ref{ch:02}), nor how it is recorded (Chapter~\ref{ch:03}), but the decision between them --- whose account the call goes to, what that account asks before it will open, and what the same work costs on a machine in the room.
 
-Two measurements frame the situation, and both cut against the story that a single operator with agents is the leading edge. In a nationally representative survey, overall AI use hovered between 17 and 20 per cent from December 2025 to May 2026; less than 20 per cent of firms with four or fewer employees reported using AI, against 37 per cent of firms with 250 or more \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The adoption gradient\idx{adoption gradient} runs against the small firm: at the end of 2026 the one-person-with-agents business is the least common form of AI adoption in the economy, so the opportunity is real, unproven and not yet crowded. The survey is business-level self-report.
+There are four choices in three kinds. An account at OpenAI, at Anthropic or at Google charges per token at a published list price. A local install of an open-weight model charges nothing per token and everything for the hardware. The repository carries a profile for each, priced from the providers' own pages on 15 December 2026, and moving between them is one environment variable\idx{engine profile}.
 
-The trades show where the buyer sits. Among 601 US construction and design businesses, 41 per cent reported using AI for everyday business tasks, and 52 per cent of those users said they saved three or more hours a week; 1.7 per cent reported AI in the production of goods \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}. The tool is in the office, buying hours back; the licence, the safety and the hands stay on the job. 
-
-What can be sold is set by a second measurement: about 15 per cent of all worker tasks in the United States could be completed significantly faster at the same quality with a large language model, rising to between 47 and 56 per cent once software and tooling built on the models are included \sref{GPTs are GPTs}{arXiv:2303.10130, 2023}. The gap between those two numbers is the business. Anthropic's classification of its own conversations puts 57 per cent in augmentation\idx{augmentation} and 43 per cent in automation \sref{The Anthropic Economic Index}{Anthropic, 2025} --- the supplier's categories over the supplier's product, from the February 2025 report. The larger documented share of use is a person working with the tool, and that is the half a one-person firm is shaped to sell.
-
-The recipe is wrong when the buyer's problem needs a signature, a licence or an insurance pool the operator does not have (Chapter~\ref{ch:05}), or when the buyer cannot say what a correct result would look like.
+The recipe is wrong in two directions: choosing an engine by a leaderboard rather than by a bill, which nothing in this book is priced against; and choosing the local path to save money at one person's volumes, which the last step shows it does not.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item Three candidate buyer types, each named by trade and function rather than by size. Small businesses is not a buyer; the office of a two-van electrical contractor, buying the quote pack and the invoicing, is.
-\item For each candidate, the recurring problem in the buyer's own words and the check the buyer would run on the result. A buyer who says they would know it when they see it has not supplied a check.
-\item The cost of one unit of the work, read from the ledger: what the run cost in tokens and dollars, and how long the review took (Chapter~\ref{ch:03}). The repository returns the cost with each result, so this is read rather than estimated.
-\item The repository, a model endpoint or the local stand-in (Chapter~\ref{ch:02}), a ledger file, and one working day. No money if the stand-in is used.
+\item A shell, Python 3 and the repository. The command line\idx{command line} is \texttt{code/opc.py} and it runs on the standard library alone.
+\item The worked job, so that the commands have something to send: \texttt{examples/larkspur/brief.txt}, a nine-person practice's request for a one-page AI policy (Chapter~\ref{ch:09}).
+\item A ledger file, chosen once and used by every recipe: \texttt{export OPC\_LEDGER=examples/larkspur/ledger.jsonl}.
+\item The monthly number, decided before an account is opened. The three intensities and their arithmetic are the first table below.
+\item One way to pay: an OpenAI account, an Anthropic account, a Google AI Studio account, or a machine that can hold the weights.
+\item The key\idx{API key}, in the environment and never in a file. The repository reads \texttt{OPC\_API\_KEY} first and then the provider's own variable, \texttt{ANTHROPIC\_API\_KEY} or \texttt{OPENAI\_API\_KEY}, so a key that works in the shell works here.
+\item The date the prices were read: every row in \texttt{code/profiles.py} carries the day it was taken, because a price is a fact with an expiry.
 \end{itemize}
-
-Three kinds of work are not a market here. A sole bookkeeper cannot sign an audit opinion or an attestation at all: that requires a certified public accountant licence, firm registration and, in many states, peer review \sref{AS 1000, General Responsibilities of the Auditor}{PCAOB, 2024}. The other two are commercial: a problem that occurs once is not a market, and a price that leaves the review unpaid is not an offer.
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Write the list of work you can be checked on.} Not the work you can do. For each of three candidate services, write one sentence a buyer would recognise and the check you would hand the buyer. If no check can be written, the service is not yet sellable.
+\item \textbf{Price the month before opening an account.} Three intensities, each a token count for a month, at the list rates of 15 December 2026 \sref{Claude API pricing}{Anthropic, 2026} \sref{Gemini Developer API pricing}{Google, 2026}:
 
-\item \textbf{Choose three buyer types where the tool is already in use.} The office of a trades firm; a small law firm, where 85 per cent of surveyed legal professionals report some AI adoption at their firm \sref{2026 Legal Trends Report}{Clio, 2026}; a bookkeeping practice, where 95 per cent of 486 firms are using or exploring AI and 27 per cent of respondents are solo practitioners \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}. These are self-reports from platform user bases, so they size interest, not demand.
+\begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}p{1.35in}>{\RaggedRight\arraybackslash}p{1.0in}r>{\RaggedRight\arraybackslash}p{1.45in}@{}}
+\toprule
+\textbf{Intensity} & \textbf{Tokens a month} & \textbf{Claude Sonnet 5.5} & \textbf{All in, a month} \\
+\midrule
+A: light, two clients & 2M in, 0.5M out & \$9.00 & \$6.75 to \$10.09 \\
+B: busy, five clients & 10M in, 3M out & \$50.00 & \$81.39 to \$93.89 \\
+C: one agent, full time & 50M in, 15M out & \$250.00 & \$294.95 to \$607.45 \\
+\bottomrule
+\end{tabularx}
 
-\item \textbf{Score each candidate on four tests.} Recurrence: does the problem return monthly or more often. Checkability: can the buyer run the check rather than merely read the result. Consequence: is being wrong expensive and recoverable, rather than dangerous. Margin: does the price cover the review. Drop any that fails checkability or consequence.
+The middle column is the token bill alone. Gemini 4 Hydrogen is three quarters of that rate at every volume --- \$1.50 in and \$7.50 out against \$2.00 and \$10.00 --- so the low end of the last column is the same month on Hydrogen\idx{inference price}. The high end adds the tools the loop needs: tracing at \$29 a month, a sandbox at \$10.89 for a hundred hours and a secret store at \$4.00 for ten secrets, and at the third intensity \$45.00 of tracing overage and \$54.45 of sandbox time. That third range runs from Hydrogen at \$294.95 to Claude Opus 5.5 or Gemini 4 Carbon at \$607.45, each \$500.00 on tokens alone.
 
-\item \textbf{Triage the agent work against the frontier.} For each candidate, decide whether the work inside it sits inside or outside what the model does at the quality the buyer needs, and write the check that will tell you. This is the judgement call of the recipe.
+\item \textbf{Read the floor and the ceiling of each account.} The floor is what the provider asks before the first token, the ceiling what it allows before the account stops.
 
-\begin{judgement}
-Whether a buyer is worth a first bid turns on two measurements the operator can take: how often the problem comes back, and whether the buyer can run the check without hiring someone to interpret the answer. The largest market is not the test. The buyer who can already tell a right answer from a wrong one is the test, because that is the buyer who pays for the check rather than for the hours.
-\end{judgement}
+\begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}p{0.8in}>{\RaggedRight\arraybackslash}X>{\RaggedRight\arraybackslash}p{1.95in}@{}}
+\toprule
+\textbf{Account} & \textbf{The floor} & \textbf{The ceiling} \\
+\midrule
+OpenAI & a no-card Free tier with a \$100 a month usage limit, in an allowed geography & Build at \$5, Launch at \$100, Grow at \$500 of total credit purchases, opening \$500, \$5,000 and \$200,000 a month \\
+Anthropic & no free tier and no self-serve trial; the minimum purchase is \$5 & Start \$500, Build \$1,000, Scale \$200,000 a month, enforced \\
+Google & a free tier on Gemini 4 Hydrogen, 3.8 Flash and 3.5 Flash-Lite; not on Carbon or Neon & prepaid tiers at \$5, \$100 and \$1,000 of balance \\
+\bottomrule
+\end{tabularx}
+
+Read the small print \sref{Rate limits}{OpenAI, 2026} \sref{Claude API pricing}{Anthropic, 2026} \sref{Gemini Developer API pricing}{Google, 2026}. OpenAI puts the \$100 under a column headed usage limits and does not say whether it resets; a ChatGPT Pro or Business subscription can separately claim \$20 to \$500 a month of API credits, which expire at the end of the billing cycle \sref{API credits for ChatGPT subscribers}{OpenAI, 2026}. Anthropic's ceiling is enforced: the account returns HTTP 429 with the error code \texttt{enforced\_spend\_limit\_reached} and no retry-after, so a client's automatic retry will not save a job that reaches it. Google's free tier misses the two dearer models, and on 3.8 Flash and 3.5 Flash-Lite the pricing page marks content as used to improve the provider's products; Gemini 4 Argon was routed to Carbon on 15 December 2026 \sref{What's new in Gemini 4 Argon}{Google, 2026}.
 
 \begin{reason}
-The frontier is jagged and the average is not a plan. Among 758 consultants, subjects using GPT-4 completed 12.2 per cent more tasks and 25.1 per cent faster with better quality on eighteen realistic tasks inside the model's capability frontier\idx{capability frontier}, and were 19 per cent less likely to be correct on one complex managerial task chosen to sit outside it \sref{Navigating the Jagged Technological Frontier}{Dell'Acqua et al., 2026}. The limit: one firm's consulting tasks on one model, and a single outside-frontier task. You cannot tell from the difficulty of a task which side of the line it is on, so the bid must carry a task-level test.
+Every figure above is a list price the provider published on 15 December 2026, printed in \texttt{code/profiles.py} with that date. The monthly totals are token arithmetic, not a forecast: they exclude tax, support plans and the operator's own hours.
 \end{reason}
 
-\item \textbf{Write the buyer's check in one sentence, in the buyer's words, and read it back.} If the buyer corrects it, the correction is the acceptance check\idx{acceptance check} and it goes into the scope (Chapter~\ref{ch:08}). A check the buyer will not state now is a dispute at the invoice.
+\item \textbf{Rehearse for nothing.} Before there is an account, run \texttt{python3 code/opc.py --offline check}. It replies \texttt{ready} and prices the call at \$0.0000. The stand-in answers in the same wire format, so the artifact a recipe checks, the verdict and the ledger lines are what a paid run produces; only the receipt differs. A recipe that will not pass offline will not pass for a key.
 
-\item \textbf{Price one bounded deliverable, not a service.} One deliverable, one recurrence of the problem, one price that includes the review. The build-up is in Chapter~\ref{ch:09}; the rule here is that the first engagement must be small enough to survive being wrong, because work outside the frontier is 19 per cent less likely to be correct.
+\item \textbf{Get the key into the shell, not into the repository.} The provider's own instruction is plain:
 
-\item \textbf{Run one unit of the work yourself and read the cost line.} Put a sample of the deliverable through the repository's review recipe, then open the ledger and read what the run cost in tokens and dollars. That is the inference line of the price, small next to the hours the review takes.
-
-\item \textbf{Log the shortlist.} One line per candidate, with the check and the side of the frontier you put it on.
+\begin{heldquote}{OpenAI, 2026}
+You should expose your keys to your application using environment variables or secret management service, so that you don't need to hard-code them in your codebase.
+\end{heldquote}
 
 \begin{quote}\small\ttfamily
-python3 -c "from agentkit import Ledger; from config import LEDGER; \\
-print(Ledger(LEDGER).append('market', buyer='trades', side='inside'))"
+export OPC\_PROFILE=anthropic-sonnet\\
+export OPC\_API\_KEY=...
 \end{quote}
+
+The client reads the key from the environment when it is built, never from a file in the repository; OpenAI's table puts a project key on development work and a service account on an application or scheduled job with its own lifecycle \sref{API keys and service accounts}{OpenAI, 2026}. The one place a key can still leak is a transcript pasted into a document, which is why every transcript in this book was made against the stand-in.
+
+\item \textbf{Point at the engine and read the settings.} Run \texttt{python3 code/opc.py setup}.
+
+\sampleinput{engine-setup}{The engines the repository prices, and the four settings that pick one. \texttt{opc.py setup}, as it came out; the ledger path is the one exported above.}
+
+Four lines to read: \texttt{profile}, the name to export; \texttt{api key}, which says \texttt{set} when the environment holds one; \texttt{prices}, with the date it was taken; and \texttt{ledger}, the file the next run is recorded in. The table above it is the whole engine menu, and its \texttt{style} column is the shape of the request the client sends.
+
+\item \textbf{Make one call and read the receipt.} Choose a profile, then run \texttt{python3 code/opc.py check} with it. The command is shown twice below: once on the stand-in, which is free, and once with an engine selected, which prices the same 180 tokens at that engine's published rate.
+
+\sampleinput{engine-check}{One call, twice: on the stand-in, and the same 180 tokens priced at Anthropic's list rate for 15 December 2026.}
+
+The arithmetic is the whole of it: 120 tokens in at \$2.00 per million is \$0.00024 and 60 tokens out at \$10.00 per million is \$0.00060, so the call costs \$0.00084 and the receipt, printing four places, shows \$0.0008. One call is too small to print a monthly number, but it is the cheapest test that the address, the key, the request shape and the price row agree. Changing \texttt{OPC\_PROFILE} re-runs the same command against the same artifact at another rate: the engine is a setting, not an architecture.
+
+\item \textbf{Do the two checks that move the bill more than the engine does.} Caching\idx{prompt cache} and batching move the bill further than the engine does. Cached input is a tenth of the uncached rate at OpenAI \sref{GPT-6 Luna}{OpenAI, 2026}. One worked example from Anthropic's page: a 100,000-token prompt sent 50 times in an hour is 5 million input tokens at \$2.00 per million, \$10.00, if nothing is cached; with a one-hour cache the write is 100,000 tokens at \$4.00 per million, \$0.40, and the 50 reads are 5 million at \$0.10 per million, \$0.50, so \$0.90, ninety-one per cent less \sref{Claude API pricing}{Anthropic, 2026}. Batching halves it again --- 50 per cent of standard on OpenAI's batch and flex tiers, a 50 per cent discount on input and output at Anthropic, whose page says the two discounts can be combined --- so the hour that cost \$10.00 uncached costs about \$0.45 cached and batched.
+
+\item \textbf{Install the local path, if the box can hold it.} Ollama's download page installs with a line that pipes a script from the site into a shell, which is a decision about trusting the publisher before it is a command:
+
+\begin{heldquote}{Ollama, 2026}
+curl -fsSL https://ollama.com/install.sh | sh
+\end{heldquote}
+
+Then \texttt{ollama run gpt-oss:120b}, or \texttt{gpt-oss:20b} on a smaller machine. The card gives the floors: gpt-oss-120b, 117 billion parameters with 5.1 billion active, fits a single 80GB GPU; gpt-oss-20b, 21 billion with 3.6 billion active, runs within 16GB of memory; both are Apache 2.0 and both need the harmony response format, without which the card says they will not work correctly \sref{openai/gpt-oss-120b model card}{OpenAI, 2025}. The repository's local rows point the client at \texttt{http://127.0.0.1:11434/v1/} and price a token at zero \sref{Download Ollama}{Ollama, 2026}. A machine below 16GB does not have this path.
+
+\begin{judgement}
+Local inference at a one-person firm's volumes is not a saving; it is a constraint taken on for a reason. Three reasons hold: the client's data may not leave the building, the work has to run with no network, or the operator is learning the machine before trusting it with a paid job. Where none of the three is true, the API is cheaper by the factor in the next step and somebody else owns the GPU. It turns on the contract and the building's network, not the price list.
+\end{judgement}
+
+\item \textbf{Compare the rent to the API.} What is verified is the rent: an RTX 5090 at \$1.89 an hour and an H100 80GB at \$5.89 an hour \sref{GPU Cloud Pricing}{RunPod, 2026}. At 176 hours a month --- eight hours on each of 22 working days --- that is \$332.64 and \$1,036.64 against \$50.00 for Claude Sonnet 5.5 at the busy intensity: 6.7 times and 20.7 times dearer than the API for the same month. NVIDIA's page gives the DGX Spark 128GB of unified memory, in 64GB or 128GB configurations, and Apple's the Mac Studio from 36GB to 512GB, and neither page carried a price in the text fetched for this book \sref{NVIDIA DGX Spark product page}{NVIDIA, 2026} \sref{Apple Mac Studio product page}{Apple, 2026}; so no purchase price is printed and no break-even claimed. At \$50.00 a month the API spends \$600.00 a year, and the years a machine takes to pay for itself are its price divided by that \$600.00 --- the reader's own quote.
 \end{steps}
 
-\handover{the buyer type, the recurring problem in the buyer's own words, and the check the buyer would run}{a ranked shortlist scored on recurrence, checkability, consequence and margin, with one sentence naming the deliverable and one naming the check}
+\handover{the monthly token count for the intensity the firm is at, the account's floor and ceiling, and whether the client's data may leave the building}{one profile exported in the shell, a key in the environment, a receipt that prints on the first call, and the monthly number written down before any work is sent to it}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 \begin{itemize}
-\item One buyer type is named, one recurring problem, one check, one price. If the shortlist needs a slide, the market is not chosen yet.
-\item The buyer has repeated the check back in writing, and it is the check the operator would run in review. The first engagement has a date and a deliverable that exists at the end of it.
-\item The price covers the estimate in days plus the review, and the operator can point to the ledger line that shows the cost of one unit.
-\item The first deliverable was paid for, and the buyer raised the next recurrence before the invoice was due.
-\item The gain did not have to be given away: among law firms that adopted AI, recorded billable time did not fall and solo and small firms gained more than 4 per cent over comparable non-adopters \sref{2026 Legal Trends Report}{Clio, 2026}; on four simulated legal-analysis tasks, GPT-4 cut time by 24.1, 32.1, 21.1 and 11.8 per cent while quality moved by 0.17, 0.24, 0.07 and minus 0.07 on a four-point scale \sref{Lawyering in the Age of Artificial Intelligence}{Choi, Monahan \& Schwarcz, 2024}. The first is the firm's own customer data, labelled observational; the second used law students.
+\item \texttt{check} replies \texttt{ready} and prints a receipt whose dollars are the list price on the count: 120 tokens in and 60 out on the Sonnet row is \$0.0008, which is \$0.00024 plus \$0.00060.
+\item \texttt{setup} shows the profile that is actually set, the word \texttt{set} on the key line, and a price line that carries its date. A price line with an old date is a warning, not a setting.
+\item \texttt{git grep} for the first characters of the key finds nothing, and \texttt{git status} shows no file containing it. The key is in exactly one place: the shell that exported it.
+\item A spending limit is set in the provider's console and its amount is written beside the monthly number. An account with no cap has a ceiling set by the provider, not by the owner.
+\item Three records agree and the design checks have numbers: \texttt{python3 code/opc.py cost} sums the ledger's \texttt{cost\_usd}, the receipt prints what one call cost, the provider's console shows the same total to the cent, the repeated prompt is cached at about \$0.90 an hour instead of \$10.00, and the overnight work is batched at half again.
 \end{itemize}
 
-The number to fix is the count of candidates that survive all four tests; a shortlist of three that produces one is normal.
+The number to watch is the monthly bill against the fee the work earned. At the busy intensity it is \$50.00, or \$81.39 with the tools, which against one fixed-price engagement (Chapter~\ref{ch:10}) is a line in the proposal rather than a risk to the firm. At the full-time intensity it is \$294.95 to \$607.45, which is a salary, and should be read as one.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The bid is the lowest and the buyer still says no.} This is the signature of competing on price with a firm. The operator matches the firm's number on the same deliverable, then discovers the review did not shrink because the firm had staff to spread it over. What it costs: the margin on the job and the price expectation on the next one. The correction is to change the unit rather than cut deeper: sell a bounded deliverable with a check attached, and let the firm's bid be for the unbounded version.
+\textbf{The first call fails with a 404, or a body the client cannot parse.} The request shape does not match the endpoint: the chat-completions shape sent to the Messages address, or the other way round. What it costs: the time to notice that it is not the key. The correction: read the \texttt{style} column in \texttt{setup} --- \texttt{openai} for OpenAI and Ollama, \texttt{anthropic} for Anthropic; Google's three rows are priced but not wired, and the command says so.
 
-\textbf{The plan names models and no buyer.} The shortlist is a list of tools and a hoped-for market, which is where Chapter~\ref{ch:01} opened. What it costs: months spent choosing models at a dollar an hour while income stays at zero. The correction: stop the tool list, return to step 3, and buy nothing until one buyer type has a check.
+\textbf{The key is in a file that was committed.} The symptom is a warning from the provider, or a bill for calls the owner did not make. What it costs: the account, until the key is rotated. The correction: rotate it in the provider's console, put it in the environment, and keep it out of transcripts.
 
-\textbf{The buyer asks for a discount because the agent did the work.} What it costs: the hours the operator has just been told are not worth paying for, and every invoice after. The correction is not a discount but the check and the record (Chapters~\ref{ch:08} and \ref{ch:13}): the price is for the answer, the review and the liability. The measured direction of the market is the other way, and Chapter~\ref{ch:09} sets it out.
+\textbf{The account stops in the middle of a job.} Anthropic's hard cap returns HTTP 429 with no retry-after, so the client's retry loop fails at once and a job that was half done stays half done. What it costs: the run, and the client waiting. The correction: raise the cap in the console before the deadline rather than after the stop, and keep the monthly ceiling beside the price per token, because the ceiling is the number that stops the firm.
 
-\textbf{The wager is on work outside the frontier.} The symptom is a first deliverable that needed rewriting, or a buyer who found the error first. What it costs: the first client, and the reference that would have produced the second. The correction: for that task, write a check the buyer can run; if none can be written, move the task back across the line and sell the part that can be checked.
+\textbf{The free tier was not what it looked like.} OpenAI's page does not say whether its \$100 resets; Google's free tier misses the two dearer models and marks content as used to improve products on two of the three. What it costs: a job running on a model the work was not priced on, or a conversation about a client's data before the client starts one. The correction: read the page on the day the account is opened, put a prepaid balance behind the work that matters, and set the cap.
 
-\textbf{The wrong half is sold.} The proposal promises the automation half, the buyer's check is a formality, and the work arrives with nobody in it. The documented share of automation is the smaller share, 43 per cent, and in the trades production is the 1.7 per cent. What it costs: a deliverable nobody will sign. The correction: sell the reviewed deliverable --- the augmentation half --- and let the automation be what the buyer discovers afterwards.
+\textbf{The local model does not fit.} The symptom is a model that loads and then swaps to disk, or a load that fails outright. What it costs: an evening, and the belief that the local path is unusable. The correction: 20 billion parameters within 16GB, 120 billion on one 80GB GPU; a box below the floor runs the smaller card or rents the GPU by the hour.
 \end{recipe}

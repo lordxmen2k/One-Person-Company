@@ -1,25 +1,26 @@
-\chapter{Software}
+\chapter{Accounting and bookkeeping}
 \label{ch:20}
-\recipelead{Code is the trade where the check can be run by a machine, which makes it the best place to start and the easiest place to accept work that fails its own test.}
+\recipelead{Bookkeeping is the trade where the output is checked by arithmetic and relied on by a tax authority; the recipe separates the ledger work an agent may do from the position a licensed human must sign.}
 
 \begin{recipe}{The situation}
-A one-person software business sells a product or a patch, and the work arrives as a specification and leaves as a diff. Of all the trades in this part, code is the one where acceptance can be executed: a test fails before the change and passes after it, and no other trade has a check that cheap. That is the opportunity, and it is where the evidence contradicts the feeling.
+A one-person bookkeeping or accounting practice runs a monthly close, a set of management accounts, a payroll and a tax return for businesses too small to have a finance function. The first three are largely extraction and categorisation, which an agent does well; the last is a position taken on a client’s facts, and it carries a signature. This recipe is for a practice of one that prepares and reviews. It is not the recipe for signing an audit opinion: that needs an accountant’s licence, firm registration and, in many states, peer review, and a sole bookkeeper cannot sign one at all.
 
-In a randomised controlled trial, 16 experienced open-source developers completed 246 tasks in mature projects where they averaged five years of prior work; each task was randomly assigned to allow or disallow early-2025 AI tools. Before starting, they forecast that AI would cut completion time by 24 per cent; afterwards they estimated a 20 per cent cut; in fact allowing AI increased completion time by 19 per cent \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{METR, 2025}. The caution is the design: sixteen developers, repositories they knew well, and a February to June 2025 tool frontier of Cursor Pro and Claude 3.5 and 3.7 Sonnet. Do not generalise it to greenfield work or to 2026 agents.
+The adoption survey is one study. The State of AI in Accounting \& Bookkeeping 2026 surveyed 486 accounting and bookkeeping professionals across North America, 27 per cent of them solo practitioners, and found 95 per cent using or exploring AI and only one in five able to point to a measurable return on the investment; 90 per cent had no written AI policy \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}. The respondents were self-selected from one platform’s user base and the return is a self-assessment, not an audited outcome.
 
-Where the boundary lies is not visible in advance. Among 758 consultants, work inside the model’s capability frontier\idx{capability frontier} completed 12.2 per cent more tasks and 25.1 per cent faster with better quality, and on tasks selected to sit outside the frontier, consultants using the model were 19 per cent less likely to be correct \sref{Navigating the Jagged Technological Frontier: Field Experimental Evidence}{Dell’Acqua et al., 2026}. The caution: consulting tasks at one firm, atypically skilled subjects, and a boundary the authors chose. What transfers to a one-person software business is the sorting, not the percentages.
+The larger numbers in circulation are asserted rather than measured. A report dated June 2025 from CPA.com, a subsidiary of the American Institute of CPAs, states that some firms report over 80 per cent automation of individual return preparation and that vendors report time savings between 30 and 70 per cent. The report says of itself that it synthesises a symposium and vendor and practitioner interviews: these are claims reproduced inside a professional-body report, not measured outcomes, and they are not the same kind of number as the survey’s one in five.
 
-The benchmarks say the same thing with dates attached. SWE-bench Verified is a 500-task, human-filtered subset of an original set in which more than two thirds of samples were flagged by OpenAI’s own annotators \sref{Introducing SWE-bench Verified}{OpenAI, 2024}; in the 2026 AI Index leaderboard snapshot of February 2026, the best models cluster in the low-to-mid 70s, led by Claude 4.5 Opus with high reasoning at about 76.8 per cent, across runs that use one fixed scaffold \sref{The 2026 AI Index Report}{Stanford HAI, 2026}. Terminal-Bench 2.0, 89 tasks in real terminal environments, was resolved by frontier agents at under 65 per cent at publication, with smaller models near 15 per cent \sref{Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces}{Merrill et al., 2026}; the AI Index reports 77.3 per cent for early 2026, which does not agree. In a simulated small software company, the best agent completed 30 per cent of tasks autonomously \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}.
+What breaks the general recipe here is that the output is relied on by a third party --- a tax authority, a lender, a buyer doing diligence. A wrong entry is an assessment, not a bad draft. The client’s own duty is separate and is often misread: in the United Kingdom a small company is exempt from having its accounts audited, not from producing them, and the audit exemption\idx{audit exemption} in s.477 remains subject to the members’ right to require an audit \sref{Companies Act 2006, section 477 (Small companies: conditions for exemption from audit)}{UK Parliament, 2006}. The exemption is the client’s; the accounts are still made, and the firm that made them answers for how.
 
-The method follows from those numbers. The frameworks’ own advice is to find the simplest solution possible and increase complexity only when needed, which may mean not building agentic systems at all \sref{Building effective agents}{Anthropic, 2024}. The measured version of that advice: a fixed three-phase pipeline of localisation, repair and patch validation, with no model deciding its own next action, reached 32.00 per cent, 96 correct fixes, at \$0.70 a task, and beat the open-source software agents of the time on both score and cost \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024}. That result is from 2024 on 2023-era models; the transfer is the shape, not the number.
+Two professional rules follow. A member must maintain professional knowledge and skill at the level required to ensure that a client receives competent professional service\idx{competence} based on current technical and professional standards, and the Institute’s own note on AI-powered tools warns that overreliance on the software can risk a decline in professional competence \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. Confidentiality\idx{confidentiality} is the other: it decides which client records may leave the office at all.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The codebase and a clean checkout, with its test command run for real. Before anything is delegated, the failing test must be observed to fail.
-\item A written specification, one executable acceptance\idx{acceptance check} check, and one held-out test\idx{held-out test} the agent is never shown.
-\item A working copy of the repository: Python and the standard library only, Python 3.11 or later, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. Nothing else is installed.
-\item Time to read a diff. The model-written test suite that scored best in a 2024 benchmark reached an average coverage of 35.2 per cent \sref{TestGenEval: A Real World Unit Test Generation and Test Completion Benchmark}{Jain et al., 2024}, so roughly two thirds of the change is not covered by anything the machine wrote.
+\item A licence and a scope: the returns, accounts and attestations the firm is entitled to sign, written into the engagement letter. Work outside that scope is referred, not attempted.
+\item The client’s own records and the firm’s working-paper system as the record of the engagement, the repository’s ledger as the record of what the agent did, and the reconciliation sources: the bank statements, the invoices and the payroll.
+\item A one-page written AI policy. The survey’s 90 per cent without one is the reason the recipe starts with a page rather than a subscription.
+\item A basis in the engagement letter for putting financial records into a provider, and the client’s agreement where confidentiality requires it.
+\item A working copy of the repository: Python and the standard library only, Python 3.11 or later, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. The evidence names no accounting product, so nothing else is installed.
 \end{itemize}
 
 The commands, in order, are:
@@ -30,49 +31,49 @@ cd One-Person-Company/code\\
 python3 -m unittest discover -s tests
 \end{quote}
 
-The tests should end \texttt{OK} with twelve tests.
+The tests should end \texttt{OK} with twelve tests. What goes to the provider is the client’s financial data, which is the most sensitive material a practice holds.
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Write the failing test first.} Write the single check that will decide the work, run it on the current code and capture the failure. A task with no check is not ready to delegate, whatever the model can do.
+\item \textbf{Write the boundary in three lists.} What the agent produces: the categorised schedule, the extracted invoice fields, the first-pass reconciliation\idx{reconciliation}, the draft working papers. What the operator signs: the review note, the accounts, the return, the advice. What the firm does not do: an audit opinion or an attestation. This is a judgement call about the licence, not the tool.
 
-\item \textbf{Write the specification.} The change, the files it may touch, the acceptance check, the budget. The specification is the unit of delegation, and the check is the part of it that returns pass or fail.
+\item \textbf{Write the AI policy.} One page: what may be put in a tool, whose consent, which provider, who reviews, where the record is kept, and the sentence that a signature and a tax election are never delegated.
 
-\item \textbf{Give it to a pipeline, not a loop.} Localise the file, repair it, validate the patch: three fixed phases with the model deciding nothing about its own next step. Raise autonomy later, if the check for the task is strong enough to catch the mistakes.
+\item \textbf{Close the period before delegating anything.} Establish the opening position and the statement balance first. Then hand over the statement lines, the invoices, the payroll and the chart of accounts. A reconciliation with no opening position cannot be checked, and a reconciliation that cannot be checked is not delegated, it is trusted.
 
-\item \textbf{Run the check before you read a line.} The result comes back as the patch, the test output before and after, the points the agent could not fix, the tokens and the cost in dollars. A result without the test output is not a result.
+\item \textbf{Read the unmatched list, not the schedule.} The agent’s work arrives as categorised entries, the lines it could not match, and the residual difference. Read the unmatched list and the residual; the matched majority is arithmetic, and the exceptions are the engagement.
 
 \begin{judgement}
-The judgement call is what the tests do not reach: which changed lines no test exercises, read against the specification. The suite can be handed over; deciding what lies outside it is the operator’s.
+The judgement step is the residual. A difference of \$0.00 to the penny closes the month. A difference that is small and explained is a question for the operator, and one that is small and unexplained is a stop: nothing is filed, and nothing is invoiced, until it is found.
 \end{judgement}
 
-\item \textbf{Validate the validator.} Write a held-out test from the specification, not from the patch, and run it. Across 619 tasks and 82,579 candidate patches, the best configuration that reproduced the reference fail-to-pass transition on 59.29 per cent of tasks reached a joint validation rate of 9.21 per cent: a suite that fails on the bug and passes on the fix can still accept a wrong patch \sref{SWEPatchTest: Evaluating Software Tests Beyond Reproduction}{Lu et al., 2026}. A passing test is weaker evidence than it looks.
+\item \textbf{Take the tax position yourself.} The agent may draft the summary of a treatment and the schedule behind it; the election, the filing position and the advice are the operator’s, because those duties attach to the operator, not to the model.
 
-\item \textbf{Merge and record the provenance.} The commit names the test and the reviewer; the ledger records the model, the tool calls and the review verdict\idx{provenance}.
+\item \textbf{Label what will be relied on.} Where the client’s accounts go to an auditor, or to a lender, send the schedule and the reconciliation record with the agent-prepared work marked and the reviewer named. The auditor’s opinion, the sufficiency of evidence, the documentation and the signature stay with the licensed auditor whatever prepared the material \sref{AS 1000, General Responsibilities of the Auditor in Conducting an Audit}{PCAOB, 2024} \sref{AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing}{AICPA, 2026}.
 
-\item \textbf{Measure your own minutes.} Take the timestamps from the ledger for the next three tasks and compare them with your forecast. The developers in the trial forecast a 24 per cent cut and got a 19 per cent increase; the forecast is the least reliable number in this trade.
+\item \textbf{Record and price the period.} Append a ledger line for each agent run\idx{provenance}, with the reviewer, and invoice on the deliverable. Measure hours per client per month before and after: it is the only return figure the firm can show.
 \end{steps}
 
-\handover{the specification, a clean checkout, the failing test and its captured failure, the output schema and the budget}{the patch, the test output before and after, the lines the tests do not reach, the points it could not fix, the verdict of the check, and the cost in dollars}
+\handover{the statement lines, the invoices, the chart of accounts, the output schema, the reconciliation check and the budget}{the categorised entries, the unmatched lines, the residual difference to the penny, the verdict of the check, the tokens and the cost in dollars}
 
 \begin{reason}
-The check separates code from the other trades: it runs without the operator, so acceptance can be a fact. It is also the risk, because a passing check invites the operator to skip the reading, and it may have been written by the same system that wrote the patch. The limit: the evidence is from mature repositories, small samples and dated models.
+The honest claim in this trade is capacity, not margin. Ninety-five per cent of surveyed firms were using or exploring AI and one in five could show a return \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}, while the headline savings quoted to buyers are vendor claims reproduced in a report. A practice therefore sells the same close, done on time, and keeps the margin in the hours it no longer spends keying.
 \end{reason}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Five things are true, or the work is not done: the chosen test fails on the parent commit and passes on the patch, with both outputs saved; the held-out test written from the specification passes; the whole suite passes, not a selected subset; no changed file lies outside the specification; and \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
+Four checks, and each has a number: the trial balance balances to the penny; the bank reconciliation difference is \$0.00 for every month the agent touched; every journal entry traces to a source document, with a sample of at least ten recomputed by the operator; and \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
 
-The number is the ledger’s minutes per accepted change, against your own forecast. Write both down before the task. The belief gap in the trial is the reason: the developers there were wrong about the sign, not merely the size.
+The number that decides whether the recipe is worth keeping is hours per client per month, from the ledger’s timestamps against the previous quarter. One firm in five in the survey could point to a measurable return; the other four are the reason to measure before quoting.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The tests pass and the bug is back.} The suite was green, the release went out, and the fault returned where no test was looking. What it costs: a release and the authority of every test you wrote. The cause is rarely the model and usually the validator: one suite reproduced the reference transition on 59.29 per cent of tasks and validated only 9.21 per cent of patches, and the best model-written suite covered 35.2 per cent. The correction: a held-out test from the specification, and a list of the lines the tests do not reach.
+\textbf{An entry with no document behind it.} It is in the trial balance, it is plausible, and it cannot be traced to an invoice, a statement or a payroll record. What it costs: the client pays the tax and the penalty, the engagement ends, and the licence is exposed. The correction: no document, no entry; the agent returns a source for every line, and the unmatched list is worked rather than closed.
 
-\textbf{The diff is plausible and nobody read it.} It is long, it is tidy, it explains itself, and it was merged at eleven at night because the tests were green. What it costs: the one change that looked obvious and was not. The correction: a size gate, written down, above which the diff is read line by line whatever the test says.
+\textbf{The fee was quoted from the vendor’s figure.} The 30 to 70 per cent and the 80 per cent automation arrive in the sales conversation as though they were measured, the fixed fee is set on them, and the work takes the time it always took. What it costs: the margin on the engagement, and the firm’s credibility on the next one. The correction: quote from the ledger’s hours and the deadline, and treat vendor figures as assertions.
 
-\textbf{It felt faster and the dates slipped.} This is the signature of the trade’s own trial: sixteen experienced developers were 19 per cent slower per task while believing they had been sped up by 20 per cent \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{METR, 2025}. What it costs: the delivery date and the trust that goes with it. The correction: the ledger’s timestamps per task, read weekly, not the feeling.
+\textbf{The client was told there was nothing to file.} The audit exemption was repeated as an exemption from accounts. What it costs: a filing missed or late, and a client who relied on the firm’s reading of the statute. The correction: say the exemption is from having the accounts audited, not from producing them, and that members can still demand an audit.
 
-\textbf{The agent chose what to do next.} A loop opened files nobody named, touched a directory outside the specification and spent the budget before it produced a patch. What it costs: the cap, and a change set nobody can review. The evidence for the limit: the best agent in a simulated small software company completed 30 per cent of tasks autonomously \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}. The correction: return to the three phases, and buy autonomy with a stronger check.
+\textbf{The firm was confident on a novel transaction.} The first answer arrived fast, read well and was wrong; the operator signed it because it looked like the rest of the file. The standard is competent professional service based on current professional standards, and the warning is that overreliance on the software risks a decline in competence \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. The correction: a novel treatment goes to the operator as a question before it goes out as an answer, and the operator reads the standard.
 \end{recipe}

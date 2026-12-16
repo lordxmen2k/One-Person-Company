@@ -56,17 +56,20 @@ check("no placeholder left", "PLACEHOLDER" not in text and "TO BE WRITTEN" not i
 check("title page and cover carry the subtitle",
       text.count("Whose Workers Are Agents") >= 2, "%d occurrences" % text.count("Whose Workers Are Agents"))
 check("the five recipe parts are printed",
-      text.count("THE SITUATION") >= 37 and text.count("WHEN IT GOES WRONG") >= 37,
+      text.count("THE SITUATION") >= 38 and text.count("WHEN IT GOES WRONG") >= 38,
       "%d situations, %d failures" % (text.count("THE SITUATION"), text.count("WHEN IT GOES WRONG")))
-check("all thirty-seven recipes are printed",
-      all(re.search(r"RECIPE\s+%d\b" % n, text) for n in range(1, 38)))
+check("all thirty-eight recipes are printed",
+      all(re.search(r"RECIPE\s+%d\b" % n, text) for n in range(1, 39)))
 
 first = run("pdftotext", "-f", "1", "-l", "1", str(PDF), "-")
 last = run("pdftotext", "-f", str(pages), "-l", str(pages), str(PDF), "-")
 check("page 1 is the front cover", "The One-Person" in first and "Company" in first,
       "title found on page 1" if "The One-Person" in first else "no cover text on page 1")
-check("the last page is the back cover", "One operator" in last or "Thirty-seven recipes" in last,
-      "back-cover copy found" if ("One operator" in last or "Thirty-seven recipes" in last) else "missing")
+check("the last page is the back cover", "One operator" in last or "Thirty-eight recipes" in last,
+      "back-cover copy found" if ("One operator" in last or "Thirty-eight recipes" in last) else "missing")
+check("the printed transcripts are in the book",
+      text.count("python3 code/opc.py") >= 4 and "engine profiles" in text,
+      "%d command lines, %d tables" % (text.count("python3 code/opc.py"), text.count("engine profiles")))
 
 fails = [r for r in results if not r[1]]
 print("\n%d checks, %d failed" % (len(results), len(fails)))

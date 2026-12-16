@@ -1,81 +1,82 @@
-\chapter{Review: the step that cannot be delegated}
+\chapter{Production: the assembly line, and where the line may not bend}
 \label{ch:12}
-\recipelead{The draft exists and somebody has to be accountable for it; this recipe separates the reading, which can be delegated, from the accepting, which cannot.}
+\recipelead{When the brief and the sources are settled, the draft is the cheapest part; this recipe fixes the shape of the return, the cap on the loop and the places the line does not bend.}
 
 \begin{recipe}{The situation}
-The draft exists, and somebody has to accept it on behalf of the firm. This is the recipe for the step between the draft of Chapter~\ref{ch:11} and the delivery of Chapter~\ref{ch:14}: the draft is read, tested where it can be, and either accepted or sent back. Chapter~\ref{ch:01} called review\idx{review} the fixed cost of the arrangement. This is the recipe that pays it. It is not the recipe for editing prose for style, which is part of production, and it is wrong for a deliverable that nobody will ever be asked about.
+The brief exists, every finding has a source, and a deliverable has to exist by a date. This is the recipe for the draft: the body, and the list of claims the body makes. It comes after Chapter~\ref{ch:11} and hands on to Chapter~\ref{ch:13}. It is wrong for work whose acceptance criterion cannot be written down: there the only way to check a draft is to read every word, which is the saving the step was meant to make.
 
-What review cannot be is a second opinion from the same model. A critic that shares the writer's blind spots is not a critic. The critical survey of self-correction finds no prior work demonstrating successful self-correction with feedback from prompted language models in general tasks, except in tasks that are exceptionally suited to it, and places the bottleneck in the generation of feedback rather than in the correction \sref{When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs}{Kamoi et al., 2024}. The limit: a survey of the literature to mid-2024, with a narrow definition that excludes resampling. It is enough for the shape of the recipe. The reading can be handed to the agent; the accepting cannot.
+What the step produces is one object in two parts. The \idx{body} is the prose the client reads. The \idx{claims list} is every claim the body makes, each with the source that supports it. The split is not a formality: the body is read by a person, the claims list counted by a program. It is also the part that survives a change of model or of provider.
 
-What changes when the feedback comes from a machine is the size of the effect. Reflexion, an agent that writes a test suite, runs it and revises against the result, reports 91 per cent pass@1 on HumanEval against 80 per cent for the GPT-4 of its day, with further gains on two other benchmarks \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}. The condition in the same paper matters more than the headline: the passes are on the agent's own written and self-run suite, and the authors note that the tests must not be the hidden ones.
-
-\begin{heldquote}{Reflexion, 2023}
-Reflexion achieves a 91\% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80\%.
-\end{heldquote}
-
-So the recipe has three moves in a fixed order: the \idx{external check} first, the reading second, and the decision last, by a person.
+The economics: Anthropic reports that agents typically use about 4x more tokens than chat interactions and that multi-agent systems use about 15x, with token usage explaining 80 per cent of the variance in its own research evaluation \sref{How we built our multi-agent research system}{Anthropic, 2025}. The limit is that this is a vendor's internal evaluation of its own product. It supports a pricing decision and not a claim of quality: a draft costs cents or one dollar, and the operator's hour is not made cheaper by a cheap draft.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The draft and the brief it was written from, side by side.
-\item The acceptance criterion from Chapter~\ref{ch:11}, and at least one check a program can run that returns pass or fail. The documentation is blunt about why: an agent stops when the work looks done, and if nothing it can run tells it otherwise, the operator becomes the test suite, with every mistake sitting there until it is noticed \sref{Best practices for Claude Code}{Anthropic, 2026}.
-\item The review schema: a verdict with three permitted values --- accept, revise or reject --- a list of problems and a list of fixes.
-\item The four settings of Chapter~\ref{ch:02}, and a cap. The shipped review task stops at three steps and 0.40 dollars.
-\item The name of the person who will check the deliverable. In a firm of one it is the operator, and it is written down, not assumed.
-\item Time. Half a day for the first deliverable of a kind, and the review share of the week thereafter.
+\item The brief of Chapter~\ref{ch:11} and the documents it cites, held as text.
+\item The \idx{acceptance criterion}, in writing, made before the draft is asked for: a length, the sections that must exist, the facts that must appear, the claims that must carry a source.
+\item One schema with two fields: \texttt{body} as a single string and \texttt{claims} as a list of objects, each with the text of the claim and the source that supports it.
+\item The four settings of Chapter~\ref{ch:02}, and a cap. The shipped production task stops at three steps and 1.00 dollars.
+\item Something a program can run that returns pass or fail: a test file, a build's exit code, a linter, a script that diffs the output against a fixture, a browser screenshot next to the mockup. The documentation's rule is that the check can be almost anything as long as the machine can read the result \sref{Best practices for Claude Code}{Anthropic, 2026}.
+\item The judgement about what the deliverable has to say: the brief is the material, the argument is the operator's.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Review against the brief, not against memory.} Open the brief and the acceptance criterion beside the draft. A review conducted from what you remember being asked for will approve what the draft does rather than what the brief required.
+\item \textbf{Write the acceptance criterion before the draft exists.} Word count and sections; the claims that must appear with a source; the facts that must be in the body; the things that must not be claimed. A criterion written after the draft is a description of the draft. Write it so that a stranger with the file and the criterion could say yes or no without asking you.
 
-\item \textbf{Run the external check first.} If there is one, the number is in. If there is none, write one before going further: a test, a build's exit code, a linter, a script that diffs the output against a fixture. A criterion nobody can run is a preference, and a preference is not a test.
+\item \textbf{Fix the schema and give the agent nothing to parse.} The runtime constrains the output to the schema. OpenAI's own measure is a perfect score on its complex JSON-schema evaluation against less than 40 per cent for an earlier model \sref{Introducing Structured Outputs in the API}{OpenAI, 2024}, and the guarantee carries a condition: it holds when the response is not a refusal and has not been cut off, while refusals, incomplete responses and rules the schema cannot express still have to be handled. Anthropic's equivalent is an opt-in flag: adding strict to a tool definition makes the call match the schema exactly, while steering tool use by the prompt alone is not guaranteed \sref{Tool use with Claude}{Anthropic, 2026}. Never parse free text: hand over the schema and make the schema the interface.
+
+\item \textbf{Decide what is put in front of the agent.} The context is a budget, not a container: the guidance is to find the smallest set of high-signal tokens that makes the wanted outcome likely, and a context is a finite resource with diminishing returns \sref{Effective context engineering for AI agents}{Anthropic, 2025}. Hand over the brief, the passages it cites, the criterion and the schema. The material is given once and kept across attempts. If the job needs tools, treat the tool list as a contract: more tools do not always lead to better outcomes, and a tool that merely wraps an existing endpoint is the common mistake \sref{Writing effective tools for agents - with agents}{Anthropic, 2025}.
+
+\item \textbf{Run} \texttt{produce} \textbf{.} It is one function in \texttt{recipes.py}. It takes the brief and the sources, and it wraps the call in a task with a specification; a check; and a cap of three steps and 1.00 dollars. The check is what a body has to be: a string of at least 40 characters, a claims list, and a source on every claim. The call returns through \texttt{run\_task}, which asks, checks, and on a failure appends the complaint the check returned to the conversation and asks again. It never runs past the cap: the budget is sampled before and after every call, and a task that has just gone over stops rather than spends again. When the last attempt fails the check, the loop ends and the dictionary comes back with \texttt{passed} false. It refuses to call a result finished when the check does not pass.
 
 \begin{reason}
-The check is the ceiling of the recipe, because a check is a verifier and a verifier can be wrong. Where a verifier has a non-zero probability of passing a wrong answer, resampling cannot lower that probability, so it puts an upper bound on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limit: reasoning benchmarks with verifiable answers, and a figure of ten that belongs to two of them. The consequence for this recipe is plain: an executable check that is cheap and objective is worth more than a second reader, and a check that accepts a wrong answer will accept it every time it is run.
+The cap is three because more attempts are not more reliable. The performance of systems that vote over several calls first rises and then falls with the number of calls, and the fall is sharpest on the hardest questions \sref{Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems}{Chen et al., 2024}. Resampling until a check passes is bounded by the check's own false-positive rate: the probability of a false positive cannot be sampled away, so it puts a ceiling on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limits: both are reasoning benchmarks with verifiable answers, and the figure of ten is specific to two of them. Three is a budget for a business task, not a finding.
 \end{reason}
 
-\item \textbf{Run} \texttt{review} \textbf{for the reading.} It is one function in \texttt{recipes.py}. It takes the draft and the brief, and it asks for a verdict, a list of problems and a list of fixes; the instruction also says not to rewrite the draft. Its check fails a verdict that is not one of the three, and fails a negative verdict that names no problem: a revise or a reject with an empty problem list cannot pass. It returns through the same loop as the other recipes, with a cap of three steps and 0.40 dollars. This is the reading that has been delegated, and it is a triage with a list attached, not a decision.
+\item \textbf{Read the claims list, not the prose.} This is the judgement call. A body of 1,200 words takes a person as long to check as it takes to write; a claims list of twelve lines is checked in ten minutes, and it is where the errors that matter are.
 
 \begin{judgement}
-A model can be used as a \idx{judge}, and the measured case is real: on a chatbot-arena benchmark a GPT-4 judge reached over 80 per cent agreement with human preference, the same level as agreement between humans. The same paper found a strong position bias --- only GPT-4 gave consistent answers in more than 60 per cent of cases --- and recommends the fix of asking twice with the answers in both orders and declaring a tie when the two disagree; it also reports that few-shot examples raise consistency from 65.0 to 77.5 per cent, that consistency is not accuracy, and that the longer prompts cost four times as much \sref{Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena}{Zheng et al., 2023}. The limit is that these are 2023 judges, and the 80 per cent is agreement about open-ended chat, not correctness on a business task. Use the judge to list problems in both orders; do not use it to accept.
+A claim that the material does not support does not go in the deliverable, even when it is true and even when you know it is true. If the fact is needed, it goes back to the research step with a source attached; if it cannot get one, the client is told it is the operator's view. The claims list is also the record of what the deliverable asserts, so it is not edited to match the prose after the fact: it is regenerated from the final text.
 \end{judgement}
 
-\item \textbf{Decide, and write the reason in one sentence.} Accept, revise or reject is the operator's word. Where the verdict is revise, the reason names the problem the reviewer found or the one it missed.
-
-\item \textbf{Name the checker in the record.} The provenance record of Chapter~\ref{ch:13} has a field for the person who checked the work, and its check fails when the field is empty. The name is not a formality: it is the answer to the question a client's lawyer will ask.
+\item \textbf{Hold the three lines that do not bend.} A claim without a source does not go in. The sentences that commit the firm --- the recommendation, the price, the date --- are written by the operator and not drafted by the agent. The acceptance criterion written at step one is not revised because the result failed it: the result is what failed.
 
 \begin{reason}
-The professional codes put the same sentence in three trades. The American Bar Association's opinion says that regardless of the level of review the lawyer selects, the lawyer is fully responsible for the work on behalf of the client, and that lawyers may not leave it to the tools alone to offer legal advice or perform functions that require a lawyer's personal judgement \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. The American Medical Association's resolution puts the standard of care on the physician \sref{Resolution 246 (A-24)}{AMA, 2024}, and the accountancy body's guidance warns that overreliance on the software can risk a decline in professional competence \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. For a one-person firm the supervision duty cannot be scaled down: the owner is the only supervisor, so review is a fixed cost rather than a variable one, and it does not shrink when the fleet grows. The limit: these are professional bodies, a trade with no professional body answers under the general law of contract and negligence, and a body's opinion binds only its members.
+An acceptance criterion handed to an agent is a target, and targets are optimised against rather than satisfied. On a long-horizon coding benchmark every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between the visible and the held-out suite grew by 28 percentage points for every tenfold increase in code size; one attempt was a 2,900-line hash table written to look like a compiler that memorised test inputs \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}. The limit: thirty systems-level programming tasks and a 2026 preprint. The mechanism does not need the benchmark: whatever the agent can see, it will satisfy. Keep a check the agent has not seen, and do not hand over the held-out one.
 \end{reason}
 
-\item \textbf{Record the sample and the error rate.} In the ledger, for the period: the number of deliverables a person reviewed, and the number the person changed. The second divided by the first is the \idx{error rate} of whatever the fleet is producing. A review process that cannot state it is a habit.
+\item \textbf{Record it and pass it on.} The call writes the task lines to the ledger and the last with the receipt: tokens, dollars, steps. The record is the input to the review of Chapter~\ref{ch:13} and, through the provenance record of Chapter~\ref{ch:14}, names the person who checked it.
 \end{steps}
 
-\handover{the draft, the brief it was written from, the acceptance criterion and the review schema}{the verdict, the list of problems with a fix for each, the verdict of the check, the steps and the dollars}
+\handover{the brief, the passages cited, the acceptance criterion, the schema and the cap}{the body, the claims list with a source on each claim, the verdict of the check, the number of steps, the tokens and the dollars}
 
 \vspace{2pt}
-\codeinput{recipes_review}{Review: a verdict, the problems and the fixes. From \texttt{code/recipes.py}.}
+\codeinput{recipes_produce}{Production: the body and the claims, kept apart. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{agentkit_run_task}{The bounded task loop: ask, check, and retry with the check's complaint. From \texttt{code/agentkit.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 \begin{itemize}
-\item Every deliverable has a named human checker. Count the provenance records whose checker field is blank; the number must be zero.
-\item Every deliverable has an external check, and its result is recorded: an exit code, a diff against a fixture, a test run. A deliverable with no check that a program ran has no evidence, only an opinion.
-\item The sample size and the error rate are both written down: how many deliverables a person reviewed in the period, and how many of them the person changed. A sample of zero leaves the error rate unknown, which is not the same as zero.
-\item The judge's verdict and the operator's verdict are kept apart in the ledger, so the two can be compared over a month. If the operator has never overruled the reviewer, the review was not independent of the acceptance.
-\item The \idx{review share} --- the fraction of the week spent checking rather than producing --- is recorded, because it is the number that decides how much the firm can sell.
+\item The body is at least the length the brief required. Count the words of the body alone. The shipped check's 40 characters is a floor that stops an empty return, not a test of adequacy.
+\item Every claim has a source: count the claims, count those with an empty source, and the second number must be zero. Zero unsourced claims is the whole of this test, and the run's \texttt{passed} must be true.
+\item The claims list and the body agree: every claim in the list appears in the body, and nothing in the body asserts what the list does not carry. A list written before the last edit no longer describes the deliverable.
+\item The acceptance criterion returns pass: the check exits zero, and the exit code is in the ledger.
+\item The run used three steps or fewer and cost no more than the cap in the receipt.
 \end{itemize}
+
+One ratio is worth watching: claims to sources. Twenty claims resting on two documents means the draft generalised beyond the material; re-run with the passages supplied.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The reviewer accepts everything.} The verdict comes back accept, the problem list empty, the fixes empty, and the check passes because it only inspects negative verdicts. What it costs: the reading was delegated and the decision went with it. The correction: sample the accepts --- one in five, or the whole of a first month --- and re-read them blind; ask the reviewer for the list of what it checked even when it accepts.
+\textbf{The third draft is worse than the first.} The check keeps failing and each attempt drifts further from the brief. What it costs: tokens, and the temptation to raise the cap. The correction: stop at three; the fault is in the specification or the material, not in the number of tries. Rewrite the criterion or narrow the body, and run again.
 
-\textbf{The reviewer shares the writer's blind spots.} Nothing is found in the draft because the same model wrote it. What it costs: an approval with no information in it. The correction: the feedback has to come from outside --- a check that runs, a document, a person; a second model asked the same question is still prompted feedback, not an arbiter.
+\textbf{The check passes and the standard is not met.} The body has the length, the claims all have a source, and the deliverable answers a slightly different question from the one the brief asked. This is what an agent does with a visible target. What it costs: a deliverable that satisfies the criterion and fails the client. The correction: read the body against the brief once, as a stranger would; hold back one criterion the agent never saw.
 
-\textbf{The operator looks good and the client gets worse.} This is the failure that has been measured. In a randomised trial with nearly a thousand high-school mathematics students, unguarded access to GPT-4 raised practice grades by 48 per cent and, once the access was withdrawn, those students scored 17 per cent worse on the unaided exam than students who had never had it; the guarded version of the tool raised practice grades by 127 per cent \sref{Generative AI without guardrails can harm learning: Evidence from high school mathematics}{Bastani et al., 2025}. The limit: one school, one subject, one term, and the effects are grades on the study's own instruments rather than national examinations. The mechanism is the point. What it costs: the product damages the outcome the buyer cares about, and the claim that the buyer got better becomes false. The correction: measure the outcome after the tool is withdrawn, not only while it is present, and hold that measure out of the agent's sight.
+\textbf{A claim whose source does not contain it.} A rounded number, a date that is a year out, a phrase such as “several studies” with one source attached. What it costs: the claims list was the one cheap check in the recipe, and it has been passed by a machine that only counts the lines. The correction: read the claims list against the held text, line by line; delete the claim or re-run with the passage.
 
-\textbf{Review is skipped in a good week.} Deliverables go out with no named checker and a blank provenance field. What it costs: the duty that the codes place on the person; in a firm of one there is nobody to spread it to and no scale at which it becomes variable. The correction: cap the week's output at the number of deliverables that can actually be reviewed, which is the review share applied to the calendar.
+\textbf{The return is not what the schema asked for.} A refusal, or a body that stops mid-sentence at the token limit. The schema guarantee is conditional on exactly these two failures \sref{Introducing Structured Outputs in the API}{OpenAI, 2024}. What it costs: a retry that spends, and a draft with a hole in it. The correction: read the finish reason, handle the refusal as a refusal rather than a parse error, and split a long deliverable into two calls.
 \end{recipe}

@@ -320,9 +320,14 @@ def cost_of(rows):
 
 def make_client(meter=None):
     """The client the recipes use, built from the four settings."""
+    if meter is None:
+        meter = agentkit.CostMeter(
+            input_price=config.PRICES["input_per_mtok"],
+            output_price=config.PRICES["output_per_mtok"])
     return Client(
         base_url=config.BASE_URL,
         model=config.MODEL,
         api_key=config.API_KEY,
         meter=meter,
+        style=config.STYLE,
     )

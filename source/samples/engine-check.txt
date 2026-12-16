@@ -1,0 +1,13 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --offline check
+engine   stand-in (offline) · model stub-model
+reply    ready
+receipt  1 call · 120 tokens in · 60 tokens out · $0.0000
+prices   no charge: the stand-in spends nothing (set OPC_PROFILE to price the same usage)
+
+$ OPC_PROFILE=anthropic-sonnet python3 code/opc.py --offline check
+engine   stand-in (offline) · model stub-model
+reply    ready
+receipt  1 call · 120 tokens in · 60 tokens out · $0.0008
+prices   Anthropic list prices taken 2026-12-15: $2.00 in / $10.00 out per million tokens

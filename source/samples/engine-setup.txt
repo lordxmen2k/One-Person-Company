@@ -1,0 +1,32 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py setup
+engine profiles (list prices published on the date shown, USD per million tokens)
+  profile              provider     model              in       out      style   
+  anthropic-fable      Anthropic    claude-fable-5-2   $8.00    $40.00   anthropic
+  anthropic-haiku      Anthropic    claude-haiku-5-5   $0.10    $0.50    anthropic
+  anthropic-opus       Anthropic    claude-opus-5-5    $4.00    $20.00   anthropic
+  anthropic-sonnet     Anthropic    claude-sonnet-5-5  $2.00    $10.00   anthropic
+  google-carbon        Google       gemini-4-carbon    $4.00    $20.00   google
+  google-hydrogen      Google       gemini-4-hydrogen  $1.50    $7.50    google
+  google-neon          Google       gemini-4-neon      $3.00    $15.00   google
+  local-gpt-oss-120b   Ollama (local) gpt-oss:120b       $0.00    $0.00    openai
+  local-gpt-oss-20b    Ollama (local) gpt-oss:20b        $0.00    $0.00    openai
+  openai-astra         OpenAI       gpt-6.3-astra      $8.00    $40.00   openai
+  openai-luna          OpenAI       gpt-6-luna         $0.10    $0.50    openai
+  openai-sol           OpenAI       gpt-6.2-sol        $2.00    $10.00   openai
+
+current settings
+profile  (not set — using the stand-in)
+provider stand-in
+base url http://127.0.0.1:8099/v1/
+model    stub-model
+style    openai
+api key  not set (export OPC_API_KEY, or ANTHROPIC_API_KEY / OPENAI_API_KEY)
+prices   $0.00 in / $0.00 out per million tokens, taken 2026-12-15
+ledger   examples/larkspur/ledger.jsonl
+
+choose an engine:
+  export OPC_PROFILE=anthropic-sonnet
+  export OPC_API_KEY=...
+  python3 code/opc.py check

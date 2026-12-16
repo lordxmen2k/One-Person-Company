@@ -237,6 +237,28 @@
   \VerbatimInput[fontsize=\fontsize{7.4}{9.0}\selectfont]{listings/#1.txt}%
   \par\addvspace{8pt}}
 
+% a transcript: the command, and the output it gave, as it came out
+\DeclareCaptionType{transcript}
+\captionsetup[transcript]{font=footnotesize,labelfont={sf,bf,color=tomato},
+  textfont={color=inkdim},labelsep=period,width=0.96\textwidth,
+  justification=justified,singlelinecheck=false,skip=6pt}
+\renewcommand{\thetranscript}{\thechapter.\arabic{transcript}}
+\makeatletter
+\@addtoreset{transcript}{chapter}
+\makeatother
+
+\newcommand{\samplecaption}[1]{%
+  \par\noindent
+  \vbox{\hsize=\textwidth\captionof{transcript}{#1}}%
+  \par\nobreak}
+
+\newcommand{\sampleinput}[2]{%
+  \par\addvspace{9pt}%
+  \samplecaption{#2}%
+  \VerbatimInput[numbers=none,fontsize=\fontsize{7.2}{8.8}\selectfont,
+    frame=leftline,framerule=0.9pt,rulecolor=\color{tomato},framesep=7pt]{samples/#1.txt}%
+  \par\addvspace{9pt}}
+
 % ---- tables ----------------------------------------------------------
 \renewcommand{\arraystretch}{1.16}
 \setlength{\tabcolsep}{4pt}

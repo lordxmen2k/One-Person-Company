@@ -63,22 +63,25 @@ reason, and are argued in the front matter where they are needed.
 
 ## Part II — The Work
 
-7. **Finding work you can win alone.**
-8. **Scoping an engagement so the scope is yours.**
-9. **The proposal that prices the judgement rather than the hours.**
-10. **Research: the part that must be read, and the part that may not.**
-11. **Production: the assembly line, and where the line may not bend.**
-12. **Review: the step that cannot be delegated.**
-13. **The standard you publish, and the provenance you keep.**
-14. **Delivery and handover.**
-15. **Getting paid: the cash cycle of a one-person firm.**
-16. **Keeping the client after the agent did the work.**
+7. **Choose your engine.** Where inference runs and what it costs on the day:
+   the three provider accounts, their floors and ceilings, the two API shapes,
+   the open-weight models that fit a real machine, and the rent against the API.
+8. **Finding work you can win alone.**
+9. **Scoping an engagement so the scope is yours.**
+10. **The proposal that prices the judgement rather than the hours.**
+11. **Research: the part that must be read, and the part that may not.**
+12. **Production: the assembly line, and where the line may not bend.**
+13. **Review: the step that cannot be delegated.**
+14. **The standard you publish, and the provenance you keep.**
+15. **Delivery and handover.**
+16. **Getting paid: the cash cycle of a one-person firm.**
+17. **Keeping the client after the agent did the work.**
    Rests on: the measured finding that recorded billable time did not fall
    among AI adopters and that solo and small firms gained most, that
    buyers paid more for AI-designed work, and that fixed-price budgets for
    AI-related freelance work ran about 52% higher with about 41% more
    hours bought.
-17. **The agent workforce: building, versioning and retiring your agents.**
+18. **The agent workforce: building, versioning and retiring your agents.**
 
 ---
 
@@ -87,39 +90,39 @@ reason, and are argued in the front matter where they are needed.
 Each chapter takes the recipes of Part II into one trade and reports where
 they hold and where the trade's own rules break them.
 
-18. **Legal services.**
-19. **Accounting and bookkeeping.**
-20. **Software.**
-21. **Creative and marketing work.**
-22. **Education and tutoring.**
-23. **Journalism and publishing.**
-24. **Health and the clinical-adjacent trades.**
-25. **Commerce and retail.**
-26. **Recruitment and human resources.**
-27. **The skilled trades and field services.**
+19. **Legal services.**
+20. **Accounting and bookkeeping.**
+21. **Software.**
+22. **Creative and marketing work.**
+23. **Education and tutoring.**
+24. **Journalism and publishing.**
+25. **Health and the clinical-adjacent trades.**
+26. **Commerce and retail.**
+27. **Recruitment and human resources.**
+28. **The skilled trades and field services.**
 
 ---
 
 ## Part IV — The Law
 
-28. **The form: the one-person company and the law that made it.**
-29. **Ownership: who owns what the agents produced.**
-30. **Liability: who answers when it is wrong.**
-31. **The professions: the rules that come before the technique.**
-32. **The paperwork: tax, insurance and the record you must keep.**
-33. **The regulator: what the law asks of a deployer, including you.**
+29. **The form: the one-person company and the law that made it.**
+30. **Ownership: who owns what the agents produced.**
+31. **Liability: who answers when it is wrong.**
+32. **The professions: the rules that come before the technique.**
+33. **The paperwork: tax, insurance and the record you must keep.**
+34. **The regulator: what the law asks of a deployer, including you.**
 
 ---
 
 ## Part V — The Limits
 
-34. **When the recipe fails: the measured capability frontier.**
+35. **When the recipe fails: the measured capability frontier.**
    Rests on: the 40-hour, 50%-reliability frontier and the 98% threshold
    at which a task can actually be delegated, and on the revision that
    replaced the 110-minute, seven-month figure still in circulation.
-35. **The single point of failure.**
-36. **The agent fleet is not a team.**
-37. **What the author would do differently.**
+36. **The single point of failure.**
+37. **The agent fleet is not a team.**
+38. **What the author would do differently.**
 
 ---
 

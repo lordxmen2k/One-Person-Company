@@ -1,81 +1,80 @@
-\chapter{The agent workforce: building, versioning and retiring your agents}
+\chapter{Keeping the client after the agent did the work}
 \label{ch:17}
-\recipelead{When the prompts outgrow a notebook, each agent becomes an asset: a name, a version, a diffable file, a test, a cost per passed task and a review date.}
+\recipelead{The client will learn how the work was done, and the renewal is decided then; this recipe is the disclosure, the evidence and the four tests that the relationship still holds.}
 
 \begin{recipe}{The situation}
-Three prompts are notes. Thirty are a workforce, and a workforce has to be kept. This recipe applies at the point where the operator can no longer say from memory which version of a prompt produced last month's deliverable, where two prompts differ by a line and both are in use, or where a model was replaced underneath a working prompt and nobody wrote down the date. It is not the recipe for the first agent, nor for choosing a provider and reading its price page (Chapter~\ref{ch:02}); it is the recipe for the keeping.
+A deliverable has been accepted. Later --- in a renewal call, or in a question about how a figure was produced --- the client learns which parts of the work an agent produced, which parts the operator wrote, and which part was checked. This recipe is for that conversation and for the decision the client makes after it: whether the relationship continues, and at what price. It is not the recipe for winning the work (Chapter~\ref{ch:08}) or for the handover (Chapter~\ref{ch:15}).
 
-More agents is not more capability, and this is measured rather than advised. Across 260 controlled configurations on six benchmarks, adding agents moved single-agent performance by anywhere from a gain of 80.8 per cent to a fall of 70.0 per cent, and the sign was predicted by the task's decomposability and its tool count, not by the number of agents \sref{Towards a Science of Scaling Agent Systems}{Kim et al., 2026}. Tasks on which a single agent already exceeded 45 per cent accuracy lost from the addition. Errors amplified 17.2 times through a trace when the agents worked independently against 4.4 times with a centralised verification bottleneck. The failure modes are catalogued: more than 1,600 annotated traces across seven frameworks yield 14 modes in three categories, of which step repetition is 15.7 per cent of systems-design failures and not recognising task completion 12.4 per cent; sharpening the role specifications alone raised success by 9.4 per cent with the same model and the same user prompt \sref{Why Do Multi-Agent LLM Systems Fail?}{Cemri et al., 2025}. The vendors' own guidance agrees: find the simplest solution possible and add complexity only when it is needed, because autonomy means higher cost and compounding errors \sref{Building effective agents}{Anthropic, 2024}. And the cost is multiplicative: a single-agent loop uses about 4 times the tokens of a chat, a multi-agent system about 15 times, and token spend alone explained 80 per cent of the variance in research performance \sref{How we built our multi-agent research system}{Anthropic, 2025}.
+Nothing in the findings follows a client from disclosure\idx{disclosure} to renewal; no study measures what a client does once the method is known. What the findings measure is price at the point of purchase, and it runs against the fear that disclosure destroys the fee. In Clio's 2026 operating data, 85 per cent of surveyed legal professionals reported some AI adoption at their firm, up from 79 per cent in 2025, and among adopters recorded billable time did not fall: utilisation\idx{utilisation} ran 1.3 percentage points higher than at comparable non-adopters, about 3 per cent in relative terms, and those firms recorded billable activity across about 6 per cent more of the hourly matters already on their books. Solo and small firms gained most, both more than 4 per cent above non-adopters \sref{2026 Legal Trends Report}{Clio, 2026}. The design is a difference-in-differences comparison on two surveys of 2,542 US legal professionals, and the report calls its own firm-level results observational rather than causal. The sample is the vendor's customers, and utilisation is recorded time, a billing input rather than a measure of the client's satisfaction.
 
-The unit to be kept is therefore not the fleet. It is the agent, with its contract, its check, its model, its price and its date.
+The direction is the same where the buyer is the subject of the experiment. In an incentive-compatible experiment with 1,025 participants who designed computer games with a coding agent and then bought one another's, consumers would pay \$0.47 on average for an AI-designed game against \$0.37 for a human-designed one --- 10.0 cents, or 0.31 standard deviations \sref{Creative destruction: Human-AI competition in an experimental market}{Conlon \& Schwardmann, 2026}. Disclosing which was which changed nothing the authors could detect: the premium was 6.8 cents with the designer hidden and 6.0 cents with the designer named. On a freelance marketplace, fixed-price budgets for AI-related postings ran about 52 per cent higher than for comparable postings, posted hourly rates about 1.5 per cent higher, and hours bought in the first ninety days about 41 per cent higher \sref{The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)}{Chin et al., 2026}. Those are posted budgets rather than realised payments, the analysis is observational, and the authors work for two firms that sell into the market.
+
+\begin{reason}
+The evidence stops at the purchase, and the renewal turns on something narrower. Client retention\idx{client retention} rests on three things and not on the method: the answer, the check, and the party who can be held to it. An agent produces the answer; the check is what makes it signable; the party is what gives the check a consequence, because the client can call someone. That account is consistent with the measurements and unproven by them, so the retention tests\idx{retention test} in the fourth part are this book's instrument rather than a published result.
+\end{reason}
+
+It is the wrong recipe at the first meeting and while the work is being done; it is the right one wherever the client can see the method and the invoice at once.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The repository, whose \texttt{agentkit} module is at version 1.0, with \texttt{python3 -m unittest discover -s tests} passing.
-\item One plain-text file per agent, held in version control, carrying: name, version, date, model, specification, check, maximum steps, maximum spend, and the date for review.
-\item The ledger. One \texttt{task.end} line per run carries the verdict, the steps and the cost, and it is where the fourth field is computed from.
-\item Held-out cases\idx{held-out test}: inputs with expected outcomes the agent has not seen and that are not written into its specification.
-\item The provider's model list and its retirement dates. One vendor publishes a retirement date for each current model: not sooner than 9 November 2027 for Fable 5.2, 22 September 2027 for Opus 5.5, 28 September 2027 for Sonnet 5.5 and 7 October 2027 for Haiku 5.5 \sref{Models overview}{Anthropic, 2026}. Models do get withdrawn: Gemini 4 Argon was deprecated on 15 December 2026 in favour of Carbon \sref{What's new in Gemini 4 Argon}{Google, 2026}.
-\item Half an hour a month, and a repository.
+\item The accepted deliverable and the delivery record from Chapter~\ref{ch:15}: the specification, the sources, and the version that was sent.
+\item The ledger file, which carries one line per task with the verdict, the steps and the cost: the evidence that the check happened, and the only part of this recipe a client can inspect.
+\item A disclosure card of four lines, written before the client asks: what was delegated, what was reserved, who checked, and where the record is kept.
+\item The unit of sale, written on the invoice: the deliverable, the review, or the hour. It was chosen in Chapter~\ref{ch:10} and this recipe does not reopen it.
+\item Written consent to the method, where the trade requires it: in law a client's informed consent is required before information about the representation goes into a generative tool \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}, and in a trade with no professional code the same sentence is a term in the engagement letter.
+\item One hour, and the four numbers from the last engagement: whether the client came back, whether they named you, whether the price was accepted, and how many complaints arrived per deliverable.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Register the agent.} One file per agent, in the repository, with the nine fields above. A file that can be diffed is a version; a setting buried in a chat window is a recollection.
+\item \textbf{Write the disclosure card.} Four lines, in the client's file and not in your head: what an agent produced, what you reserved, who checked the result, and the path of the record. If a line cannot be completed, the gap is the first thing to fix.
 
-\item \textbf{Write the Task object, which is the contract.} Every agent you keep is a \texttt{Task}\idx{task object} with five fields: a name, a specification, a check, a maximum number of steps and a maximum number of dollars. The repository's defaults are three steps and fifty cents, and the loop spends neither without recording it.
+\item \textbf{Say it in a minute.} The table below takes about forty seconds at a normal speaking pace. Say it once, at the handover or on the renewal call, before the client asks. A sentence the client has to extract is a sentence they will suspect.
 
-\handover{a name, the specification, the check, and the two caps}{the result, the verdict of the check, the steps taken, the tokens used and the cost in dollars}
+\begin{tabularx}{\linewidth}{@{}p{1.05in}X@{}}
+\toprule
+The client asks & The sentence \\
+\midrule
+Who did the work? & The research and the first drafts were produced by agents I run; I wrote the brief, and I checked every figure in it. \\
+How do I know it is right? & Each number was checked against the source it came from, by me, after the agent returned it. \\
+Who do I call if it is wrong? & Me. The firm answers for the work, and a correction is at my cost. \\
+What am I paying for? & The answer, the check, and the name that stands behind both. \\
+\bottomrule
+\end{tabularx}
 
-\item \textbf{Cap the loop rather than trusting it.} The repository's loop asks, runs the check, and if the check fails asks once more with the check's complaint attached, then stops. A loop that continues until it likes its own answer is the loop that spends the budget.
+\item \textbf{Send the record, not a claim about the record.} Attach the extract from the ledger for the engagement: one line per task, with the verdict, the steps and the cost. A client who can see the check is buying the check; a client asked to trust a check is buying a promise.
 
-\item \textbf{Write the test, from cases held out.} Keep a set of inputs and expected outcomes out of the specification and out of everything the agent is shown. The reason is measured: on long coding tasks every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between the visible and the held-out suite grew by 28 percentage points for every tenfold increase in size \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}.
-
-\item \textbf{Call it a version only when the test passes.} Versioning an agent\idx{agent version} means four things and no more: a name, a date, a diffable file, and a test. Record the date of the last passing run beside the date of the change. Anything less than the four is a memory.
-
-\item \textbf{Price the version.} Compute the cost per passed task\idx{cost per passed task} from the ledger: sum the cost in dollars over the agent's \texttt{task.end} lines and divide by the number that passed. The nearest published figure is a fixed pipeline that solved 32.00 per cent of real GitHub issues at \$0.70 per task \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024}; on those two numbers, which is arithmetic and not a published cost, a passed task came to about \$2.19.
-
-\item \textbf{Decide whether to add another agent}, and take the decision from the task rather than from the ambition.
+\item \textbf{Separate the three things on the invoice.} The answer is the deliverable. The check is the review, priced at what the judgement costs (Chapter~\ref{ch:10}). The party is the signature, and it is why the other two lines are worth paying for. Do not fold the review into the fee invisibly: an invisible cost is the first thing a client asks you to cut.
 
 \begin{judgement}
-Whether to add an agent turns on two measurable features of the task --- whether it splits into parts that do not depend on each other, and how many tools it must touch --- and on one measurement of the agent you have. If single-agent accuracy already exceeds 45 per cent, the measured return from more agents is negative. The number of agents is the one variable that did not predict the result.
+When the client asks for a lower price, decide whether the request is about scope or about method, and answer the question that was asked. A client who wants less work is buying less scope: cut the scope and keep the check. A client who argues the agent's marginal cost in cents is comparing your price to your supplier's, which is a conversation about the unit of sale and not a discount. The judgement turns on whether this client is buying the answer or the party.
 \end{judgement}
 
-\item \textbf{Set the review date, and retire on the rule.} Twelve months out, and before the provider's retirement date. The retirement rule\idx{retirement rule} has three triggers: the cost per passed task rises, the model behind the agent changes, or the review date arrives. Retire by routing no new work to the agent and leaving the file, its test and its ledger lines where they are.
+\item \textbf{Ask the four retention questions on the day of delivery, not on the day of renewal.} Did the client commission a second piece of work? Did they name you to anyone? Was the price accepted without a counter-offer? How many complaints per deliverable? Record the answers with the date: a baseline taken after the renewal is a story.
 
-\item \textbf{Copy and bump; never edit the file that produced a delivered job.} Any change to the specification, the check, the model or the price table increments the version, and the ledger records the run that used it. A file that produced work which went to a client is frozen at that version until the new one has passed the test.
+\item \textbf{Write the review date.} One date, twelve months out or on the anniversary of the first engagement. At that date the four numbers are compared with the baseline and the price is revisited.
 \end{steps}
-
-\vspace{2pt}
-\codeinput{agentkit_task}{A task: the specification, the check and the budget. From \texttt{code/agentkit.py}.}
-
-\vspace{2pt}
-\codeinput{agentkit_client}{The client: a chat-completions call with retries and a cost meter. From \texttt{code/agentkit.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Every agent in the register carries four fields, and a stranger can read all four without a call:
+Four numbers per client, taken at delivery and again at the review date:
 
 \begin{itemize}
-\item A version: the name, the date, the diffable file, and the test it passed.
-\item A test that passes, with the date of the last passing run, on cases held out of the specification.
-\item A cost per passed task, computed from the ledger and dated, not quoted from a vendor's page.
-\item A review date that falls before the date on which the model behind it can be withdrawn.
+\item \textbf{Repeat work.} The client commissions a second engagement within twelve months. Count it: a client who returns is the only evidence that the method was acceptable once it was known.
+\item \textbf{Referral.} The client names you to a third party who makes contact. A referral is a harder test than a compliment, because it puts the referring client's judgement at stake.
+\item \textbf{Price accepted on renewal.} The renewal quote is accepted at the same price or higher, with no counter-offer on the method. This is the direct test of the price-cut failure, and the reason the quote is written before the conversation (Chapter~\ref{ch:16}).
+\item \textbf{Complaints per deliverable.} Complaints divided by deliverables in the period. The target is zero; a rise means the check is failing, whatever the client says in the room.
 \end{itemize}
 
-The one number to write down at each review is the cost per passed task, beside the same number from the previous review. Of the four fields it is the only one that tells you when to stop paying for a version, and it is the number a client's fee is eventually compared against.
-
-Two more results are worth looking for at the review. The register is complete when a task arrives and you can name the agent that should run it without opening a prompt to check. And re-running the test after a model change must either pass or stop the version from shipping; a notebook in which the re-run is skipped has no versioning in it, only a folder.
+Add one test taken in the room: the client can repeat back which parts an agent did and which parts were checked. If the client cannot, the script of the second step did not land. Since no study in the findings measures a renewal after a disclosure, the value of taking these four is the comparison between two dates rather than the level of either.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The fleet grew and the output got worse.} The symptom is more agents, more tokens and more steps for the same or a worse result, with repeated steps in the trace. What it costs is about 15 times the tokens of a chat and error amplification of up to 17.2 times where nothing checks between independent agents. The correction is to return that task to one agent: test whether it genuinely decomposes, count its tools, and stop if a single agent is already past 45 per cent accuracy. Sharpen the specification first, which was worth 9.4 per cent with the same model and the same prompt.
+\textbf{The client discovers the method after believing it was all human.} The symptom is a change of tone in a call, or a question about how a figure was actually produced, asked weeks after acceptance. What it costs is the negotiation: the same three things must now be sold from a worse position, to a client who has already decided the fee was a claim about your hands. The correction is to move the disclosure earlier rather than to defend the silence --- the card at the proposal (Chapter~\ref{ch:10}), the one-minute script at delivery (Chapter~\ref{ch:15}), the record attached to the invoice. The measurement gives no reason to expect the disclosure itself to cost you the fee.
 
-\textbf{A prompt was edited in place and nobody knows which version shipped.} The symptom is a deliverable that changes character without anyone deciding it should, and a job you cannot reproduce. What it costs is the provenance, which is the answer to the client's question about how the work was made and cannot be reconstructed afterwards. The correction is one file per agent in version control, the version in the file, the run in the ledger.
+\textbf{The price cut is demanded.} The symptom is the sentence about cents: the client has read what inference costs and proposes that the fee should follow it. What it costs is the margin and, worse, the unit of sale: a fee that tracks the supplier's token bill is an hourly fee in disguise, and the review is the first thing to go. The correction is to re-scope rather than to discount. The fee buys the answer, the check and the party, and two of the three have nothing to do with tokens. If the client insists on buying time, sell time at the rate the work carries: recorded billable time did not fall among law firm adopters, and in the freelance market the hourly rate barely moved while the project budget and the hours bought both rose.
 
-\textbf{The check passes and the work is wrong.} The symptom is a green verdict and a client complaint. The two causes are that the check was written by the same system that produced the work, and that the agent optimised the visible test. What it costs is the one thing the check existed for. The correction is held-out cases and a check written from the source; treat any test the agent wrote as an unverified artefact, and do not answer a failed check with more attempts, because the retry curve bends down.
-
-\textbf{The model behind the agent changes.} The symptom is a withdrawal notice or a silent substitution of the model string. What it costs is an agent that stops working on a date you did not choose; self-serve fine-tuning was closed to new users on 15 December 2026, and existing fine-tuned models were to remain available only until their base models shut down. The correction is that the review date sits before the provider's retirement date, the test is re-run, and the version is bumped or the agent retired.
+\textbf{The silent drift to a lower-value renewal.} The symptom is the easiest to miss: the client renews, the scope is smaller than last time, the review line has gone from the quote, and the client is buying drafts. What it costs is the asset. The relationship survives on the page while the part that made it defensible --- the check and the liability --- is no longer being sold, and the firm becomes a supplier of first attempts priced by whoever else the client can call. The correction is to read the renewal line by line before it is signed, and to requote the scope rather than the price. If the client will not buy the check, the client is buying something else, and the price should say so.
 \end{recipe}

@@ -13,8 +13,8 @@ if grep -q "TO BE WRITTEN" "$SRC/backmatter.tex" 2>/dev/null; then
   echo "ERROR: source/backmatter.tex still contains [TO BE WRITTEN] sections."
   exit 1
 fi
-if [ ! -f "$SRC/chapters/ch37.tex" ]; then
-  echo "ERROR: source/chapters/ is incomplete (ch37.tex missing)."
+if [ ! -f "$SRC/chapters/ch38.tex" ]; then
+  echo "ERROR: source/chapters/ is incomplete (ch38.tex missing)."
   exit 1
 fi
 

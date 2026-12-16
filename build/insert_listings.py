@@ -33,15 +33,13 @@ CAPTIONS = {
 INSERTS = {
     "ch02": [(3, "config"), (3, "recipes_client")],
     "ch03": [(3, "agentkit_ledger"), (3, "recipes_cost"), (3, "recipes_ledger")],
-    "ch08": [(3, "recipes_scope")],
-    "ch10": [(3, "recipes_research")],
-    "ch11": [(3, "recipes_produce"), (3, "agentkit_run_task")],
-    "ch12": [(3, "recipes_review")],
-    "13": [],
-    "ch13": [(3, "recipes_provenance")],
-    "ch17": [(3, "agentkit_task"), (3, "agentkit_client")],
+    "ch09": [(3, "recipes_scope")],
+    "ch11": [(3, "recipes_research")],
+    "ch12": [(3, "recipes_produce"), (3, "agentkit_run_task")],
+    "ch13": [(3, "recipes_review")],
+    "ch14": [(3, "recipes_provenance")],
+    "ch18": [(3, "agentkit_task"), (3, "agentkit_client")],
 }
-INSERTS.pop("13", None)
 
 
 def insert(chapter, part_index, listing):

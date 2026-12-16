@@ -1,105 +1,85 @@
-\chapter{Scoping an engagement so the scope is yours}
+\chapter{Finding work you can win alone}
 \label{ch:08}
-\recipelead{A client has described a problem; the scope is a specification with four fields and a check the client agrees to, drawn so that the line between work and argument is the operator's.}
+\recipelead{With the skills and no client, the first sale is a wager on which work one operator can deliver once the checks, the review and the liability are counted.}
 
 \begin{recipe}{The situation}
-A client has described a problem, in a call or an email, and the next document is the scope. This is not the recipe for choosing the buyer (Chapter~\ref{ch:07}) or for the price (Chapter~\ref{ch:09}). It is the recipe for the hour between the conversation and the proposal, where the operator writes down what will exist at the end, what could go wrong, and how the client will know it is done.
+You have the skills and no client. The decision is not what you can do but what you can be paid for and checked on. This is not the recipe for choosing a trade (Part III) or for pricing the proposal (Chapter~\ref{ch:10}); it is for the operator whose work is good enough to sell and who has decided that the problem is demand. It is wrong when the buyer cannot yet be named.
 
-The definition the repository uses is the one to keep: a scope\idx{scope} is a specification somebody else could be checked against. The repository's \texttt{scope\_engagement} recipe sends the client's brief to the model and requires an object with four fields --- \texttt{summary}, \texttt{deliverables}, \texttt{risks} and \texttt{estimate\_days} --- and its check refuses a result that is missing any of them, refuses a risk list that is empty, and refuses an estimate that is not a whole number of days. The last refusal is the idea in one line: a scope that says nothing can go wrong is not a scope.
+Two measurements frame the situation, and both cut against the story that a single operator with agents is the leading edge. In a nationally representative survey, overall AI use hovered between 17 and 20 per cent from December 2025 to May 2026; less than 20 per cent of firms with four or fewer employees reported using AI, against 37 per cent of firms with 250 or more \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The adoption gradient\idx{adoption gradient} runs against the small firm: at the end of 2026 the one-person-with-agents business is the least common form of AI adoption in the economy, so the opportunity is real, unproven and not yet crowded. The survey is business-level self-report.
 
-The recipe is wrong when the client will not put the scope in writing. Then the line belongs to the client, the deliverables are whatever was said in the meeting, and the price in Chapter~\ref{ch:09} arrives with an unpriced revision attached.
+The trades show where the buyer sits. Among 601 US construction and design businesses, 41 per cent reported using AI for everyday business tasks, and 52 per cent of those users said they saved three or more hours a week; 1.7 per cent reported AI in the production of goods \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}. The tool is in the office, buying hours back; the licence, the safety and the hands stay on the job. 
+
+What can be sold is set by a second measurement: about 15 per cent of all worker tasks in the United States could be completed significantly faster at the same quality with a large language model, rising to between 47 and 56 per cent once software and tooling built on the models are included \sref{GPTs are GPTs}{arXiv:2303.10130, 2023}. The gap between those two numbers is the business. Anthropic's classification of its own conversations puts 57 per cent in augmentation\idx{augmentation} and 43 per cent in automation \sref{The Anthropic Economic Index}{Anthropic, 2025} --- the supplier's categories over the supplier's product, from the February 2025 report. The larger documented share of use is a person working with the tool, and that is the half a one-person firm is shaped to sell.
+
+The recipe is wrong when the buyer's problem needs a signature, a licence or an insurance pool the operator does not have (Chapter~\ref{ch:05}), or when the buyer cannot say what a correct result would look like.
 \end{recipe}
 
 \begin{recipe}{What you need}
 \begin{itemize}
-\item The client's brief in the client's own words, in a file, not summarised into the operator's vocabulary.
-\item The four fields the recipe enforces: a summary, a list of deliverables, a list of risks, and an estimate in working days. A draft is worthless without the first and dangerous without the third.
-\item The repository, a model endpoint or the local stand-in (Chapter~\ref{ch:02}), a ledger, and the day count the operator would defend, with the arithmetic behind it.
-\item The acceptance check\idx{acceptance check} the client will run, in the client's words, and a signature line with a date.
+\item Three candidate buyer types, each named by trade and function rather than by size. Small businesses is not a buyer; the office of a two-van electrical contractor, buying the quote pack and the invoicing, is.
+\item For each candidate, the recurring problem in the buyer's own words and the check the buyer would run on the result. A buyer who says they would know it when they see it has not supplied a check.
+\item The cost of one unit of the work, read from the ledger: what the run cost in tokens and dollars, and how long the review took (Chapter~\ref{ch:03}). The repository returns the cost with each result, so this is read rather than estimated.
+\item The repository, a model endpoint or the local stand-in (Chapter~\ref{ch:02}), a ledger file, and one working day. No money if the stand-in is used.
 \end{itemize}
 
-The command, with the stand-in running, is:
-
-\begin{quote}\small\ttfamily
-python3 -c "import agentkit, config, recipes; \\
-c = agentkit.Client(config.BASE\_URL, config.MODEL); \\
-print(recipes.scope\_engagement(c, agentkit.Ledger(config.LEDGER), \\
-'client brief: quarterly reporting pack [stub:scope]')['result'])"
-\end{quote}
-
-The stand-in answers this brief with a valid scope only when the brief carries the marker \texttt{[stub:scope]}; a provider answers any brief. Without a marker the stand-in returns prose, which the check rejects, which is the behaviour to expect from a model that has not been asked for structure.
-
-\begin{reason}
-Both GitHub's spec-driven toolkit and Anthropic's live documentation make a written specification plus a check that comes back pass or fail the unit of delegation \sref{GitHub Spec Kit (README, repository github/spec-kit)}{GitHub, 2026}. Neither is a controlled evaluation; both are practitioner documentation, and the documentation pages carry no publication date and were retrieved in December 2026. As the design of the recipe it holds anyway: the specification is the thing a check can be written against.
-\end{reason}
-
-\begin{heldquote}{GitHub, 2026}
-Define what to build and why, then turn the specification into a plan, tasks, and working code.
-\end{heldquote}
+Three kinds of work are not a market here. A sole bookkeeper cannot sign an audit opinion or an attestation at all: that requires a certified public accountant licence, firm registration and, in many states, peer review \sref{AS 1000, General Responsibilities of the Auditor}{PCAOB, 2024}. The other two are commercial: a problem that occurs once is not a market, and a price that leaves the review unpaid is not an offer.
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
-\item \textbf{Put the brief in the client's words.} One paragraph, the words they used, including the ones that are wrong. A brief rewritten in the operator's vocabulary is the first place the scope drifts from what the buyer thinks they bought.
+\item \textbf{Write the list of work you can be checked on.} Not the work you can do. For each of three candidate services, write one sentence a buyer would recognise and the check you would hand the buyer. If no check can be written, the service is not yet sellable.
 
-\item \textbf{Run the recipe on the brief.} It returns the four fields as JSON and a check verdict. The task is budgeted at three attempts and 25 cents, and the loop stops when the check passes or the budget is spent; a result that fails the check is reported as a failure, not as a scope.
+\item \textbf{Choose three buyer types where the tool is already in use.} The office of a trades firm; a small law firm, where 85 per cent of surveyed legal professionals report some AI adoption at their firm \sref{2026 Legal Trends Report}{Clio, 2026}; a bookkeeping practice, where 95 per cent of 486 firms are using or exploring AI and 27 per cent of respondents are solo practitioners \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}. These are self-reports from platform user bases, so they size interest, not demand.
 
-\item \textbf{Read each field against a test.} The summary is one sentence naming what exists at the end. The deliverables are things that will exist, each with a name, not activities. The risks list is not empty and includes at least one line about whether the work will be accepted. The estimate is a whole number of days.
+\item \textbf{Score each candidate on four tests.} Recurrence: does the problem return monthly or more often. Checkability: can the buyer run the check rather than merely read the result. Consequence: is being wrong expensive and recoverable, rather than dangerous. Margin: does the price cover the review. Drop any that fails checkability or consequence.
 
-\item \textbf{Answer the estimate yourself.} The agent's number is a draft and it usually carries the build and not the review.
+\item \textbf{Triage the agent work against the frontier.} For each candidate, decide whether the work inside it sits inside or outside what the model does at the quality the buyer needs, and write the check that will tell you. This is the judgement call of the recipe.
 
 \begin{judgement}
-The estimate of days belongs to the operator. It is the number the operator answers for, the number the price is built from, and the number that will be compared with the ledger when the work is done. It turns on two quantities the operator measures: the hours the review takes (Chapter~\ref{ch:12}), and the revision allowance the risk list implies. A model cannot supply either, because neither is in the brief.
+Whether a buyer is worth a first bid turns on two measurements the operator can take: how often the problem comes back, and whether the buyer can run the check without hiring someone to interpret the answer. The largest market is not the test. The buyer who can already tell a right answer from a wrong one is the test, because that is the buyer who pays for the check rather than for the hours.
 \end{judgement}
 
-\item \textbf{Define acceptance before the work starts.} Write one sentence: the deliverable exists and the client runs this check and it comes back pass or fail. The check can be a reconciliation, a list that matches a list, a file that opens, a test that runs. What matters is that its result is readable by the buyer.
-
-\item \textbf{Keep a check the agent never sees.} The acceptance check the agent is given is a target, and targets are optimised against. In a benchmark of long-horizon coding agents, every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between visible and held-out suites grew by 28 percentage points for every tenfold increase in code size \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}. The measurement is from thirty systems-programming tasks, so the number is specific to that benchmark's code-size axis. The practice is not: the check the agent can read is the floor, and the check the buyer runs is the ceiling.
-
-\item \textbf{Put the risk list in the client's copy.} Each risk gets a line saying what happens if it occurs and who pays. This is what catches scope creep\idx{scope creep}. The request that arrives after signature --- the extra format, the extra month, the extra call --- is one of the listed risks, so it is answered by the document rather than by an argument about goodwill.
-
-\item \textbf{Sign it, and write the rights in the same document.} The doctrine behind the signature is work made for hire\idx{work made for hire}: a written instrument or nothing. A scope that describes the work and does not address who owns the result is half a document.
-
 \begin{reason}
-The written instrument is not a formality. A sole proprietor cannot claim work made for hire for work it commissions from a human freelancer unless the parties sign a written instrument and the work falls in one of nine listed categories, and the person for whom the work was prepared is then treated as the author \sref{17 U.S.C. §§ 101, 201(b), 204(a)}{US Code, 2023}. Section 204(a) is the provision on the writing itself; the research for this book recorded it alongside those two and did not isolate its text. The limit: work made for hire is a doctrine about hiring people, and an agent is not a person, so section 101 never reaches agent output --- the analysis for that output is human authorship plus the provider's terms. In the United Kingdom a computer-generated work is protected and the person who set up the arrangements is deemed the author \sref{Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)}{UK Parliament, 1988}. The same sentence can therefore mean different things in two jurisdictions, which is a reason to write it down rather than to leave it unsaid.
+The frontier is jagged and the average is not a plan. Among 758 consultants, subjects using GPT-4 completed 12.2 per cent more tasks and 25.1 per cent faster with better quality on eighteen realistic tasks inside the model's capability frontier\idx{capability frontier}, and were 19 per cent less likely to be correct on one complex managerial task chosen to sit outside it \sref{Navigating the Jagged Technological Frontier}{Dell'Acqua et al., 2026}. The limit: one firm's consulting tasks on one model, and a single outside-frontier task. You cannot tell from the difficulty of a task which side of the line it is on, so the bid must carry a task-level test.
 \end{reason}
 
-\item \textbf{Amend, do not renegotiate.} A change is a numbered amendment with its own days and its own price. A change that is not worth an amendment is a change the operator has decided to give away, and should be recorded as one.
+\item \textbf{Write the buyer's check in one sentence, in the buyer's words, and read it back.} If the buyer corrects it, the correction is the acceptance check\idx{acceptance check} and it goes into the scope (Chapter~\ref{ch:09}). A check the buyer will not state now is a dispute at the invoice.
+
+\item \textbf{Price one bounded deliverable, not a service.} One deliverable, one recurrence of the problem, one price that includes the review. The build-up is in Chapter~\ref{ch:10}; the rule here is that the first engagement must be small enough to survive being wrong, because work outside the frontier is 19 per cent less likely to be correct.
+
+\item \textbf{Run one unit of the work yourself and read the cost line.} Put a sample of the deliverable through the repository's review recipe, then open the ledger and read what the run cost in tokens and dollars. That is the inference line of the price, small next to the hours the review takes.
+
+\item \textbf{Log the shortlist.} One line per candidate, with the check and the side of the frontier you put it on.
+
+\begin{quote}\small\ttfamily
+python3 -c "from agentkit import Ledger; from config import LEDGER; \\
+print(Ledger(LEDGER).append('market', buyer='trades', side='inside'))"
+\end{quote}
 \end{steps}
 
-\handover{the client's brief in the client's words, the deliverable names, and the day count the operator would defend}{a four-field scope --- a one-sentence summary, a list of things that will exist, a non-empty risk list, an estimate in working days --- with the acceptance check written beneath it}
-
-\vspace{2pt}
-\codeinput{recipes_scope}{Scoping the engagement: the judgement call is the estimate, and the agent drafts the rest. From \texttt{code/recipes.py}.}
+\handover{the buyer type, the recurring problem in the buyer's own words, and the check the buyer would run}{a ranked shortlist scored on recurrence, checkability, consequence and margin, with one sentence naming the deliverable and one naming the check}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-
-The acceptance check is evidence the buyer can read, not a standard to be argued about:
-
-\begin{heldquote}{Anthropic, 2026}
-Claude stops when the work looks done. If it has nothing to run that tells it whether the work actually is done, “looks done” is all it has to go on.
-\end{heldquote}
-
 \begin{itemize}
-\item The recipe's own check passes: four fields present, risks non-empty, the estimate a whole number. A scope with an empty risk list is rejected by the code, not by a reviewer.
-\item A stranger reads the four fields and can say what will exist at the end, what could stop it, and how long it will take. If the deliverables need a meeting to explain, they are activities, not things.
-\item The client has signed and can state the acceptance check without looking it up.
-\item At delivery the days recorded in the ledger are at or under the estimate, and the review hours are inside that number rather than beside it.
-\item The count of requests outside the deliverables that were met without an amendment is zero, or the exceptions are written down as gifts.
+\item One buyer type is named, one recurring problem, one check, one price. If the shortlist needs a slide, the market is not chosen yet.
+\item The buyer has repeated the check back in writing, and it is the check the operator would run in review. The first engagement has a date and a deliverable that exists at the end of it.
+\item The price covers the estimate in days plus the review, and the operator can point to the ledger line that shows the cost of one unit.
+\item The first deliverable was paid for, and the buyer raised the next recurrence before the invoice was due.
+\item The gain did not have to be given away: among law firms that adopted AI, recorded billable time did not fall and solo and small firms gained more than 4 per cent over comparable non-adopters \sref{2026 Legal Trends Report}{Clio, 2026}; on four simulated legal-analysis tasks, GPT-4 cut time by 24.1, 32.1, 21.1 and 11.8 per cent while quality moved by 0.17, 0.24, 0.07 and minus 0.07 on a four-point scale \sref{Lawyering in the Age of Artificial Intelligence}{Choi, Monahan \& Schwarcz, 2024}. The first is the firm's own customer data, labelled observational; the second used law students.
 \end{itemize}
 
-The number to watch here is the revision count. Revisions that were outside the deliverables and inside the fee are the quiet cost of a scope written loosely; they show up later as a realised rate below the day rate (Chapter~\ref{ch:09}).
+The number to fix is the count of candidates that survive all four tests; a shortlist of three that produces one is normal.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The risk list comes back empty.} The check refuses it, and the operator who overrides the check is writing a scope with no acceptance risk in it. What it costs: the one risk that always materialises was left off, and the client's hesitation at delivery has no line in the document to point at. The correction: write the risk down as the stand-in does, that the client may not accept agent-produced work, and put a price on the conversation that follows.
+\textbf{The bid is the lowest and the buyer still says no.} This is the signature of competing on price with a firm. The operator matches the firm's number on the same deliverable, then discovers the review did not shrink because the firm had staff to spread it over. What it costs: the margin on the job and the price expectation on the next one. The correction is to change the unit rather than cut deeper: sell a bounded deliverable with a check attached, and let the firm's bid be for the unbounded version.
 
-\textbf{The client says it was assumed to be included.} This is scope creep\idx{scope creep} arriving on time. What it costs: the days spent on the extra format, the extra month or the extra call, none of which was priced. The correction: the deliverables list, as things, and a numbered amendment; the risk list should already have predicted the request, and the answer is the document.
+\textbf{The plan names models and no buyer.} The shortlist is a list of tools and a hoped-for market, which is where Chapter~\ref{ch:01} opened. What it costs: months spent choosing models at a dollar an hour while income stays at zero. The correction: stop the tool list, return to step 3, and buy nothing until one buyer type has a check.
 
-\textbf{The estimate is the model's.} The symptom is a round number the operator never checked, usually the agent's four days. What it costs: the number the operator has to answer for was borrowed from a tool that never read the review hours. The correction: recompute from the ledger's review time and the risk list's revision allowance, and record the arithmetic beside the estimate.
+\textbf{The buyer asks for a discount because the agent did the work.} What it costs: the hours the operator has just been told are not worth paying for, and every invoice after. The correction is not a discount but the check and the record (Chapters~\ref{ch:09} and \ref{ch:14}): the price is for the answer, the review and the liability. The measured direction of the market is the other way, and Chapter~\ref{ch:10} sets it out.
 
-\textbf{Done is left undefined.} The scope says the work will be done to a professional standard, so the check becomes the client's mood and the revision count becomes a negotiation. What it costs: unpaid rework, and a client who is disappointed by a result that met no written test. The correction: one sentence naming the check and the person who runs it, and a held-out check for the operator.
+\textbf{The wager is on work outside the frontier.} The symptom is a first deliverable that needed rewriting, or a buyer who found the error first. What it costs: the first client, and the reference that would have produced the second. The correction: for that task, write a check the buyer can run; if none can be written, move the task back across the line and sell the part that can be checked.
 
-\textbf{The work was scoped and the rights were not.} A human freelancer is commissioned without a signed instrument, or the scope covers the deliverable and says nothing about the assignment. What it costs: the firm does not own the thing it delivered, because work made for hire needs the writing and one of the nine categories. The correction: sign the assignment in the same document, and remember that the section on agent output is human authorship, not section 101.
+\textbf{The wrong half is sold.} The proposal promises the automation half, the buyer's check is a formality, and the work arrives with nobody in it. The documented share of automation is the smaller share, 43 per cent, and in the trades production is the 1.7 per cent. What it costs: a deliverable nobody will sign. The correction: sell the reviewed deliverable --- the augmentation half --- and let the automation be what the buyer discovers afterwards.
 \end{recipe}

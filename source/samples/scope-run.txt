@@ -1,0 +1,30 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --offline scope examples/larkspur/brief.txt \
+      --out examples/larkspur/scope.json
+engine   stand-in (offline) · model stub-model
+task     scope
+run      f797434a
+
+{
+  "summary": "A one-page AI use policy for Larkspur & Co, written in plain English for all nine people in the practice, with a short reading list and a note for the insurance broker.",
+  "deliverables": [
+    "a one-page AI use policy in plain English answering the four questions from the Friday meeting: client material in tools, disclosure of AI help, tools barred from client work, and what the broker is told",
+    "a reading list of at most six items, each with one line on why it is there",
+    "a two-paragraph note for the insurance broker naming the controls the policy puts in place",
+    "one hour on a call, on the Friday after delivery, to answer questions from the staff"
+  ],
+  "risks": [
+    "the policy could be read as legal advice on the AI Act or data protection law; it carries a line saying it is a practice policy and not legal advice",
+    "the Friday notes may not contain every question the staff will ask; the policy needs a named person to answer new ones",
+    "the partners may want one rule for client work and another for internal use; the policy keeps those two separate",
+    "the broker note must not claim cover the policy has not bought; it states controls and asks the broker to confirm"
+  ],
+  "estimate_days": 4
+}
+
+check    passed — the scope names what is delivered, what may go wrong, and how long
+receipt  1 call · 385 tokens in · 301 tokens out · $0.0000
+prices   no charge: the stand-in spends nothing (set OPC_PROFILE to price the same usage)
+ledger   examples/larkspur/ledger.jsonl — 4 lines added
+wrote    examples/larkspur/scope.json

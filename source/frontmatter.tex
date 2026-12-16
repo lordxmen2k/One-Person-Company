@@ -50,7 +50,7 @@ Every source cited in this book was checked against its primary record before it
 \addcontentsline{toc}{chapter}{How to use this book}
 \markboth{How to use this book}{}
 
-Every chapter of this book is a recipe. A recipe is not an argument about a dish; it is the shortest honest way to get a result somebody else can get, written so that a reader can follow it and can tell whether it worked. Each of the thirty-seven recipes has the same five parts, in the same order.
+Every chapter of this book is a recipe. A recipe is not an argument about a dish; it is the shortest honest way to get a result somebody else can get, written so that a reader can follow it and can tell whether it worked. Each of the thirty-eight recipes has the same five parts, in the same order.
 
 \begin{enumerate}[leftmargin=1.85em,itemsep=4pt,label=\textcolor{tomato}{\sffamily\bfseries\theenumi.}]
 \item \textbf{The situation.} When this recipe is the right one, and when it is not. A recipe that applies to everything applies to nothing.
@@ -64,12 +64,15 @@ The argument is carried inside the recipes rather than stated beside them. A cla
 
 \textbf{Citations.} A source is named in parentheses where the claim is made, and every source printed in the book is listed in \emph{The sources} at the back with its address and the way its title was confirmed against the record. Nothing is cited from memory. A source that is in the ledger but not held in full may be named but not quoted.
 
-\textbf{The code.} The repository carries a working implementation of the recipes in \texttt{code/}. It is Python 3 and the standard library only, so there is nothing to install to run it against a model provider, and it speaks the chat-completions format that the major providers publish. The book prints the central functions where the recipe that uses them is set out. Every listing is taken verbatim from the repository at build time, and the manuscript gate compares what is printed with the code. A local stand-in, \texttt{code/stub\_server.py}, answers in the same wire format, so a reader can run every recipe with no account, no key and no network:
+\textbf{The code.} The recipes run from a command line, \texttt{code/opc.py}, on a worked job: Larkspur \& Co, a nine-person architecture practice that has asked for a one-page AI use policy, with the brief, the source packet and the ledger in \texttt{examples/larkspur/}. It is Python 3 and the standard library only. Two engines are wired, the chat-completions shape that OpenAI and Ollama publish and the Messages shape that Anthropic publishes; Google's three models are priced in \texttt{code/profiles.py} and have no client in this repository. A stand-in, \texttt{code/stub\_server.py}, answers in the same wire format with saved artifacts, so every recipe can be run with no account, no key and no network:
 
 \begin{quote}\small\ttfamily
-python3 code/stub\_server.py --port 8099\\
-cd code \&\& python3 -m unittest discover -s tests
+python3 code/opc.py setup\\
+OPC\_LEDGER=examples/larkspur/ledger.jsonl python3 code/opc.py --offline scope examples/larkspur/brief.txt --out examples/larkspur/scope.json\\
+python3 code/opc.py --ledger examples/larkspur/ledger.jsonl cost
 \end{quote}
+
+A transcript printed in the book is a command that was run and the output it gave, captured from the repository; a code listing is taken verbatim from it. The manuscript gate compares what is printed with the repository at every build. Chapter~\ref{ch:07} sets out the engines, what each one charges on 15 December 2026, and what the same work costs on each.
 
 \textbf{Three ways through the book.} The whole method is Parts I and II in order, followed by the law in Part IV and the limits in Part V. One trade is Part II first, then the chapter for that trade in Part III, then Part IV. The failure modes alone are the fifth part of every recipe, then Part V. The recipes name the other recipes they depend on, so a reader can move by need rather than by page. The glossary at the back defines every term the book uses in one sense only.
 
@@ -120,6 +123,6 @@ Every chapter that follows is a recipe. A recipe that cannot be run is wrong; a 
 \addcontentsline{toc}{chapter}{The recipes}
 \markboth{The recipes}{}
 
-The thirty-seven recipes are listed here with the situation each one is for, in the order they are set out in the book. The number is the recipe's chapter number; the five parts of each recipe are always in the same order.
+The thirty-eight recipes are listed here with the situation each one is for, in the order they are set out in the book. The number is the recipe's chapter number; the five parts of each recipe are always in the same order.
 
 \input{menu}

@@ -1,0 +1,34 @@
+{
+  "scan": "examples/ninety/calendar.png",
+  "milestones": [
+    {
+      "day": 7,
+      "what": "the form is filed, GBP 100"
+    },
+    {
+      "day": 14,
+      "what": "the ledger is open"
+    },
+    {
+      "day": 45,
+      "what": "the scope is signed, 1,200.00"
+    },
+    {
+      "day": 60,
+      "what": "the scope is delivered"
+    },
+    {
+      "day": 75,
+      "what": "the check is recorded"
+    },
+    {
+      "day": 90,
+      "what": "the invoice is paid"
+    }
+  ],
+  "fee": 1200.0,
+  "spent": 150.0,
+  "net": 1050.0,
+  "days_to_cash": 45,
+  "problems": []
+}

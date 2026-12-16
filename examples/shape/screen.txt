@@ -1,0 +1,22 @@
+JOB SCREEN - March 2027
+
+JOB: AI use policy for a nine-person practice
+FEE: 1,200
+HARM: no
+SIGNATURE: no
+POOL: no
+JOB: audit opinion for a builder
+FEE: 2,400
+HARM: no
+SIGNATURE: yes
+POOL: no
+JOB: clinical note triage for a clinic
+FEE: 3,000
+HARM: yes
+SIGNATURE: no
+POOL: no
+JOB: product liability review for a factory
+FEE: 5,500
+HARM: yes
+SIGNATURE: no
+POOL: yes

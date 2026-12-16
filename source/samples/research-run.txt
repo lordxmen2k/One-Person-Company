@@ -5,7 +5,7 @@ $ python3 code/opc.py --offline research examples/larkspur/question.txt \
       --out examples/larkspur/research.json
 engine   stand-in (offline) · model stub-model
 task     research
-run      c51aaf12
+run      a6c94b7a
 
 {
   "question": "What can a nine-person architecture practice tell its staff, its clients and its insurance broker about using AI on client work?",

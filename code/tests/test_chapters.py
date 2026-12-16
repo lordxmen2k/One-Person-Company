@@ -16,7 +16,12 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__))), "chapters"))
 
+from chapters import ch01_firm as firm
 from chapters import ch02_price as price
+from chapters import ch03_ledger as ledger
+from chapters import ch04_ownership as ownership
+from chapters import ch05_shape as shape
+from chapters import ch06_ninety as ninety
 from chapters import ch07_engine as engine
 from chapters import ch08_finding as finding
 from chapters import ch09_scoping as scoping
@@ -1068,6 +1073,257 @@ class TestUsageStatement(unittest.TestCase):
         self.assertEqual(round(m["rented"][0]["cost"], 2), 332.64)
         self.assertEqual(round(m["rented"][0]["times"], 1), 6.7)
         self.assertEqual(round(m["rented"][1]["times"], 1), 20.7)
+
+
+
+ARRANGEMENT_PAGE = """ARRANGEMENT - the firm
+
+Operator: the owner, a natural person
+Sells: one-page AI use policy, fixed fee
+Agents: research and the first draft
+Never: the signature, the client call, the final yes
+Relationship: the owner, in the ledger
+Judgement: the owner, in the scope
+Provenance: the owner, in the record
+Liability: the owner, in the terms
+Desk: 38.0 hours
+Review: 12.5 hours
+Tasks: 4
+"""
+
+
+class TestArrangement(unittest.TestCase):
+    """One page becomes the four holders and the review share of the month."""
+
+    def test_the_arrangement_and_the_holders_come_out_of_the_scan(self):
+        d = firm.parse(ARRANGEMENT_PAGE)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["sells"], "one-page AI use policy, fixed fee")
+        self.assertEqual(d["never"], "the signature, the client call, the final yes")
+        self.assertEqual(d["holders"]["liability"], ("the owner", "in the terms"))
+        self.assertEqual((d["desk"], d["review"], d["tasks"]), (38.0, 12.5, 4))
+
+    def test_the_shipped_page_passes(self):
+        self.assertEqual(firm.check(firm.parse(ARRANGEMENT_PAGE)), [])
+
+    def test_a_holder_who_is_the_agent_fails(self):
+        d = firm.parse(ARRANGEMENT_PAGE.replace("Relationship: the owner, in the ledger",
+                                                "Relationship: the agent, in the ledger"))
+        self.assertTrue(any("cannot hold it" in p for p in firm.check(d)))
+
+    def test_a_holder_with_no_recorded_place_fails(self):
+        d = firm.parse(ARRANGEMENT_PAGE.replace("Judgement: the owner, in the scope",
+                                                "Judgement: the owner"))
+        self.assertTrue(any("no recorded place" in p for p in firm.check(d)))
+
+    def test_a_missing_line_is_named(self):
+        d = firm.parse(ARRANGEMENT_PAGE.replace("Never: the signature, the client call, the final yes\n", ""))
+        self.assertIn("the line never crossed", d["missing"])
+
+    def test_the_review_share_and_the_capacity_two_ways(self):
+        m = firm.money(38.0, 12.5, 4, 1200.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["share"], 3), 0.329)
+        self.assertEqual(round(m["per_task"], 1), 9.5)
+        self.assertEqual(round(m["check_a_task"], 2), 3.12)
+        self.assertEqual(round(m["without"], 1), 6.0)
+        self.assertEqual(round(m["revenue"], 2), 4800.00)
+
+
+LEDGER_PRINTOUT = """LEDGER PRINTOUT - the worked job, priced at Claude Sonnet 5.5
+
+TASK: scope
+TOKENS: 385 in, 301 out
+COST: 0.003780
+STEPS: 1
+TASK: review
+TOKENS: 716 in, 223 out
+COST: 0.003662
+STEPS: 1
+ATTENTION: 38.0 hours at the desk, 12.5 checking, 2 tasks
+TOTAL: 0.007442
+"""
+
+
+class TestLedgerPrintout(unittest.TestCase):
+    """One printout becomes the cost of the job and the fee over the hours."""
+
+    def test_the_rows_the_attention_line_and_the_total_come_out_of_the_scan(self):
+        d = ledger.parse(LEDGER_PRINTOUT)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(len(d["tasks"]), 2)
+        self.assertEqual(d["tasks"][0], {"task": "scope", "in": 385, "out": 301,
+                                         "cost": 0.003780, "steps": 1})
+        self.assertEqual((d["desk"], d["review"], d["attended"]), (38.0, 12.5, 2))
+        self.assertEqual(round(d["total"], 6), 0.007442)
+
+    def test_the_shipped_printout_passes(self):
+        self.assertEqual(ledger.check(ledger.parse(LEDGER_PRINTOUT)), [])
+
+    def test_a_row_whose_cost_is_not_its_tokens_fails(self):
+        d = ledger.parse(LEDGER_PRINTOUT.replace("COST: 0.003780", "COST: 0.010000"))
+        self.assertTrue(any("its tokens at 2.00 and 10.00" in p for p in ledger.check(d)))
+
+    def test_a_total_that_is_not_the_sum_fails(self):
+        d = ledger.parse(LEDGER_PRINTOUT.replace("TOTAL: 0.007442", "TOTAL: 0.020000"))
+        self.assertTrue(any("is not the sum of the rows" in p for p in ledger.check(d)))
+
+    def test_tasks_that_do_not_tie_to_the_attention_line_fail(self):
+        d = ledger.parse(LEDGER_PRINTOUT.replace("2 tasks", "3 tasks"))
+        self.assertTrue(any("attention line counts" in p for p in ledger.check(d)))
+
+    def test_the_cost_a_task_the_fee_an_hour_and_the_share(self):
+        d = ledger.parse(LEDGER_PRINTOUT)
+        m = ledger.money(d["total"], len(d["tasks"]), d["desk"], d["review"], 1200.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["a_task"], 6), 0.003721)
+        self.assertEqual(round(m["hour"], 2), 31.58)
+        self.assertEqual(round(m["producing_hour"], 2), 47.06)
+        self.assertEqual(round(m["check_a_task"], 1), 6.2)
+
+
+OWNERSHIP_REGISTER = """REGISTER - the four assets
+
+Relationship: the owner, the engagement letter, the client sends a scope
+Judgement: the owner, the ledger, a decision the model did not make
+Provenance: the owner, the job folder, a stranger can name the choices
+Liability: the owner, the contract, the underwriter finds it at renewal
+Project: 1,200.00 for one scope
+Hourly: 50.00 an hour
+Hours: 24.0 by hand, 6.0 with the agent
+"""
+
+
+class TestOwnershipRegister(unittest.TestCase):
+    """One register becomes the four holders and the price the hour gives away."""
+
+    def test_the_four_assets_and_the_prices_come_out_of_the_scan(self):
+        d = ownership.parse(OWNERSHIP_REGISTER)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["assets"]["provenance"]["record"], "the job folder")
+        self.assertEqual(d["assets"]["liability"]["test"], "the underwriter finds it at renewal")
+        self.assertEqual((d["project"], d["hourly"]), (1200.0, 50.0))
+        self.assertEqual((d["by_hand"], d["with_agent"]), (24.0, 6.0))
+
+    def test_the_shipped_register_passes(self):
+        self.assertEqual(ownership.check(ownership.parse(OWNERSHIP_REGISTER)), [])
+
+    def test_a_record_in_a_chat_fails(self):
+        d = ownership.parse(OWNERSHIP_REGISTER.replace("the job folder", "a chat"))
+        self.assertTrue(any("not a file the firm owns" in p for p in ownership.check(d)))
+
+    def test_a_holder_who_is_the_agent_fails(self):
+        d = ownership.parse(OWNERSHIP_REGISTER.replace("Judgement: the owner, the ledger",
+                                                       "Judgement: the agent, the ledger"))
+        self.assertTrue(any("is held by the agent" in p for p in ownership.check(d)))
+
+    def test_what_the_hour_gives_away(self):
+        m = ownership.money(1200.0, 50.0, 24.0, 6.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["hour_by_hand"], 2), 1200.00)
+        self.assertEqual(round(m["hour_with_agent"], 2), 300.00)
+        self.assertEqual(round(m["given_away"], 2), 900.00)
+        self.assertEqual(round(m["share"], 2), 0.75)
+
+
+JOB_SCREEN = """JOB SCREEN - March 2027
+
+JOB: AI use policy for a nine-person practice
+FEE: 1,200
+HARM: no
+SIGNATURE: no
+POOL: no
+JOB: audit opinion for a builder
+FEE: 2,400
+HARM: no
+SIGNATURE: yes
+POOL: no
+"""
+
+
+class TestJobScreen(unittest.TestCase):
+    """One screen becomes the shape of each job and what it declines."""
+
+    def test_the_jobs_come_out_of_the_blocks(self):
+        d = shape.parse(JOB_SCREEN)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(len(d["jobs"]), 2)
+        self.assertEqual(d["jobs"][0]["fee"], 1200.0)
+        self.assertEqual(d["jobs"][1]["signature"], True)
+
+    def test_the_shape_is_the_closed_list_of_four(self):
+        d = shape.parse(JOB_SCREEN)
+        self.assertEqual(shape.shape(d["jobs"][0]), "in shape")
+        self.assertEqual(shape.shape(d["jobs"][1]), "a second signature")
+        self.assertEqual(shape.shape({"harm": True}), "safety-critical")
+        self.assertEqual(shape.shape({"harm": True, "pool": True}), "past the pool")
+
+    def test_the_shipped_screen_passes(self):
+        self.assertEqual(shape.check(shape.parse(JOB_SCREEN)), [])
+
+    def test_an_answer_that_contradicts_the_facts_fails(self):
+        d = shape.parse(JOB_SCREEN)
+        d["jobs"][1]["shape"] = "in shape"
+        self.assertTrue(any("with a test firing" in p for p in shape.check(d)))
+
+    def test_what_the_screen_takes_and_declines(self):
+        d = shape.parse(JOB_SCREEN)
+        m = shape.money(d["jobs"])
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["taken"], 2), 1200.00)
+        self.assertEqual(round(m["out"], 2), 2400.00)
+        self.assertEqual(round(m["share_out"], 2), 0.67)
+        self.assertEqual(round(m["largest"], 2), 2400.00)
+
+
+NINETY_CALENDAR = """NINETY-DAY CALENDAR - the firm
+
+Day 7: the form is filed, GBP 100
+Day 14: the ledger is open
+Day 45: the scope is signed, 1,200.00
+Day 60: the scope is delivered
+Day 75: the check is recorded
+Day 90: the invoice is paid
+"""
+
+
+class TestNinetyDayCalendar(unittest.TestCase):
+    """One calendar becomes the order it holds and the first cash."""
+
+    def test_the_milestones_and_the_fee_come_out_of_the_scan(self):
+        d = ninety.parse(NINETY_CALENDAR)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(len(d["milestones"]), 6)
+        self.assertEqual(d["fee"], 1200.0)
+        self.assertEqual(ninety.at(d, "scope is signed"), 45)
+        self.assertEqual(ninety.at(d, "paid"), 90)
+
+    def test_the_shipped_calendar_passes(self):
+        self.assertEqual(ninety.check(ninety.parse(NINETY_CALENDAR)), [])
+
+    def test_days_out_of_order_fail(self):
+        d = ninety.parse(NINETY_CALENDAR.replace("Day 14: the ledger is open",
+                                                 "Day 60: the ledger is open"))
+        self.assertTrue(any("day order" in p for p in ninety.check(d)))
+
+    def test_a_milestone_past_the_ninety_fails(self):
+        d = ninety.parse(NINETY_CALENDAR.replace("Day 90: the invoice is paid",
+                                                 "Day 97: the invoice is paid"))
+        self.assertTrue(any("past the 90" in p for p in ninety.check(d)))
+
+    def test_a_check_recorded_after_the_payment_fails(self):
+        d = ninety.parse(NINETY_CALENDAR.replace("Day 75: the check is recorded",
+                                                 "Day 95: the check is recorded"))
+        self.assertTrue(any("after the payment" in p for p in ninety.check(d)))
+
+    def test_the_cost_of_the_form_and_the_days_to_cash(self):
+        d = ninety.parse(NINETY_CALENDAR)
+        m = ninety.money(d, 100.0, 50.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["spent"], 2), 150.00)
+        self.assertEqual(round(m["net"], 2), 1050.00)
+        self.assertEqual(m["gap"], 45)
+        self.assertEqual(round(m["a_day"], 2), 26.67)
 
 
 if __name__ == "__main__":

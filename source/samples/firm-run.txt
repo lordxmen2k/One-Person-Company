@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch01_firm.py
+scan      examples/firm/arrangement.png → the arrangement, tesseract
+sells     one-page AI use policy, fixed fee; agents: research and the first draft
+never     the signature, the client call, the final yes
+holders   relationship the owner, judgement the owner, provenance the owner, liability the owner
+check     arrangement passed — every one of the four has a person holding it, with the place it is recorded, and the line never crossed is written
+money     38.0 hours at the desk, 12.5 checking: a review share of 33 per cent
+  a task            4 tasks in 38.0 hours: 9.5 hours each, 3.1 of them checking
+  the month         4.0 tasks at that share; 6.0 if the check were free
+  the fee           4,800.00 a month at 1,200.00 a task
+check     money passed — the share is under nine tenths of the month and the check costs the firm tasks
+wrote     examples/firm/arrangement.json

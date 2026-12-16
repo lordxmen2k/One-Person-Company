@@ -1,0 +1,11 @@
+$ python3 code/chapters/ch03_ledger.py
+scan      examples/ledger/printout.png → 5 task rows, tesseract
+rows      scope 385/301 0.003780; research 467/342 0.004354; produce 596/546 0.006652; review 716/223 0.003662; provenance 182/47 0.000834
+attention 38.0 hours at the desk, 12.5 checking, 5 tasks
+check     ledger passed — every row's cost is its tokens at the dated rate, the total is the sum of the rows, and the tasks tie to the attention line
+money     the five tasks cost 0.019282: 0.003856 each at 2.00 in and 10.00 out
+  the job           1,200.00 over 38.0 hours at the desk: 31.58 an hour
+  producing alone   47.06 an hour, with the 12.5 hours of checking left out
+  review share      12.5 of 38.0: 33 per cent, and 2.5 hours a task
+check     money passed — the file is priced, and the check is a cost of the month rather than a line to remove
+wrote     examples/ledger/printout.json

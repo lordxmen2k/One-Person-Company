@@ -1,0 +1,30 @@
+{
+  "scan": "examples/firm/arrangement.png",
+  "operator": "the owner, a natural person",
+  "sells": "one-page AI use policy, fixed fee",
+  "agents": "research and the first draft",
+  "never": "the signature, the client call, the final yes",
+  "holders": {
+    "relationship": [
+      "the owner",
+      "in the ledger"
+    ],
+    "judgement": [
+      "the owner",
+      "in the scope"
+    ],
+    "provenance": [
+      "the owner",
+      "in the record"
+    ],
+    "liability": [
+      "the owner",
+      "in the terms"
+    ]
+  },
+  "desk": 38.0,
+  "review": 12.5,
+  "tasks": 4,
+  "review_share": 0.32894736842105265,
+  "problems": []
+}

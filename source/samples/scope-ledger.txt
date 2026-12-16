@@ -2,7 +2,7 @@ $ export OPC_LEDGER=examples/larkspur/ledger.jsonl
 
 $ python3 code/opc.py --ledger examples/larkspur/ledger.jsonl ledger
 at                   kind         run       summary
-2026-12-16T07:58:18  task.start   1243b638  name=scope max_dollars=0.25
-2026-12-16T07:58:18  task.step    1243b638  name=scope step=1
-2026-12-16T07:58:18  task.check   1243b638  name=scope step=1 passed=True
-2026-12-16T07:58:18  task.end     1243b638  name=scope passed=True cost_usd=0.0
+2026-12-16T08:03:24  task.start   27c1a012  name=scope max_dollars=0.25
+2026-12-16T08:03:24  task.step    27c1a012  name=scope step=1
+2026-12-16T08:03:24  task.check   27c1a012  name=scope step=1 passed=True
+2026-12-16T08:03:24  task.end     27c1a012  name=scope passed=True cost_usd=0.0

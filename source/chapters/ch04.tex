@@ -37,6 +37,20 @@ What is left is four things an agent cannot hold --- the client relationship\idx
 
 \item \textbf{Hold the liability by being the party named.} Liability is who pays when the answer is wrong, and it is held in the contract and the licence, not in the tool. A company is answerable for what its chatbot tells customers: the chatbot is part of the company's website, and the suggestion that it is a separate legal entity was called a remarkable submission \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. The first sanction against a small firm's use of AI output was imposed under the rules the firm was already subject to, on the lawyer who filed the fabricated citations \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023)}{S.D.N.Y., 2023}. In the European Union the firm using an agent is a deployer, and for high-risk systems the law requires effective oversight by natural persons during use \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14 (Human oversight)}{EU, 2026}. Insurance does not move it: over 90 per cent of the cover that might reach AI is silent AI --- the policy neither covers nor excludes AI because it does not mention it \sref{AI Fact Sheet 2026 — Artificial Intelligence Risk Management}{Aon, 2026}. The test: your name is the party on the contract, the oversight is recorded, and the underwriter can find it at renewal.
 
+\item \textbf{Read the register with the engine and price what the hour gives away.} The register is this recipe's document: four lines, each with a holder, a record and a test. The program runs the OCR engine over it, refuses a holder who is not a person and a record that is a chat window, and prices the difference between a scope priced as a project and the same scope priced by the hour the agent left.
+
+\docinput{../examples/ownership/register.png}{The register as it was written: one scanned page of the four assets with their holders, records and tests, and a price two ways. It is a worked register; the prices and the hours are invented and are those of the worked job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch04\_ownership.py
+\end{quote}
+
+\sampleinput{ownership-run}{The whole pipeline on the register: the four assets, the check, and the price the hour gives away.}
+
+Four assets come off the scan, each held by the owner, recorded in a file the firm owns, and carrying a test a stranger could run. The check is the failure this chapter names: a register that says the client relationship is held by the agent, or that the provenance is recorded in a chat, fails, and the line names the asset. The money is the arithmetic behind the marketplace evidence. Priced as a scope, the job is 1,200.00 however many hours it took. Priced by the hour at 50.00, the 24.0 hours it took by hand come to the same 1,200.00 and the 6.0 hours it takes with the agent come to 300.00: 900.00 of the fee, three quarters of it, given away by the unit of sale and not by the work. That is the 52 per cent against the 1.5 per cent in the firm's own numbers.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the four assets, the two prices and the hours; \texttt{check} is a person, a file and a test on each; \texttt{money} is the project price against the hour; \texttt{main} prints the lines above and writes the record.
+
 \begin{judgement}
 Of the four, one is always the thinnest in a firm of one. Name it and test it first, because that is the asset a competitor or a client can strip out of the invoice. For most operators it is provenance: the folder holds no record of the human choices in it.
 \end{judgement}
@@ -48,6 +62,9 @@ Recorded time held up in the legal data with solo firms gaining most, the buyer 
 \end{reason}
 
 \handover{the ledger lines for one delivered job, the engagement letter, the provider's terms and the insurance schedule}{the one-page register: four assets, each with a holder, a record and the result of its test}
+
+\vspace{2pt}
+\codeinput{ch04_ownership}{One register of the four assets, from the scan to what the hour gives away. From \texttt{code/chapters/ch04\_ownership.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -58,6 +75,7 @@ Four tests, written as the answers to four questions:
 \item What did you decide that the model did not? A decision and its reason in the ledger. If there are none, the judgement is the model's and the invoice is for typing.
 \item Where is the authorship trail? A file of the prompts, selections, revisions and arrangement, plus a signed assignment from every human who touched it. If the trail is in a chat, the copyright claim rests on the provider's terms alone.
 \item Did the price fall when your cost did? It should not have. The buyer of agent-assisted work pays the same or more; a price that falls with your cost says you sold the hours.
+\item \texttt{python3 code/chapters/ch04\_ownership.py} ends with both checks passed on the register: every asset has a person on it, a file it is recorded in and a test, and the price the hour gives away is printed beside the price that holds.
 \end{itemize}
 
 The number to keep on the register is the spread between the project price and the hourly price on your own invoices: 52 per cent against 1.5 per cent in the marketplace data. Put what the price buys on the invoice --- the scope, the named check, the file --- because a firm pricing by the hour is selling the 1.5 per cent.

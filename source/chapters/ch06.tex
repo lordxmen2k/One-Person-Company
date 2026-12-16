@@ -37,6 +37,20 @@ It is wrong for a reader still comparing providers: nothing in week one needs a 
 
 \item \textbf{Days 61 to 75: run the check and record the verdict.} Run the check you wrote, not the model's opinion of its own work: self-critique without external feedback does not work, and an executable test beat the model on the benchmark (91 per cent against 80 per cent pass@1) \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}. More attempts is not more reliability: a failed check sends the task back, not round the loop. Write the verdict in the ledger beside the cost.
 
+\item \textbf{Read the ninety-day calendar with the engine and count what arrives.} The calendar is this recipe's document: one line a milestone with its day. The program runs the OCR engine over it, reads the days and the words, holds the days in order inside the ninety, the scope before the delivery and the check before the invoice, and works the first money: the cost of the form, the fee, and the days from scope to cash.
+
+\docinput{../examples/ninety/calendar.png}{A ninety-day calendar as it was written: one scanned page of six milestones with their days. It is a worked calendar; the days and the fee are invented and are those of the worked job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch06\_ninety.py
+\end{quote}
+
+\sampleinput{ninety-run}{The whole pipeline on the calendar: six milestones, the check that holds the order, and the first cash at day ninety.}
+
+Six milestones come off the scan: the form on day 7, the ledger on day 14, the scope signed on day 45, delivered on day 60, the check recorded on day 75, the invoice paid on day 90. The check is the order itself; a calendar whose check is recorded after the payment, or whose scope is signed after the delivery, fails. The money is small and that is the point: the form costs 150.00 in the first year --- the 100.00 filing and the 50.00 confirmation statement of Chapter~\ref{ch:16} --- against a first fee of 1,200.00 on day 45, so day ninety ends at 1,050.00 net, 45 days from scope to cash and 26.67 a day. A firm that posts its letterhead before its ledger has spent the ninety days; this one has a receipt.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the milestones and the fee; \texttt{at} finds the day of the scope, the delivery, the check and the payment; \texttt{check} is the order and the ninety; \texttt{money} is the cost of the form and the days to cash; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Days 76 to 90: invoice, receipt, retention.} The invoice names the scope, the check and the file; the payment is a ledger line, and that line is the receipt. Then retention\idx{retention} (Chapter~\ref{ch:17}), on the finding that among firms adopting AI recorded billable time did not fall and solo and small firms gained most \sref{2026 Legal Trends Report}{Clio, 2026}. What not to do here: start the second job before the first is paid.
 \end{steps}
 
@@ -49,6 +63,9 @@ The order is the argument. Every professional body places responsibility for the
 \end{reason}
 
 \handover{one job brief, the standard the firm publishes and the ledger}{the scope with its check, the verdict of that check, and the ledger lines for the work and the payment}
+
+\vspace{2pt}
+\codeinput{ch06_ninety}{One ninety-day calendar, from the scan to the order and the first cash. From \texttt{code/chapters/ch06\_ninety.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -59,6 +76,7 @@ One test, and it is deliberately harsh: by day ninety the firm has one paid deli
 \item A scope: the deliverable, the check, the price as a project, the date, in a document the client has agreed.
 \item A check: written before the work, external to the model, with its verdict recorded.
 \item A receipt: an invoice that names the scope and the check, and a payment recorded as a ledger line.
+\item \texttt{python3 code/chapters/ch06\_ninety.py} ends with both checks passed on the calendar: the milestones in day order inside the ninety, the scope before the delivery, the check before the invoice, and the first fee printed against the cost of the form.
 \end{itemize}
 
 Four artefacts, one job. If the ledger is empty, the firm has been paid for a claim it cannot prove; if the scope is missing, the price was negotiated twice; if the check is missing, nobody can say the work was right. Ten jobs without the four artefacts is a habit. One job with them is a business. The other number to record is the review share from Chapter~\ref{ch:01}; it will be larger than the plan.

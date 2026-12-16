@@ -1,0 +1,9 @@
+REGISTER - the four assets
+
+Relationship: the owner, the engagement letter, the client sends a scope
+Judgement: the owner, the ledger, a decision the model did not make
+Provenance: the owner, the job folder, a stranger can name the choices
+Liability: the owner, the contract, the underwriter finds it at renewal
+Project: 1,200.00 for one scope
+Hourly: 50.00 an hour
+Hours: 24.0 by hand, 6.0 with the agent

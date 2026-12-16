@@ -1,0 +1,28 @@
+{
+  "scan": "examples/shape/screen.png",
+  "jobs": [
+    {
+      "job": "AI use policy for a nine-person practice",
+      "fee": 1200.0,
+      "shape": "in shape"
+    },
+    {
+      "job": "audit opinion for a builder",
+      "fee": 2400.0,
+      "shape": "a second signature"
+    },
+    {
+      "job": "clinical note triage for a clinic",
+      "fee": 3000.0,
+      "shape": "safety-critical"
+    },
+    {
+      "job": "product liability review for a factory",
+      "fee": 5500.0,
+      "shape": "past the pool"
+    }
+  ],
+  "taken": 1200.0,
+  "out": 10900.0,
+  "problems": []
+}

@@ -1,0 +1,47 @@
+{
+  "scan": "examples/ledger/printout.png",
+  "tasks": [
+    {
+      "task": "scope",
+      "in": 385,
+      "out": 301,
+      "cost": 0.00378,
+      "steps": 1
+    },
+    {
+      "task": "research",
+      "in": 467,
+      "out": 342,
+      "cost": 0.004354,
+      "steps": 1
+    },
+    {
+      "task": "produce",
+      "in": 596,
+      "out": 546,
+      "cost": 0.006652,
+      "steps": 1
+    },
+    {
+      "task": "review",
+      "in": 716,
+      "out": 223,
+      "cost": 0.003662,
+      "steps": 1
+    },
+    {
+      "task": "provenance",
+      "in": 182,
+      "out": 47,
+      "cost": 0.000834,
+      "steps": 1
+    }
+  ],
+  "desk": 38.0,
+  "review": 12.5,
+  "attended": 5,
+  "total": 0.019282,
+  "review_share": 0.32894736842105265,
+  "fee_an_hour": 31.57894736842105,
+  "problems": []
+}

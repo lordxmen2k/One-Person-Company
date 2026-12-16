@@ -63,6 +63,20 @@ The number that changes a decision is the review share: hours spent checking div
 
 \handover{the task name, the inputs, the model, the number of tool calls and the name of the person who checked}{a record naming all five, appended as one ledger line, and rejected if any field is missing}
 
+\item \textbf{Read the ledger printout with the engine and tie it to its own receipts.} The ledger is the trade's document, and its arithmetic is the point: every row's cost is its tokens at the dated rate, and the total is the sum of the rows. The program runs the OCR engine over the printed ledger, reads each task's tokens, cost and steps, the attention line and the total, holds the file to the rate it was priced at, and works the two numbers the chapter fixes.
+
+\docinput{../examples/ledger/printout.png}{The worked job's ledger as it printed: one scanned page of five task rows, the attention line and the total, priced at Claude Sonnet 5.5. Worked; the token counts are the worked job's own receipts.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch03\_ledger.py
+\end{quote}
+
+\sampleinput{ledger-run}{The whole pipeline on the printout: the five rows, the attention line, the check that ties, and the fee over the hours.}
+
+The five rows are the worked job's receipts: scope 385 in and 301 out at 0.003780, research 0.004354, produce 0.006652, review 0.003662, provenance 0.000834, and 0.019282 in total --- the figure Chapter~\ref{ch:02} prices on the twelve engines. The check is the one step 3 asks for: each row's cost is its tokens at \$2.00 and \$10.00 per million, the total is the sum of the rows, and the attention line's five tasks are the five end rows. The money is the fee over every hour the job took: 1,200.00 over 38.0 hours at the desk is 31.58 an hour, and over the 25.5 producing hours alone it is 47.06. The difference between those two numbers is the 12.5 hours this recipe exists for: a review share of 33 per cent, and 2.5 hours of checking a task.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the rows, the attention line and the total; \texttt{check} is the rate, the sum and the count of tasks; \texttt{money} is the cost a task, the fee an hour and the share; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Read the week once, and only then act.} Filter the file to the task-end rows and the attention rows. What you are reading is tasks started against tasks finished, cost against price, hours against invoices.
 
 \begin{quote}\small\ttfamily
@@ -84,6 +98,9 @@ The ledger is practice, not published evidence. The research for this book found
 
 \vspace{2pt}
 \codeinput{recipes_ledger}{The operator's own view of the work: what was done, in order. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{ch03_ledger}{One ledger printout, from the scan to the cost of the job and the attention it took. From \texttt{code/chapters/ch03\_ledger.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -94,6 +111,7 @@ Four checks, and the first two are numbers.
 \item The summed cost reconciles with the receipts. Adding the cost field over every row gives the same figure as adding the costs the tasks returned, to six decimal places, which is the precision the receipt records. On the stand-in, with both prices at zero, the figure is 0.0, which shows only that the arithmetic runs.
 \item The file is append-only. Appending a line leaves the earlier bytes untouched and the earlier lines still parse; the repository ships a test for this, and \texttt{python3 -m unittest discover -s tests} ends \texttt{OK}.
 \item The attention line's hours add up to the hours actually worked. This is the one test no program can run; the operator does it by comparing the line with the diary.
+\item \texttt{python3 code/chapters/ch03\_ledger.py} ends with both checks passed on the printout: every row's cost is its tokens at the dated rate, the total is the sum, the tasks tie to the attention line, and the fee an hour is printed with and without the checking.
 \end{itemize}
 
 Fix two figures after the first month: the review share, and the cost of the work divided by the value invoiced. The ledger exists to make both of them a subtraction rather than an opinion.

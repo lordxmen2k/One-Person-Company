@@ -1,0 +1,24 @@
+LEDGER PRINTOUT - the worked job, priced at Claude Sonnet 5.5
+
+TASK: scope
+TOKENS: 385 in, 301 out
+COST: 0.003780
+STEPS: 1
+TASK: research
+TOKENS: 467 in, 342 out
+COST: 0.004354
+STEPS: 1
+TASK: produce
+TOKENS: 596 in, 546 out
+COST: 0.006652
+STEPS: 1
+TASK: review
+TOKENS: 716 in, 223 out
+COST: 0.003662
+STEPS: 1
+TASK: provenance
+TOKENS: 182 in, 47 out
+COST: 0.000834
+STEPS: 1
+ATTENTION: 38.0 hours at the desk, 12.5 checking, 5 tasks
+TOTAL: 0.019282

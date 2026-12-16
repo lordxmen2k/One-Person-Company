@@ -27,6 +27,20 @@ The test for each is written below. If none of the three fires, the one-person s
 
 \item \textbf{Ask the pool question third.} Can the exposure exceed the firm's capital, and is the risk uninsurable in the policy the firm holds? The market has not solved this. In Aon's 2026 fact sheet, over 90 per cent of the cover that might reach AI falls under silent AI\idx{silent AI}: the policy neither affirmatively covers AI nor excludes it because it does not mention AI \sref{AI Fact Sheet 2026 — Artificial Intelligence Risk Management}{Aon, 2026}. In the Lloyd's market survey, based on 39 responses from firms representing over 60 per cent of stamp capacity, 93 per cent of respondents have or are developing an AI framework; all interviewees emphasised the importance of human ownership of outputs, and over 60 per cent explicitly mandated human oversight of output \sref{LMA Survey on AI Risk Management}{LMA, 2026}. These are broker and market-body publications, not law, and no policy wording was obtained. If the client requires cover the firm cannot buy, the job is past the pool.
 
+\item \textbf{Read the job screen with the engine and answer every job against the three tests.} The screen is this recipe's document: one block a job, with its fee and its three answers. The program runs the OCR engine over it, answers each job from the closed list of four shapes, refuses an answer that contradicts the job's own facts, and counts what the screen declines or reshapes.
+
+\docinput{../examples/shape/screen.png}{A job screen as it was written: one scanned page of four jobs with their fees and the three tests. It is a worked screen; the jobs and the fees are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch05\_shape.py
+\end{quote}
+
+\sampleinput{shape-run}{The whole pipeline on the screen: four jobs answered, the check that holds the answers to the facts, and the fees the shape declines.}
+
+Four jobs come off the scan: the policy is in shape, the audit opinion needs a second signature, the clinical note is safety-critical, and the liability review is past the pool. The check is what stops the screen becoming a mood --- a job called in shape with a test firing fails, and so does a job called out of shape with none firing. The money answers the objection that the stop rule costs the firm its income. The work in shape is 1,200.00 of the 12,100.00 on the desk, 10 per cent of the pipeline, and 10,900.00 is declined or reshaped, the largest refusal 5,500.00 past the pool. A firm whose screen refuses nine tenths of the work on the desk has chosen what it is; one that takes it is a firm whose licence or balance sheet absorbs the difference.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the jobs, the fees and the three answers; \texttt{shape} is the closed list of four; \texttt{check} holds an answer to the facts; \texttt{money} is what the screen takes and what it declines; \texttt{main} prints the lines above and writes the record.
+
 \begin{judgement}
 The judgement call is which instrument actually governs the deliverable you were asked for, not which industry the client sits in. It turns on the act being sold: the note and not the signature, the workpaper and not the opinion, the estimate and not the installed circuit.
 \end{judgement}
@@ -41,10 +55,15 @@ The three cases are structural rather than moral. The professional bodies place 
 \end{reason}
 
 \handover{the job brief, the name of the trade, the delivery act required and the policy schedule}{a one-page classification: which of the three tests fired, the instrument, and the second person or the decision to decline}
+
+\vspace{2pt}
+\codeinput{ch05_shape}{One job screen, from the scan to which of the three tests fires. From \texttt{code/chapters/ch05\_shape.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 One answer per job, in writing, from a closed list of four: in shape; in shape with a named second person and that person's licence or registration; preparation only, at a preparation price; declined. The test is that the answer exists before the proposal does, and that no proposal on the firm's file offers a reserved act.
+
+\texttt{python3 code/chapters/ch05\_shape.py} ends with both checks passed on the screen: every job carries its fee and its three answers, no answer contradicts the facts, and the fees the shape declines are counted beside the one it takes.
 
 Two checks against the opposite error. If every job is starting to look like one of the three, count the trade: if the instrument cannot be named, the exclusion is a mood, the 41 per cent of construction firms using AI in the office are not licensed to install anything by doing so. And if the firm ever delivers a job with a licensed signatory whose name is not on any recorded document, the classification is not holding. The second person is a person, not a font.
 \end{recipe}

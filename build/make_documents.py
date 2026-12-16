@@ -48,6 +48,11 @@ DOCS = [
     ("register", "register"),
     ("price", "page"),
     ("engine", "usage"),
+    ("firm", "arrangement"),
+    ("ledger", "printout"),
+    ("ownership", "register"),
+    ("shape", "screen"),
+    ("ninety", "calendar"),
 ]
 
 COLUMNS = [260, 1340, 1700, 1980]   # x of the columns of a " | " table

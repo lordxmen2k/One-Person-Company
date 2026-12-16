@@ -1,0 +1,31 @@
+{
+  "scan": "examples/ownership/register.png",
+  "assets": {
+    "relationship": {
+      "holder": "the owner",
+      "record": "the engagement letter",
+      "test": "the client sends a scope"
+    },
+    "judgement": {
+      "holder": "the owner",
+      "record": "the ledger",
+      "test": "a decision the model did not make"
+    },
+    "provenance": {
+      "holder": "the owner",
+      "record": "the job folder",
+      "test": "a stranger can name the choices"
+    },
+    "liability": {
+      "holder": "the owner",
+      "record": "the contract",
+      "test": "the underwriter finds it at renewal"
+    }
+  },
+  "project": 1200.0,
+  "hourly": 50.0,
+  "by_hand": 24.0,
+  "with_agent": 6.0,
+  "given_away": 900.0,
+  "problems": []
+}

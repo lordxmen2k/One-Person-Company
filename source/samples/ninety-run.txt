@@ -1,0 +1,9 @@
+$ python3 code/chapters/ch06_ninety.py
+scan      examples/ninety/calendar.png → 6 milestones, tesseract
+calendar  day 7 the form is filed, day 14 the ledger is open, day 45 the scope is signed, day 60 the scope is delivered, day 75 the check is recorded, day 90 the invoice is paid
+check     calendar passed — the days run in order, inside the ninety, the scope before the delivery and the check before the invoice
+money     the form costs 150.00 in the first year; the first fee is 1,200.00 on day 45
+  at day 90         1,200.00 received against 150.00 spent: 1,050.00 net
+  the gap           day 45 to day 90: 45 days from scope to cash, 26.67 a day
+check     money passed — the first job pays for the form and the cash arrives inside the ninety
+wrote     examples/ninety/calendar.json

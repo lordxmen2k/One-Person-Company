@@ -1,0 +1,11 @@
+$ python3 code/chapters/ch05_shape.py
+scan      examples/shape/screen.png → 4 jobs on the screen, tesseract
+job       AI use policy for a nine-person practice    1200.00  in shape
+job       audit opinion for a builder                 2400.00  a second signature
+job       clinical note triage for a clinic           3000.00  safety-critical
+job       product liability review for a factory      5500.00  past the pool
+check     screen passed — every job carries its fee and its three answers, and no answer contradicts the facts
+money     in shape: 1,200.00 of 12,100.00 on the desk: 10 per cent of the pipeline
+  declined or reshaped  10,900.00; the largest 5,500.00
+check     money passed — the screen keeps the work the shape can do and names the work it cannot
+wrote     examples/shape/screen.json

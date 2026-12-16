@@ -40,6 +40,20 @@ The last command runs the first recipe of the book --- a scope written from a cl
 
 \item \textbf{Name the four things an agent cannot hold.} They are the client relationship, the judgement, the provenance\idx{provenance} and the liability\idx{liability}. For each, write the name of the person who holds it and the place it is recorded. If the holder of any of the four is \emph{the agent}, the arrangement has a hole in it: an agent cannot hold a relationship, cannot sign a judgement, and is not the party a client can sue.
 
+\item \textbf{Read the arrangement page with the engine and hold the four holders.} The page written in step 1 is the raw document of this recipe: the operator, what the firm sells, what the agents do, what they never do, and the holder of each of the four things an agent cannot hold. The program runs the OCR engine over it, refuses a holder who is the agent, the model or the provider, and works the number the chapter fixes: the review share.
+
+\docinput{../examples/firm/arrangement.png}{The arrangement as it was written: one scanned page of the four holders and the month's attention. It is a worked page; the hours and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch01\_firm.py
+\end{quote}
+
+\sampleinput{firm-run}{The whole pipeline on the page: the four holders, the line never crossed, the review share and the month it leaves.}
+
+The page sells a one-page policy at a fixed fee and hands the research and the first draft to agents; the line never crossed is the signature, the client call and the final yes. All four assets are held by the owner, with the place each is recorded, which is the paragraph step 1 asks for in a form a check can read: a page that says the relationship is held by the agent fails. Thirty-eight hours at the desk and 12.5 checking is a review share of 33 per cent, 9.5 hours a task of which 3.1 are the check, and the month holds four tasks at that share rather than the six it would hold if the check were free --- 4,800.00 at 1,200.00 a task.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the arrangement and the four holders; \texttt{check} is a person on each asset with the place recorded; \texttt{money} is the review share and the capacity two ways; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Sort three tasks into the frontier.} Take three pieces of work you would hand to an agent this month. For each, write the check by which you would know the result was right without reading every word of it, and write the failure you expect. Then decide, for each, whether it is inside or outside what the model can do at the quality the task needs. This is a judgement call, and it is the operator's; no model can make it for you. If you cannot write a check for a task, it is not ready to delegate: keep it until you can.
 
 \begin{judgement}
@@ -61,6 +75,8 @@ The claim is measured, not asserted. In a randomised field experiment with 758 c
 
 \handover{the task specification, the material it must be made from, the output schema and the acceptance check}{the result, the verdict of the check, the steps taken, the tokens and the cost in dollars}
 
+\vspace{2pt}
+\codeinput{ch01_firm}{One arrangement page, from the scan to the four holders and the review share. From \texttt{code/chapters/ch01\_firm.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -69,6 +85,7 @@ Five tests, all of them cheap:
 \begin{itemize}
 \item A stranger reads the one paragraph and can say what the firm sells, who the operator is, what the agents do and what they never do. If a stranger cannot, the arrangement is not written yet.
 \item The four assets each have a named holder and a recorded place. The holder is never \emph{the agent}.
+\item \texttt{python3 code/chapters/ch01\_firm.py} ends with both checks passed on the arrangement as written: each of the four is held by a person, and the review share is printed beside the fee.
 \item \texttt{python3 code/opc.py -{}-offline scope examples/larkspur/brief.txt} ends with \texttt{check passed}, four new ledger lines and a receipt that names the token count it was priced on.
 \item The ledger has at least one line, the line is valid JSON, and appending a second line leaves the first untouched. Open the file in any text editor and read it.
 \item Each of the three tasks has a written check, and for each you can say which side of the frontier you put it on and what you expect it to cost. After the first attempt, you can say what it actually cost, to the cent, because the receipt records it.

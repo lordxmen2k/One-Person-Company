@@ -23,11 +23,41 @@
   "sha256": "0eea9609bac9b7828ef5f3c4b6e5e88bfd842ca7f26ebecb01a93301513c4b01",
   "lines": 23
  },
+ "ch01_firm": {
+  "module": "chapters/ch01_firm.py",
+  "symbol": null,
+  "sha256": "e7fc80963bc26f667b20a3fc54f29adf1f48bbffde4b04c487c2ca714c00bd0e",
+  "lines": 127
+ },
  "ch02_price": {
   "module": "chapters/ch02_price.py",
   "symbol": null,
   "sha256": "e6b810bbce79ef47d2ca159af9facc66f9f599b098bddfe7a0092134c693e3ee",
   "lines": 118
+ },
+ "ch03_ledger": {
+  "module": "chapters/ch03_ledger.py",
+  "symbol": null,
+  "sha256": "6ba4cada0f18c5345f825c9948ba35560a070291b887db6f1a91d763055c11df",
+  "lines": 147
+ },
+ "ch04_ownership": {
+  "module": "chapters/ch04_ownership.py",
+  "symbol": null,
+  "sha256": "71c05e1270b5ea06bfba3bfb8f0df0d402b0679d046e8381da6f822ce429e25a",
+  "lines": 129
+ },
+ "ch05_shape": {
+  "module": "chapters/ch05_shape.py",
+  "symbol": null,
+  "sha256": "9e26edfd8f50a60797cccd318b5d2ae4e8cf35501782c638c1cb83490b04a6c3",
+  "lines": 125
+ },
+ "ch06_ninety": {
+  "module": "chapters/ch06_ninety.py",
+  "symbol": null,
+  "sha256": "2aa5aca58f1349dbae01abc2781ac49918859fe1dfc4bea97faefde9fedab1be",
+  "lines": 119
  },
  "ch07_engine": {
   "module": "chapters/ch07_engine.py",

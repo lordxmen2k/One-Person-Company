@@ -1,20 +1,20 @@
-{"at": "2026-12-16T07:58:18", "kind": "task.start", "run": "1243b638", "name": "scope", "max_steps": 3, "max_dollars": 0.25}
-{"at": "2026-12-16T07:58:18", "kind": "task.step", "run": "1243b638", "step": 1, "name": "scope", "output_chars": 1206}
-{"at": "2026-12-16T07:58:18", "kind": "task.check", "run": "1243b638", "step": 1, "name": "scope", "passed": true, "verdict": "the scope names what is delivered, what may go wrong, and how long"}
-{"at": "2026-12-16T07:58:18", "kind": "task.end", "run": "1243b638", "name": "scope", "passed": true, "steps": 1, "verdict": "the scope names what is delivered, what may go wrong, and how long", "calls": 1, "input_tokens": 385, "output_tokens": 301, "cost_usd": 0.0}
-{"at": "2026-12-16T07:58:18", "kind": "task.start", "run": "c51aaf12", "name": "research", "max_steps": 3, "max_dollars": 0.5}
-{"at": "2026-12-16T07:58:18", "kind": "task.step", "run": "c51aaf12", "step": 1, "name": "research", "output_chars": 1369}
-{"at": "2026-12-16T07:58:18", "kind": "task.check", "run": "c51aaf12", "step": 1, "name": "research", "passed": true, "verdict": "every finding has a source and the gaps are listed"}
-{"at": "2026-12-16T07:58:18", "kind": "task.end", "run": "c51aaf12", "name": "research", "passed": true, "steps": 1, "verdict": "every finding has a source and the gaps are listed", "calls": 1, "input_tokens": 467, "output_tokens": 342, "cost_usd": 0.0}
-{"at": "2026-12-16T07:58:19", "kind": "task.start", "run": "55624ff8", "name": "produce", "max_steps": 3, "max_dollars": 1.0}
-{"at": "2026-12-16T07:58:19", "kind": "task.step", "run": "55624ff8", "step": 1, "name": "produce", "output_chars": 2184}
-{"at": "2026-12-16T07:58:19", "kind": "task.check", "run": "55624ff8", "step": 1, "name": "produce", "passed": true, "verdict": "there is a body and every claim has a source"}
-{"at": "2026-12-16T07:58:19", "kind": "task.end", "run": "55624ff8", "name": "produce", "passed": true, "steps": 1, "verdict": "there is a body and every claim has a source", "calls": 1, "input_tokens": 596, "output_tokens": 546, "cost_usd": 0.0}
-{"at": "2026-12-16T07:58:20", "kind": "task.start", "run": "30f9a427", "name": "review", "max_steps": 3, "max_dollars": 0.4}
-{"at": "2026-12-16T07:58:20", "kind": "task.step", "run": "30f9a427", "step": 1, "name": "review", "output_chars": 894}
-{"at": "2026-12-16T07:58:20", "kind": "task.check", "run": "30f9a427", "step": 1, "name": "review", "passed": true, "verdict": "the verdict is one of the three and the problems are named"}
-{"at": "2026-12-16T07:58:20", "kind": "task.end", "run": "30f9a427", "name": "review", "passed": true, "steps": 1, "verdict": "the verdict is one of the three and the problems are named", "calls": 1, "input_tokens": 716, "output_tokens": 223, "cost_usd": 0.0}
-{"at": "2026-12-16T07:58:20", "kind": "task.start", "run": "344bf248", "name": "provenance", "max_steps": 2, "max_dollars": 0.1}
-{"at": "2026-12-16T07:58:20", "kind": "task.step", "run": "344bf248", "step": 1, "name": "provenance", "output_chars": 189}
-{"at": "2026-12-16T07:58:20", "kind": "task.check", "run": "344bf248", "step": 1, "name": "provenance", "passed": true, "verdict": "the record names the work, the inputs, the model and the checker"}
-{"at": "2026-12-16T07:58:20", "kind": "task.end", "run": "344bf248", "name": "provenance", "passed": true, "steps": 1, "verdict": "the record names the work, the inputs, the model and the checker", "calls": 1, "input_tokens": 182, "output_tokens": 47, "cost_usd": 0.0}
+{"at": "2026-12-16T08:03:24", "kind": "task.start", "run": "27c1a012", "name": "scope", "max_steps": 3, "max_dollars": 0.25}
+{"at": "2026-12-16T08:03:24", "kind": "task.step", "run": "27c1a012", "step": 1, "name": "scope", "output_chars": 1206}
+{"at": "2026-12-16T08:03:24", "kind": "task.check", "run": "27c1a012", "step": 1, "name": "scope", "passed": true, "verdict": "the scope names what is delivered, what may go wrong, and how long"}
+{"at": "2026-12-16T08:03:24", "kind": "task.end", "run": "27c1a012", "name": "scope", "passed": true, "steps": 1, "verdict": "the scope names what is delivered, what may go wrong, and how long", "calls": 1, "input_tokens": 385, "output_tokens": 301, "cost_usd": 0.0}
+{"at": "2026-12-16T08:03:25", "kind": "task.start", "run": "a6c94b7a", "name": "research", "max_steps": 3, "max_dollars": 0.5}
+{"at": "2026-12-16T08:03:25", "kind": "task.step", "run": "a6c94b7a", "step": 1, "name": "research", "output_chars": 1369}
+{"at": "2026-12-16T08:03:25", "kind": "task.check", "run": "a6c94b7a", "step": 1, "name": "research", "passed": true, "verdict": "every finding has a source and the gaps are listed"}
+{"at": "2026-12-16T08:03:25", "kind": "task.end", "run": "a6c94b7a", "name": "research", "passed": true, "steps": 1, "verdict": "every finding has a source and the gaps are listed", "calls": 1, "input_tokens": 467, "output_tokens": 342, "cost_usd": 0.0}
+{"at": "2026-12-16T08:03:26", "kind": "task.start", "run": "5a2acb0e", "name": "produce", "max_steps": 3, "max_dollars": 1.0}
+{"at": "2026-12-16T08:03:26", "kind": "task.step", "run": "5a2acb0e", "step": 1, "name": "produce", "output_chars": 2184}
+{"at": "2026-12-16T08:03:26", "kind": "task.check", "run": "5a2acb0e", "step": 1, "name": "produce", "passed": true, "verdict": "there is a body and every claim has a source"}
+{"at": "2026-12-16T08:03:26", "kind": "task.end", "run": "5a2acb0e", "name": "produce", "passed": true, "steps": 1, "verdict": "there is a body and every claim has a source", "calls": 1, "input_tokens": 596, "output_tokens": 546, "cost_usd": 0.0}
+{"at": "2026-12-16T08:03:26", "kind": "task.start", "run": "3eec7e43", "name": "review", "max_steps": 3, "max_dollars": 0.4}
+{"at": "2026-12-16T08:03:26", "kind": "task.step", "run": "3eec7e43", "step": 1, "name": "review", "output_chars": 894}
+{"at": "2026-12-16T08:03:26", "kind": "task.check", "run": "3eec7e43", "step": 1, "name": "review", "passed": true, "verdict": "the verdict is one of the three and the problems are named"}
+{"at": "2026-12-16T08:03:26", "kind": "task.end", "run": "3eec7e43", "name": "review", "passed": true, "steps": 1, "verdict": "the verdict is one of the three and the problems are named", "calls": 1, "input_tokens": 716, "output_tokens": 223, "cost_usd": 0.0}
+{"at": "2026-12-16T08:03:27", "kind": "task.start", "run": "0653033d", "name": "provenance", "max_steps": 2, "max_dollars": 0.1}
+{"at": "2026-12-16T08:03:27", "kind": "task.step", "run": "0653033d", "step": 1, "name": "provenance", "output_chars": 189}
+{"at": "2026-12-16T08:03:27", "kind": "task.check", "run": "0653033d", "step": 1, "name": "provenance", "passed": true, "verdict": "the record names the work, the inputs, the model and the checker"}
+{"at": "2026-12-16T08:03:27", "kind": "task.end", "run": "0653033d", "name": "provenance", "passed": true, "steps": 1, "verdict": "the record names the work, the inputs, the model and the checker", "calls": 1, "input_tokens": 182, "output_tokens": 47, "cost_usd": 0.0}

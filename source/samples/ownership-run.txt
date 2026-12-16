@@ -1,0 +1,13 @@
+$ python3 code/chapters/ch04_ownership.py
+scan      examples/ownership/register.png → the register, tesseract
+asset     relationship the owner, in the engagement letter
+asset     judgement    the owner, in the ledger
+asset     provenance   the owner, in the job folder
+asset     liability    the owner, in the contract
+prices    1,200.00 a scope, 50.00 an hour, 24.0 hours by hand and 6.0 with the agent
+check     register passed — every asset has a holder who is a person, a record that is a file the firm owns, and a test
+money     priced as a project: 1,200.00 either way
+  priced by the hour   24.0 hours at 50.00: 1,200.00; 6.0 hours with the agent: 300.00
+  the hour gives away  900.00 of the fee, 75 per cent of it, on one scope
+check     money passed — the project price holds while the hour falls with the agent's hours
+wrote     examples/ownership/register.json

@@ -66,16 +66,28 @@ AI Act and state law.
 
 Intake form text, with one word and one sentence in bold:
 
-A recipe book for the operator who does the work with AI agents and answers
-for it. Thirty-eight recipes, each in the same five parts — the situation,
-what you need, how to execute, how you know it worked and when it goes
-wrong — work through ten trades and then the law that binds the arrangement.
-**A firm of one can promise a delivery only where a person can write the
-check, keep the record and sign the answer.** The book is written around the
-**check**: what it is, who runs it, what it costs and what it catches. Every
-claim rests on a primary source (209 of them, each checked against the
-record); every recipe has runnable code in the repository, printed in the
-book and compared with the repository at every build.
+The One-Person Company: What It Takes to Run a Business Whose Workers Are
+Agents is a **recipe book** for the operator who does the work with AI agents
+and answers for it. Every one of its thirty-eight chapters is a recipe with
+the same five parts — the situation, what you need, how to execute, how you
+know it worked and when it goes wrong — and the general claims live inside
+the recipes, in boxed reasons that carry the evidence and the limit. **A firm
+of one can promise a delivery only where a person can write the check, keep
+the record and sign the answer.** The book is written around the **check**:
+what it is, who runs it, what it costs and what it catches.
+
+Ten trades are worked in turn — legal services, accounting, software, creative
+and marketing work, education, journalism, health, commerce, recruitment and
+the skilled trades — followed by the **law** that binds the arrangement: the
+corporate form, ownership of what agents produce, liability for what goes
+wrong, the professional rules, the paperwork and the duties of a **deployer**.
+Every claim rests on a **primary source** (209 of them, each checked against
+the record), and the evidence refuses the easy claims: buyers of
+agent-assisted work are not getting a discount, and the measured frontier of
+an agent's unaided work is about forty hours at **half reliability** against
+the **98 per cent** a reliable delegation needs. **Every recipe has runnable
+code in the repository, printed in the book and compared with it at every
+build.**
 
 ## Keywords
 

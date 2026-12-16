@@ -67,9 +67,9 @@ AI Act and state law.
 Intake form text, with one word and one sentence in bold:
 
 A recipe book for the operator who does the work with AI agents and answers
-for it. Thirty-eight recipes, each in the same five parts --- the situation,
+for it. Thirty-eight recipes, each in the same five parts — the situation,
 what you need, how to execute, how you know it worked and when it goes
-wrong --- work through ten trades and then the law that binds the arrangement.
+wrong — work through ten trades and then the law that binds the arrangement.
 **A firm of one can promise a delivery only where a person can write the
 check, keep the record and sign the answer.** The book is written around the
 **check**: what it is, who runs it, what it costs and what it catches. Every

@@ -62,10 +62,30 @@ ownership of what agents produce, liability for what goes wrong, the
 professional rules, the paperwork, and the duties of a deployer under the EU
 AI Act and state law.
 
+## Short description (the intake form field)
+
+Intake form text, with one word and one sentence in bold:
+
+A recipe book for the operator who does the work with AI agents and answers
+for it. Thirty-eight recipes, each in the same five parts --- the situation,
+what you need, how to execute, how you know it worked and when it goes
+wrong --- work through ten trades and then the law that binds the arrangement.
+**A firm of one can promise a delivery only where a person can write the
+check, keep the record and sign the answer.** The book is written around the
+**check**: what it is, who runs it, what it costs and what it catches. Every
+claim rests on a primary source (209 of them, each checked against the
+record); every recipe has runnable code in the repository, printed in the
+book and compared with the repository at every build.
+
 ## Keywords
 
-one-person company; solo business; AI agents; recipe book; delegation;
-liability; provenance; review; EU AI Act; freelance
+Generic, ten: artificial intelligence; small business; entrepreneurship;
+automation; business law; professional services; productivity; labour
+economics; software engineering; handbooks and manuals.
+
+Specific, ten: one-person company; firm of one; AI agents; solopreneur;
+capability frontier; human oversight; EU AI Act; provenance; liability;
+recipe book.
 
 ## Licence
 

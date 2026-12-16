@@ -1,0 +1,18 @@
+$ python3 code/chapters/ch19_legal.py
+scan     examples/legal/lease.png → 49 lines of text, tesseract
+terms    Jane Harlow and Marcus Field — Flat 2, 14 Larkin Road, Bristol BS5 O0OQT
+         12 months, 1 September 2026 to 31 August 2027
+         rent 1,150.00 a month; deposit 1,326.92 for 5 weeks of rent
+         notice 2 months, not before 1 March 2027; served then it ends 1 May 2027
+check    lease passed — the deposit ties to the weeks stated and the notice ends inside the term
+matter   fixed fee 750.00, 110 hours a month, agent cost 0.03
+  task             alone  draft review
+  chronology         150     60     35
+  authority list      90     30     45
+  first draft        240     75     90
+  total              495    180    170
+  fee per hour         90.91 128.57
+  matters a month       13.3   18.9
+  margin a month    9,999.60 14,142.29
+check    matter passed — consent is taken, every drafted task is reviewed, and the matter is no longer than it was
+wrote    examples/legal/matter.json

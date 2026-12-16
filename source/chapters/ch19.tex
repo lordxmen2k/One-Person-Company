@@ -17,8 +17,9 @@ The break-point is a code, not a price. A lawyer must be competent in the techno
 \item A licence to practise in the jurisdiction, and a client told, before the first prompt, which parts of the matter an agent drafts and which the operator does.
 \item The client’s informed consent in writing to the tool and to what the provider sees; without it the recipe stops at the first confidential fact.
 \item The firm’s practice-management and document system as the record of the matter, and the repository’s ledger as the record of what the agent did: one is the client’s file, the other is the evidence.
-\item A working copy of the repository: Python and the standard library only, Python 3.11 or later. Nothing else is installed, because the evidence names no drafting product.
+\item A working copy of the repository: Python 3.11 or later and its standard library, with \texttt{tesseract} 5.3 on the path for the OCR step. Nothing else is installed, because the evidence names no drafting product.
 \item A model endpoint or the local stand-in, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file.
+\item The matter's documents as scans, and the matter's own numbers: minutes per task, review minutes, the fee the client agreed and the hours a month the operator can sell. Those are the inputs to \texttt{code/chapters/ch19\_legal.py}.
 \end{itemize}
 
 The commands, in order, are:
@@ -30,7 +31,7 @@ python3 code/opc.py setup\\
 python3 code/opc.py -{}-offline check
 \end{quote}
 
-The check names the profile, the task and the verdict; the suite behind it is twenty-one tests, and the check needs no account, no key and no network. What the provider sees is the prompt and the material in it, which is why consent is taken before the connection.
+The check names the profile, the task and the verdict; the suite behind it is the repository's own tests, and the check needs no account, no key and no network. What the provider sees is the prompt and the material in it, which is why consent is taken before the connection.
 \end{recipe}
 
 \begin{recipe}{How to execute}
@@ -44,6 +45,23 @@ The check names the profile, the task and the verdict; the suite behind it is tw
 \begin{judgement}
 The sort turns on one question: can the operator write a check that verifies the returned work without redoing it? A chronology ties to page numbers and dates; an opinion cannot, because the answer is the judgement.
 \end{judgement}
+
+\item \textbf{Read the scan with an engine, then check what the engine read.} The client sends a scan. The program for this trade runs the OCR engine over it, takes the labelled terms out of the text that comes back, and checks the arithmetic that runs through them before a person reads the file.
+
+\docinput{../examples/legal/lease.png}{The lease as it arrived: one scanned page. It is a worked document --- the names and the address are invented --- in the shape a residential lease takes.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch19\_legal.py
+\end{quote}
+
+\sampleinput{legal-run}{The whole pipeline on the lease: the OCR, the terms, two checks and the matter's money. The engine reads the postcode's zero as a letter O and the program leaves it: an address is not arithmetic.}
+
+The first two lines are what the engine did --- the scan and the number of lines it returned --- and the next three are the terms read out of it. The two check lines are the arithmetic. The lease states a deposit of five weeks' rent, so five weeks at 1,150.00 a month is 1,150.00 multiplied by 12, divided by 52, times five: 1,326.92, which is the figure the document carries. Notice is two months and may not be served before 1 March 2027; served on that day it ends on 1 May 2027, inside a term that ends on 31 August 2027. Both checks tie the document to itself; neither can say whether five weeks is lawful, which is the practitioner's question.
+
+The bottom half is what the firm quotes from. By hand the matter is 495 minutes; with an agent draft, 180 minutes of drafting and 170 minutes of review, which is 350 minutes. At a fixed fee of 750.00 that is 90.91 an hour by hand and 128.57 with the draft, and at 110 sellable hours a month 13.3 matters become 18.9, with the month's margin going from 9,999.60 to 14,142.29. The agent's own cost is an input of 0.03 in the same money: the five commands of the worked job cost \$0.0193 at Sonnet's list price, so pence a matter is the order of magnitude. Replace every number with the ledger's own before the figure goes in a proposal.
+
+The program is printed at the end of this part. Its eight functions are the pipeline in order: \texttt{ocr} runs the engine and returns its text; \texttt{parse} takes the labelled terms with one expression per field and names any field it could not find; \texttt{day\_of} and \texttt{add\_months} do the date arithmetic, clamped to the end of a short month; \texttt{check\_lease} ties the deposit to the weeks the document states and puts the notice inside the term; \texttt{minutes} and \texttt{check\_matter} do the matter's table and the rule that every drafted task is reviewed; \texttt{main} prints the lines above and writes the record. A scan that will not read stops with the field it missed named, which is the failure the next step looks for.
+
 
 \item \textbf{Hand over research with a source required per finding.} The repository’s research recipe takes the question and the known sources and returns findings that each carry a source; a finding without one is rejected by the repository’s check.
 
@@ -61,10 +79,13 @@ The sort turns on one question: can the operator write a check that verifies the
 \begin{reason}
 The trade’s numbers point one way: the agent compresses the reading and leaves supervision where it was, and the recorded hour does not shrink \sref{Lawyering in the Age of Artificial Intelligence}{Choi, Monahan and Schwarcz, 2024} \sref{2026 Legal Trends Report}{Clio, 2026}. The recipe therefore cannot be sold as a cheaper fee; it can only be sold as more matters carried to the same standard by one person. The limit: the first result is law students on simulated tasks, the second observational data from one vendor’s customers.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch19_legal}{One lease, from the scan to the fee: OCR, the terms, the checks and the money. From \texttt{code/chapters/ch19\_legal.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Four tests, all countable: every authority in the deliverable was opened by the operator and exists, counted against the citations in the draft; every proposition traces to a source the agent returned or the operator supplied; the consent is dated before the first prompt and names the tool; and \texttt{python3 -m unittest discover -s tests} ends with twenty-one tests passing.
+Four tests, all countable: every authority in the deliverable was opened by the operator and exists, counted against the citations in the draft; every proposition traces to a source the agent returned or the operator supplied; the consent is dated before the first prompt and names the tool; and \texttt{python3 code/chapters/ch19\_legal.py} ends with \texttt{check} passed twice, once for the lease and once for the matter, on the document and the minutes the operator put in.
 
 The number is your own. The measured saving is 24.1 to 32.1 per cent on two of the four tasks --- law students, simulated tasks, 2023 tools --- so it is a prior, not a result. Compare the ledger’s minutes per deliverable on the first three matters with the last three done unaided. If review has eaten the saving, that is the number the fee must be built on.
 \end{recipe}

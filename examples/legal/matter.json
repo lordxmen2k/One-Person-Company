@@ -1,0 +1,30 @@
+{
+  "matter": "lease dispute",
+  "document": "examples/legal/lease.png",
+  "terms": {
+    "landlord": "Jane Harlow",
+    "tenant": "Marcus Field",
+    "property": "Flat 2, 14 Larkin Road, Bristol BS5 O0OQT",
+    "start": "2026-09-01",
+    "end": "2027-08-31",
+    "months": 12,
+    "rent": 1150.0,
+    "deposit": 1326.92,
+    "weeks": 5,
+    "notice": 2,
+    "not_before": "2027-03-01"
+  },
+  "minutes": {
+    "alone": 495,
+    "draft": 180,
+    "review": 170,
+    "total": 350
+  },
+  "fee": 750.0,
+  "month_hours": 110,
+  "matters_a_month": {
+    "alone": 13.333333333333334,
+    "total": 18.857142857142858
+  },
+  "problems": []
+}

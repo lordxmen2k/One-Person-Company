@@ -4,7 +4,7 @@ $ python3 code/opc.py --offline scope examples/larkspur/brief.txt \
       --out examples/larkspur/scope.json
 engine   stand-in (offline) · model stub-model
 task     scope
-run      66413c2b
+run      e27ff074
 
 {
   "summary": "A one-page AI use policy for Larkspur & Co, written in plain English for all nine people in the practice, with a short reading list and a note for the insurance broker.",

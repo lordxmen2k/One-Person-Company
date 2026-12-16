@@ -31,7 +31,7 @@ python3 code/opc.py setup\\
 python3 code/opc.py -{}-offline check
 \end{quote}
 
-The check names the profile, the task and the verdict; the suite behind it is twenty-one tests, and it runs with no account and no key.
+The check names the profile, the task and the verdict; the suite behind it is the repository's own tests, and it runs with no account and no key.
 \end{recipe}
 
 \begin{recipe}{How to execute}
@@ -63,7 +63,7 @@ The check separates code from the other trades: it runs without the operator, so
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Five things are true, or the work is not done: the chosen test fails on the parent commit and passes on the patch, with both outputs saved; the held-out test written from the specification passes; the whole suite passes, not a selected subset; no changed file lies outside the specification; and \texttt{python3 -m unittest discover -s tests} ends with twenty-one tests passing.
+Five things are true, or the work is not done: the chosen test fails on the parent commit and passes on the patch, with both outputs saved; the held-out test written from the specification passes; the whole suite passes, not a selected subset; no changed file lies outside the specification; and \texttt{python3 -m unittest discover -s tests} ends with the repository's tests passing.
 
 The number is the ledger’s minutes per accepted change, against your own forecast. Write both down before the task. The belief gap in the trial is the reason: the developers there were wrong about the sign, not merely the size.
 \end{recipe}

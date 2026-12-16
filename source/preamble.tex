@@ -253,6 +253,24 @@
   \vbox{\hsize=\textwidth\captionof{transcript}{#1}}%
   \par\nobreak}
 
+% a raw document as it arrived: the input a chapter's program processes
+\DeclareCaptionType{scan}
+\captionsetup[scan]{font=footnotesize,labelfont={sf,bf,color=tomato},
+  textfont={color=inkdim},labelsep=period,width=0.96\textwidth,
+  justification=justified,singlelinecheck=false,skip=6pt}
+\renewcommand{\thescan}{\thechapter.\arabic{scan}}
+\makeatletter
+\@addtoreset{scan}{chapter}
+\makeatother
+
+\newcommand{\docinput}[2]{%
+  \par\addvspace{9pt}%
+  \Needspace{14\baselineskip}%
+  \noindent\vbox{\hsize=\textwidth\captionof{scan}{#2}}%
+  \par\nobreak\noindent
+  \includegraphics[width=0.82\textwidth]{#1}%
+  \par\addvspace{9pt}}
+
 \newcommand{\sampleinput}[2]{%
   \par\addvspace{9pt}%
   \Needspace{10\baselineskip}%

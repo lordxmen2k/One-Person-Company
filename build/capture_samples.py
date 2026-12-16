@@ -51,6 +51,13 @@ def cat(path):
     return r.stdout.rstrip("\n")
 
 
+def program(relpath):
+    """Run one of the chapter programs, from the repository root."""
+    r = subprocess.run([sys.executable, relpath], cwd=str(ROOT), env=env(),
+                       capture_output=True, text=True)
+    return (r.stdout + r.stderr).strip("\n")
+
+
 def write(name, blocks, header=True):
     """blocks: list of (printed command, output) pairs."""
     text = ["$ " + EXPORT, ""] if header else []
@@ -161,6 +168,11 @@ def main():
 
     setup = run(["setup"])
     write("engine-setup.txt", [("python3 code/opc.py setup", setup)])
+
+    legal = program("code/chapters/ch19_legal.py")
+    write("legal-run.txt", [
+        ("python3 code/chapters/ch19_legal.py", legal),
+    ], header=False)
 
     plain = run(["--offline", "check"])
     priced = run(["--offline", "check"], {"OPC_PROFILE": "anthropic-sonnet"})

@@ -27,6 +27,7 @@ CAPTIONS = {
     "recipes_provenance": "The provenance record. From \\texttt{code/recipes.py}.",
     "agentkit_task": "A task: the specification, the check and the budget. From \\texttt{code/agentkit.py}.",
     "agentkit_client": "The client: a chat-completions call with retries and a cost meter. From \\texttt{code/agentkit.py}.",
+    "ch19_legal": "One lease, from the scan to the fee: OCR, the terms, the checks and the money. From \\texttt{code/chapters/ch19\\_legal.py}.",
 }
 
 # chapter -> (one-based part of the recipe, listing name)
@@ -39,6 +40,7 @@ INSERTS = {
     "ch13": [(3, "recipes_review")],
     "ch14": [(3, "recipes_provenance")],
     "ch18": [(3, "agentkit_task"), (3, "agentkit_client")],
+    "ch19": [(3, "ch19_legal")],
 }
 
 

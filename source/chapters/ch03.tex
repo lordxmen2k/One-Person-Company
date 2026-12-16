@@ -92,7 +92,7 @@ Four checks, and the first two are numbers.
 \begin{itemize}
 \item Every task that started has a line that ended. Filter the file on the kind field: the count of task-start rows equals the count of task-end rows. A difference of one is an interrupted run, and it should be visible.
 \item The summed cost reconciles with the receipts. Adding the cost field over every row gives the same figure as adding the costs the tasks returned, to six decimal places, which is the precision the receipt records. On the stand-in, with both prices at zero, the figure is 0.0, which shows only that the arithmetic runs.
-\item The file is append-only. Appending a line leaves the earlier bytes untouched and the earlier lines still parse; the repository ships a test for this, and \texttt{python3 -m unittest discover -s tests} ends \texttt{OK} with twenty-one tests.
+\item The file is append-only. Appending a line leaves the earlier bytes untouched and the earlier lines still parse; the repository ships a test for this, and \texttt{python3 -m unittest discover -s tests} ends \texttt{OK}.
 \item The attention line's hours add up to the hours actually worked. This is the one test no program can run; the operator does it by comparing the line with the diary.
 \end{itemize}
 

@@ -23,6 +23,12 @@
   "sha256": "0eea9609bac9b7828ef5f3c4b6e5e88bfd842ca7f26ebecb01a93301513c4b01",
   "lines": 23
  },
+ "ch19_legal": {
+  "module": "chapters/ch19_legal.py",
+  "symbol": null,
+  "sha256": "4e9466e8fa34993727b8ca322b1d44e15ca294d6e6897c0ceb0bdeb4253655f2",
+  "lines": 196
+ },
  "config": {
   "module": "config.py",
   "symbol": null,

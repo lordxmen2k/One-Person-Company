@@ -43,6 +43,9 @@ DOCS = [
     ("verdict", "verdict"),
     ("record", "provenance"),
     ("handover", "acceptance"),
+    ("cash", "statement"),
+    ("renewal", "review"),
+    ("register", "register"),
 ]
 
 COLUMNS = [260, 1340, 1700, 1980]   # x of the columns of a " | " table

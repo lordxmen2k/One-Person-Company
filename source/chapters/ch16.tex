@@ -50,6 +50,20 @@ A GmbH at EUR 25,000 is the same trade in another form: limited liability is bou
 
 \item \textbf{Chase on dates, not on feelings.} The due date, a reminder on the due date, a second on the seventh day after, and then the interest clause. Each of those is written in the terms and the invoice; none should be improvised at the moment of embarrassment.
 
+\item \textbf{Read the month's statement with the engine and compute the three numbers from it.} The bank statement is this trade's own document, and the three numbers the recipe asks for are arithmetic on it. The program runs the OCR engine over the statement, reads the opening balance, each line with its date and its direction, and the closing balance, checks that the balance is the opening plus the lines, and computes the days to cash, the share paid on time and the buffer.
+
+\docinput{../examples/cash/statement.png}{A month's bank statement as it came down: one scanned page of three lines and two balances. It is a worked statement; the firm, the balances and the dates are invented and are those of the Larkspur job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch16\_cash.py
+\end{quote}
+
+\sampleinput{cash-run}{The whole pipeline on the statement: the balances, the check that ties, the days to cash and the buffer in days.}
+
+The page opens at 600.00, takes 1,200.00 in and pays 25.80 out for tokens and a subscription, and closes at 1,774.20; the check refuses a statement whose balance does not tie to its own lines, which is the error that makes every number after it wrong. The 1,200.00 arrived on 10 April against an invoice dated 27 March under 14-day terms: 14 days to cash, and one invoice of one paid on time. The buffer is the third number and the one that says how much silence the firm can absorb: 29.97 a month --- the statement's 25.80 and the 50.00 confirmation statement spread over a year --- plus a draw of 1,200.00 is 41.00 a day, so 1,774.20 is 43.3 days open against a floor of 30. Without the draw the buffer would be counted in years and the number would be useless.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the balances and the lines; \texttt{totals} is the money in and out; \texttt{check} ties the close to the opening and the lines; \texttt{money} is the days to cash, the on-time share and the buffer; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Track the three numbers.} Days to cash\idx{days to cash} is the mean interval from invoice date to cleared payment. The share paid on time is the number of invoices received on or before their due date over the number sent. The buffer\idx{cash buffer} is the cash in the firm's account divided by the average daily cost of being open --- the run cost, the subscriptions, the premium spread over the year. The targets are the firm's own: a number of days, written into the terms and reviewed monthly.
 \end{steps}
 
@@ -62,6 +76,9 @@ Whether to start work for a client with no deposit is a judgement that turns on 
 \begin{reason}
 The cash advice is written against a measured survival curve, not a mood. Enterprises with no employees in the EU survive to two years at 64.44 per cent, and their death rate ran at 11.73 per cent in 2024 against 5.98 per cent for firms with one to four employees \sref{Business demography by size class and NACE Rev. 2 activity (dataset bd size)}{Eurostat, 2026}. The limit: the class is enterprises with no employees, not one-owner firms with agents; survival is not profit, and the numbers say nothing about causation. They say that the firm that waits longest for its cash is the one with the least room to.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch16_cash}{One bank statement, from the scan to the three numbers that say how long the firm can wait. From \texttt{code/chapters/ch16\_cash.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -71,6 +88,7 @@ The cash advice is written against a measured survival curve, not a mood. Enterp
 \item The buffer is a number of days, reviewed monthly; if it is under the firm's own figure, the firm stops taking work on terms longer than it can carry.
 \item Every invoice line traces to a ledger line and to the acceptance, and the invoice date is on or after the acceptance date.
 \item No work has started on a job whose deposit is unpaid, or the exception is written in the ledger with its reason.
+\item \texttt{python3 code/chapters/ch16\_cash.py} ends with both checks passed on a statement that ties: the closing balance is the opening plus the lines, the invoice cleared inside the terms, and the buffer is longer than the floor the firm works on.
 \end{itemize}
 \end{recipe}
 

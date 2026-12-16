@@ -1,0 +1,14 @@
+{
+  "scan": "examples/renewal/review.png",
+  "first": "27 March 2027",
+  "review": "27 March 2028",
+  "repeat": "yes",
+  "referral": "yes",
+  "price": "accepted",
+  "complaints": 0,
+  "deliverables": 2,
+  "fee": "GBP 1,200",
+  "keep_cost": 50.0,
+  "finding_cost": 200.0,
+  "problems": []
+}

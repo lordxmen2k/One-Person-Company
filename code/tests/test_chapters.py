@@ -6,6 +6,7 @@ asks for. These tests hold the rule the chapter states on the arithmetic
 that the program checks, with no OCR engine and no network involved.
 """
 
+import datetime
 import os
 import pathlib
 import sys
@@ -23,6 +24,9 @@ from chapters import ch12_production as production
 from chapters import ch13_verdict as verdict
 from chapters import ch14_record as record
 from chapters import ch15_handover as handover
+from chapters import ch16_cash as cash
+from chapters import ch17_renewal as renewal
+from chapters import ch18_register as register
 from chapters import ch19_legal as legal
 
 OCR = """ASSURED SHORTHOLD TENANCY AGREEMENT
@@ -830,6 +834,152 @@ class TestAcceptanceLine(unittest.TestCase):
         self.assertEqual(m["due"].isoformat(), "2027-04-10")
         self.assertEqual(m["to_signature"], 25)
         self.assertEqual(m["to_cash"], 39)
+
+
+
+STATEMENT = """BANK STATEMENT - April 2027
+
+Opening: 600.00
+10 April IN Larkspur invoice 1,200.00
+14 April OUT tokens 3.80
+14 April OUT subscription 22.00
+Closing: 1,774.20
+"""
+
+
+class TestBankStatement(unittest.TestCase):
+    """One statement becomes the three numbers that say how long the firm can wait."""
+
+    def test_the_balances_and_the_lines_come_out_of_the_scan(self):
+        d = cash.parse(STATEMENT)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual((d["opening"], d["closing"]), (600.00, 1774.20))
+        self.assertEqual(len(d["lines"]), 3)
+        self.assertEqual(d["lines"][0]["direction"], "IN")
+        self.assertEqual(d["lines"][0]["what"], "Larkspur invoice")
+
+    def test_the_balance_is_the_opening_plus_the_lines(self):
+        d = cash.parse(STATEMENT)
+        ins, outs = cash.totals(d)
+        self.assertEqual(round(ins, 2), 1200.00)
+        self.assertEqual(round(outs, 2), 25.80)
+        self.assertEqual(cash.check(d), [])
+
+    def test_a_balance_that_does_not_tie_fails(self):
+        d = cash.parse(STATEMENT.replace("Closing: 1,774.20", "Closing: 1,774.00"))
+        self.assertTrue(any("is not the opening" in p for p in cash.check(d)))
+
+    def test_the_days_to_cash_the_on_time_share_and_the_buffer(self):
+        d = cash.parse(STATEMENT)
+        m = cash.money(d, datetime.date(2027, 3, 27), 14, 50.00, 1200.00, 30.0, 30.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["days_to_cash"], 14)
+        self.assertEqual((m["on_time"], m["invoices"]), (1, 1))
+        self.assertEqual(round(m["buffer"], 1), 43.3)
+
+    def test_a_buffer_under_the_floor_fails(self):
+        d = cash.parse(STATEMENT)
+        m = cash.money(d, datetime.date(2027, 3, 27), 14, 50.00, 1200.00, 30.0, 60.0)
+        self.assertTrue(any("under the 60" in p for p in m["problems"]))
+
+
+RENEWAL_REVIEW = """RENEWAL REVIEW - Larkspur & Co
+
+First delivered: 27 March 2027
+Review date: 27 March 2028
+Repeat: yes
+Referral: yes
+Price: accepted
+Complaints: 0
+Deliverables: 2
+Fee: GBP 1,200
+"""
+
+
+class TestRenewalReview(unittest.TestCase):
+    """One review becomes the four tests and the hour it costs to keep a client."""
+
+    def test_the_dates_and_the_four_tests_come_out_of_the_scan(self):
+        d = renewal.parse(RENEWAL_REVIEW)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(renewal.day(d["first"]).isoformat(), "2027-03-27")
+        self.assertEqual(renewal.day(d["review"]).isoformat(), "2028-03-27")
+        self.assertEqual((d["repeat"], d["referral"], d["price"]), ("yes", "yes", "accepted"))
+
+    def test_the_shipped_review_passes(self):
+        self.assertEqual(renewal.check(renewal.parse(RENEWAL_REVIEW)), [])
+
+    def test_a_review_three_months_on_fails(self):
+        d = renewal.parse(RENEWAL_REVIEW.replace("27 March 2028", "27 June 2027"))
+        self.assertTrue(any("not a year on" in p for p in renewal.check(d)))
+
+    def test_more_complaints_than_deliverables_fails(self):
+        d = renewal.parse(RENEWAL_REVIEW.replace("Complaints: 0", "Complaints: 5"))
+        self.assertTrue(any("check is failing" in p for p in renewal.check(d)))
+
+    def test_an_unanswered_test_fails(self):
+        d = renewal.parse(RENEWAL_REVIEW.replace("Referral: yes", "Referral: maybe"))
+        self.assertTrue(any("referral test" in p for p in renewal.check(d)))
+
+    def test_the_hour_against_the_finding_hours(self):
+        m = renewal.money(8, 30, 60.0, 50.0, 0, 2)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["finding_hours"], 4.0)
+        self.assertEqual(m["keep_hours"], 1.0)
+        self.assertEqual(round(m["finding_cost"], 2), 200.00)
+        self.assertEqual(round(m["keep_cost"], 2), 50.00)
+        self.assertEqual(round(m["ratio"], 1), 4.0)
+        self.assertEqual(m["complaints_a_deliverable"], 0.0)
+
+
+REGISTER = """AGENT REGISTER - March 2027
+
+AGENT: scope
+VERSION: 3
+TESTS: 5/5
+COST: 0.41
+REVIEWED: 10 February 2027
+AGENT: review
+VERSION: 2
+TESTS: 2/2
+COST: 0.24
+REVIEWED: 26 February 2027
+"""
+
+
+class TestAgentRegister(unittest.TestCase):
+    """One register becomes the cost per passed task and the month the fleet costs."""
+
+    def test_the_agents_come_out_of_the_blocks(self):
+        d = register.parse(REGISTER)
+        self.assertEqual(len(d["agents"]), 2)
+        a = d["agents"][0]
+        self.assertEqual((a["agent"], a["version"], a["passed"], a["written"]),
+                         ("scope", 3, 5, 5))
+        self.assertEqual(a["cost"], 0.41)
+        self.assertEqual(register.day(a["reviewed"]).isoformat(), "2027-02-10")
+
+    def test_the_shipped_register_passes(self):
+        self.assertEqual(register.check(register.parse(REGISTER)), [])
+
+    def test_an_agent_that_passes_no_test_is_retired(self):
+        d = register.parse(REGISTER.replace("TESTS: 2/2", "TESTS: 0/2"))
+        self.assertTrue(any("passes no test" in p for p in register.check(d)))
+
+    def test_an_agent_past_its_review_fails(self):
+        d = register.parse(REGISTER)
+        problems = register.check(d, today=datetime.date(2028, 6, 1))
+        self.assertTrue(any("last reviewed" in p for p in problems))
+
+    def test_the_cost_per_passed_task_and_the_month(self):
+        d = register.parse(REGISTER)
+        m = register.money(d["agents"], 20, 7.0, 50.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["passed"], 7)
+        self.assertEqual(round(m["run_cost"], 2), 0.65)
+        self.assertEqual(round(m["per_passed"], 2), 0.09)
+        self.assertEqual(round(m["month_cost"], 2), 1.86)
+        self.assertEqual(round(m["review_cost"], 2), 350.00)
 
 
 if __name__ == "__main__":

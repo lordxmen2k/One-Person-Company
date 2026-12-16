@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch17_renewal.py
+scan      examples/renewal/review.png → a renewal review, tesseract
+client    first delivered 27 March 2027, reviewed 27 March 2028; 2 deliverables, GBP 1,200
+tests     repeat yes, referral yes, price accepted, complaints 0 of 2 deliverables
+check     review passed — four tests answered, the review is a year on and no complaint is unexplained
+money     keeping the client is an hour's call: 50.00 at 50.00 an hour
+  replacing it      8 contacts at 30 minutes: 4.0 hours, 200.00
+  the ratio         4.0 hours to find a client against 1.0 to keep one
+check     money passed — the review hour is shorter than the finding it replaces
+wrote     examples/renewal/review.json

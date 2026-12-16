@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch18_register.py
+scan      examples/register/register.png → 4 agents, tesseract
+agents    scope v3 5/5, research v2 4/4, production v3 3/3, review v2 2/2
+check     register passed — every agent has a version, a test, a cost and a review date, none passes less than it wrote, and none is past its review
+money     14 tests passed in 4 agents, 1.68 dollars of runs: 0.12 per passed task
+  the fleet a month 20 runs at 0.12: 2.40 dollars
+  the review it feeds 7.0 hours: 350.00 at 50.00 an hour
+  cost per pass    scope 0.08, research 0.15, production 0.14, review 0.12
+check     money passed — the fleet passes tests, costs cents and its month is smaller than the review it feeds
+wrote     examples/register/register.json

@@ -1,0 +1,41 @@
+{
+  "scan": "examples/register/register.png",
+  "agents": [
+    {
+      "agent": "scope",
+      "version": 3,
+      "passed": 5,
+      "written": 5,
+      "cost": 0.41,
+      "reviewed": "10 February 2027"
+    },
+    {
+      "agent": "research",
+      "version": 2,
+      "passed": 4,
+      "written": 4,
+      "cost": 0.62,
+      "reviewed": "18 February 2027"
+    },
+    {
+      "agent": "production",
+      "version": 3,
+      "passed": 3,
+      "written": 3,
+      "cost": 0.41,
+      "reviewed": "20 February 2027"
+    },
+    {
+      "agent": "review",
+      "version": 2,
+      "passed": 2,
+      "written": 2,
+      "cost": 0.24,
+      "reviewed": "26 February 2027"
+    }
+  ],
+  "run_cost": 1.68,
+  "per_passed": 0.12,
+  "month_cost": 2.4,
+  "problems": []
+}

@@ -54,8 +54,25 @@ When the client asks for a lower price, decide whether the request is about scop
 
 \item \textbf{Ask the four retention questions on the day of delivery, not on the day of renewal.} Did the client commission a second piece of work? Did they name you to anyone? Was the price accepted without a counter-offer? How many complaints per deliverable? Record the answers with the date: a baseline taken after the renewal is a story.
 
+\item \textbf{Read the review with the engine and count the four tests.} The four numbers of this recipe are a document, read the same way the invoice was. The program runs the OCR engine over the renewal review, reads the two dates and the four tests, holds the review to its rules --- four tests answered, the review a year on, no complaint unexplained --- and prices the comparison the chapter turns on.
+
+\docinput{../examples/renewal/review.png}{A renewal review as it was written: one scanned page of the dates, the four tests and the fee. It is a worked review; the client, the dates and the amount are invented and are those of the Larkspur job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch17\_renewal.py
+\end{quote}
+
+\sampleinput{renewal-run}{The whole pipeline on the review: the four tests, the dates, the hour keeping costs and the hours finding would cost.}
+
+The review covers the Larkspur delivery of 27 March 2027 reviewed on 27 March 2028: repeat yes, referral yes, price accepted, complaints 0 of 2 deliverables. The check refuses a review dated three months on and a complaint count larger than the deliverables, which are the two ways a record gets written to look right. The money is the ratio the recipe exists for: the review is an hour's call, 50.00, and finding the same client again is the eight contacts at thirty minutes of Chapter~\ref{ch:08} --- 4.0 hours and 200.00. Keeping is a quarter of the cost of finding, at the same fee, which is why the disclosure is not a risk to be managed at the renewal but the cheapest sale in the book.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the dates and the four tests; \texttt{day} turns 27 March 2027 into a date; \texttt{check} is the four tests answered, the year and the complaints; \texttt{money} is the hour against the finding hours; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Write the review date.} One date, twelve months out or on the anniversary of the first engagement. At that date the four numbers are compared with the baseline and the price is revisited.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch17_renewal}{One renewal review, from the scan to the four tests and the cost of keeping the client. From \texttt{code/chapters/ch17\_renewal.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -67,6 +84,8 @@ Four numbers per client, taken at delivery and again at the review date:
 \item \textbf{Price accepted on renewal.} The renewal quote is accepted at the same price or higher, with no counter-offer on the method. This is the direct test of the price-cut failure, and the reason the quote is written before the conversation (Chapter~\ref{ch:16}).
 \item \textbf{Complaints per deliverable.} Complaints divided by deliverables in the period. The target is zero; a rise means the check is failing, whatever the client says in the room.
 \end{itemize}
+
+A sixth line belongs beside them and it is the one the program prints: \texttt{python3 code/chapters/ch17\_renewal.py} ends with both checks passed on the review, the four tests answered, the review date a year on, and the hour keeping the client shorter than the finding it replaces.
 
 Add one test taken in the room: the client can repeat back which parts an agent did and which parts were checked. If the client cannot, the script of the second step did not land. Since no study in the findings measures a renewal after a disclosure, the value of taking these four is the comparison between two dates rather than the level of either.
 \end{recipe}

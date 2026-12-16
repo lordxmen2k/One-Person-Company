@@ -1,0 +1,28 @@
+{
+  "scan": "examples/cash/statement.png",
+  "opening": 600.0,
+  "closing": 1774.2,
+  "lines": [
+    {
+      "day": "10 April",
+      "direction": "IN",
+      "what": "Larkspur invoice",
+      "amount": 1200.0
+    },
+    {
+      "day": "14 April",
+      "direction": "OUT",
+      "what": "tokens",
+      "amount": 3.8
+    },
+    {
+      "day": "14 April",
+      "direction": "OUT",
+      "what": "subscription",
+      "amount": 22.0
+    }
+  ],
+  "days_to_cash": 14,
+  "buffer_days": 43.27434347814304,
+  "problems": []
+}

@@ -71,6 +71,24 @@
   "sha256": "5afee72dbc10da08746c38afb38bec2b3cf0d1513b48c7a39dc6f5a9e956a103",
   "lines": 132
  },
+ "ch16_cash": {
+  "module": "chapters/ch16_cash.py",
+  "symbol": null,
+  "sha256": "ee3843ea96525fa2ee13ab40781b3e884a5181e043f935c8a9eecc92898cf082",
+  "lines": 130
+ },
+ "ch17_renewal": {
+  "module": "chapters/ch17_renewal.py",
+  "symbol": null,
+  "sha256": "dfe85da898574ad50ffbae2c130bd4a1a8ef453150b8f3c2ae608ec4ddc11cdf",
+  "lines": 125
+ },
+ "ch18_register": {
+  "module": "chapters/ch18_register.py",
+  "symbol": null,
+  "sha256": "bbccc3d09713068a3a54a0223fa1d1bf6a46bccdab94a1760d6f346a9a9d7bac",
+  "lines": 138
+ },
  "ch19_legal": {
   "module": "chapters/ch19_legal.py",
   "symbol": null,

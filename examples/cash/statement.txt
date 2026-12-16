@@ -1,0 +1,7 @@
+BANK STATEMENT - April 2027
+
+Opening: 600.00
+10 April IN Larkspur invoice 1,200.00
+14 April OUT tokens 3.80
+14 April OUT subscription 22.00
+Closing: 1,774.20

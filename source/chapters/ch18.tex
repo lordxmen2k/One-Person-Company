@@ -41,6 +41,20 @@ The readable check is the floor, not the test. On long coding tasks every fronti
 
 \item \textbf{Price the version.} Compute the cost per passed task\idx{cost per passed task} from the ledger: sum the cost in dollars over the agent's \texttt{task.end} lines and divide by the number that passed. The nearest published figure is a fixed pipeline that solved 32.00 per cent of real GitHub issues at \$0.70 per task \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024}; on those two numbers, which is arithmetic and not a published cost, a passed task came to about \$2.19.
 
+\item \textbf{Read the register with the engine and price the fleet from it.} The register is this recipe's document: one block per agent with its version, its tests passed against tests written, its cost and the day it was last reviewed. The program runs the OCR engine over it, holds every agent to the four fields, retires the agent that passes less than it wrote or is past its review date, and computes the cost per passed task.
+
+\docinput{../examples/register/register.png}{An agent register as it was kept: one scanned page of four agents with their versions, tests, costs and review dates. It is a worked register; the agents and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch18\_register.py
+\end{quote}
+
+\sampleinput{register-run}{The whole pipeline on the register: four agents, fourteen tests passed, the cost per passed task, and the month the fleet costs against the review it feeds.}
+
+Four agents come off the scan --- scope at version 3, research at 2, production at 3, review at 2 --- passing 14 tests between them for 1.68 dollars of runs, which is 0.12 a passed task: the arithmetic of step 7 done on the register rather than on the ledger. The check is what keeps the register honest: an agent with no test, passing less than it wrote, or last reviewed more than a year before the register is read fails it, and the failure names the agent. The last two lines are the comparison this book keeps making: twenty runs a month at 0.12 is 2.40 dollars of fleet, feeding 7.0 hours of review, 350.00 at 50.00 an hour. The model is not the cost; the review is.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the agent blocks; \texttt{check} is the four fields, the tests and the review date; \texttt{money} is the cost per passed task, the month and the review it feeds; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Decide whether to add another agent}, and take the decision from the task rather than from the ambition.
 
 \begin{judgement}
@@ -57,6 +71,9 @@ Whether to add an agent turns on two measurable features of the task --- whether
 
 \vspace{2pt}
 \codeinput{agentkit_client}{The client: a chat-completions call with retries and a cost meter. From \texttt{code/agentkit.py}.}
+
+\vspace{2pt}
+\codeinput{ch18_register}{One agent register, from the scan to the cost per passed task and the fleet's month. From \texttt{code/chapters/ch18\_register.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -67,6 +84,7 @@ Every agent in the register carries four fields, and a stranger can read all fou
 \item A test that passes, with the date of the last passing run, on cases held out of the specification.
 \item A cost per passed task, computed from the ledger and dated, not quoted from a vendor's page.
 \item A review date that falls before the date on which the model behind it can be withdrawn.
+\item The register passes both checks of \texttt{python3 code/chapters/ch18\_register.py}: every agent carries a version, a test, a cost and a review date, none passes less than it wrote, and the cost per passed task is computed rather than quoted.
 \end{itemize}
 
 The one number to write down at each review is the cost per passed task, beside the same number from the previous review. Of the four fields it is the only one that tells you when to stop paying for a version, and it is the number a client's fee is eventually compared against.

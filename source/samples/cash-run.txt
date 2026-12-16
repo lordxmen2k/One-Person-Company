@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch16_cash.py
+scan      examples/cash/statement.png → 3 lines of the statement, tesseract
+statement opening 600.00, in 1,200.00, out 25.80, closing 1,774.20
+check     statement passed — the closing balance is the opening plus the lines in and out, and every line is dated
+dates     invoiced 27 March 2027, paid 10 April 2027: 14 days to cash, on 14-day terms, 1 of 1 on time
+money     costs a month 29.97 plus a draw of 1,200.00: 41.00 a day over 30.0
+  the buffer        1,774.20 over 41.00 a day: 43.3 days open
+  on time           1 of 1 invoices, 100 per cent
+check     money passed — the invoice cleared inside the terms and the buffer is longer than the firm's floor
+wrote     examples/cash/statement.json

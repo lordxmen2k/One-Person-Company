@@ -1,0 +1,11 @@
+COMPANY FORM COSTS - the yard lease
+
+CASH: 3200.00
+OBLIGATION: 18000.00, the yard lease over 18 months
+SET ASIDE: 12.50 a month for the filings
+FORM | CAPITAL | FILING | ANNUAL
+United Kingdom | 0 | 100 | 50
+Wyoming LLC | 0 | 100 | 60
+Germany UG | 1 | 0 | 0
+Estonia OU | 2500 | 0 | 0
+Germany GmbH | 25000 | 0 | 0

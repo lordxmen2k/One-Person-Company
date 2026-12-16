@@ -1,0 +1,36 @@
+{
+  "document": "examples/continuity/rehearsal.png",
+  "runner": "M. Field",
+  "days": 2,
+  "unresolved": 2,
+  "credentials": [
+    {
+      "credential": "model provider key",
+      "admin": "M. Field",
+      "minutes": 4
+    },
+    {
+      "credential": "bank account",
+      "admin": "the accountant",
+      "minutes": 20
+    },
+    {
+      "credential": "email",
+      "admin": "M. Field",
+      "minutes": 6
+    },
+    {
+      "credential": "domain registrar",
+      "admin": "M. Field",
+      "minutes": 11
+    }
+  ],
+  "income": 18400.0,
+  "open_invoices": 4200.0,
+  "day": 836.3636363636364,
+  "days_revenue": 1672.7272727272727,
+  "rehearsal_cost": 720.0,
+  "multiple": 5.833333333333333,
+  "slowest_revocation": 20,
+  "problems": []
+}

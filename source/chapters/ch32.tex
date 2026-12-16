@@ -44,17 +44,35 @@ The pattern across the professions is that the rule names the person, not the fi
 
 \item \textbf{Put the licensed person on the check.} For each matter type, the check is run by the holder of the licence, before delivery, against the written standard. The professional opinion says the lawyer is fully responsible whatever level of review was selected, which closes the argument that a lighter review by someone less qualified transfers the risk. A check by the model is not a review, and a check by an unlicensed assistant is not supervision.
 
+\item \textbf{Read the matter register with the engine and put a licensed name on the check.} The register is the raw document: one block per matter with the date client information first entered a model, the date consent was signed, the checker and the year they were admitted, and the hours. The program runs the OCR engine over it, refuses a consent dated after the first input, and prices the supervision: the minutes a matter, the policy once a year, and the share of the month they take.
+
+\docinput{../examples/professions/matters.png}{The month's matter register as it was kept: three matters, each with its first input, its signed consent, the admitted checker and the hours. It is a worked register; the names and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch32\_professions.py
+\end{quote}
+
+\sampleinput{professions-run}{The whole pipeline on the register: three matters and 13.5 hours, the two checks, and the supervision the licence puts on the month.}
+
+Three matters and 13.5 hours carry three consents, each signed on or before the day client information entered a model, and every checker is admitted. Supervision of 45 minutes a matter comes to 135.00, and a policy reviewed six hours a year adds 30.00 a month: 165.00 for the month, 55.00 a matter and 20 per cent of the 13.5 hours worked. The licence holder is the reviewer, and that share is the price.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the matters and the dates; \texttt{check} is consent before the input and the licence on the check; \texttt{money} is the supervision and the share; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Keep the signature rules.} Where a certificate, opinion or filing is signed, the rule about the name applies to the name: the notary's name typed, printed or stamped below the signature; the licensed qualifying party responsible for the work; the auditor's opinion, evidence and documentation with the licensed auditor. If the firm cannot put a licensed name on the line, it cannot issue the document.
 
 \item \textbf{Give the machine a mouth only where consent has been recorded.} An AI voice on a call is within the telephone statute's \enquote{artificial or prerecorded voice} prohibition, so the consent record has to exist before the dialler runs. Keep the list of numbers, the consent, the date and the script with the other records (Chapter~\ref{ch:33}).
 
 \item \textbf{Record the check with the licence behind it.} One ledger line per delivered item with the checker's name and the standard applied, as in Chapter~\ref{ch:14}. The file the client sees is the deliverable; the file the regulator sees is the check.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch32_professions}{One matter register, from the scan to the price of supervision. From \texttt{code/chapters/ch32\_professions.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 The test is one question: is the licensed person the one who checked the output? Four checks turn it into an answer.
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch32\_professions.py} ends with both checks passed on the register: every consent is dated on or before the first input, the checker is admitted, and supervision is priced as a share of the month.
 \item For each of the last ten outputs, the name on the check is the holder of the licence, and the check is dated before delivery.
 \item Written client consent exists for every matter in which client information entered a model, signed before the first input.
 \item The policy is one page, dated, with a named owner, and it names the tools permitted and the data that may never be entered.

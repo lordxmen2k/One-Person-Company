@@ -1,0 +1,21 @@
+CHECK REGISTER - March 2027
+TOTAL ITEMS: 60
+MONTH HOURS: 110
+
+TYPE: Case note
+ITEMS: 12
+CHECKER: H. Harlow
+STANDARD: dated 4 March 2027
+MINUTES: 20
+
+TYPE: Research memo
+ITEMS: 8
+CHECKER: H. Harlow
+STANDARD: dated 4 March 2027
+MINUTES: 35
+
+TYPE: Client email
+ITEMS: 40
+CHECKER: H. Harlow
+STANDARD: dated 4 March 2027
+MINUTES: 5

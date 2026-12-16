@@ -1,0 +1,11 @@
+$ python3 code/chapters/ch38_afternoon.py
+scan     examples/afternoon/changes.png → 36 lines of the list, tesseract
+list     8 changes, 175 minutes, 6 done
+check    list passed — the eight are numbered in order, they take 175 minutes inside the afternoon, and the two numbers the list depends on are written
+money    175 minutes: 2.9 hours, 131.25 at 45.00 an hour
+  the two numbers   review share 33 per cent, cost per task 0.41
+  done              6 of 8, 75 per cent
+  the next          item 4: measure the edge with a probe
+  the three         items 1, 2, 6, the ones the others depend on: done
+check    money passed — the afternoon costs 131.25, the two numbers are written and the three the others depend on are done
+wrote    examples/afternoon/changes.json

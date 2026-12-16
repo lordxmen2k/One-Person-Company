@@ -1,0 +1,113 @@
+{
+  "document": "examples/frontier/probe.png",
+  "model": "Claude Sonnet 5.5",
+  "tasks": 20,
+  "threshold": 98.0,
+  "runs": [
+    [
+      1,
+      "pass"
+    ],
+    [
+      2,
+      "pass"
+    ],
+    [
+      3,
+      "pass"
+    ],
+    [
+      4,
+      "pass"
+    ],
+    [
+      5,
+      "pass"
+    ],
+    [
+      6,
+      "pass"
+    ],
+    [
+      7,
+      "fail"
+    ],
+    [
+      8,
+      "pass"
+    ],
+    [
+      9,
+      "pass"
+    ],
+    [
+      10,
+      "pass"
+    ],
+    [
+      11,
+      "pass"
+    ],
+    [
+      12,
+      "pass"
+    ],
+    [
+      13,
+      "pass"
+    ],
+    [
+      14,
+      "fail"
+    ],
+    [
+      15,
+      "pass"
+    ],
+    [
+      16,
+      "pass"
+    ],
+    [
+      17,
+      "pass"
+    ],
+    [
+      18,
+      "pass"
+    ],
+    [
+      19,
+      "fail"
+    ],
+    [
+      20,
+      "pass"
+    ]
+  ],
+  "failures": [
+    [
+      7,
+      "repeated the same edit twice"
+    ],
+    [
+      14,
+      "stopped short of the last check"
+    ],
+    [
+      19,
+      "passed a citation that was not retrieved"
+    ]
+  ],
+  "passed": 17,
+  "rate": 0.85,
+  "lower": 0.6210731734546862,
+  "floor_twenty": 0.8315665290169147,
+  "floor_nineteen": 0.7512672372279723,
+  "floor_eighteen": 0.6830172859809176,
+  "probe_cost": 8.2,
+  "rework": 90.0,
+  "failures_cost": 270.0,
+  "reprobe": "2027-07-07",
+  "problems": []
+}

@@ -1,0 +1,36 @@
+{
+  "document": "examples/liability/checks.png",
+  "types": [
+    {
+      "type": "Case note",
+      "items": 12,
+      "checker": "H. Harlow",
+      "standard": "dated 4 March 2027",
+      "minutes": 20
+    },
+    {
+      "type": "Research memo",
+      "items": 8,
+      "checker": "H. Harlow",
+      "standard": "dated 4 March 2027",
+      "minutes": 35
+    },
+    {
+      "type": "Client email",
+      "items": 40,
+      "checker": "H. Harlow",
+      "standard": "dated 4 March 2027",
+      "minutes": 5
+    }
+  ],
+  "total_items": 60,
+  "month_hours": 110.0,
+  "minutes": 720,
+  "hours": 12.0,
+  "cost": 540.0,
+  "per_item": 9.0,
+  "share": 0.10909090909090909,
+  "uncovered": 0,
+  "exposure": 48721.2,
+  "problems": []
+}

@@ -1,0 +1,44 @@
+{
+  "document": "examples/paperwork/obligations.png",
+  "obligations": [
+    {
+      "obligation": "Self Assessment",
+      "fee": 0.0,
+      "trigger": "earnings over 1,000",
+      "due": "2028-01-31",
+      "document": "return",
+      "named": "the operator"
+    },
+    {
+      "obligation": "Confirmation statement",
+      "fee": 50.0,
+      "trigger": "the company is on the register",
+      "due": "2027-03-14",
+      "document": "statement",
+      "named": "the operator"
+    },
+    {
+      "obligation": "Accounts",
+      "fee": 0.0,
+      "trigger": "the year end",
+      "due": "2027-09-30",
+      "document": "accounts",
+      "named": "the operator"
+    },
+    {
+      "obligation": "Insurance renewal",
+      "fee": 620.0,
+      "trigger": "the policy year",
+      "due": "2027-06-01",
+      "document": "schedule",
+      "named": "the operator"
+    }
+  ],
+  "fees": 670.0,
+  "hours_cost": 180.0,
+  "total": 850.0,
+  "month": 70.83333333333333,
+  "share_income": 0.04619565217391304,
+  "days_to_first": 13,
+  "problems": []
+}

@@ -1,0 +1,59 @@
+{
+  "document": "examples/form/fees.png",
+  "cash": 3200.0,
+  "obligation": 18000.0,
+  "what": "the yard lease over 18 months",
+  "set_aside": 12.5,
+  "forms": [
+    {
+      "form": "United Kingdom",
+      "capital": 0.0,
+      "filing": 100.0,
+      "annual": 50.0,
+      "year_one": 150.0,
+      "over_years": 350.0,
+      "payable": true
+    },
+    {
+      "form": "Wyoming LLC",
+      "capital": 0.0,
+      "filing": 100.0,
+      "annual": 60.0,
+      "year_one": 160.0,
+      "over_years": 400.0,
+      "payable": true
+    },
+    {
+      "form": "Germany UG",
+      "capital": 1.0,
+      "filing": 0.0,
+      "annual": 0.0,
+      "year_one": 0.0,
+      "over_years": 0.0,
+      "payable": true
+    },
+    {
+      "form": "Estonia OU",
+      "capital": 2500.0,
+      "filing": 0.0,
+      "annual": 0.0,
+      "year_one": 0.0,
+      "over_years": 0.0,
+      "payable": true
+    },
+    {
+      "form": "Germany GmbH",
+      "capital": 25000.0,
+      "filing": 0.0,
+      "annual": 0.0,
+      "year_one": 0.0,
+      "over_years": 0.0,
+      "payable": false
+    }
+  ],
+  "exposure": 14800.0,
+  "cheapest": "United Kingdom",
+  "multiple": 42.285714285714285,
+  "capital_locked": 2500.0,
+  "problems": []
+}

@@ -191,6 +191,66 @@
   "sha256": "e0286d9fe2a9ab4e9fa554b4755900dad2c65d2cd0ebb5124d8f667436cc67ba",
   "lines": 143
  },
+ "ch29_form": {
+  "module": "chapters/ch29_form.py",
+  "symbol": null,
+  "sha256": "f1ca11cc1b8ea6f2da504335b70811fce86b15044c992a41d20955311df27a94",
+  "lines": 178
+ },
+ "ch30_rights": {
+  "module": "chapters/ch30_rights.py",
+  "symbol": null,
+  "sha256": "4526767902f22e495c00c745f8aa61a0d952051c1cc0522742e441a108163f9d",
+  "lines": 171
+ },
+ "ch31_liability": {
+  "module": "chapters/ch31_liability.py",
+  "symbol": null,
+  "sha256": "5d96ce46c3ada43c9c522dd2d33ea92681fc0867f2335f81cb9d9d8788533c2b",
+  "lines": 174
+ },
+ "ch32_professions": {
+  "module": "chapters/ch32_professions.py",
+  "symbol": null,
+  "sha256": "1ac75f0d828f79cd79366353ce98531303ac9b6aaba67a722d606573a0cba2b5",
+  "lines": 177
+ },
+ "ch33_paperwork": {
+  "module": "chapters/ch33_paperwork.py",
+  "symbol": null,
+  "sha256": "e58a7c429d80b7fa247ba5d83d7b609f336f7dd245422bc0775d6b00309e681e",
+  "lines": 170
+ },
+ "ch34_deployer": {
+  "module": "chapters/ch34_deployer.py",
+  "symbol": null,
+  "sha256": "3535db84fd27ba0919bdde4d917608da343e670b394f8eb4a313d48b00a1a15b",
+  "lines": 174
+ },
+ "ch35_frontier": {
+  "module": "chapters/ch35_frontier.py",
+  "symbol": null,
+  "sha256": "6e8f6ac94bd2929446842e17fc8c5a583fd4dd1d60e9ec23e0e1c0d02944edc9",
+  "lines": 180
+ },
+ "ch36_continuity": {
+  "module": "chapters/ch36_continuity.py",
+  "symbol": null,
+  "sha256": "31b2ef52f8c87692b7eb9dc7bae16f99864542b418d2919e18dd34325d1a6761",
+  "lines": 170
+ },
+ "ch37_fleet": {
+  "module": "chapters/ch37_fleet.py",
+  "symbol": null,
+  "sha256": "d06c456f7ad562623a11e7e490c446a3f970154b52a7ed08edf8fb9550f8e18a",
+  "lines": 173
+ },
+ "ch38_afternoon": {
+  "module": "chapters/ch38_afternoon.py",
+  "symbol": null,
+  "sha256": "5a8b4de306b16a618a904b1af2694e56248a8c7d39ae2f09e3c674b238f2a27f",
+  "lines": 156
+ },
  "config": {
   "module": "config.py",
   "symbol": null,

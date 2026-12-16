@@ -55,17 +55,35 @@ The eight changes are in the table, with the chapter that gives each its procedu
 \item \textbf{Refuse the work that needs an insurance pool or a licensed sign-off.} (30 minutes.) Every professional body says the licensed human remains responsible for the output, must verify it and must supervise the agents set to work, and Formal Opinion 512 is the clearest statement of it \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. In a firm of one that human is the owner. Chapter~\ref{ch:33} reports the insurance side: most policies do not mention AI, so cover is ambiguous and priced as such. The change: a refusal list\idx{refusal list} of the work the firm will not take, one reason against each line, kept beside the proposal template.
 
 \item \textbf{Disclose the agent's part in writing.} (20 minutes.) The operator is a deployer under the AI Act, which applies from 2 August 2026; a deployer that publishes text with the purpose of informing the public on matters of public interest must disclose that the text was artificially generated or manipulated, and human oversight must be assigned to natural persons with the competence, training and authority to give it \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2026}. The disclosure duty is narrower than the sentence a careful client wants, so write the wider sentence and use it everywhere. The wider claim is also where the fine lands: the FTC's order against DoNotPay required \$193,000 and barred representations that the product operates like a human lawyer \sref{In the Matter of DoNotPay, Inc., Decision and Order}{FTC, 2025}. The order is a consent order and the company was venture-backed rather than a firm of one; the claim, not the AI, was the violation. The change: a disclosure sentence\idx{disclosure} written once and repeated in the proposal, the deliverable and the terms.
+\item \textbf{Read the list with the engine and keep the two numbers beside it.} The list is the raw document: the eight changes in order, each with its minutes and whether it is done, and the two numbers the rest of the book produces --- the review share and the ledger's cost per task. The program runs the OCR engine over it, checks the eight fit the afternoon and that the three the others depend on are done, and prices the afternoon.
+
+\docinput{../examples/afternoon/changes.png}{The afternoon as it was recorded: eight changes with their minutes and a mark against each, and the two numbers the list rests on at the head. It is a worked list; the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch38\_afternoon.py
+\end{quote}
+
+\sampleinput{afternoon-run}{The whole pipeline on the list: 175 minutes, the check that the eight fit the afternoon, and the six that are done and the two that are not.}
+
+The eight changes take 175 minutes: 2.9 hours, 131.25 at 45.00 an hour, inside the three hours the chapter budgets. Six are done, item 4 --- the probe --- is the next, and the three the others depend on, items 1, 2 and 6, are done. The review share of 33 per cent and the cost per task of 0.41 stand at the head of the page, which is the test the chapter asks for: if either were a guess, the item that produces it was skipped.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the two numbers and the eight items; \texttt{check} is the order, the count and the afternoon; \texttt{money} is the cost, the share done and the next item; \texttt{main} prints the lines above and writes the record.
+
 \end{steps}
 
 In order, the eight take about three hours. If the afternoon is shorter, do item 2, then item 1, then item 6: the ledger, the check and the continuity file are the three the others depend on.
 
 \handover{the eight changes, the chapter that implements each, and one afternoon}{a dated list with the one item still undone named at the top}
+
+\vspace{2pt}
+\codeinput{ch38_afternoon}{One afternoon's list, from the scan to the cost of the list and the item still undone. From \texttt{code/chapters/ch38\_afternoon.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Eight tests, one per change; each is a thing to look at rather than a thing to believe.
 
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch38\_afternoon.py} ends with both checks passed on the list: the eight fit the afternoon, the three the others depend on are done, and both numbers are written at the head.
 \item (1) The next task has a check written before the prompt, and its verdict is in the ledger with a date.
 \item (2) The ledger has a line dated today, a line for every run of the past month, and \texttt{cost\_of} on the day's entries returns a number.
 \item (3) The next task ran on the smallest model and the simplest loop that passes its check, and no fleet exists without the comparison of Chapter~\ref{ch:37}.

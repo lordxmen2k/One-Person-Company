@@ -1,0 +1,9 @@
+$ python3 code/chapters/ch30_rights.py
+scan     examples/rights/authorship.png → 35 lines of the record, tesseract
+record   4 deliverables, fees total 9,900.00
+check    record passed — the fees add to the total, and only a signed record with six fields carries the authorship warranty
+money    3 of 4 deliverables carry a complete record: 5,900.00 of 9,900.00
+  the premium       at 25 per cent, 1,475.00 chargeable and 1,000.00 the hole cannot carry
+  the largest hole  Dataset card: 4,000.00, no instrument, 4 of 6 fields
+check    money passed — the premium chargeable and the premium foregone add to 2,475.00 on the month
+wrote    examples/rights/authorship.json

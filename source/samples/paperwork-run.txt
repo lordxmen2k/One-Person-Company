@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch33_paperwork.py
+scan     examples/paperwork/obligations.png → 44 lines of the list, tesseract
+page     4 obligations, fees 670.00, income 18,400.00 in the ledger and 18,400.00 on the return
+check    page passed — every obligation has a date, a document and a name, the fees add to the total, and the return agrees with the ledger
+money    fees 670.00 plus half a day (4.0 hours at 45.00): 850.00 a year
+  the month         70.83
+  the income        850.00 of 18,400.00: 4.6 per cent
+  the first date    Confirmation statement, due 14 March 2027: 13 days
+check    money passed — the year's paperwork costs 850.00, 4.6 per cent of income, and the first date is 13 days away
+wrote    examples/paperwork/obligations.json

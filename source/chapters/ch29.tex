@@ -49,6 +49,20 @@ United States, Wyoming LLC & entity distinct from its members; perpetual duratio
 \bottomrule
 \end{tabularx}
 
+\item \textbf{Read the fee page with the engine and check the cash pays the form.} The table is the raw document of this recipe: the cash, the obligation expected to exceed it, the monthly set-aside, and each form's capital, its filing fee and its annual cost. The program runs the OCR engine over the page, refuses a form whose capital the cash cannot pay, and prices the separation: the exposure, the first year, five years, and the capital locked.
+
+\docinput{../examples/form/fees.png}{The fee page as it was made: one scanned page of five forms, the cash in hand, the obligation and the monthly set-aside. It is a worked page; the firm and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch29\_form.py
+\end{quote}
+
+\sampleinput{form-run}{The whole pipeline on the page: five forms read off the scan, the check that the capital can be paid, the first year and five years, the exposure and the cheapest form the cash buys.}
+
+The page puts the yard's lease of 18,000.00 over eighteen months against 3,200.00 of cash, which leaves 14,800.00 the operator would otherwise answer for alone. Four of the five forms are payable from that cash and 150.00 a year of set-aside; the GmbH's 25,000.00 is not a choice, and the OÜ's 2,500.00 locks 78 per cent of the cash to buy a form with no filing fee in this record. The cheapest form that charges one is the UK company: 350.00 over five years, 42.3 times the exposure.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the cash, the obligation, the set-aside and the five forms; \texttt{priced} is the first year, the five years, the payable test and the multiple; \texttt{check} is the rule that the obligation exceeds the cash and one form can be paid; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Run the six questions.} (1) Which obligation do I expect to exceed the cash? (2) Will the next counterparty sign with something other than my name? (3) Am I willing to have a register name me as sole member and to minute my contracts with the company? (4) Can I pay the capital before I trade? (5) Can I file and pay every year without fail? (6) If I am not a US person, will I file the information return my US entity requires?
 
 \item \textbf{File it properly, and write the first minute.} Pay the capital as the code requires or do not trade on the form; make the register entry naming the sole member. Then exercise the general meeting's powers on paper: adopt the accounts, record the contracts between the owner and the company, and minute where the records are kept.
@@ -61,12 +75,16 @@ United States, Wyoming LLC & entity distinct from its members; perpetual duratio
 \begin{judgement}
 \textbf{When to incorporate.} At the first obligation the operator is asked to sign that can exceed the cash the firm holds, or the first counterparty that will not contract with a natural person. Not as a survival strategy either: EU enterprises with no employees had 79.96 per cent one-year survival in the 2022 birth cohort against 86.61 per cent for those with one to four employees \sref{Business demography by size class and NACE Rev. 2 activity (dataset bd size)}{Eurostat, 2026}. The form changes what a creditor can reach; it does not change whether the firm lives.
 \end{judgement}
+
+\vspace{2pt}
+\codeinput{ch29_form}{One page of company forms, from the scan to the form the cash can pay. From \texttt{code/chapters/ch29\_form.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Four checks, each an object in a file:
 
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch29\_form.py} prints \texttt{check} passed on the page --- the obligation exceeds the cash and a form is payable --- and names the cheapest form the cash pays against the exposure.
 \item The register shows the entity, its number and the sole member's name; the formation document and register entry sit in one folder with the date they were made.
 \item A contract exists in the company's name, signed by the company, and an invoice in the same name.
 \item The capital is paid and can be shown --- EUR 25,000 for the GmbH, the capital in full before registration for the UG, EUR 2,500 for the OÜ --- and the annual filing is done, its fee dated in the ledger, the next due date written down.

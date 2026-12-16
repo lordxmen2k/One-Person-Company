@@ -1,0 +1,33 @@
+DEPLOYER STATEMENT - 1 March 2027
+LEGAL NAME: Harlow Research
+USES AI: in the course of a professional activity
+
+SYSTEM: drafting agent
+PROVIDER: Anthropic, account 4471
+PURPOSE: first draft of a memo
+DATA: the client brief
+CHECK: the operator reads every line
+PUBLISHED: no
+LIST: outside
+
+SYSTEM: blog drafting
+PROVIDER: Anthropic, account 4471
+PURPOSE: a note on the public record
+DATA: public sources
+CHECK: the operator edits and signs
+PUBLISHED: yes, disclosed
+LIST: outside
+
+SYSTEM: candidate screener
+PROVIDER: Anthropic, account 4471
+PURPOSE: rank applicants for a client
+DATA: application forms
+CHECK: the operator reads every shortlist
+PUBLISHED: no
+LIST: on the list
+
+CLAIM: drafts a memo in an hour
+RUN: 12 March 2027, 20 of 20 passed
+
+CLAIM: replaces a junior analyst
+RUN: none

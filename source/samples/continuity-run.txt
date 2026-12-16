@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch36_continuity.py
+scan     examples/continuity/rehearsal.png → 27 lines of the record, tesseract
+record   M. Field ran 2 working days: 4 credentials, 2 items unresolved
+check    record passed — the vault was opened, every credential has an administrator who is not the owner and was revoked in minutes, and the sheet agrees with the ledger
+money    2 working days of a 18,400.00 month: 1,672.73, and 4,200.00 of open invoices
+  the rehearsal     2 days at 45.00 over 8.0 hours: 720.00
+  the exposure      4,200.00 open while the owner is unreachable: 5.8 times the rehearsal
+  revocation        the slowest credential, 20 minutes; 4 of 4 in minutes
+check    money passed — every credential was revoked in under 30 minutes and the rehearsal costs 720.00 against 4,200.00 open
+wrote    examples/continuity/rehearsal.json

@@ -1,0 +1,32 @@
+THE YEAR'S OBLIGATIONS - year to 5 April 2027
+INCOME IN THE LEDGER: 18400.00
+INCOME ON THE RETURN: 18400.00
+TOTAL FEES: 670.00
+
+OBLIGATION: Self Assessment
+TRIGGER: earnings over 1,000
+DUE: 31 January 2028
+FEE: 0
+DOCUMENT: return
+NAMED: the operator
+
+OBLIGATION: Confirmation statement
+TRIGGER: the company is on the register
+DUE: 14 March 2027
+FEE: 50
+DOCUMENT: statement
+NAMED: the operator
+
+OBLIGATION: Accounts
+TRIGGER: the year end
+DUE: 30 September 2027
+FEE: 0
+DOCUMENT: accounts
+NAMED: the operator
+
+OBLIGATION: Insurance renewal
+TRIGGER: the policy year
+DUE: 1 June 2027
+FEE: 620
+DOCUMENT: schedule
+NAMED: the operator

@@ -1,0 +1,24 @@
+REHEARSAL RECORD - 2 and 3 March 2027
+RUNNER: M. Field
+DAYS: 2
+UNRESOLVED: 2
+INCOME A MONTH: 18400.00
+VAULT: opened by M. Field, 2 March 2027
+LEDGER OPEN INVOICES: 4200.00
+SHEET OPEN INVOICES: 4200.00
+
+CREDENTIAL: model provider key
+ADMIN: M. Field
+REVOKED: 4 minutes
+
+CREDENTIAL: bank account
+ADMIN: the accountant
+REVOKED: 20 minutes
+
+CREDENTIAL: email
+ADMIN: M. Field
+REVOKED: 6 minutes
+
+CREDENTIAL: domain registrar
+ADMIN: M. Field
+REVOKED: 11 minutes

@@ -1,0 +1,29 @@
+PROBE RECORD - 19 March 2027
+MODEL: Claude Sonnet 5.5
+TASKS: 20
+THRESHOLD: 98
+
+RUN: 1 pass
+RUN: 2 pass
+RUN: 3 pass
+RUN: 4 pass
+RUN: 5 pass
+RUN: 6 pass
+RUN: 7 fail
+RUN: 8 pass
+RUN: 9 pass
+RUN: 10 pass
+RUN: 11 pass
+RUN: 12 pass
+RUN: 13 pass
+RUN: 14 fail
+RUN: 15 pass
+RUN: 16 pass
+RUN: 17 pass
+RUN: 18 pass
+RUN: 19 fail
+RUN: 20 pass
+
+FAIL: 7, repeated the same edit twice
+FAIL: 14, stopped short of the last check
+FAIL: 19, passed a citation that was not retrieved

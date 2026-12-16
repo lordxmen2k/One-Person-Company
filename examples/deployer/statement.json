@@ -1,0 +1,55 @@
+{
+  "document": "examples/deployer/statement.png",
+  "legal_name": "Harlow Research",
+  "systems": [
+    {
+      "name": "drafting agent",
+      "provider": "Anthropic, account 4471",
+      "purpose": "first draft of a memo",
+      "data": "the client brief",
+      "check": "the operator reads every line",
+      "published": "no",
+      "list": "outside"
+    },
+    {
+      "name": "blog drafting",
+      "provider": "Anthropic, account 4471",
+      "purpose": "a note on the public record",
+      "data": "public sources",
+      "check": "the operator edits and signs",
+      "published": "yes, disclosed",
+      "list": "outside"
+    },
+    {
+      "name": "candidate screener",
+      "provider": "Anthropic, account 4471",
+      "purpose": "rank applicants for a client",
+      "data": "application forms",
+      "check": "the operator reads every shortlist",
+      "published": "no",
+      "list": "on the list"
+    }
+  ],
+  "claims": [
+    {
+      "name": "drafts a memo in an hour",
+      "run": "12 March 2027, 20 of 20 passed"
+    },
+    {
+      "name": "replaces a junior analyst",
+      "run": null
+    }
+  ],
+  "on_list": [
+    "candidate screener"
+  ],
+  "outside": 2,
+  "claims_supported": 1,
+  "claims_to_delete": [
+    "replaces a junior analyst"
+  ],
+  "page_cost": 135.0,
+  "order": 193000.0,
+  "multiple": 1429.6296296296296,
+  "problems": []
+}

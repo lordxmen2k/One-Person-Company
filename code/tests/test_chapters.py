@@ -1326,5 +1326,628 @@ class TestNinetyDayCalendar(unittest.TestCase):
         self.assertEqual(round(m["a_day"], 2), 26.67)
 
 
+
+from chapters import ch29_form as form
+from chapters import ch30_rights as rights
+from chapters import ch31_liability as liability
+from chapters import ch32_professions as professions
+from chapters import ch33_paperwork as paperwork
+from chapters import ch34_deployer as deployer
+from chapters import ch35_frontier as frontier
+from chapters import ch36_continuity as continuity
+from chapters import ch37_fleet as fleet
+from chapters import ch38_afternoon as afternoon
+
+FORM_FEES = """COMPANY FORM COSTS - the yard lease
+
+CASH: 3200.00
+OBLIGATION: 18000.00, the yard lease over 18 months
+SET ASIDE: 12.50 a month for the filings
+FORM | CAPITAL | FILING | ANNUAL
+United Kingdom | 0 | 100 | 50
+Wyoming LLC | 0 | 100 | 60
+Germany UG | 1 | 0 | 0
+Estonia OU | 2500 | 0 | 0
+Germany GmbH | 25000 | 0 | 0
+"""
+
+
+class TestFormFees(unittest.TestCase):
+    """One page of forms becomes the exposure, the forms the cash pays and the multiple."""
+
+    def setUp(self):
+        self.d = form.parse(FORM_FEES)
+
+    def test_the_page_comes_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(self.d["cash"], 3200.00)
+        self.assertEqual(self.d["obligation"], 18000.00)
+        self.assertEqual(self.d["set_aside"], 12.50)
+        self.assertEqual(len(self.d["forms"]), 5)
+        self.assertEqual(self.d["forms"][0], ("United Kingdom", 0.0, 100.0, 50.0))
+
+    def test_the_shipped_page_passes(self):
+        self.assertEqual(form.check(self.d), [])
+
+    def test_a_form_the_cash_cannot_pay_is_not_a_choice(self):
+        m = form.priced(self.d)
+        self.assertEqual(len(m["choices"]), 4)
+        self.assertEqual(m["cheapest"]["form"], "United Kingdom")
+        self.assertEqual(m["cheapest"]["over_years"], 350.00)
+        self.assertEqual(m["exposure"], 14800.00)
+        self.assertAlmostEqual(m["multiple"], 42.2857, places=3)
+        self.assertEqual(m["locked"]["form"], "Estonia OU")
+
+    def test_an_obligation_inside_the_cash_fails(self):
+        d = form.parse(FORM_FEES.replace("18000.00", "2800.00"))
+        self.assertTrue(any("obligation" in p for p in form.check(d)))
+
+
+AUTHORSHIP_RECORD = """PROVENANCE RECORD - March 2027
+
+DELIVERABLE: Matter note
+FEE: 1800.00
+CHOICES: 4
+INSTRUMENT: signed
+FIELDS: 6
+WARRANTY: authorship
+
+DELIVERABLE: Site report
+FEE: 2600.00
+CHOICES: 2
+INSTRUMENT: signed
+FIELDS: 6
+WARRANTY: authorship
+
+DELIVERABLE: Dataset card
+FEE: 4000.00
+CHOICES: 1
+INSTRUMENT: none
+FIELDS: 4
+WARRANTY: none
+
+DELIVERABLE: Brand audit
+FEE: 1500.00
+CHOICES: 5
+INSTRUMENT: signed
+FIELDS: 6
+WARRANTY: authorship
+
+TOTAL: 9900.00
+"""
+
+
+class TestAuthorshipRecord(unittest.TestCase):
+    """The record becomes the share that passes the resale test and the premium it carries."""
+
+    def setUp(self):
+        self.d = rights.parse(AUTHORSHIP_RECORD)
+
+    def test_the_blocks_and_the_total_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(len(self.d["items"]), 4)
+        self.assertEqual(self.d["total"], 9900.00)
+        self.assertEqual(self.d["items"][0]["fee"], 1800.00)
+        self.assertEqual(self.d["items"][2]["instrument"], "none")
+
+    def test_the_shipped_record_passes(self):
+        self.assertEqual(rights.check(self.d), [])
+
+    def test_a_warranty_on_an_unsigned_record_fails(self):
+        d = rights.parse(AUTHORSHIP_RECORD.replace(
+            "INSTRUMENT: none\nFIELDS: 4\nWARRANTY: none",
+            "INSTRUMENT: none\nFIELDS: 4\nWARRANTY: authorship"))
+        self.assertTrue(any("Dataset card" in p for p in rights.check(d)))
+
+    def test_the_share_and_the_premium(self):
+        m = rights.money(self.d)
+        self.assertEqual(len(m["complete"]), 3)
+        self.assertEqual(m["fee_complete"], 5900.00)
+        self.assertEqual(m["fee_holes"], 4000.00)
+        self.assertEqual(m["charged"], 1475.00)
+        self.assertEqual(m["foregone"], 1000.00)
+        self.assertAlmostEqual(m["whole_premium"], 2475.00, places=2)
+
+
+CHECK_REGISTER = """CHECK REGISTER - March 2027
+TOTAL ITEMS: 60
+MONTH HOURS: 110
+
+TYPE: Case note
+ITEMS: 12
+CHECKER: H. Harlow
+STANDARD: dated 4 March 2027
+MINUTES: 20
+
+TYPE: Research memo
+ITEMS: 8
+CHECKER: H. Harlow
+STANDARD: dated 4 March 2027
+MINUTES: 35
+
+TYPE: Client email
+ITEMS: 40
+CHECKER: H. Harlow
+STANDARD: dated 4 March 2027
+MINUTES: 5
+"""
+
+
+class TestCheckRegister(unittest.TestCase):
+    """The month's register becomes the minutes, the cost and the exposure behind it."""
+
+    def setUp(self):
+        self.d = liability.parse(CHECK_REGISTER)
+
+    def test_the_types_and_the_total_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(len(self.d["types"]), 3)
+        self.assertEqual(self.d["total"], 60)
+        self.assertEqual(self.d["month_hours"], 110.0)
+        self.assertEqual(self.d["types"][1]["minutes"], 35)
+
+    def test_the_shipped_register_passes(self):
+        self.assertEqual(liability.check(self.d), [])
+
+    def test_the_agent_as_checker_fails(self):
+        d = liability.parse(CHECK_REGISTER.replace(
+            "TYPE: Client email\nITEMS: 40\nCHECKER: H. Harlow",
+            "TYPE: Client email\nITEMS: 40\nCHECKER: the agent"))
+        self.assertTrue(any("Client email" in p for p in liability.check(d)))
+        self.assertEqual(liability.money(d)["uncovered"], 40)
+
+    def test_the_minutes_and_the_cost(self):
+        self.assertEqual(liability.check_minutes(self.d), 720)
+        m = liability.money(self.d)
+        self.assertEqual(m["hours"], 12.0)
+        self.assertEqual(m["cost"], 540.00)
+        self.assertEqual(m["per_item"], 9.00)
+        self.assertAlmostEqual(m["share"], 12.0 / 110.0, places=4)
+        self.assertAlmostEqual(m["exposure"], 60 * 812.02, places=2)
+
+
+PROFESSION_MATTERS = """MATTER REGISTER - March 2027
+HOURS THIS MONTH: 13.5
+
+MATTER: 4471 tenancy
+FIRST INPUT: 2 March 2027
+CONSENT: 27 February 2027
+CHECKER: H. Harlow, admitted 2019
+HOURS: 6.5
+
+MATTER: 4472 lease review
+FIRST INPUT: 9 March 2027
+CONSENT: 9 March 2027
+CHECKER: H. Harlow, admitted 2019
+HOURS: 4.0
+
+MATTER: 4473 policy note
+FIRST INPUT: 12 March 2027
+CONSENT: 10 March 2027
+CHECKER: H. Harlow, admitted 2019
+HOURS: 3.0
+"""
+
+
+class TestProfessionMatters(unittest.TestCase):
+    """The register becomes consent before the input, the licence on the check and the share."""
+
+    def setUp(self):
+        self.d = professions.parse(PROFESSION_MATTERS)
+
+    def test_the_matters_and_the_dates_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(len(self.d["matters"]), 3)
+        self.assertEqual(self.d["hours_month"], 13.5)
+        self.assertEqual(self.d["matters"][0]["consent"],
+                         datetime.date(2027, 2, 27))
+        self.assertEqual(self.d["matters"][1]["licence"], 2019)
+
+    def test_the_shipped_register_passes(self):
+        self.assertEqual(professions.check(self.d), [])
+
+    def test_a_consent_after_the_first_input_fails(self):
+        d = professions.parse(PROFESSION_MATTERS.replace(
+            "FIRST INPUT: 2 March 2027\nCONSENT: 27 February 2027",
+            "FIRST INPUT: 2 March 2027\nCONSENT: 4 March 2027"))
+        self.assertTrue(any("4471" in p for p in professions.check(d)))
+
+    def test_a_checker_with_no_admission_fails(self):
+        d = professions.parse(PROFESSION_MATTERS.replace(
+            "CHECKER: H. Harlow, admitted 2019", "CHECKER: the operator"))
+        self.assertTrue(any("licence" in p for p in professions.check(d)))
+
+    def test_the_supervision_and_its_share(self):
+        m = professions.money(self.d)
+        self.assertEqual(m["minutes"], 135)
+        self.assertEqual(m["cost"], 165.00)
+        self.assertEqual(m["per_matter"], 55.00)
+        self.assertAlmostEqual(m["share"], 2.75 / 13.5, places=4)
+
+
+YEAR_OBLIGATIONS = """THE YEAR'S OBLIGATIONS - year to 5 April 2027
+INCOME IN THE LEDGER: 18400.00
+INCOME ON THE RETURN: 18400.00
+TOTAL FEES: 670.00
+
+OBLIGATION: Self Assessment
+TRIGGER: earnings over 1,000
+DUE: 31 January 2028
+FEE: 0
+DOCUMENT: return
+NAMED: the operator
+
+OBLIGATION: Confirmation statement
+TRIGGER: the company is on the register
+DUE: 14 March 2027
+FEE: 50
+DOCUMENT: statement
+NAMED: the operator
+
+OBLIGATION: Accounts
+TRIGGER: the year end
+DUE: 30 September 2027
+FEE: 0
+DOCUMENT: accounts
+NAMED: the operator
+
+OBLIGATION: Insurance renewal
+TRIGGER: the policy year
+DUE: 1 June 2027
+FEE: 620
+DOCUMENT: schedule
+NAMED: the operator
+"""
+
+
+class TestYearObligations(unittest.TestCase):
+    """The year's list becomes the fees, the half day and the first date it is due."""
+
+    def setUp(self):
+        self.d = paperwork.parse(YEAR_OBLIGATIONS)
+
+    def test_the_obligations_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(len(self.d["obligations"]), 4)
+        self.assertEqual(self.d["fees"], 670.00)
+        self.assertEqual(self.d["ledger"], self.d["return"])
+        self.assertEqual(self.d["obligations"][0]["due"],
+                         datetime.date(2028, 1, 31))
+
+    def test_the_shipped_list_passes(self):
+        self.assertEqual(paperwork.check(self.d), [])
+
+    def test_a_return_that_disagrees_with_the_ledger_fails(self):
+        d = paperwork.parse(YEAR_OBLIGATIONS.replace(
+            "INCOME ON THE RETURN: 18400.00", "INCOME ON THE RETURN: 18450.00"))
+        self.assertTrue(any("return" in p for p in paperwork.check(d)))
+
+    def test_an_obligation_with_no_document_fails(self):
+        d = paperwork.parse(YEAR_OBLIGATIONS.replace("DOCUMENT: schedule\nNAMED: the operator",
+                                                     "NAMED: the operator"))
+        self.assertTrue(any("Insurance renewal" in p
+                            for p in paperwork.check(d)))
+
+    def test_the_year_costed(self):
+        m = paperwork.money(self.d)
+        self.assertEqual(m["total"], 850.00)
+        self.assertAlmostEqual(m["month"], 70.8333, places=3)
+        self.assertAlmostEqual(m["share"], 850.0 / 18400.0, places=4)
+        self.assertEqual(m["days"], 13)
+        self.assertEqual(m["overdue"], [])
+
+
+DEPLOYER_STATEMENT = """DEPLOYER STATEMENT - 1 March 2027
+LEGAL NAME: Harlow Research
+USES AI: in the course of a professional activity
+
+SYSTEM: drafting agent
+PROVIDER: Anthropic, account 4471
+PURPOSE: first draft of a memo
+DATA: the client brief
+CHECK: the operator reads every line
+PUBLISHED: no
+LIST: outside
+
+SYSTEM: blog drafting
+PROVIDER: Anthropic, account 4471
+PURPOSE: a note on the public record
+DATA: public sources
+CHECK: the operator edits and signs
+PUBLISHED: yes, disclosed
+LIST: outside
+
+SYSTEM: candidate screener
+PROVIDER: Anthropic, account 4471
+PURPOSE: rank applicants for a client
+DATA: application forms
+CHECK: the operator reads every shortlist
+PUBLISHED: no
+LIST: on the list
+
+CLAIM: drafts a memo in an hour
+RUN: 12 March 2027, 20 of 20 passed
+
+CLAIM: replaces a junior analyst
+RUN: none
+"""
+
+
+class TestDeployerStatement(unittest.TestCase):
+    """The statement becomes the systems, the annex decision, the claims and the page's price."""
+
+    def setUp(self):
+        self.d = deployer.parse(DEPLOYER_STATEMENT)
+
+    def test_the_systems_and_claims_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(self.d["name"], "Harlow Research")
+        self.assertEqual(len(self.d["systems"]), 3)
+        self.assertEqual(len(self.d["claims"]), 2)
+        self.assertEqual(self.d["systems"][2]["list"], "on the list")
+        self.assertIsNone(self.d["claims"][1]["run"])
+
+    def test_the_shipped_statement_passes(self):
+        self.assertEqual(deployer.check(self.d), [])
+
+    def test_a_check_by_the_agent_fails(self):
+        d = deployer.parse(DEPLOYER_STATEMENT.replace(
+            "CHECK: the operator reads every line", "CHECK: the agent reads every line"))
+        self.assertTrue(any("drafting agent" in p for p in deployer.check(d)))
+
+    def test_a_published_output_with_no_disclosure_fails(self):
+        d = deployer.parse(DEPLOYER_STATEMENT.replace(
+            "PUBLISHED: yes, disclosed", "PUBLISHED: yes"))
+        self.assertTrue(any("blog drafting" in p for p in deployer.check(d)))
+
+    def test_the_claims_and_the_page(self):
+        m = deployer.money(self.d)
+        self.assertEqual(len(m["listed"]), 1)
+        self.assertEqual(m["outside"], 2)
+        self.assertEqual(m["supported"], 1)
+        self.assertEqual(m["delete"], ["replaces a junior analyst"])
+        self.assertEqual(m["cost"], 135.00)
+        self.assertAlmostEqual(m["multiple"], 193000.0 / 135.0, places=1)
+
+
+PROBE_RECORD = "PROBE RECORD - 19 March 2027\nMODEL: Claude Sonnet 5.5\n" \
+    "TASKS: 20\nTHRESHOLD: 98\n\n" + \
+    "\n".join("RUN: %d %s" % (i, "fail" if i in (7, 14, 19) else "pass")
+              for i in range(1, 21)) + "\n\n" \
+    "FAIL: 7, repeated the same edit twice\n" \
+    "FAIL: 14, stopped short of the last check\n" \
+    "FAIL: 19, passed a citation that was not retrieved\n"
+
+
+class TestProbeRecord(unittest.TestCase):
+    """The twenty runs become the rate, its lower limit and the re-probe date."""
+
+    def setUp(self):
+        self.d = frontier.parse(PROBE_RECORD)
+
+    def test_the_runs_and_the_failures_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(len(self.d["runs"]), 20)
+        self.assertEqual(self.d["tasks"], 20)
+        self.assertEqual(len(self.d["failures"]), 3)
+        self.assertEqual(self.d["model"], "Claude Sonnet 5.5")
+
+    def test_the_shipped_record_passes(self):
+        self.assertEqual(frontier.check(self.d), [])
+
+    def test_a_failure_with_no_mechanism_fails(self):
+        d = frontier.parse(PROBE_RECORD.replace(
+            "FAIL: 19, passed a citation that was not retrieved\n", ""))
+        self.assertTrue(any("19" in p for p in frontier.check(d)))
+
+    def test_the_two_floors_the_chapter_quotes(self):
+        self.assertAlmostEqual(frontier.lower(20, 20), 0.8316, places=3)
+        self.assertAlmostEqual(frontier.lower(19, 20), 0.7513, places=3)
+        self.assertAlmostEqual(frontier.lower(18, 20), 0.6830, places=3)
+
+    def test_the_rate_the_floor_and_the_date(self):
+        m = frontier.money(self.d)
+        self.assertEqual(m["passed"], 17)
+        self.assertAlmostEqual(m["rate"], 0.85, places=4)
+        self.assertAlmostEqual(m["lower"], 0.6211, places=3)
+        self.assertEqual(m["probe"], 8.20)
+        self.assertEqual(m["failures_cost"], 270.00)
+        self.assertEqual(m["next"], datetime.date(2027, 7, 7))
+
+
+REHEARSAL_RECORD = """REHEARSAL RECORD - 2 and 3 March 2027
+RUNNER: M. Field
+DAYS: 2
+UNRESOLVED: 2
+INCOME A MONTH: 18400.00
+VAULT: opened by M. Field, 2 March 2027
+LEDGER OPEN INVOICES: 4200.00
+SHEET OPEN INVOICES: 4200.00
+
+CREDENTIAL: model provider key
+ADMIN: M. Field
+REVOKED: 4 minutes
+
+CREDENTIAL: bank account
+ADMIN: the accountant
+REVOKED: 20 minutes
+
+CREDENTIAL: email
+ADMIN: M. Field
+REVOKED: 6 minutes
+
+CREDENTIAL: domain registrar
+ADMIN: M. Field
+REVOKED: 11 minutes
+"""
+
+
+class TestRehearsalRecord(unittest.TestCase):
+    """The rehearsal becomes the credentials, the reconciliation and the exposure."""
+
+    def setUp(self):
+        self.d = continuity.parse(REHEARSAL_RECORD)
+
+    def test_the_record_comes_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(self.d["runner"], "M. Field")
+        self.assertEqual(self.d["days"], 2)
+        self.assertEqual(len(self.d["credentials"]), 4)
+        self.assertTrue(self.d["vault"])
+        self.assertEqual(self.d["ledger"], self.d["sheet"])
+
+    def test_the_shipped_record_passes(self):
+        self.assertEqual(continuity.check(self.d), [])
+
+    def test_a_credential_the_owner_alone_adminsters_fails(self):
+        d = continuity.parse(REHEARSAL_RECORD.replace(
+            "ADMIN: the accountant", "ADMIN: the owner only"))
+        self.assertTrue(any("bank account" in p for p in continuity.check(d)))
+
+    def test_a_sheet_that_disagrees_with_the_ledger_fails(self):
+        d = continuity.parse(REHEARSAL_RECORD.replace(
+            "SHEET OPEN INVOICES: 4200.00", "SHEET OPEN INVOICES: 3900.00"))
+        self.assertTrue(any("sheet" in p for p in continuity.check(d)))
+
+    def test_the_exposure_and_its_multiple(self):
+        m = continuity.money(self.d)
+        self.assertAlmostEqual(m["days"], 1672.7272, places=3)
+        self.assertEqual(m["open"], 4200.00)
+        self.assertEqual(m["cost"], 720.00)
+        self.assertAlmostEqual(m["multiple"], 4200.0 / 720.0, places=3)
+        self.assertEqual(m["slowest"], 20)
+
+
+FLEET_COMPARISON = """TWO CONFIGURATIONS - 20 tasks, one judge
+
+TASKS: 20
+JUDGE: the program check
+JUDGE DISAGREED: 1
+FEE: 900.00
+
+CONFIG: loop
+PASSES: 14
+TOKENS: 240000
+MINUTES: 38
+
+CONFIG: fleet
+PASSES: 15
+TOKENS: 3600000
+MINUTES: 21
+"""
+
+
+class TestFleetComparison(unittest.TestCase):
+    """The comparison becomes tokens a pass, the bill and the verdict the margin buys."""
+
+    def setUp(self):
+        self.d = fleet.parse(FLEET_COMPARISON)
+
+    def test_the_two_configurations_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(self.d["tasks"], 20)
+        self.assertEqual(self.d["disagree"], 1)
+        self.assertEqual(self.d["fee"], 900.00)
+        self.assertEqual([c["config"] for c in self.d["configs"]],
+                         ["loop", "fleet"])
+        self.assertEqual(self.d["configs"][1]["tokens"], 3600000)
+
+    def test_the_shipped_comparison_passes(self):
+        self.assertEqual(fleet.check(self.d), [])
+
+    def test_a_fleet_beyond_the_cap_fails(self):
+        d = fleet.parse(FLEET_COMPARISON.replace("TOKENS: 3600000",
+                                                 "TOKENS: 4800000"))
+        self.assertTrue(any("fifteen" in p for p in fleet.check(d)))
+
+    def test_the_verdict_turns_on_the_judge(self):
+        m = fleet.money(self.d)
+        self.assertEqual(m["margin"], 1)
+        self.assertEqual(m["verdict"], "keep the loop")
+        self.assertAlmostEqual(m["multiple"], 15.0, places=4)
+        self.assertAlmostEqual(m["pass_multiple"], 14.0, places=2)
+        self.assertAlmostEqual(m["configs"][0]["bill"], 0.48, places=2)
+        self.assertAlmostEqual(m["configs"][1]["bill"], 7.20, places=2)
+
+    def test_a_margin_beyond_the_disagreement_buys_the_fleet(self):
+        d = fleet.parse(FLEET_COMPARISON.replace("JUDGE DISAGREED: 1",
+                                                 "JUDGE DISAGREED: 0"))
+        self.assertEqual(fleet.money(d)["verdict"], "build the fleet")
+
+
+AFTERNOON_LIST = """THE EIGHT CHANGES - one afternoon
+
+REVIEW SHARE: 33
+COST PER TASK: 0.41
+
+ITEM: 1 write the check before the work
+MINUTES: 20
+DONE: yes
+
+ITEM: 2 keep the ledger from the first day
+MINUTES: 20
+DONE: yes
+
+ITEM: 3 start with the smallest model
+MINUTES: 20
+DONE: yes
+
+ITEM: 4 measure the edge with a probe
+MINUTES: 20
+DONE: no
+
+ITEM: 5 price the judgement not the hours
+MINUTES: 25
+DONE: no
+
+ITEM: 6 write the continuity file
+MINUTES: 20
+DONE: yes
+
+ITEM: 7 refuse the work that needs a licence
+MINUTES: 30
+DONE: yes
+
+ITEM: 8 disclose the agent's part in writing
+MINUTES: 20
+DONE: yes
+"""
+
+
+class TestAfternoonList(unittest.TestCase):
+    """The list becomes the afternoon's cost, the share done and the item still undone."""
+
+    def setUp(self):
+        self.d = afternoon.parse(AFTERNOON_LIST)
+
+    def test_the_eight_come_out_of_the_scan(self):
+        self.assertEqual(self.d["missing"], [])
+        self.assertEqual(len(self.d["items"]), 8)
+        self.assertEqual(self.d["review_share"], 33.0)
+        self.assertEqual(self.d["cost_per_task"], 0.41)
+        self.assertEqual([i["no"] for i in self.d["items"]],
+                         list(range(1, 9)))
+
+    def test_the_shipped_list_passes(self):
+        self.assertEqual(afternoon.check(self.d), [])
+
+    def test_a_list_past_the_afternoon_fails(self):
+        d = afternoon.parse(AFTERNOON_LIST.replace("MINUTES: 30", "MINUTES: 90"))
+        self.assertTrue(any("afternoon" in p for p in afternoon.check(d)))
+
+    def test_the_cost_and_the_item_still_undone(self):
+        m = afternoon.money(self.d)
+        self.assertEqual(m["minutes"], 175)
+        self.assertAlmostEqual(m["cost"], 131.25, places=2)
+        self.assertEqual(m["done"], 6)
+        self.assertEqual(m["next"]["no"], 4)
+        self.assertTrue(m["depends_done"])
+
+    def test_the_three_the_others_depend_on(self):
+        d = afternoon.parse(AFTERNOON_LIST.replace(
+            "ITEM: 6 write the continuity file\nMINUTES: 20\nDONE: yes",
+            "ITEM: 6 write the continuity file\nMINUTES: 20\nDONE: no"))
+        self.assertFalse(afternoon.money(d)["depends_done"])
+
 if __name__ == "__main__":
     unittest.main()

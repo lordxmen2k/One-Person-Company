@@ -3,8 +3,8 @@ $ export OPC_LEDGER=examples/larkspur/ledger.jsonl
 $ python3 code/opc.py --ledger examples/larkspur/ledger.jsonl ledger \
       --kind task.end
 at                   kind         run       summary
-2026-12-16T08:03:24  task.end     27c1a012  name=scope passed=True cost_usd=0.0
-2026-12-16T08:03:25  task.end     a6c94b7a  name=research passed=True cost_usd=0.0
-2026-12-16T08:03:26  task.end     5a2acb0e  name=produce passed=True cost_usd=0.0
-2026-12-16T08:03:26  task.end     3eec7e43  name=review passed=True cost_usd=0.0
-2026-12-16T08:03:27  task.end     0653033d  name=provenance passed=True cost_usd=0.0
+2026-12-16T08:21:36  task.end     aab0f8d1  name=scope passed=True cost_usd=0.0
+2026-12-16T08:21:37  task.end     e85d159a  name=research passed=True cost_usd=0.0
+2026-12-16T08:21:38  task.end     af108f4c  name=produce passed=True cost_usd=0.0
+2026-12-16T08:21:38  task.end     3bc846b1  name=review passed=True cost_usd=0.0
+2026-12-16T08:21:39  task.end     e3c83d19  name=provenance passed=True cost_usd=0.0

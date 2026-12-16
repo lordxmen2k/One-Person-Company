@@ -51,18 +51,36 @@ The law's oversight duty and the operator's continuity problem are one requireme
 
 \item \textbf{Rehearse the file.} Choose two working days and be unreachable: out of contact, the phone off, the vault password not answering. The named person runs the firm from the file; the operator turns each unresolved item into a line. A file and one rehearsal beats two hundred lines and none.
 
+\item \textbf{Read the rehearsal record with the engine and count what the runner could not do.} The record is the raw document: the runner, the days, the unresolved items, the vault, the two open-invoice figures, and one block per credential with the administrator who is not the owner and the minutes the revocation took. The program runs the OCR engine over it, refuses a credential administered by the owner only, and prices the exposure: the days' revenue, the invoices open and the cost of the rehearsal.
+
+\docinput{../examples/continuity/rehearsal.png}{A rehearsal as it was recorded: two working days, one runner, the vault opened through the emergency path, four credentials revoked and the invoices two ways. It is a worked record; the names and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch36\_continuity.py
+\end{quote}
+
+\sampleinput{continuity-run}{The whole pipeline on the record: the runner's two days, four credentials revoked in minutes, the sheet agreeing with the ledger, and the exposure costed.}
+
+Two working days of an 18,400.00 month are 1,672.73, and 4,200.00 of invoices stood open while the owner was unreachable. The rehearsal itself costs 720.00 --- two days at 45.00 over eight hours --- so the exposure is 5.8 times the price of the test; the slowest revocation took 20 minutes and all four credentials were revoked in the record.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the record and one block per credential; \texttt{check} is the vault, the reconciliation and a revocation in minutes; \texttt{money} is the days, the invoices and the ratio; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Store three copies.} The vault, the accountant, and one printed where a person who is not the owner can find it. Date each and put the next rehearsal in the calendar.
 
 \begin{judgement}
 How much authority the stranger holds is the decision the file must make and the one the operator is least willing to make. It turns on a single question: what can go wrong in two weeks that the owner would want a person who is not the owner to have prevented? A payment run and a client answer belong in the file; a changed scope does not. Write the boundary, not the spirit of it.
 \end{judgement}
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch36_continuity}{One rehearsal record, from the scan to the two weeks the firm has to survive. From \texttt{code/chapters/ch36\_continuity.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 The test is the rehearsal, and it has numbers:
 
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch36\_continuity.py} ends with both checks passed on the record: the vault was opened, every credential has an administrator who is not the owner and was revoked in minutes, and the sheet agrees with the ledger.
 \item The named person ran two working days with the owner unreachable and produced a written count of items they could not resolve without asking. The target is zero; every remaining item is a missing line.
 \item The vault was opened by the named person through the emergency path, with the owner's account locked, and the date is recorded.
 \item One agent credential was revoked by the named person, timed. A revocation that required the owner is a finding, not a failure of the person. The target is a revocation in minutes, not a phone call.

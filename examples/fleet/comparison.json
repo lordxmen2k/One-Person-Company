@@ -1,0 +1,33 @@
+{
+  "document": "examples/fleet/comparison.png",
+  "tasks": 20,
+  "judge": "the program check",
+  "judge_disagreed": 1,
+  "fee": 900.0,
+  "configs": [
+    {
+      "config": "loop",
+      "passes": 14,
+      "tokens": 240000,
+      "minutes": 38,
+      "per_pass": 17142.85714285714,
+      "bill": 0.48,
+      "cost_pass": 0.03428571428571429,
+      "minutes_pass": 2.7142857142857144
+    },
+    {
+      "config": "fleet",
+      "passes": 15,
+      "tokens": 3600000,
+      "minutes": 21,
+      "per_pass": 240000.0,
+      "bill": 7.2,
+      "cost_pass": 0.48000000000000004,
+      "minutes_pass": 1.4
+    }
+  ],
+  "multiple": 15.0,
+  "margin": 1,
+  "verdict": "keep the loop",
+  "problems": []
+}

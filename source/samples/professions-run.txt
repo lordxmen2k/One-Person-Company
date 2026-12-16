@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch32_professions.py
+scan     examples/professions/matters.png → 24 lines of the register, tesseract
+register 3 matters, 13.5 hours, 3 consents on file, every checker admitted
+check    register passed — every consent is dated on or before the first input, the checker is admitted, and the hours add to the month
+money    3 consents and 135 minutes of supervision at 60.00: 135.00
+  the policy        6.0 hours a year: 0.5 a month, 30.00
+  the month         2.8 hours at 60.00: 165.00, 55.00 a matter
+  the share         2.8 of 13.5 hours: 20 per cent
+check    money passed — supervision and the policy cost 165.00 a month, 20 per cent of the 13.5 hours worked
+wrote    examples/professions/matters.json

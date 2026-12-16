@@ -1,0 +1,55 @@
+{
+  "document": "examples/rights/authorship.png",
+  "items": [
+    {
+      "deliverable": "Matter note",
+      "fields": {},
+      "choices": 4,
+      "instrument": "signed",
+      "warranty": "authorship",
+      "fee": 1800.0,
+      "fields_held": 6
+    },
+    {
+      "deliverable": "Site report",
+      "fields": {},
+      "choices": 2,
+      "instrument": "signed",
+      "warranty": "authorship",
+      "fee": 2600.0,
+      "fields_held": 6
+    },
+    {
+      "deliverable": "Dataset card",
+      "fields": {},
+      "choices": 1,
+      "instrument": "none",
+      "warranty": "none",
+      "fee": 4000.0,
+      "fields_held": 4
+    },
+    {
+      "deliverable": "Brand audit",
+      "fields": {},
+      "choices": 5,
+      "instrument": "signed",
+      "warranty": "authorship",
+      "fee": 1500.0,
+      "fields_held": 6
+    }
+  ],
+  "total": 9900.0,
+  "complete": [
+    "Matter note",
+    "Site report",
+    "Brand audit"
+  ],
+  "holes": [
+    "Dataset card"
+  ],
+  "fee_complete": 5900.0,
+  "fee_holes": 4000.0,
+  "premium_chargeable": 1475.0,
+  "premium_foregone": 1000.0,
+  "problems": []
+}

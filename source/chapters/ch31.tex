@@ -53,13 +53,31 @@ What a contract can shift is narrower than it looks. Terms can assign the output
 
 \item \textbf{Put the check in the file, not in the chat.} One ledger line per delivered item, carrying the responsible person, the standard applied, the verdict and the cost, with the source list beside it.
 
+\item \textbf{Read the check register with the engine and price the check.} The month's deliverable register is the raw document: one block per type with the items delivered, the person who checked them, the dated standard and the minutes an item took. The program runs the OCR engine over it, refuses a checker who is the agent, the model or the provider, and prices the check: its hours, its cost, an item, and the exposure it stands in front of.
+
+\docinput{../examples/liability/checks.png}{The month's check register as it was kept: three deliverable types, each with its items, its checker, its dated standard and the minutes an item takes. It is a worked register; the names and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch31\_liability.py
+\end{quote}
+
+\sampleinput{liability-run}{The whole pipeline on the register: 60 items over three types, the check that every checker is a person with a dated standard, and the cost the check adds to the month.}
+
+Sixty items over three types take 720 minutes of check, 12.0 hours or 540.00 at 45.00 an hour: 9.00 an item and 11 per cent of the 110-hour month. That is the fixed cost the chapter describes, and it is what stands in front of the 60 items at 812.02 an order --- 48,721.20 at the price one wrong answer reached.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the three types and the month's hours; \texttt{a\_person} is the Air Canada test; \texttt{check\_minutes} is the minutes the check takes; \texttt{check} and \texttt{money} are the rule and the price; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Ask the insurer the question in writing.} The market has not solved this. Aon's 2026 fact sheet places over 90 per cent of the exposure to AI perils that existing policies might cover under silent AI\idx{silent AI} --- policies that neither affirmatively cover AI nor exclude it, because they do not mention it \sref{AI Fact Sheet 2026}{Aon, 2026}. The Lloyd's Market Association's survey, based on 39 responses from firms representing over 60 per cent of the market's stamp capacity, found 93 per cent of respondents have or are developing a framework and over 60 per cent explicitly mandate human oversight of AI-generated outputs \sref{LMA Survey on AI Risk Management}{LMA, 2026}. Both are market evidence, not law; no regulator has ruled, and no primary policy wording was obtained for this book. Whether a given policy excludes AI output is a question only that wording answers. Ask it, and file the answer with the schedule.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch31_liability}{One check register, from the scan to the cost of the check and what it leaves uncovered. From \texttt{code/chapters/ch31\_liability.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Four tests, all of them cheap:
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch31\_liability.py} ends with both checks passed on the month's register: every item has a person on the check and a dated standard, and the review is printed as a share of the month.
 \item For each of the last ten deliverables, the responsible-person field names a human, and the standard it was checked against is the page in the client file.
 \item The provider's terms are on file, dated, with the assigned, disclaimed and forbidden passages marked.
 \item The insurer's answer exists in writing, in the wording's own words, dated, and says which of covered, excluded or neither applies.

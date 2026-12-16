@@ -31,6 +31,20 @@ This recipe is not the one for choosing the form or for the first invoice; it is
 \begin{steps}
 \item \textbf{List every obligation with a date, a trigger and a document.} One line per obligation: what triggers it, the date, the document that discharges it, the person named against it. A firm of one is honest with itself about the denominator only if it writes the list out; the list of obligations is the thing that the calendar can be checked against.
 
+\item \textbf{Read the year's obligations with the engine and date every one.} The list is the raw document: the income the ledger shows, the income the return states, the total fees, and one block per obligation with its trigger, its date, its fee, the document that discharges it and the person named against it. The program runs the OCR engine over it, refuses a line with no date, no document or no name, reconciles the return to the ledger, and prices the year: the fees, half a day, the share of income and the days to the first date.
+
+\docinput{../examples/paperwork/obligations.png}{The year's obligation list as it was written: four obligations with their triggers, dates, fees, documents and one named person, and the two income figures. It is a worked list; the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch33\_paperwork.py
+\end{quote}
+
+\sampleinput{paperwork-run}{The whole pipeline on the list: four obligations and 670.00 of fees, the check that nothing is missing a date, the reconciliation, and the year costed at 850.00.}
+
+Four obligations carry 670.00 of fees, and the half day the recipe budgets is 180.00 at 45.00 an hour: 850.00 a year, 70.83 a month and 4.6 per cent of the 18,400.00 the ledger and the return both state. The nearest date is the confirmation statement on 14 March 2027, thirteen days after the list is read.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the two income figures, the fees and the obligations; \texttt{check} is the rule that no line lacks a date, a document or a name; \texttt{money} is the fees, the half day, the share and the first date; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Register at the threshold, not after it.} A sole trader registers for Self Assessment once earnings exceed GBP 1,000 in the tax year, and may register earlier; a company is incorporated and then files the confirmation statement each year at GBP 50. The fee is the cheap part. The recurring duty is the accounts and the statement, and it arrives whether or not the firm sold anything.
 
 \item \textbf{Produce the accounts whether or not they are audited.} The exemption in the small-company provision covers the audit only, and it is subject to the member's right to require an audit and to the provisions that section 477(5) lists. Read the year's accounts as the owner; the option to demand an audit is retained by the member, and in a one-person company the member is you.
@@ -60,10 +74,14 @@ Acceptance & what was agreed as delivered & the client, the invoice \\
 
 \item \textbf{Reconcile the return to the ledger before filing.} The ledger is the record of what came in and went out; the return is a claim about it. If they disagree, the difference is either an error or a question the tax authority will ask, and it is cheaper to answer it on a Tuesday in your own office.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch33_paperwork}{One year of obligations, from the scan to the cost of the paperwork. From \texttt{code/chapters/ch33\_paperwork.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch33\_paperwork.py} ends with both checks passed on the list: no obligation lacks a date, a document or a name, the return agrees with the ledger, and the year is costed.
 \item The list of obligations has no line without a date, a document and a name. A line with no document is an obligation the firm has not met.
 \item The insurance file contains a dated written answer that uses the policy's own words: covered, excluded or neither, and the oversight the carrier requires.
 \item The accounts exist for the year. An exemption from audit is not a year without accounts.

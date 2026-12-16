@@ -1,0 +1,36 @@
+THE EIGHT CHANGES - one afternoon
+
+REVIEW SHARE: 33
+COST PER TASK: 0.41
+
+ITEM: 1 write the check before the work
+MINUTES: 20
+DONE: yes
+
+ITEM: 2 keep the ledger from the first day
+MINUTES: 20
+DONE: yes
+
+ITEM: 3 start with the smallest model
+MINUTES: 20
+DONE: yes
+
+ITEM: 4 measure the edge with a probe
+MINUTES: 20
+DONE: no
+
+ITEM: 5 price the judgement not the hours
+MINUTES: 25
+DONE: no
+
+ITEM: 6 write the continuity file
+MINUTES: 20
+DONE: yes
+
+ITEM: 7 refuse the work that needs a licence
+MINUTES: 30
+DONE: yes
+
+ITEM: 8 disclose the agent's part in writing
+MINUTES: 20
+DONE: yes

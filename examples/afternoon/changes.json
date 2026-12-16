@@ -1,0 +1,61 @@
+{
+  "document": "examples/afternoon/changes.png",
+  "review_share": 33.0,
+  "cost_per_task": 0.41,
+  "items": [
+    {
+      "no": 1,
+      "change": "write the check before the work",
+      "minutes": 20,
+      "done": true
+    },
+    {
+      "no": 2,
+      "change": "keep the ledger from the first day",
+      "minutes": 20,
+      "done": true
+    },
+    {
+      "no": 3,
+      "change": "start with the smallest model",
+      "minutes": 20,
+      "done": true
+    },
+    {
+      "no": 4,
+      "change": "measure the edge with a probe",
+      "minutes": 20,
+      "done": false
+    },
+    {
+      "no": 5,
+      "change": "price the judgement not the hours",
+      "minutes": 25,
+      "done": false
+    },
+    {
+      "no": 6,
+      "change": "write the continuity file",
+      "minutes": 20,
+      "done": true
+    },
+    {
+      "no": 7,
+      "change": "refuse the work that needs a licence",
+      "minutes": 30,
+      "done": true
+    },
+    {
+      "no": 8,
+      "change": "disclose the agent's part in writing",
+      "minutes": 20,
+      "done": true
+    }
+  ],
+  "minutes": 175,
+  "cost": 131.25,
+  "done": 6,
+  "share_done": 0.75,
+  "next": "measure the edge with a probe",
+  "problems": []
+}

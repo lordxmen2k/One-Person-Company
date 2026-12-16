@@ -51,18 +51,36 @@ Whether the human contribution is enough for copyright is decided case by case, 
 
 \item \textbf{Keep the provenance record.} One ledger line per deliverable, with the six fields. It is cheap now and cannot be bought later; it answers the client who asks which model wrote paragraph four.
 
+\item \textbf{Read the record with the engine and count what would survive a resale.} The provenance record is the raw document: one block per deliverable with its fee, the human choices recorded, the assignment, the fields held and the warranty it carries. The program runs the OCR engine over it, holds an authorship warranty to a signed instrument and six fields, and prices the hole: the fees with no record behind them and the exclusive premium they cannot carry.
+
+\docinput{../examples/rights/authorship.png}{Four deliverables as the record was written: the fee, the human choices, the assignment, the provenance fields and the warranty. It is a worked record; the deliverables and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch30\_rights.py
+\end{quote}
+
+\sampleinput{rights-run}{The whole pipeline on the record: the four blocks, the check of the warranty against the instrument, the share with a complete record and the premium the hole cannot carry.}
+
+Three of the four deliverables pass the resale test, on 5,900.00 of the 9,900.00 the record states. The dataset card carries 4,000.00, no assignment and four of the six fields, so at a 25 per cent exclusive premium the month charges 1,475.00 and leaves 1,000.00 it cannot charge. That is the number the chapter asks for: the share of the catalogue with a record behind it.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads one block per deliverable and the total; \texttt{complete} is the resale test; \texttt{check} holds the warranty to the instrument and the fields; \texttt{money} is the premium chargeable and foregone; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Train only on what you paid for, licensed or wrote.} Keep the invoice, keep the licence, and keep an inventory of the examples that went into any fine-tune. A dataset with no invoice is not a dataset; it is an exposure.
 
 \item \textbf{Sell inside what you can defend.} The engagement letter states what the firm warrants: authorship of the human contribution, a licence to the rest, no warranty the file cannot show.
 \end{steps}
 
 \handover{the brief, the human choices made in it, the provider terms in force, the input licences}{the authorship note, the assignment to the firm, the provenance line, the warranty the firm is willing to give}
+
+\vspace{2pt}
+\codeinput{ch30_rights}{One provenance record, from the scan to the share of the catalogue the firm can defend. From \texttt{code/chapters/ch30\_rights.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Five tests, and the first is the one that cannot be faked:
 
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch30\_rights.py} ends with both checks passed on the record as kept: the fees add to the total, and the share of the catalogue with a complete record is printed beside the premium it cannot carry.
 \item \textbf{The one-sentence test.} For each deliverable, the operator can say in one sentence what they chose and wrote. If they cannot, there is no claim to register, licence or defend.
 \item \textbf{Instrument coverage.} Every deliverable a human freelancer touched has a signed assignment in the file. Count the gaps; the target is zero.
 \item \textbf{Provenance fields.} Sample ten deliverables: model and version, date, inputs with licences, reviewer. Six fields of six, ten of ten.

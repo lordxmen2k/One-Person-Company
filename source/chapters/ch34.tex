@@ -48,6 +48,20 @@ This is not the recipe for the legal form (Chapter~\ref{ch:29}) or for the code 
 Whether a use falls in a listed category is a lookup, not a feeling, and the lookup is the operator's. Write one dated sentence per line for the reasoning, so the next reader can disagree with the reasoning rather than the assertion.
 \end{judgement}
 
+\item \textbf{Read the deployer statement with the engine and pair every claim with its run.} The page is the raw document: one block per system with its provider, its purpose, the data that enters, the check on the way out, whether the output is published and where the use sits against the annex list; then one block per marketing claim and the run beside it. The program runs the OCR engine over it, refuses a check that is a model and a published output with no disclosure, and prices the page against the order the regulator made.
+
+\docinput{../examples/deployer/statement.png}{The deployer statement as it was written: three systems with their providers, purposes, data, checks and annex decisions, and two claims with the runs beside them. It is a worked statement; the firm and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch34\_deployer.py
+\end{quote}
+
+\sampleinput{deployer-run}{The whole pipeline on the statement: three systems, the check that every field is a person's and every published output is disclosed, the claim with no run named for deletion, and the page priced.}
+
+Two of the three systems sit outside the annex list and one, a candidate screener, sits on it with the high-risk chapter due on 2 December 2027. Of two claims only one carries a run --- 50 per cent substantiated, with the claim that the service replaces a junior analyst listed for deletion. The page costs 1.5 hours at 45.00, twice a year: 135.00 against the 193,000.00 order for a claim no run supports, 1,429.6 times the page.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the systems and the claims; \texttt{check} is the person on the check and the disclosure on a published use; \texttt{money} is the list, the claims, the page and the order; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Write the AI literacy measure.} Article 4 asks for measures supporting the development of AI literacy of staff and others dealing with the operation on the firm's behalf, and requires no guaranteed level. Name the measure for a firm of one: which chapters of this book, which test in the repository, which date, and a clause covering any contractor who touches the systems. A line reading \enquote{the operator keeps up with AI} is not a measure.
 
 \item \textbf{Write the client disclosure.} One sentence in the engagement letter and one on the deliverable: an agent worked on parts of this, and here is who checked it. Article 50 is the European reason, and applies to text published to inform the public on matters of public interest. Separately, the provider's terms forbid representing that output was human-generated when it was not \sref{Terms of Use}{OpenAI, 2026}; silence makes that statement too.
@@ -65,12 +79,16 @@ Whether a use falls in a listed category is a lookup, not a feeling, and the loo
 The law's instrument here is the record, not the capability. Nothing in these instruments tests the model: Article 26 names a natural person, Article 50 names a disclosure, and the Federal Trade Commission's order names a substantiation and a monetary remedy. The limit belongs beside the file: a complete page certifies the arrangement and not the output.
 \end{reason}
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch34_deployer}{One deployer statement, from the scan to the page's price and the order it answers. From \texttt{code/chapters/ch34\_deployer.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Five tests, most of them taking a minute:
 
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch34\_deployer.py} ends with both checks passed on the statement: every system is complete, every published output is disclosed, and the claims without a run are named for deletion.
 \item A stranger can say which systems the firm uses, which uses were decided to be outside the high-risk list, and when that decision was taken. If the date is missing, the decision was not made.
 \item Every system in the ledger's task lines appears in the list, and every entry names a checker who is a person. The target is zero entries whose checker reads \enquote{the agent}.
 \item Every marketing claim about an agent has a run beside it, and claims with no run have been deleted. Write both counts on the page.

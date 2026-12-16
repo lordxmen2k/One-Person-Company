@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch35_frontier.py
+scan     examples/frontier/probe.png → 31 lines of the record, tesseract
+record   20 on Claude Sonnet 5.5, 20 runs, delegation line 98 per cent
+check    record passed — every task has a verdict, the count matches the page and every failure has its mechanism
+money    17 of 20: 85 per cent, the lower 95 per cent limit 62 per cent
+  the floors        twenty of twenty 83 per cent, nineteen 75, eighteen 68
+  the probe         20 runs at 0.41: 8.20
+  a failure         2.0 hours of rework at 45.00: 90.00; 3 failures 270.00
+  the fee           1,200.00 a task; at 15 per cent a failure costs 13.50 a task
+  re-probe          3.61 months on: 7 July 2027
+check    money passed — 62 per cent is below the 98 per cent delegation line: the task is worked with a check, not delegated
+wrote    examples/frontier/probe.json

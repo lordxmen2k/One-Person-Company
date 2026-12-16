@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch31_liability.py
+scan     examples/liability/checks.png → 28 lines of the register, tesseract
+register 3 types, 60 items, 720 minutes of check against a 110-hour month
+check    register passed — the items add to the total, every type names a person on the check and a dated standard, and the check fits the month
+money    12.0 hours of check at 45.00: 540.00 a month, 9.00 an item
+  the month         12.0 of 110 hours: 11 per cent
+  with no name      0 of 60 items
+  the exposure      60 items at 812.02 an order: 48,721.20, 90.2 times the check
+check    money passed — the check is a person on every item and costs 11 per cent of the month
+wrote    examples/liability/checks.json

@@ -1,0 +1,11 @@
+$ python3 code/chapters/ch34_deployer.py
+scan     examples/deployer/statement.png → 43 lines of the statement, tesseract
+page     Harlow Research, 3 systems, 2 claims
+check    page passed — every system names its provider, purpose, data, check and publication, the check is a person and every annex decision is written; every published output carries its disclosure
+money    3 systems: 2 outside the annex list and 1 on it, due 2 December 2027
+  the claims        2 written, 1 with a run: 50 per cent substantiated
+  to delete         replaces a junior analyst
+  the page          1.5 hours at 45.00, read 2 times a year: 135.00
+  the order         193,000.00 for a claim no run supports: 1,429.6 times the page
+check    money passed — 1 of 2 claims rest on a run and the page costs 135.00 a year against a 193,000.00 order
+wrote    examples/deployer/statement.json

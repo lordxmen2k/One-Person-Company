@@ -1,0 +1,15 @@
+$ python3 code/chapters/ch29_form.py
+scan     examples/form/fees.png → 14 lines of the page, tesseract
+page     cash 3,200.00; obligation 18,000.00, the yard lease over 18 months; 12.50 set aside a month
+check    page passed — the obligation exceeds the cash and every form is priced
+money    exposure 14,800.00 above the cash at 3,200.00
+  form                 capital   year one  five years
+  United Kingdom          0.00     150.00      350.00  choice
+  Wyoming LLC             0.00     160.00      400.00  choice
+  Germany UG              1.00       0.00        0.00  choice
+  Estonia OU          2,500.00       0.00        0.00  choice
+  Germany GmbH       25,000.00       0.00        0.00  the capital is more than the cash
+  cheapest           United Kingdom: 350.00 over 5 years against 14,800.00 of exposure, 42.3 times
+  capital locked     Estonia OU 2,500.00, 78 per cent of the cash
+check    money passed — the cheapest form the cash pays costs 350.00 over 5 years against 14,800.00 at arm's length
+wrote    examples/form/fees.json

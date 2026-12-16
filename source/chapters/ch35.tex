@@ -38,7 +38,21 @@ That the frontier exists is measured; that it is a 50th percentile is the part f
 \begin{handover}{twenty tasks, each with its specification, its check and its length in human hours}{a verdict per task, wall time, tokens, dollars, and the first point in the trace where the run diverged from the check}
 \end{handover}
 
-\item \textbf{Compute the rate and read it honestly.} Divide passes by twenty and write the date beside it. On twenty trials one failure moves the rate five points: twenty of twenty gives a lower 95 per cent limit near 83 per cent and nineteen of twenty near 68 per cent. That is arithmetic on a binomial, not a published interval, and its purpose is to stop a clean twenty being read as 98 per cent. No probe of twenty tasks can show 98.
+\item \textbf{Compute the rate and read it honestly.} Divide passes by twenty and write the date beside it. On twenty trials one failure moves the rate five points: twenty of twenty gives a lower 95 per cent limit near 83 per cent and nineteen of twenty near 75 per cent and eighteen of twenty near 68 per cent. That is arithmetic on a binomial, not a published interval, and its purpose is to stop a clean twenty being read as 98 per cent. No probe of twenty tasks can show 98.
+
+\item \textbf{Read the probe record with the engine and take the lower limit seriously.} The record is the raw document: the model, the twenty runs with a verdict each, the delegation line and the mechanism of every failure. The program runs the OCR engine over it, computes the pass rate and the exact lower 95 per cent limit on it, checks that no probe of twenty can show the delegation line, and prices the probe: the runs, the rework, and the day of the next probe.
+
+\docinput{../examples/frontier/probe.png}{A probe as it was recorded: one model, twenty runs with a verdict, the delegation line and the mechanism written against each of the three failures. It is a worked record; the task and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch35\_frontier.py
+\end{quote}
+
+\sampleinput{frontier-run}{The whole pipeline on the record: 17 of 20 runs, the rate and its lower limit, the three floors, the cost of the probe and of its failures, and the re-probe date.}
+
+Seventeen of twenty is 85 per cent, and the exact lower 95 per cent limit is 62 per cent: twenty of twenty would give 83, nineteen 75 and eighteen 68. The probe costs 8.20 for the twenty runs; one failure costs 2.0 hours of rework, 90.00, so three failures are 270.00, and at a 15 per cent failure rate the 1,200.00 fee carries 13.50 a task. The next probe is due 3.61 months on, 7 July 2027. At 62 per cent the task is worked with a check and not delegated.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{lower} is the exact limit on a rate; \texttt{parse} reads the runs and the failures; \texttt{check} holds every failure to a mechanism; \texttt{money} is the rate, the floors, the cost and the date; \texttt{main} prints the lines above and writes the record.
 
 \item \textbf{Read the failures for their mechanism.} A failure late in the task, after a correct middle, is the shape the execution paper describes: the run conditioned on its own earlier mistake. Where the second error is caused by the first, a retry is not a fix; split the task at the checkpoint and give each half its own check.
 
@@ -52,12 +66,16 @@ A probe rate between the two lines is the operator's call and it turns on one th
 
 \item \textbf{Record the probe as a ledger file.} Twenty lines, a rate, a date, a model version, and the three failures with their mechanisms. The next operator --- including the operator six months from now --- needs the failures more than the rate.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch35_frontier}{One probe record, from the scan to the rate, its lower limit and the re-probe date. From \texttt{code/chapters/ch35\_frontier.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Four tests, and one number to hold:
 
 \begin{itemize}
+\item \texttt{python3 code/chapters/ch35\_frontier.py} ends with both checks passed on the record: twenty runs with a verdict, a mechanism for each failure, and the lower limit printed against the delegation line.
 \item Twenty runs exist, each with a verdict, and the rate and date are written down. A probe whose result is a memory is not a probe.
 \item Production over the following month fails at about the rate the probe showed. If it fails more often, the twenty were not the production distribution; write both numbers and draw again.
 \item Every failure has a named mechanism and a written correction --- split the task, add a check, move it back to the operator --- rather than a count.

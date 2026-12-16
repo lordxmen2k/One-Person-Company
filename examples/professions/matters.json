@@ -1,0 +1,35 @@
+{
+  "document": "examples/professions/matters.png",
+  "matters": [
+    {
+      "matter": "4471 tenancy",
+      "checker": "H. Harlow",
+      "licence": 2019,
+      "hours": 6.5,
+      "first_input": "2027-03-02",
+      "consent": "2027-02-27"
+    },
+    {
+      "matter": "4472 lease review",
+      "checker": "H. Harlow",
+      "licence": 2019,
+      "hours": 4.0,
+      "first_input": "2027-03-09",
+      "consent": "2027-03-09"
+    },
+    {
+      "matter": "4473 policy note",
+      "checker": "H. Harlow",
+      "licence": 2019,
+      "hours": 3.0,
+      "first_input": "2027-03-12",
+      "consent": "2027-03-10"
+    }
+  ],
+  "hours_month": 13.5,
+  "hours_supervision": 2.75,
+  "cost": 165.0,
+  "per_matter": 55.0,
+  "share": 0.2037037037037037,
+  "problems": []
+}

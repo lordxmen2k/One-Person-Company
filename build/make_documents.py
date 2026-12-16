@@ -53,6 +53,16 @@ DOCS = [
     ("ownership", "register"),
     ("shape", "screen"),
     ("ninety", "calendar"),
+    ("form", "fees"),
+    ("rights", "authorship"),
+    ("liability", "checks"),
+    ("professions", "matters"),
+    ("paperwork", "obligations"),
+    ("deployer", "statement"),
+    ("frontier", "probe"),
+    ("continuity", "rehearsal"),
+    ("fleet", "comparison"),
+    ("afternoon", "changes"),
 ]
 
 COLUMNS = [260, 1340, 1700, 1980]   # x of the columns of a " | " table

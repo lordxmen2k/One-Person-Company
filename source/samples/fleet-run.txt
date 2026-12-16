@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch37_fleet.py
+scan     examples/fleet/comparison.png → 19 lines of the record, tesseract
+record   20 tasks under the program check, judge inconsistent on 1: loop 14, fleet 15
+check    record passed — both configurations ran the same twenty under the same judge, the passes are inside the twenty and the fleet is within fifteen times the tokens
+money    loop 14 of 20, 240,000 tokens; fleet 15 of 20, 3,600,000
+  tokens a pass     loop 17,143, fleet 240,000: 14.0 times
+  the bill          loop $0.48, fleet $7.20 at $2.00 a million
+  cost a pass       $0.03 against $0.48
+  the margin        1 pass against a judge inconsistent on 1: keep the loop
+  the fee           900.00 a converted task; the fleet's extra tokens cost $6.72
+check    money passed — the comparison is drawn on tokens, bill and passes: keep the loop
+wrote    examples/fleet/comparison.json

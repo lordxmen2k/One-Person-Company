@@ -18,7 +18,8 @@ The method follows from those numbers. The frameworks’ own advice is to find t
 \begin{itemize}
 \item The codebase and a clean checkout, with its test command run for real. Before anything is delegated, the failing test must be observed to fail.
 \item A written specification, one executable acceptance\idx{acceptance check} check, and one held-out test\idx{held-out test} the agent is never shown.
-\item A working copy of the repository: Python and the standard library only, Python 3.11 or later, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. Nothing else is installed.
+\item A working copy of the repository: Python 3.11 or later and its standard library, with \texttt{tesseract} 5.3 on the path for the OCR step, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. Nothing else is installed.
+\item The ticket as the client sent it, with the expected and the actual figure in it, and the code under test beside the agent's patch: those are the inputs to \texttt{code/chapters/ch21\_software.py}.
 \item Time to read a diff. The model-written test suite that scored best in a 2024 benchmark reached an average coverage of 35.2 per cent \sref{TestGenEval: A Real World Unit Test Generation and Test Completion Benchmark}{Jain et al., 2024}, so roughly two thirds of the change is not covered by anything the machine wrote.
 \end{itemize}
 
@@ -37,6 +38,21 @@ The check names the profile, the task and the verdict; the suite behind it is th
 \begin{recipe}{How to execute}
 \begin{steps}
 \item \textbf{Write the failing test first.} Write the single check that will decide the work, run it on the current code and capture the failure. A task with no check is not ready to delegate, whatever the model can do.
+
+\item \textbf{Reproduce the ticket with the engine, then run the patch against the same test.} A client reports a bug as a screenshot. The program for this trade runs the OCR engine over the ticket, takes the expected and the actual figure out of it, reproduces the fault against the current code, runs the same test against the agent's patch, and prices the fix.
+
+\docinput{../examples/software/ticket.png}{A support ticket as it arrived: a screenshot of the client's report, with the two figures the test will assert. It is a worked ticket; the client and the project are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch21\_software.py
+\end{quote}
+
+\sampleinput{software-run}{The whole pipeline on the ticket: the OCR, the reproduction on the current code, the same test on the agent's patch, and the price of a fix. The fault is a penny: the code rounds each line to pennies and adds them, where the schedule rounds once at the total.}
+
+The two check lines are the argument of this chapter made executable. The first confirms the ticket: the current code returns 120.00, the actual figure the client wrote, so the fault is real and reproduced. The second is the fix: the same three lines, 33.33 of net each at 20 per cent, return 119.99, the expected figure. Nothing else changed, and the test is the one the client's complaint named. Then the trade's own sum. A fix takes 90 minutes by hand and 50 with an agent draft, of which 30 are review; at 30 sellable hours a month that is 20 fixes instead of 36, and at a fee of 350.00 the month's margin reads 6,999.00 against 12,598.20.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr} runs the engine; \texttt{parse} takes the ticket number, the title, the expected figure and the actual figure out of the text, and names what it could not read; \texttt{rows\_of} reads the lines the ticket names; \texttt{module\_of} loads the code under test so that the same \texttt{total} can be called on the current file and on the patch; \texttt{run\_total} returns the figure rounded to pennies; \texttt{priced} is the month. The assertion is the ticket's own expected figure, which is why the check fails when the ticket is wrong and passes only when the patch agrees with the client's schedule.
+
 
 \item \textbf{Write the specification.} The change, the files it may touch, the acceptance check, the budget. The specification is the unit of delegation, and the check is the part of it that returns pass or fail.
 
@@ -60,10 +76,13 @@ The judgement call is what the tests do not reach: which changed lines no test e
 \begin{reason}
 The check separates code from the other trades: it runs without the operator, so acceptance can be a fact. It is also the risk, because a passing check invites the operator to skip the reading, and it may have been written by the same system that wrote the patch. The limit: the evidence is from mature repositories, small samples and dated models.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch21_software}{One support ticket, from the scan to the patch and the price. From \texttt{code/chapters/ch21\_software.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Five things are true, or the work is not done: the chosen test fails on the parent commit and passes on the patch, with both outputs saved; the held-out test written from the specification passes; the whole suite passes, not a selected subset; no changed file lies outside the specification; and \texttt{python3 -m unittest discover -s tests} ends with the repository's tests passing.
+Five things are true, or the work is not done: the chosen test fails on the parent commit and passes on the patch, with both outputs saved; the held-out test written from the specification passes; the whole suite passes, not a selected subset; no changed file lies outside the specification; and \texttt{python3 code/chapters/ch21\_software.py} ends with two checks passed --- the reproduction confirms the ticket, and the patch's test returns the expected figure.
 
 The number is the ledger’s minutes per accepted change, against your own forecast. Write both down before the task. The belief gap in the trial is the reason: the developers there were wrong about the sign, not merely the size.
 \end{recipe}

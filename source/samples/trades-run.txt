@@ -1,0 +1,11 @@
+$ python3 code/chapters/ch28_trades.py
+scan        examples/trades/schedule.png → 14 lines of text, tesseract
+schedule    4 lines, total 2730.00, day rate 320.00 for 3 days
+check       schedule passed — every line is quantity times rate, the lines add to the total, and the quote covers materials and labour
+margin      materials 1228.50, labour 960.00, margin 541.50 (20 per cent)
+estimates   210 minutes by hand, 60 with a draft (20 drafted, 40 reviewed)
+  estimates a month        11.4 → 40.0 at 40 sellable hours
+  jobs a month at 25 per cent 2.5
+  margin a month at this job  1353.75
+check       price passed — every draft is reviewed and the estimate is no longer than it was
+wrote       examples/trades/quote.json

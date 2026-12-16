@@ -7,7 +7,7 @@ $ python3 code/opc.py --offline provenance "AI use policy for Larkspur & Co" \
       --out examples/larkspur/provenance.json
 engine   stand-in (offline) · model stub-model
 task     provenance
-run      e433f7d9
+run      a2dbf73b
 
 {
   "task": "AI use policy for Larkspur & Co",

@@ -23,6 +23,7 @@ That absence makes the break-point plain: a reader is asked to trust a report th
 \item A disclosure line decided as policy. In the European Union a deployer must disclose that text published to inform the public on matters of public interest has been artificially generated \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2024}; an outlet may require more.
 \item A correction policy\idx{correction}: who may correct, where the correction appears, how it is marked, and the date it was made.
 \item The ledger of Chapter~\ref{ch:03}, carrying one line per published claim's source\idx{provenance} and one per published correction.
+\item The release as the source sent it --- a scan --- with \texttt{tesseract} 5.3 on the path, and the desk's own numbers: the fee for the piece and the minutes it takes by hand, drafted and reviewed. Those are the inputs to \texttt{code/chapters/ch24\_journalism.py}.
 \item A price. No primary evidence was found on what a buyer pays for agent-assisted journalism, and the buyer is usually a newsroom or an advertiser rather than a client. The recipe does not pretend otherwise.
 \end{itemize}
 \end{recipe}
@@ -32,6 +33,21 @@ That absence makes the break-point plain: a reader is asked to trust a report th
 \item \textbf{List the claims before the draft.} For an article of forty assertions, write the document under each. The agent drafts only from what is in the folder; the instruction is that a sentence without a document is deleted rather than softened.
 
 \item \textbf{Read the draft against the documents.} Every name, number, title, date and attribution is checked against the underlying file. This is the gatekeeping step, and it does not shrink as the draft improves.
+
+\item \textbf{Read the release with the engine and separate the quotes from the claims.} The release arrives as a scan. The program for this trade runs the OCR engine over it, takes the headline, the quotations, the percentages and the sentences that carry them out of the text, checks that every quotation has a speaker named beside it and every percentage is attributed, and then prices the piece.
+
+\docinput{../examples/journalism/release.png}{A press release as it arrived: one scanned page. It is a worked release; the company, the people and the figures are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch24\_journalism.py
+\end{quote}
+
+\sampleinput{journalism-run}{The whole pipeline on the release: the OCR, the headline, the quotation and the one percentage with its attribution, the check, and the price of a piece. The two checks are the desk's two questions before a word is written: can the quote be attributed, and does the figure name who said it.}
+
+The check lines are the two that make the difference between copying a release and reporting from one. The quotation has a speaker beside it --- Harlow, the managing director --- and the one percentage in the release, revenue up 18 per cent, is attributed to the company. A release whose figures carry no attribution fails the check before an operator reads it. Then the trade's sum: a piece of 240 minutes by hand against 150 with a draft, 60 drafted and 90 reviewed, so the review share is 60 per cent of the drafted piece. At 60 sellable hours a month that is 15 pieces instead of 24, and at 450.00 a piece the month's margin reads 6,749.40 against 10,799.04. The margin lives in the review share, not in the length.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes the headline, the closed quotations, the percentages and the sentences that carry them; \texttt{check\_release} is the speaker and the attribution; \texttt{priced} is the desk's month. A release with an unattributed percentage fails the check and names the sentence.
+
 
 \item \textbf{Verify every quotation against the recording or the transcript.} Not against the draft, and not against a summary. A quotation is the one element attributed to a named person in words they must be able to own.
 
@@ -51,6 +67,9 @@ Whether a sentence is a claim of fact or an inference is the operator's judgemen
 \begin{reason}
 The duty does not change with the tool. A tribunal considering a chatbot's answer on a company's website found the company responsible for all the information on its site, and rejected the argument that the chatbot was a separate entity answerable for its own actions \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. The same gatekeeping is enforced in court filings: two lawyers and their firm were sanctioned USD 5,000 jointly and severally over citations an AI tool had fabricated, on the ground that existing rules impose a gatekeeping role on the person who signs \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023)}{S.D.N.Y., 2023}. A fabricated quotation in a published report meets that rule in a different forum; there is no defence in the fact that the words were generated\idx{liability}.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch24_journalism}{One press release, from the scan to the copy and its fee. From \texttt{code/chapters/ch24\_journalism.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -61,6 +80,7 @@ Four tests, and one question that has no answer yet:
 \item \textbf{Quotation accuracy.} The operator reads every quotation against the recording. Count the ones that had to be changed; zero is the only tolerated number.
 \item \textbf{The byline test.} The operator can state, without looking at the draft, what they wrote: the order, the selection, the verdict. If they cannot, the byline is not theirs and the copyright is not either.
 \item \textbf{Correction time.} The hours from a complaint to a dated, marked correction on the page.
+\item \textbf{The release check.} \texttt{python3 code/chapters/ch24\_journalism.py} ends with \texttt{check} passed on the release that came in --- every quotation with a speaker, every percentage attributed --- and prints the piece's margin at the fee quoted.
 \end{itemize}
 
 The reader question stays open. Until the trial reports in August 2027 there is no measured answer to whether readers mind, and a publisher with no evidence should say that its disclosure line is a policy rather than a conversion. The one number available to a small publication is its own: readers lost at the issue after a disclosure, recorded and not generalised.

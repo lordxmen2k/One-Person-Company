@@ -22,12 +22,28 @@ The break-point is the second result. A tool that enlarges the shortlist while r
 \item The deployer's duty where the European Union's Act applies: human oversight assigned to a natural person with the competence, training and authority for it \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2024}, with the high-risk duties for systems classified under Article 6(2) and Annex III applying from 2 December 2027.
 \item The fee arithmetic written down. No primary evidence was found on what a client pays when screening is agent-driven. A recruiting platform's own report on single-seat accounts puts the arithmetic plainly on a \$110,000 role at a 20 per cent fee: \$22,000, which is about \$367 an hour at 60 hours of work and about \$122 at 180.
 \item The ledger of Chapter~\ref{ch:03}, one line per requisition and one per version change.
+\item The CV as the candidate sent it --- a scan --- with \texttt{tesseract} 5.3 on the path, the specification the role is screened against, the salary and the fee percentage, and the hours a shortlist takes. Those are the inputs to \texttt{code/chapters/ch27\_recruitment.py}.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
 \item \textbf{Write the rule before the CVs arrive.} Fix requirements, desirables and disqualifiers, and the order they are applied in. Which of the client's wishes is a requirement is the operator's judgement\idx{judgement}; a requirement invented after the stack is read is a post-hoc rule.
+
+\item \textbf{Read a CV with the engine and score it against the rule in writing.} A CV arrives as a scan. The program for this trade runs the OCR engine over it, takes the name, the experience rows, the skills and the dates out of the text, adds the years up, checks the rows for overlaps and gaps, scores the candidate against the specification fixed before the CVs arrived, and prices the desk: the fee a placement pays and the hours a shortlist takes.
+
+\docinput{../examples/recruitment/cv.png}{A candidate's CV as it arrived: one scanned page, three experience rows and a skills line. It is a worked CV; the candidate and the employers are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch27\_recruitment.py
+\end{quote}
+
+\sampleinput{recruitment-run}{The whole pipeline on the CV: the OCR, the rows and the years they add up to, the check on the dates, the match to the specification and the fee a placement pays. The rule was written before the CV arrived, which is what the score is a score of.}
+
+The check line is the one that catches the thing a reader skims: the three rows run forward without overlapping, and they add to 13 years against the five the role asks for. The match line names the three skills the specification held, all three found on the CV. Then the desk's arithmetic: a fee of 7,200.00 at 15 per cent of a 48,000.00 salary, 12 placements a year for 86,400.00; a shortlist of 3.5 hours by hand against 1.2 with a draft --- 25 drafted, 45 reviewed --- so 22.9 shortlists a month become 68.6 at 80 sellable hours. The operator's choice, not the program's, is the one the match line leaves open.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes the name, the experience rows, the closing date and the skills; \texttt{years} adds the rows and looks for an overlap; \texttt{score} puts the candidate against the specification written first; \texttt{priced} is the desk's month. A CV whose dates overlap fails the check before a candidate is discussed.
+
 
 \item \textbf{Hand the agent the specification and require the evidence.}
 
@@ -49,6 +65,9 @@ The duty attaches to the decision, not to the model. The Commission's technical 
 
 \item \textbf{Price the placement before the tool}: hours worked against the fee, from the two printed cases, \$367 an hour at 60 hours and \$122 at 180.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch27_recruitment}{One candidate's CV, from the scan to the shortlist and the fee. From \texttt{code/chapters/ch27\_recruitment.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -60,6 +79,7 @@ Five measurements, and one of them is a count of people:
 \item \textbf{The explanation test}: for ten rejected candidates, the evidence and the rule stated without opening the model.
 \item \textbf{Yield}: interviews per hundred applications and offers per interview, against the previous quarter. The 8 per cent and the 17.5 to 20 percentage points are measurements at platforms, not a promise for a desk.
 \item \textbf{Fee per hour}: hours worked against the fee received, against the two printed cases.
+\item \textbf{The CV check.} \texttt{python3 code/chapters/ch27\_recruitment.py} ends with \texttt{check} passed on the CV that came in --- the rows running forward, the years counted and the specification scored --- and prints the fee at the salary stated.
 \end{itemize}
 
 The number that matters is the one the pool reports, not the one the shortlist reports: offers against applications, and the candidates lost at each gate.

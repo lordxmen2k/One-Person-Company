@@ -1,0 +1,12 @@
+WESTGATE PRACTICE
+Appointment letter
+Date of letter: 8 January 2027
+Patient reference: WG-449120
+Patient: Marcus Field
+Appointment: Tuesday 26 January 2027 at 09:40
+Clinic: Diabetic review, Room 3
+Consultant: Dr S. Okoro
+
+Please bring: a list of your current medicines, and your glucose diary.
+If you cannot attend, telephone 0117 496 0555 at least 48 hours before.
+A follow-up is due 6 months after this appointment.

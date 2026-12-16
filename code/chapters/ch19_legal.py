@@ -52,7 +52,7 @@ FIELD = {
 
 def ocr(scan):
     """The text of the scan, as the OCR engine returns it."""
-    r = subprocess.run(["tesseract", str(scan), "stdout"],
+    r = subprocess.run(["tesseract", str(scan), "stdout", "--psm", "4"],
                        capture_output=True, text=True)
     if r.returncode:
         raise SystemExit("tesseract failed: %s" % r.stderr.strip())

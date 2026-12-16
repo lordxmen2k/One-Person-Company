@@ -23,6 +23,7 @@ No solo-clinician outcome data and no solo-clinician liability data were found i
 \item An answer to the device question\idx{device software function}: whether any function being added could be a device software function. The FDA's draft guidance of 7 January 2025 (90 FR 1154, docket FDA-2024-D-4488) sets out the lifecycle and marketing-submission frame.
 \item The fee basis settled first: the time a scribe returns is revenue only if the practice is paid per encounter. No willingness-to-pay or price data for agent-assisted care was found. Paid by the hour, saved minutes are unsold minutes.
 \item The ledger of Chapter~\ref{ch:03}, one line per encounter and one per oversight.
+\item The letters the practice sends and receives as scans, with \texttt{tesseract} 5.3 on the path, and the front desk's own numbers: letters a week, the minute a letter takes by hand, drafted and reviewed, and the hourly cost of the person who types them. Those are the inputs to \texttt{code/chapters/ch25\_health.py}.
 \end{itemize}
 \end{recipe}
 
@@ -36,6 +37,21 @@ No solo-clinician outcome data and no solo-clinician liability data were found i
 
 \handover{the encounter transcript, the note template, the practice's terminology list and the ban on diagnosis, treatment advice and patient contact}{a draft note with each statement tied to the passage it came from, a list of statements the agent could not support, and the fields left blank for the clinician}
 
+\item \textbf{Read an appointment letter with the engine and count the typing it replaces.} The letters arrive as scans. The program for this trade runs the OCR engine over one letter, takes the reference, the two dates, the clinic and the instructions out of the text, checks the arithmetic a surgery relies on, and prices the typing: minutes a letter by hand and with a draft, the letters a week, the hours and the wage.
+
+\docinput{../examples/health/letter.png}{An appointment letter as it arrived: one scanned page, with the date of the letter, the appointment and the instructions. It is a worked letter; the practice, the patient and the consultant are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch25\_health.py
+\end{quote}
+
+\sampleinput{health-run}{The whole pipeline on the letter: the OCR, the reference and the two dates, the check, and the typing it replaces. The program reads dates and instructions; it takes no clinical decision and suggests none.}
+
+The check line is the arithmetic a surgery relies on: the appointment is after the letter is written, the notice the letter states is 48 hours or more, and the follow-up is a month count. Then the typing: seven minutes a letter by hand, or four with a draft --- one drafted, three reviewed --- which is 21 hours a week against 12 for 180 letters. At 18.00 an hour that is 378.00 a week against 216.00, a saving of 160.20 a week before the cost of the drafts. It is the front desk's hours, not the clinician's, and it is the only claim this chapter makes for the program: nothing in it diagnoses or advises.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes the reference, the date of the letter, the appointment date and time, the clinic, the notice and the follow-up, and names what it could not read; \texttt{check\_letter} is the three arithmetic rules; \texttt{priced} is the week. A letter whose appointment is not after the letter is written fails the check.
+
+
 \item \textbf{Read the draft against the encounter before signing, and count the corrections.} The signature is the gate, and the check cannot go to the agent that wrote the note.
 
 \begin{reason}
@@ -48,6 +64,9 @@ The review gate is fixed, not variable. The duty is stated by a medical associat
 
 \item \textbf{Fix the fee to the encounter before buying the scribe.} A practice paid by the hour sells the hour, and the minutes a scribe saves are minutes it no longer bills.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch25_health}{One appointment letter, from the scan to the listing's load. From \texttt{code/chapters/ch25\_health.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -58,6 +77,7 @@ Four measurements, and one number recorded without claiming it:
 \item \textbf{Clinical statements supplied by the agent} --- diagnosis, treatment, advice. Sample twenty signed notes and count them; the target is zero, and one is a boundary crossed.
 \item \textbf{Corrections per ten signed notes}: the review share as a number, because here the review is both the safety and the liability\idx{liability}.
 \item \textbf{Oversight lines}: one per signed note, with a name and a date.
+\item \textbf{The letter check.} \texttt{python3 code/chapters/ch25\_health.py} ends with \texttt{check} passed on the letter that came in --- the appointment after the letter, the notice 48 hours or more, the follow-up a month count --- and prints the typing it replaces.
 \end{itemize}
 
 Burnout goes in the diary as a warning light, not a result: the design behind the fall from 51.9 to 38.8 per cent was pre/post, uncontrolled and self-reported, and the one replication was null.

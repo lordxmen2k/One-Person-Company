@@ -1,0 +1,14 @@
+PHYSICS 1: END OF TERM PAPER
+Oakfield Tutoring, Year 11
+Date: 4 December 2026
+Time allowed: 45 minutes
+Total marks: 40
+
+1. A car travels 120 m in 8 s. Calculate its speed. (2)
+2. Define acceleration and give its unit. (3)
+3. A ball is dropped from 20 m. Calculate its impact speed. (5)
+4. Explain the difference between mass and weight. (4)
+5. A force of 15 N acts on a mass of 3 kg. Find the acceleration. (6)
+6. Sketch a velocity-time graph for the motion in question 5. (5)
+7. State Newton's third law and give one example. (3)
+8. A 2 kg block slides 4 m down a slope. Find its speed at the foot. (12)

@@ -33,9 +33,11 @@ LISTINGS = {
     "recipes_ledger": ("recipes.py", "ledger_entries"),
     "recipes_cost": ("recipes.py", "cost_of"),
     "recipes_client": ("recipes.py", "make_client"),
-    # one program per chapter: the recipe, its raw document and its arithmetic
-    "ch19_legal": ("chapters/ch19_legal.py", None),
 }
+
+# One program per chapter: discovered, so a new chapter is a new file.
+for _chapter in sorted((CODE / "chapters").glob("ch*.py")):
+    LISTINGS[_chapter.stem] = ("chapters/" + _chapter.name, None)
 
 
 def extract(module_text, symbol):

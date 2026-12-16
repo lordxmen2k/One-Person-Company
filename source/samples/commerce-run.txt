@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch26_commerce.py
+scan        examples/commerce/order.png → 13 lines of text, tesseract
+price list  4 items, margin 4.40 to 20.60 a unit
+order       8842, placed 9 January 2027, 3 lines
+            revenue 252.00, cost 115.00, margin 137.00 (54 per cent)
+check       order passed — every item ordered is on the list, the stock covers it and the retail price is above the cost
+shop        12 orders a day, 264 a month
+  minutes an order      9 by hand, 5 with a draft (2 drafted, 3 reviewed)
+  hours a month         39.6 → 22.0
+  margin a month     36,168.00 net of 2.64 of drafts
+check       shop passed — every drafted order is reviewed and the month is not longer than it was
+wrote       examples/commerce/order.json

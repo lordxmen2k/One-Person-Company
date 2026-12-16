@@ -1,0 +1,13 @@
+HARLOW BUILDING LTD
+SCHEDULE OF WORKS
+Job: rear extension, 14 Larkin Road, Bristol
+Date: 9 January 2027
+
+ITEM | QTY | RATE | AMOUNT
+Excavation for footings | 18 | 42.00 | 756.00
+Concrete footings | 6 | 95.00 | 570.00
+Brickwork to damp course | 24 | 38.50 | 924.00
+Floor slab 18 sq m | 4 | 120.00 | 480.00
+---
+TOTAL | 2730.00
+Day rate 320.00 | days 3

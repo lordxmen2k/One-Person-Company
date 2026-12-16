@@ -169,10 +169,13 @@ def main():
     setup = run(["setup"])
     write("engine-setup.txt", [("python3 code/opc.py setup", setup)])
 
-    legal = program("code/chapters/ch19_legal.py")
-    write("legal-run.txt", [
-        ("python3 code/chapters/ch19_legal.py", legal),
-    ], header=False)
+    # One transcript per chapter program, named for its slug: the program
+    # reads its own raw document and writes its own artifact.
+    for path in sorted((ROOT / "code" / "chapters").glob("ch*.py")):
+        rel = "code/chapters/" + path.name
+        slug = path.stem.split("_", 1)[1]
+        write("%s-run.txt" % slug, [(("python3 " + rel), program(rel))],
+              header=False)
 
     plain = run(["--offline", "check"])
     priced = run(["--offline", "check"], {"OPC_PROFILE": "anthropic-sonnet"})

@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch23_education.py
+scan       examples/education/paper.png → 22 lines of text, tesseract
+paper      PHYSICS 1: END OF TERM PAPER — minutes 45
+questions  8, marks 2 3 5 4 6 5 3 12, total 40
+check      paper passed — the marks add to the stated total, the numbering runs without a gap, and the time is a minute a mark or more
+marking    one script: 24 minutes by hand, 16 with a draft (6 drafted, 10 reviewed)
+  hours a class     9.6 → 6.4 at 24 scripts
+  classes a term    9.4 → 14.1 at 90 sellable hours
+  fee per hour      225.00 →  337.50
+  margin a term   20,249.52 →  30,374.52
+check      marking passed — every script is reviewed and the class is no longer than it was
+wrote      examples/education/paper.json

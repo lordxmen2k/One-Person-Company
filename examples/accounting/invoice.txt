@@ -1,0 +1,22 @@
+HARLOW BUILDING SUPPLIES LTD
+Invoice 4471 · 12 November 2026
+VAT registration GB 284 6193 07
+
+BILL TO
+Marcus Field, Flat 2, 14 Larkin Road, Bristol BS5 0QT
+---
+
+DESCRIPTION | QTY | UNIT | AMOUNT
+---
+Timber 47x100 C16 3.6m | 12 | 8.40 | 100.80
+Plasterboard 2400x1200 12.5mm | 20 | 6.15 | 123.00
+Insulation roll 100mm | 4 | 24.50 | 98.00
+Screws 4x40 box of 1000 | 2 | 9.75 | 19.50
+Delivery | 1 | 35.00 | 35.00
+---
+NET | 376.30
+VAT at 20 per cent | 75.26
+TOTAL | 451.56
+
+Payment due 12 December 2026
+Bank 20-05-06 12345678

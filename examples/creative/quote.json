@@ -1,0 +1,23 @@
+{
+  "scan": "examples/creative/brief.png",
+  "received": "2027-01-06",
+  "deadline": "2027-01-20",
+  "items": {
+    "social": 6,
+    "print": 2,
+    "hero": 1
+  },
+  "usage": "UK, social and print",
+  "months": 12,
+  "revisions": 2,
+  "budget": 3200.0,
+  "minutes": {
+    "hand": 870,
+    "with_a_draft": 500
+  },
+  "margin": [
+    2330.0,
+    2699.1
+  ],
+  "problems": []
+}

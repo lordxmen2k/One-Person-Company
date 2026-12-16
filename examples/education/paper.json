@@ -1,0 +1,17 @@
+{
+  "scan": "examples/education/paper.png",
+  "questions": 8,
+  "total": 40,
+  "minutes": 45,
+  "students": 24,
+  "fee": 90.0,
+  "hours_a_class": {
+    "hand": 9.6,
+    "with_a_draft": 6.4
+  },
+  "classes_a_term": [
+    9.375,
+    14.0625
+  ],
+  "problems": []
+}

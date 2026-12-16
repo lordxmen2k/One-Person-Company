@@ -22,12 +22,28 @@ This recipe is wrong for an operator who means to sell the agent's output unchan
 \item A blind reader: a person who has not seen the brief, the client or the last job.
 \item A fee stated per project and invoiced per deliverable. Fixed-price budgets for AI-related postings were about 52 per cent higher after controlling for work subcategory and posting month, while posted hourly rates were only about 1.5 per cent higher \sref{The Rebundling of Freelance Work in the AI Age}{Chin et al., 2026}. The caveat: observational marketplace data, posted budgets rather than payments, and authors employed by the two firms that sell into the market.
 \item The ledger of Chapter~\ref{ch:03}, a delivery log, and a disclosure sentence for the proposal written before the first draft: what the agent produced and what the operator produced.
+\item The brief as the client sent it --- a page, usually photographed --- with \texttt{tesseract} 5.3 on the path for the OCR step, the rate card in \texttt{code/chapters/ch22\_creative.py}, and the minutes each item takes by hand, drafted and reviewed.
 \end{itemize}
 \end{recipe}
 
 \begin{recipe}{How to execute}
 \begin{steps}
 \item \textbf{Write the brief twice.} Once in the client's words, once as the single sentence the work must land. If the two disagree, settle which governs before anything is produced; that is the operator's judgement.
+
+\item \textbf{Read the brief with the engine and price it.} The brief arrives as a photograph. The program for this trade runs the OCR engine over it, takes the deliverables, the deadline, the usage, the revisions and the budget out of the text, checks that every deliverable is one the rate card knows and that there are ten working days in hand, and prices the job twice: by hand, and with an agent draft and the review that does not shrink.
+
+\docinput{../examples/creative/brief.png}{A campaign brief as it arrived: a page, photographed. It is a worked brief; the client, the dates and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch22\_creative.py
+\end{quote}
+
+\sampleinput{creative-run}{The whole pipeline on the brief: the OCR, the deliverables parsed, the check, and the quote by hand and with a draft. The three item kinds are three rates on the card: six social posts, two print adverts and one landing-page hero.}
+
+The check line is what the quote turns on. Every deliverable matched the rate card; every drafted item carries review minutes; the dates gave ten working days, counted on weekdays from the day the brief was received. Then the price, which is the trade's own question: 870 minutes by hand and 500 with a draft --- 200 drafted, 300 reviewed --- which is 14.5 hours against 8.3, and at 60.00 an hour a time cost of 870.00 becomes 500.90. At the client's budget of 3,200.00 the margin reads 2,330.00 against 2,699.10, which is 355.56 an item. The fee does not fall because the hours did; the margin is where the recipe pays.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes the five labelled lines out of the text and names what it could not read; \texttt{working\_days} counts the weekdays between the brief and the deadline; \texttt{check\_brief} is the rate card and the review rule; \texttt{priced} sums the minutes and the money. A deliverable the rate card does not know leaves the item list empty and the check fails, which is the quote refusing to be made on a guess.
+
 
 \item \textbf{Sort the job into two lists.} Variants, resizes, copy adapted from approved text, first-pass layout and asset production are agent-safe: the failure is visible and cheap to correct. The idea, the name, the voice and the final choice are not. Write the sort before production; finding the boundary by trial costs the 19 per cent above.
 
@@ -59,6 +75,9 @@ Disclosure is free in that experiment and not free in another kind of transactio
 \begin{heldquote}{Conlon and Schwardmann, 2026}
 Games designed by an AI on its own outperform those of human producers, including both amateurs and professional creatives.
 \end{heldquote}
+
+\vspace{2pt}
+\codeinput{ch22_creative}{One creative brief, from the scan to the quote. From \texttt{code/chapters/ch22\_creative.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -68,6 +87,7 @@ Four tests, and two numbers:
 \item \textbf{The grouping test.} Ten delivered pieces, names removed; the blind reader groups them by client. Record how many are placed correctly, and set the threshold before the first run. Errors that cluster on one job mean that job carried no distinguishable idea.
 \item \textbf{The acceptance rate.} Record the share of agent drafts accepted without changing the idea, and the share of the fee spent on the operator's own rewriting. If the first approaches all of it the taste file is not being used; if the second does, the rough work is being bought twice.
 \item \textbf{The delivery note.} Every job ends with one line naming the steps the agent did and the steps the operator did, and a ledger entry that agrees with it. The client's question about who made the work is answered by the note, not by the invoice.
+\item \textbf{The brief check.} \texttt{python3 code/chapters/ch22\_creative.py} ends with \texttt{check} passed on the brief that came in --- every deliverable on the rate card, a review on each drafted item, ten working days in hand --- and prints the margin at the fee quoted.
 \item \textbf{The price line.} Fee per project against hours on the ledger. If the hours fall and the fee per project holds, the recipe is working; if the fee follows the hours down, the studio has sold the saving to the buyer.
 \end{itemize}
 

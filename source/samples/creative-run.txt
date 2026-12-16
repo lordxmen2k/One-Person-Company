@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch22_creative.py
+scan       examples/creative/brief.png → 15 lines of text, tesseract
+brief      due 20 January 2027, received 6 January 2027, 10 working days
+           1 hero, 2 print, 6 social
+           usage UK, social and print, 12 months, 2 revision rounds, budget 3200.00
+check      brief passed — every item is on the rate card, every drafted item is reviewed, and there are ten working days or more
+quote      rate 60.00 an hour, 450.00 a day, 355.56 an item
+  minutes        870 by hand, 500 with a draft (200 drafted, 300 reviewed)
+  hours          14.5 → 8.3
+  time cost      870.00 →    500.90
+  margin       2,330.00 →  2,699.10
+wrote      examples/creative/quote.json

@@ -1,0 +1,50 @@
+{
+  "scan": "examples/recruitment/cv.png",
+  "name": "Priya Nair",
+  "rows": [
+    [
+      2019,
+      2027,
+      "Senior operations supervisor, Harlow Logistics, Bristol"
+    ],
+    [
+      2016,
+      2019,
+      "Operations supervisor, Severn Freight, Avonmouth"
+    ],
+    [
+      2014,
+      2016,
+      "Warehouse team leader, Larkin & Sons, Bath"
+    ]
+  ],
+  "years": 13,
+  "skills": [
+    "forklift licence",
+    "stock systems",
+    "rota planning",
+    "training"
+  ],
+  "spec": {
+    "title": "operations supervisor",
+    "years": 5,
+    "skills": [
+      "stock systems",
+      "rota planning",
+      "forklift"
+    ]
+  },
+  "score": {
+    "total": 13,
+    "years_ok": true,
+    "hits": [
+      "stock systems",
+      "rota planning",
+      "forklift"
+    ],
+    "skills_ok": true
+  },
+  "fee": 7200.0,
+  "fee_year": 86400.0,
+  "problems": []
+}

@@ -1,0 +1,20 @@
+{
+  "scan": "examples/journalism/release.png",
+  "headline": "LARKIN & SONS TO OPEN A SECOND BRANCH IN BATH",
+  "quotations": [
+    "Bath has been our best market for three years,"
+  ],
+  "per_cent": [
+    "18 per cent"
+  ],
+  "unattributed": 0,
+  "minutes": {
+    "hand": 240,
+    "with_a_draft": 150
+  },
+  "pieces_a_month": [
+    15.0,
+    24.0
+  ],
+  "problems": []
+}

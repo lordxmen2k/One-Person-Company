@@ -1,0 +1,12 @@
+$ python3 code/chapters/ch27_recruitment.py
+scan        examples/recruitment/cv.png → 20 lines of text, tesseract
+candidate   Priya Nair — 3 experience rows, 13 years
+skills      forklift licence, stock systems, rota planning, training
+spec        operations supervisor, 5 years and 2 of 3 skills
+check       dates passed — the rows run forward and do not overlap
+match       shortlist — 13 years against 5 asked, 3 of 3 skills (stock systems, rota planning, forklift)
+fee         7200.00 at 15 per cent of 48000.00, 12 placements a year = 86400.00
+  shortlist       3.5 hours by hand, 1.2 with a draft (25 drafted, 45 reviewed)
+  shortlists a month  22.9 → 68.6 at 80 sellable hours
+check       price passed — every draft is reviewed and the shortlist is no longer than it was
+wrote       examples/recruitment/cv.json

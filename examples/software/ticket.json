@@ -1,0 +1,19 @@
+{
+  "scan": "examples/software/ticket.png",
+  "ticket": "2318",
+  "title": "TOTALS ARE ONE PENNY HIGH ON LINES WITH VAT",
+  "expected": 119.99,
+  "actual": 120.0,
+  "reproduced": true,
+  "fixed": true,
+  "minutes": [
+    90,
+    50
+  ],
+  "fixes_a_month": [
+    20.0,
+    36.0
+  ],
+  "fee": 350.0,
+  "problems": []
+}

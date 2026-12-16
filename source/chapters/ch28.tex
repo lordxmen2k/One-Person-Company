@@ -16,7 +16,8 @@ The constraint is in the licensing rule: the qualifying party in a licensed cont
 \begin{itemize}
 \item The licence in a person's name: the number, the name of the qualifying party, the board that records it, and the classes of work it covers.
 \item The trade's own system of record\idx{system of record}: the job file --- estimate, signed acceptance, drawings and the operator's measurements, permit and inspection record, site photographs, variation log, invoice. This is the file a customer, an insurer or a court reads. The repository's ledger records what the agent did; it sits beside this file and does not replace it.
-\item A working copy of the repository: Python 3.11 or later, the standard library only, and nothing else to install.
+\item A working copy of the repository: Python 3.11 or later and its standard library, with \texttt{tesseract} 5.3 on the path for the OCR step. Nothing else is installed.
+\item The schedule of works as the office has it --- a scan --- with the day rate, the days and the material share in \texttt{code/chapters/ch28\_trades.py}, and the minutes an estimate takes. Those are the inputs to the program.
 \item The four settings of Chapter~\ref{ch:02} --- address, model, credential in the environment, price and its date --- and a ledger file with a written dollar cap.
 \item The client's written agreement that drawings, photographs and site notes may be sent to a provider: plans are the client's property and often a third party's copyright, and what goes into a prompt leaves the office.
 \item A rate book and a price per job. No primary evidence was found on what buyers pay for agent-assisted quotes, so the price is the operator's.
@@ -42,6 +43,21 @@ The check runs with no account and no key, and the stand-in answers at its own p
 
 \item \textbf{Put the qualifying party on the paper.} The name and licence number of the licensed human go on the quote, the contract, the permit application and the invoice. If the operator is the qualifying party, the calendar is the capacity constraint: the jobs the agent wins cannot exceed the site visits the licence holder can make.
 
+\item \textbf{Read the schedule with the engine and check the quote covers its costs.} The schedule of works arrives as a scan. The program for this trade runs the OCR engine over it, takes each line's quantity, rate and amount, the total, and the day rate and days, checks them, and works the margin the quote leaves.
+
+\docinput{../examples/trades/schedule.png}{A schedule of works as it arrived: one scanned page of four lines with rates and a day rate. It is a worked schedule; the job, the firm and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch28\_trades.py
+\end{quote}
+
+\sampleinput{trades-run}{The whole pipeline on the schedule: the OCR, the four lines, the check, the margin and the estimates a month. The check that matters to a builder is the last one: the quote covers its materials share and its labour, or it is a loss with a signature.}
+
+The check line is the arithmetic a quote must survive: every line is quantity times rate, the four lines add to the 2,730.00 the schedule states, and the quote covers materials at 45 per cent and labour at 320.00 a day for three days. The margin is 541.50, 20 per cent of the quote. Then the office side: an estimate takes 210 minutes by hand or 60 with a draft --- 20 drafted, 40 reviewed --- so at 40 sellable hours a month 11.4 estimates become 40.0, and at a quarter of them won that is 2.5 jobs a month and 1,353.75 of margin.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes the lines, the total and the day rate; \texttt{check\_schedule} is the line arithmetic, the total and the cover; \texttt{margin} is the materials, the labour and what is left; \texttt{priced} is the office month. A quote whose lines do not add to its total fails the check before it is sent.
+
+
 \item \textbf{Give the agent the measurements, never the measurement.} The operator measures; the agent takes the marked-up drawings, the rate book, the specification and the acceptance check, and returns estimate lines with the source of each quantity, an exception list of what it could not price, the verdict of the check and the cost. An estimate whose quantities came from a model reading a drawing is a guess the client is asked to sign.
 
 \begin{judgement}
@@ -60,13 +76,16 @@ The exception list is the product. A takeoff returning only lines looks complete
 \begin{reason}
 The trade's measurement is of the office, not the job. In the survey of 601 firms, 41 per cent used AI for everyday business tasks and 52 per cent of users saved three or more hours a week \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}; in the Census business survey, 1.7 per cent reported AI in the production of goods \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The first is self-reported; the second is by business function and honest about its don't-know column.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch28_trades}{One schedule of works, from the scan to the quote and its margin. From \texttt{code/chapters/ch28\_trades.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 Four tests, two of them counts:
 
 \begin{itemize}
-\item \texttt{python3 -m unittest discover -s tests} ends with the repository's tests passing.
+\item \texttt{python3 code/chapters/ch28\_trades.py} ends with \texttt{check} passed on the schedule that came in --- the lines to the total and the quote covering materials and labour --- and prints the margin at the day rate stated.
 \item \textbf{Hours back, timed.} The ledger's timestamps for one named office task --- estimate, invoicing, chasing --- before and after. The survey's three hours a week is a self-report; yours is a number with a date on it.
 \item \textbf{Source coverage.} Ten lines from the last estimate: each has a measurement or a document the operator made. Ten of ten, or the estimate was priced on a guess.
 \item \textbf{Licence and promise coverage.} Every outgoing document carries the licence number and the qualifying party; zero customer messages sent by the agent; zero unrecorded variations.

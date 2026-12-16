@@ -1,0 +1,13 @@
+SUPPORT TICKET 2318
+Reported by Priya Nair, 3 December 2026
+Project: invoice-import
+
+TOTALS ARE ONE PENNY HIGH ON LINES WITH VAT
+
+Steps to reproduce:
+1. Load examples/software/lines.csv
+2. Run the totals report
+3. The report reads 120.00; the schedule reads 119.99
+
+EXPECTED: 119.99
+ACTUAL: 120.00

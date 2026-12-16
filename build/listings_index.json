@@ -26,8 +26,62 @@
  "ch19_legal": {
   "module": "chapters/ch19_legal.py",
   "symbol": null,
-  "sha256": "4e9466e8fa34993727b8ca322b1d44e15ca294d6e6897c0ceb0bdeb4253655f2",
+  "sha256": "752d6110fca6fd3cb24aaf8ef5084860f3826eb6d214e75dab2d15dbad54b945",
   "lines": 196
+ },
+ "ch20_accounting": {
+  "module": "chapters/ch20_accounting.py",
+  "symbol": null,
+  "sha256": "819431efe1c068817c6a36cdffb6ba2aa6c91849d1207afc384b9fe250bbf543",
+  "lines": 165
+ },
+ "ch21_software": {
+  "module": "chapters/ch21_software.py",
+  "symbol": null,
+  "sha256": "ce0fe4753fb65a178d08d59601286bb764c9bfd77a3c9dfbd3a2846f19bbc958",
+  "lines": 139
+ },
+ "ch22_creative": {
+  "module": "chapters/ch22_creative.py",
+  "symbol": null,
+  "sha256": "f7f4b4c0f9a73db74260b27ec0f7b0a42faeb987cf3ee86bdf3c71c97f45b827",
+  "lines": 158
+ },
+ "ch23_education": {
+  "module": "chapters/ch23_education.py",
+  "symbol": null,
+  "sha256": "8e8aa12f7a5c4fc4ad345e571bc0a0408cf8a7abc96424b0483fb9ade6b733ce",
+  "lines": 135
+ },
+ "ch24_journalism": {
+  "module": "chapters/ch24_journalism.py",
+  "symbol": null,
+  "sha256": "a925cfd8f00cb58fd1736b3f22b61644e30be0dc225fc989ac20457cb6afa8b2",
+  "lines": 126
+ },
+ "ch25_health": {
+  "module": "chapters/ch25_health.py",
+  "symbol": null,
+  "sha256": "e58793ee24bf65754455e53a3ac1287fc085a3f3c22d2109967111b780311e79",
+  "lines": 135
+ },
+ "ch26_commerce": {
+  "module": "chapters/ch26_commerce.py",
+  "symbol": null,
+  "sha256": "87f6efdeb642bc6098ded144e94ca8a65c3a621996acdf0af72b278434ef55e0",
+  "lines": 142
+ },
+ "ch27_recruitment": {
+  "module": "chapters/ch27_recruitment.py",
+  "symbol": null,
+  "sha256": "1cebc9c56cfc4c6d9a0f38d09c97c856c55163bd63cc82eea443c01e1170661d",
+  "lines": 139
+ },
+ "ch28_trades": {
+  "module": "chapters/ch28_trades.py",
+  "symbol": null,
+  "sha256": "e0286d9fe2a9ab4e9fa554b4755900dad2c65d2cd0ebb5124d8f667436cc67ba",
+  "lines": 143
  },
  "config": {
   "module": "config.py",

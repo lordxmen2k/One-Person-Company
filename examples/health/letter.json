@@ -1,0 +1,17 @@
+{
+  "scan": "examples/health/letter.png",
+  "reference": "WG-449120",
+  "written": "2027-01-08",
+  "appointment": "2027-01-26",
+  "at": "09:40",
+  "clinic": "Diabetic review, Room 3",
+  "notice_hours": 48,
+  "follow_up_months": 6,
+  "letters_a_week": 180,
+  "hours_a_week": [
+    21.0,
+    12.0
+  ],
+  "saving_a_week": 160.2,
+  "problems": []
+}

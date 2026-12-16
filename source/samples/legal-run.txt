@@ -1,5 +1,5 @@
 $ python3 code/chapters/ch19_legal.py
-scan     examples/legal/lease.png → 49 lines of text, tesseract
+scan     examples/legal/lease.png → 47 lines of text, tesseract
 terms    Jane Harlow and Marcus Field — Flat 2, 14 Larkin Road, Bristol BS5 O0OQT
          12 months, 1 September 2026 to 31 August 2027
          rent 1,150.00 a month; deposit 1,326.92 for 5 weeks of rent

@@ -1,0 +1,70 @@
+{
+  "scan": "examples/accounting/invoice.png",
+  "number": "4471",
+  "date": "2026-11-12",
+  "items": [
+    [
+      "Timber 47x100 C16 3.6m",
+      12,
+      8.4,
+      100.8
+    ],
+    [
+      "Plasterboard 2400x1200 12.5mm",
+      20,
+      6.15,
+      123.0
+    ],
+    [
+      "Insulation roll 100mm",
+      4,
+      24.5,
+      98.0
+    ],
+    [
+      "Screws 4x40 box of 1000",
+      2,
+      9.75,
+      19.5
+    ],
+    [
+      "Delivery",
+      1,
+      35.0,
+      35.0
+    ]
+  ],
+  "net": 376.3,
+  "vat": 75.26,
+  "total": 451.56,
+  "journal": [
+    [
+      "Materials",
+      376.3,
+      "Dr"
+    ],
+    [
+      "VAT control",
+      75.26,
+      "Dr"
+    ],
+    [
+      "Trade payables",
+      451.56,
+      "Cr"
+    ]
+  ],
+  "retainer": {
+    "fee": 450.0,
+    "documents": 140,
+    "clients": [
+      4.285714285714286,
+      8.571428571428571
+    ],
+    "margin": [
+      1927.3714285714286,
+      3854.7428571428572
+    ]
+  },
+  "problems": []
+}

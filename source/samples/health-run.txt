@@ -1,0 +1,14 @@
+$ python3 code/chapters/ch25_health.py
+scan        examples/health/letter.png → 19 lines of text, tesseract
+letter      WG-449120, written 8 January 2027
+appointment 26 January 2027 at 09:40 — Diabetic review, Room 3
+instructions a list of your current medicines, and your glucose diary.
+notice      48 hours, follow-up in 6 months
+check       letter passed — the appointment is after the letter, the notice is 48 hours or more and the follow-up is a month count
+typing      one letter: 7 minutes by hand, 4 with a draft (1 drafted, 3 reviewed)
+  letters a week     180
+  hours a week       21.0 → 12.0
+  wage a week       378.00 →   216.00
+  saving a week           160.20
+check       typing passed — every drafted letter is reviewed and the week is not longer than it was
+wrote       examples/health/letter.json

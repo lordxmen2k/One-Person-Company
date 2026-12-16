@@ -1,0 +1,14 @@
+$ python3 code/chapters/ch20_accounting.py
+scan     examples/accounting/invoice.png → 20 lines of text, tesseract
+invoice  number 4471, 12 November 2026, 5 lines
+         net 376.30, VAT at 20 per cent 75.26, total 451.56
+check    invoice passed — each line is quantity times unit, the lines add to the net, the VAT is the rate on the net, and the gross is net plus VAT
+journal  Dr Materials 376.30 · Dr VAT control 75.26 · Cr Trade payables 451.56
+check    journal balanced, 451.56 on each side
+retainer one client: 140 documents a month, fee 450.00
+  minutes a document    6 by hand, 3 with a draft (1 drafted, 2 reviewed)
+  hours a month         14.0 → 7.0
+  clients a month       4.3 → 8.6 at 60 sellable hours
+  margin a month      1,927.37 →  3,854.74
+check    retainer passed — every drafted document is reviewed, and the month is not longer than it was
+wrote    examples/accounting/invoice.json

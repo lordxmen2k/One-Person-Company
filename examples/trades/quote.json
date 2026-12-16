@@ -1,0 +1,42 @@
+{
+  "scan": "examples/trades/schedule.png",
+  "lines": [
+    [
+      "Excavation for footings",
+      18,
+      42.0,
+      756.0
+    ],
+    [
+      "Concrete footings",
+      6,
+      95.0,
+      570.0
+    ],
+    [
+      "Brickwork to damp course",
+      24,
+      38.5,
+      924.0
+    ],
+    [
+      "Floor slab 18 sq m",
+      4,
+      120.0,
+      480.0
+    ]
+  ],
+  "total": 2730.0,
+  "day_rate": 320.0,
+  "days": 3,
+  "margin": {
+    "materials": 1228.5,
+    "labour": 960.0,
+    "margin": 541.5
+  },
+  "estimates_a_month": [
+    11.428571428571429,
+    40.0
+  ],
+  "problems": []
+}

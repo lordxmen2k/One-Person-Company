@@ -1,0 +1,14 @@
+$ python3 code/chapters/ch21_software.py
+scan     examples/software/ticket.png → 16 lines of text, tesseract
+ticket   2318 — TOTALS ARE ONE PENNY HIGH ON LINES WITH VAT
+         expected 119.99, reported 120.00
+repro    3 lines from examples/software/lines.csv: the current code reads 120.00
+check    reproduced — the code returns the ticket's actual figure, so the fault is confirmed
+patch    20 minutes drafted, 30 reviewed; the same test on the patch reads 119.99
+check    fixed — the patch returns the expected figure and the reproduction is closed
+money    one fix at a fee of 350.00
+  minutes a fix         90 by hand, 50 with a draft (20 drafted, 30 reviewed)
+  fixes a month         20.0 → 36.0 at 30 sellable hours
+  margin a month      6,999.00 → 12,598.20
+check    price passed — the draft is reviewed and the fix is no longer than it was
+wrote    examples/software/ticket.json

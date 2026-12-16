@@ -1,0 +1,39 @@
+{
+  "scan": "examples/commerce/order.png",
+  "order": {
+    "number": "8842",
+    "placed": "9 January 2027"
+  },
+  "lines": [
+    {
+      "item": "Oak shelf 900mm",
+      "count": 2,
+      "cost": 18.4,
+      "retail": 39.0,
+      "margin": 41.2
+    },
+    {
+      "item": "Slate coaster set",
+      "count": 5,
+      "cost": 6.2,
+      "retail": 14.0,
+      "margin": 39.0
+    },
+    {
+      "item": "Linen cushion 45cm",
+      "count": 4,
+      "cost": 11.8,
+      "retail": 26.0,
+      "margin": 56.8
+    }
+  ],
+  "revenue": 252.0,
+  "cost": 115.0,
+  "margin_per_order": 137.0,
+  "orders_a_month": 264,
+  "hours_a_month": [
+    39.6,
+    22.0
+  ],
+  "problems": []
+}

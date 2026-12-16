@@ -26,6 +26,7 @@ The break-points are the platform's terms and the seller of record, the returns 
 \item A returns rule: what is refunded, in what period, who pays carriage, and when a return is escalated to the operator. Whatever the agent writes in a reply is the shop's statement.
 \item Consent, if the store calls people. The FCC ruled on 8 February 2024 that AI-generated human voices fall within the telephone rules on artificial or prerecorded voice, so such calls require the prior express consent of the called party \sref{Declaratory Ruling (WC Docket No. 02-278)}{FCC, 2024}.
 \item The ledger of Chapter~\ref{ch:03}, one line per price change and one per return.
+\item The orders and the price list as the shop has them --- scans --- with \texttt{tesseract} 5.3 on the path, and the shop's own numbers: orders a day, the minute an order takes by hand, drafted and reviewed. Those are the inputs to \texttt{code/chapters/ch26\_commerce.py}.
 \end{itemize}
 \end{recipe}
 
@@ -41,6 +42,21 @@ The break-points are the platform's terms and the seller of record, the returns 
 The pricing agent is a regulator subject rather than a discount. The Commission's staff found buyers' location, browser history and cart behaviour used to set individual prices, and a laboratory experiment found pricing algorithms that learned supracompetitive prices without communicating with each other. The limits: the first is interim and staff-level and describes large, data-rich retailers, the second is a laboratory in a repeated-price oligopoly, and neither is a finding that a price is unlawful. Nothing found here says buyers pay less for goods made with agents; the measurable thing is who sets the price.
 \end{reason}
 
+\item \textbf{Read one order with the engine and count the margin.} The order arrives as a scan, against a price list that is also a scan. The program for this trade runs the OCR engine over both, takes the item, cost, retail price and stock of each line and the quantities ordered, checks them, and counts the margin the shop makes.
+
+\docinput{../examples/commerce/order.png}{An order and the trade price list as they arrived: one scanned page each. It is a worked order; the supplier, the customer and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch26\_commerce.py
+\end{quote}
+
+\sampleinput{commerce-run}{The whole pipeline on the order: the OCR, the price list matched to the three lines ordered, the check, and the shop's month. The check that matters is the one a person would miss at speed: an item ordered that is not on the list, or that the stock does not cover.}
+
+The check line is the shop's arithmetic: every item ordered is on the price list, the stock covers the quantity, and the retail price is above the cost. The margin is the answer: revenue 252.00, cost 115.00, margin 137.00, which is 54 per cent on this order. Then the month: 12 orders a day is 264 a month, nine minutes an order by hand against five with a draft --- two drafted, three reviewed --- 39.6 hours against 22.0, and 36,168.00 of margin a month before the platform's fees and the drafts' 2.64. The margin is the number this chapter sells on, so it is the number the program prints first.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes the price list, the order number, the date and the lines ordered, and names what it could not read; \texttt{match} puts each ordered line against the price list; \texttt{priced} is the month. An item ordered that is not on the list fails the check by name.
+
+
 \item \textbf{Read the platform's automation terms and record the date.} If automated repricing or automated buyer messages are prohibited, the agent does not do it. A record of the date read is what answers a suspension notice.
 
 \item \textbf{Run one return end to end before selling, and read every word the agent sends.} A term the policy does not contain is a promise the shop has made.
@@ -49,6 +65,9 @@ The pricing agent is a regulator subject rather than a discount. The Commission'
 
 \item \textbf{Count margin each month}: revenue less platform fees, tool costs, carriage, returns and the agent's own cost\idx{margin}. Revenue is not the number to report.
 \end{steps}
+
+\vspace{2pt}
+\codeinput{ch26_commerce}{One customer order, from the scan to the margin. From \texttt{code/chapters/ch26\_commerce.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -60,6 +79,7 @@ Five measurements, all of them cheap:
 \item \textbf{Returns}: one test return per quarter, and the count of terms the agent stated that the policy does not contain. The target is zero.
 \item \textbf{Margin per month} after fees and costs, against the month before. The one published instance --- \$14,000 in three months, self-reported, before fees, tool costs and taxes --- is revenue, and no solo seller's margin was found to benchmark against.
 \item \textbf{Platform notices}: any warning about automation, dated and kept.
+\item \textbf{The order check.} \texttt{python3 code/chapters/ch26\_commerce.py} ends with \texttt{check} passed on the order that came in --- the item on the list, the stock covering it, the retail price above the cost --- and prints the margin at the day's order count.
 \end{itemize}
 
 The number that decides the year is margin, not sales. Sales and revenue are the figures a marketplace reports to the seller and the seller repeats; fees, carriage, returns and the agent's cost are the figures the seller has to assemble, which is why the recipe ends with them.

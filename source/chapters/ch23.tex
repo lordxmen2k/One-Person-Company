@@ -25,6 +25,7 @@ The break-point of this trade is in those two results together. The same model, 
 \item The tutor's own qualification. The tutors in the trial were credentialed staff and the students belonged to a school; a solo tutor holds whatever certification the jurisdiction and the client require, and the learner's result is the tutor's liability whatever wrote the explanation.
 \item A fee per block of teaching and, on the cost side, the \$20 per tutor per year the trial reported. No primary study was found of what a buyer pays for agent-assisted tutoring against human tutoring, so that number is a cost line and not evidence about price.
 \item The ledger of Chapter~\ref{ch:03}, with one line per session and one per assessment.
+\item The paper as the school sends it --- a scan of the front page --- with \texttt{tesseract} 5.3 on the path for the OCR step, and the class's own numbers: the class size, the fee per student, the hours of marking a term holds, and the minutes a script takes by hand and with a draft. Those are the inputs to \texttt{code/chapters/ch23\_education.py}.
 \end{itemize}
 \end{recipe}
 
@@ -33,6 +34,21 @@ The break-point of this trade is in those two results together. The same model, 
 \item \textbf{Name the outcome as the unaided paper.} Write the target as a score on an unseen paper\idx{unaided assessment} under examination conditions. If the only number the product can produce is a practice score, the product has no test, and the fix is here rather than in the pricing.
 
 \item \textbf{Take the baseline.} Set the past paper, take the tool away, mark it blind to anything the agent has said, and record the score and the date. This is the denominator of every claim the tutor will make.
+
+\item \textbf{Read the paper with the engine and count the marking.} The paper arrives as a scan. The program for this trade runs the OCR engine over it, takes the questions and their marks out of the text, checks that the marks add to the total the paper states and that the time allowed is at least a minute a mark, and then prices the marking: the hours a class costs and the classes a term the tutor can carry.
+
+\docinput{../examples/education/paper.png}{A term paper as it arrived: one scanned page, eight questions with their marks. It is a worked paper; the school and the questions are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch23\_education.py
+\end{quote}
+
+\sampleinput{education-run}{The whole pipeline on the paper: the OCR, the eight questions and their marks, the check on the paper, and the marking load by hand and with a draft. Every question carries its own mark, so the sum is the check.}
+
+The check line is the arithmetic the paper must satisfy before a marking scheme can be written: the eight questions number without a gap, their marks add to the 40 the paper states, and the 45 minutes allowed is more than a minute a mark. Then the trade's own sum. A script takes 24 minutes by hand, or 16 with an agent's first pass --- six drafted, ten reviewed --- which is 9.6 hours for a class of 24 scripts against 6.4. At 90 sellable hours a term a tutor carries 9.4 classes instead of 14.1, the fee per hour goes from 225.00 to 337.50, and the term's margin from 20,249.52 to 30,374.52 at 90.00 a student. The review is the nine hundred minutes that do not shrink.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr}; \texttt{parse} takes each numbered question and its mark in brackets, the stated total and the time allowed, and names what it could not read; \texttt{check\_paper} is the numbering, the sum and the pace; \texttt{priced} is the marking load. A paper whose marks do not add to its own total fails the check before anything is marked.
+
 
 \item \textbf{Sort the work.} Practice items on a topic, an explanation of one method, a worked example and a marking scheme are agent-safe: the failure is visible against the specification. Deciding which error the learner has, whether to drill or move on, and what to promise the parent are not. The sort is the tutor's judgement\idx{judgement}.
 
@@ -54,6 +70,9 @@ What counts as help is decided by the tutor for this learner: a question that le
 \begin{reason}
 The two trials price the guardrail. The supported design, a hint-giving assistant attached to a credentialed tutor, bought 4 percentage points of mastery for about USD 20 a year, and 9 points for the students of the weakest-rated tutors; the unguarded design bought a 48 per cent rise in practice marks and a 17 per cent fall in the unaided mark. The limit: both were one-term studies, in one setting and on one curriculum, using the studies' own instruments. Neither says what a private client will pay; the only price in the literature is the cost per tutor.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch23_education}{One exam paper, from the scan to the marking load. From \texttt{code/chapters/ch23\_education.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -64,6 +83,7 @@ Four measurements, taken on dates written in advance:
 \item \textbf{The guardrail count.} Feed the week's worksheet to the agent and count the replies containing a completed answer. The target is zero; the number is cheap to take and it is the difference between the two trials above.
 \item \textbf{The transfer items.} Two or three questions from outside the practised set on each test, scored separately. A gain that appears only on practised items is a practice effect.
 \item \textbf{The consistency check.} The trial's largest effect was on the weakest-rated tutors, so what the tool buys is the floor of the teaching. Record whether every session had a plan and the topic it covered; the tutor cannot know their own rating, but they can see the week where nothing was planned.
+\item \textbf{The paper check.} \texttt{python3 code/chapters/ch23\_education.py} ends with \texttt{check} passed on the paper that came in --- the numbering without a gap, the marks adding to the stated total, the time a minute a mark or more --- and prints the marking load at the class's own size.
 \end{itemize}
 
 The number to report to a parent is the unaided score with its date and its baseline. Practice percentages belong in the appendix, labelled as practice, because that is the number that rises when the learner is leaning and the one the client will otherwise mistake for the result.

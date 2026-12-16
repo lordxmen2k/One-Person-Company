@@ -1,0 +1,11 @@
+$ python3 code/chapters/ch24_journalism.py
+scan       examples/journalism/release.png → 18 lines of text, tesseract
+headline   LARKIN & SONS TO OPEN A SECOND BRANCH IN BATH
+quotations 1 with a speaker, statements with a percentage 1, unattributed 0
+check      release passed — every quotation has a speaker, and every percentage is attributed
+piece      fee 450.00, 240 minutes by hand, 150 with a draft (60 drafted, 90 reviewed)
+  pieces a month     15.0 → 24.0 at 60 sellable hours
+  review share       60 per cent of the drafted piece
+  margin a month    6,749.40 →  10,799.04
+check      price passed — the draft is reviewed and the piece is no longer than it was
+wrote      examples/journalism/release.json

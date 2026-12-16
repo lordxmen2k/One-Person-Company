@@ -20,7 +20,8 @@ Two professional rules follow. A member must maintain professional knowledge and
 \item The client’s own records and the firm’s working-paper system as the record of the engagement, the repository’s ledger as the record of what the agent did, and the reconciliation sources: the bank statements, the invoices and the payroll.
 \item A one-page written AI policy. The survey’s 90 per cent without one is the reason the recipe starts with a page rather than a subscription.
 \item A basis in the engagement letter for putting financial records into a provider, and the client’s agreement where confidentiality requires it.
-\item A working copy of the repository: Python and the standard library only, Python 3.11 or later, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. The evidence names no accounting product, so nothing else is installed.
+\item A working copy of the repository: Python 3.11 or later and its standard library, with \texttt{tesseract} 5.3 on the path for the OCR step, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. The evidence names no accounting product, so nothing else is installed.
+\item The client's records as scans, and the practice's own numbers: the retainer, the documents in a client's month, the minutes a document takes by hand, the review minutes and the hours a month the practice can sell. Those are the inputs to \texttt{code/chapters/ch20\_accounting.py}.
 \end{itemize}
 
 The commands, in order, are:
@@ -43,6 +44,21 @@ The check names the profile, the task and the verdict; the suite behind it is th
 
 \item \textbf{Close the period before delegating anything.} Establish the opening position and the statement balance first. Then hand over the statement lines, the invoices, the payroll and the chart of accounts. A reconciliation with no opening position cannot be checked, and a reconciliation that cannot be checked is not delegated, it is trusted.
 
+\item \textbf{Read an invoice with the engine, post it, and check the arithmetic.} The client's purchases arrive as scans. The program for this trade runs the OCR engine over one invoice, takes the lines and the totals out of the text, checks them, posts the double entry, and prices the retainer.
+
+\docinput{../examples/accounting/invoice.png}{One supplier invoice as it arrived: a scan of a page from a builder's merchant. It is a worked document; the supplier, the address and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch20\_accounting.py
+\end{quote}
+
+\sampleinput{accounting-run}{The whole pipeline on the invoice: the OCR, the lines, three checks, the journal and the client's month. The engine reads the invoice number and the date as cleanly as it reads the amounts; a decimal point it drops in a batch job is the check's business, not the operator's eye.}
+
+The first two lines are what the engine did and what it read; the check lines are the arithmetic a bookkeeper checks first --- each line is quantity times unit, the lines add to the net, the VAT is the rate on the net, the gross is net plus VAT --- and the journal line is the double entry that follows: the cost and the input tax on the debit side, what is owed on the credit, 451.56 on each side. Then the trade's own sum. A retainer of 450.00 a month covers 140 documents; at six minutes a document that is 14 hours a month by hand, and at three minutes with an agent draft --- one minute drafted, two reviewed --- 7 hours. At 60 sellable hours a month the practice carries 4.3 clients instead of 8.6, and the month's margin reads 1,927.37 against 3,854.74 at the same fee. The agent's cost is a constant of 0.002 a document: the whole five-command worked job of Chapter~\ref{ch:07} came to \$0.0193 at Sonnet's list price, so the cost of the drafts is not the number that decides anything here.
+
+The program is printed at the end of this part. Its five functions are the pipeline in order: \texttt{ocr} runs the engine and returns its text; \texttt{parse} takes the invoice number, the date, the lines and the three totals out of it, and names what it could not read; \texttt{check\_invoice} is the four arithmetic rules, each of which fails on a misread digit; \texttt{journal} posts the double entry and \texttt{priced} does the month. A scan that will not read stops with the part it missed named.
+
+
 \item \textbf{Read the unmatched list, not the schedule.} The agent’s work arrives as categorised entries, the lines it could not match, and the residual difference. Read the unmatched list and the residual; the matched majority is arithmetic, and the exceptions are the engagement.
 
 \begin{judgement}
@@ -61,10 +77,13 @@ The judgement step is the residual. A difference of \$0.00 to the penny closes t
 \begin{reason}
 The honest claim in this trade is capacity, not margin. Ninety-five per cent of surveyed firms were using or exploring AI and one in five could show a return \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}, while the headline savings quoted to buyers are vendor claims reproduced in a report. A practice therefore sells the same close, done on time, and keeps the margin in the hours it no longer spends keying.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch20_accounting}{One supplier invoice, from the scan to the journal and the retainer. From \texttt{code/chapters/ch20\_accounting.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Four checks, and each has a number: the trial balance balances to the penny; the bank reconciliation difference is \$0.00 for every month the agent touched; every journal entry traces to a source document, with a sample of at least ten recomputed by the operator; and \texttt{python3 -m unittest discover -s tests} ends with the repository's tests passing.
+Four checks, and each has a number: the trial balance balances to the penny; the bank reconciliation difference is \$0.00 for every month the agent touched; every journal entry traces to a source document, with a sample of at least ten recomputed by the operator; and \texttt{python3 code/chapters/ch20\_accounting.py} ends with \texttt{check} passed three times --- the invoice's arithmetic, the journal's balance and the month's hours --- on the client's documents and the practice's own minutes.
 
 The number that decides whether the recipe is worth keeping is hours per client per month, from the ledger’s timestamps against the previous quarter. One firm in five in the survey could point to a measurable return; the other four are the reason to measure before quoting.
 \end{recipe}

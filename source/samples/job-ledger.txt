@@ -1,0 +1,10 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --ledger examples/larkspur/ledger.jsonl ledger \
+      --kind task.end
+at                   kind         run       summary
+2026-12-16T05:54:58  task.end     66413c2b  name=scope passed=True cost_usd=0.0
+2026-12-16T05:54:59  task.end     41a7c898  name=research passed=True cost_usd=0.0
+2026-12-16T05:54:59  task.end     fd0fcb23  name=produce passed=True cost_usd=0.0
+2026-12-16T05:55:00  task.end     7c837a40  name=review passed=True cost_usd=0.0
+2026-12-16T05:55:00  task.end     1b24b444  name=provenance passed=True cost_usd=0.0

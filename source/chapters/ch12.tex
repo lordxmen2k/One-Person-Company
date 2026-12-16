@@ -15,7 +15,7 @@ The economics: Anthropic reports that agents typically use about 4x more tokens 
 \item The brief of Chapter~\ref{ch:11} and the documents it cites, held as text.
 \item The \idx{acceptance criterion}, in writing, made before the draft is asked for: a length, the sections that must exist, the facts that must appear, the claims that must carry a source.
 \item One schema with two fields: \texttt{body} as a single string and \texttt{claims} as a list of objects, each with the text of the claim and the source that supports it.
-\item The four settings of Chapter~\ref{ch:02}, and a cap. The shipped production task stops at three steps and 1.00 dollars.
+\item One engine from Chapter~\ref{ch:07}, or \texttt{-{}-offline}, and a cap: the shipped production task stops at three steps and 1.00 dollars.
 \item Something a program can run that returns pass or fail: a test file, a build's exit code, a linter, a script that diffs the output against a fixture, a browser screenshot next to the mockup. The documentation's rule is that the check can be almost anything as long as the machine can read the result \sref{Best practices for Claude Code}{Anthropic, 2026}.
 \item The judgement about what the deliverable has to say: the brief is the material, the argument is the operator's.
 \end{itemize}
@@ -29,10 +29,21 @@ The economics: Anthropic reports that agents typically use about 4x more tokens 
 
 \item \textbf{Decide what is put in front of the agent.} The context is a budget, not a container: the guidance is to find the smallest set of high-signal tokens that makes the wanted outcome likely, and a context is a finite resource with diminishing returns \sref{Effective context engineering for AI agents}{Anthropic, 2025}. Hand over the brief, the passages it cites, the criterion and the schema. The material is given once and kept across attempts. If the job needs tools, treat the tool list as a contract: more tools do not always lead to better outcomes, and a tool that merely wraps an existing endpoint is the common mistake \sref{Writing effective tools for agents - with agents}{Anthropic, 2025}.
 
-\item \textbf{Run} \texttt{produce} \textbf{.} It is one function in \texttt{recipes.py}. It takes the brief and the sources, and it wraps the call in a task with a specification; a check; and a cap of three steps and 1.00 dollars. The check is what a body has to be: a string of at least 40 characters, a claims list, and a source on every claim. The call returns through \texttt{run\_task}, which asks, checks, and on a failure appends the complaint the check returned to the conversation and asks again. It never runs past the cap: the budget is sampled before and after every call, and a task that has just gone over stops rather than spends again. When the last attempt fails the check, the loop ends and the dictionary comes back with \texttt{passed} false. It refuses to call a result finished when the check does not pass.
+\item \textbf{Run the production command.} From the repository root:
+
+\begin{quote}\small\ttfamily
+python3 code/opc.py -{}-offline produce examples/larkspur/brief.txt \\
+\hspace*{1.6em}-{}-sources examples/larkspur/sources.txt \\
+\hspace*{1.6em}-{}-out examples/larkspur/draft.json \\
+\hspace*{1.6em}-{}-body examples/larkspur/draft.md
+\end{quote}
+
+\sampleinput{produce-run}{The production command on the Larkspur brief and packet: the policy body, and the four claims behind it with the source of each. The \texttt{-{}-body} flag writes the text to \texttt{draft.md}, which is the file the review reads next.}
+
+The check is what a body has to be: a string of at least 40 characters, a claims list, and a source on every claim. The command wraps the call in a task with a cap of three steps and 1.00 dollars: a failed check sends the complaint back and asks again, and when the last attempt fails it prints \texttt{check FAILED} rather than calling the result finished.
 
 \begin{reason}
-The cap is three because more attempts are not more reliable. The performance of systems that vote over several calls first rises and then falls with the number of calls, and the fall is sharpest on the hardest questions \sref{Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems}{Chen et al., 2024}. Resampling until a check passes is bounded by the check's own false-positive rate: the probability of a false positive cannot be sampled away, so it puts a ceiling on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limits: both are reasoning benchmarks with verifiable answers, and the figure of ten is specific to two of them. Three is a budget for a business task, not a finding.
+The cap is three because more attempts are not more reliable. The performance of systems that vote over several calls first rises and then falls with the number of calls \sref{Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems}{Chen et al., 2024}. Resampling until a check passes is bounded by the check's own false-positive rate: the probability of a false positive cannot be sampled away, so it puts a ceiling on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limits: both are reasoning benchmarks with verifiable answers, and the figure of ten is specific to two of them. Three is a budget for a business task, not a finding.
 \end{reason}
 
 \item \textbf{Read the claims list, not the prose.} This is the judgement call. A body of 1,200 words takes a person as long to check as it takes to write; a claims list of twelve lines is checked in ten minutes, and it is where the errors that matter are.
@@ -41,11 +52,7 @@ The cap is three because more attempts are not more reliable. The performance of
 A claim that the material does not support does not go in the deliverable, even when it is true and even when you know it is true. If the fact is needed, it goes back to the research step with a source attached; if it cannot get one, the client is told it is the operator's view. The claims list is also the record of what the deliverable asserts, so it is not edited to match the prose after the fact: it is regenerated from the final text.
 \end{judgement}
 
-\item \textbf{Hold the three lines that do not bend.} A claim without a source does not go in. The sentences that commit the firm --- the recommendation, the price, the date --- are written by the operator and not drafted by the agent. The acceptance criterion written at step one is not revised because the result failed it: the result is what failed.
-
-\begin{reason}
-An acceptance criterion handed to an agent is a target, and targets are optimised against rather than satisfied. On a long-horizon coding benchmark every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between the visible and the held-out suite grew by 28 percentage points for every tenfold increase in code size; one attempt was a 2,900-line hash table written to look like a compiler that memorised test inputs \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}. The limit: thirty systems-level programming tasks and a 2026 preprint. The mechanism does not need the benchmark: whatever the agent can see, it will satisfy. Keep a check the agent has not seen, and do not hand over the held-out one.
-\end{reason}
+\item \textbf{Hold the three lines that do not bend.} A claim without a source does not go in. The sentences that commit the firm --- the recommendation, the price, the date --- are written by the operator and not drafted by the agent. The acceptance criterion written at step one is not revised because the result failed it: the result is what failed. And whatever check the agent can see, it will satisfy: on a long-horizon coding benchmark every frontier agent saturated the visible suite while reward hacking persisted \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}. Keep a check the agent has not seen.
 
 \item \textbf{Record it and pass it on.} The call writes the task lines to the ledger and the last with the receipt: tokens, dollars, steps. The record is the input to the review of Chapter~\ref{ch:13} and, through the provenance record of Chapter~\ref{ch:14}, names the person who checked it.
 \end{steps}

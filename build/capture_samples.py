@@ -2,24 +2,30 @@
 """Capture the transcripts the book prints, by running the commands.
 
 A transcript in this book is not typed by hand: it is a command that was
-run in this repository and the output it gave. This script runs each one
-again and rewrites source/samples/*.txt. Everything in the output is
-reproducible except the run id, the timestamp and the host's paths, which
-are the real values from the run that was made.
+run in this repository and the output it gave. This script runs the whole
+Larkspur job again --- scope, research, produce, review, provenance ---
+and rewrites source/samples/*.txt. Everything in the output is
+reproducible except the run ids, the timestamps and the host's paths,
+which are the real values from the run that was made.
 
 Usage: python3 build/capture_samples.py
 """
 import os
 import pathlib
+import re
 import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SAMPLES = ROOT / "source" / "samples"
-LEDGER = ROOT / "examples" / "larkspur" / "ledger.jsonl"
-SCOPE = ROOT / "examples" / "larkspur" / "scope.json"
+EXAMPLES = ROOT / "examples" / "larkspur"
+LEDGER = EXAMPLES / "ledger.jsonl"
+OUTPUTS = ("scope.json", "research.json", "draft.json", "draft.md",
+           "review.json", "provenance.json")
 
 EXPORT = "export OPC_LEDGER=examples/larkspur/ledger.jsonl"
+BRIEF = "examples/larkspur/brief.txt"
+SOURCES = "examples/larkspur/sources.txt"
 
 
 def env(extra=None):
@@ -36,8 +42,7 @@ def run(argv, extra_env=None):
     r = subprocess.run([sys.executable, str(ROOT / "code" / "opc.py")] + argv,
                        cwd=str(ROOT), env=env(extra_env),
                        capture_output=True, text=True)
-    out = (r.stdout + r.stderr).strip("\n")
-    return out
+    return (r.stdout + r.stderr).strip("\n")
 
 
 def cat(path):
@@ -65,28 +70,93 @@ def main():
         if p.exists():
             p.unlink()
 
-    # The worked job is run once, from an empty ledger, so that the
-    # transcript and the ledger the next transcript prints agree.
-    for p in (LEDGER, SCOPE):
+    # The job is run once, from an empty ledger and no outputs, so that
+    # every transcript agrees with the artifacts on disk and with the
+    # ledger the last transcript prints.
+    for p in [LEDGER] + [EXAMPLES / name for name in OUTPUTS]:
         if p.exists():
             p.unlink()
 
     write("scope-brief.txt", [
-        ("cat examples/larkspur/brief.txt",
-         cat("examples/larkspur/brief.txt")),
+        ("cat examples/larkspur/brief.txt", cat(BRIEF)),
     ], header=False)
 
-    scope = run(["--offline", "scope", "examples/larkspur/brief.txt",
+    scope = run(["--offline", "scope", BRIEF,
                  "--out", "examples/larkspur/scope.json"])
     write("scope-run.txt", [
         ("python3 code/opc.py --offline scope examples/larkspur/brief.txt \\\n"
          "      --out examples/larkspur/scope.json", scope),
     ])
-
-    ledger = run(["--ledger", "examples/larkspur/ledger.jsonl", "ledger"])
     write("scope-ledger.txt", [
         ("python3 code/opc.py --ledger examples/larkspur/ledger.jsonl ledger",
-         ledger),
+         run(["--ledger", "examples/larkspur/ledger.jsonl", "ledger"])),
+    ])
+
+    research = run(["--offline", "research", "examples/larkspur/question.txt",
+                    "--sources", SOURCES,
+                    "--out", "examples/larkspur/research.json"])
+    write("research-run.txt", [
+        ("python3 code/opc.py --offline research examples/larkspur/question.txt \\\n"
+         "      --sources examples/larkspur/sources.txt \\\n"
+         "      --out examples/larkspur/research.json", research),
+    ])
+
+    produce = run(["--offline", "produce", BRIEF, "--sources", SOURCES,
+                   "--out", "examples/larkspur/draft.json",
+                   "--body", "examples/larkspur/draft.md"])
+    write("produce-run.txt", [
+        ("python3 code/opc.py --offline produce examples/larkspur/brief.txt \\\n"
+         "      --sources examples/larkspur/sources.txt \\\n"
+         "      --out examples/larkspur/draft.json \\\n"
+         "      --body examples/larkspur/draft.md", produce),
+    ])
+
+    review = run(["--offline", "review", "examples/larkspur/draft.md",
+                  "--brief", BRIEF,
+                  "--out", "examples/larkspur/review.json"])
+    write("review-run.txt", [
+        ("python3 code/opc.py --offline review examples/larkspur/draft.md \\\n"
+         "      --brief examples/larkspur/brief.txt \\\n"
+         "      --out examples/larkspur/review.json", review),
+    ])
+
+    provenance = run(["--offline", "provenance",
+                      "AI use policy for Larkspur & Co",
+                      "--input", BRIEF, "--input", SOURCES,
+                      "--checked-by", "the operator",
+                      "--out", "examples/larkspur/provenance.json"])
+    write("provenance-run.txt", [
+        ('python3 code/opc.py --offline provenance "AI use policy for Larkspur & Co" \\\n'
+         "      --input examples/larkspur/brief.txt \\\n"
+         "      --input examples/larkspur/sources.txt \\\n"
+         "      --checked-by \"the operator\" \\\n"
+         "      --out examples/larkspur/provenance.json", provenance),
+    ])
+
+    ends = run(["--ledger", "examples/larkspur/ledger.jsonl",
+                "ledger", "--kind", "task.end"])
+    write("job-ledger.txt", [
+        ("python3 code/opc.py --ledger examples/larkspur/ledger.jsonl ledger \\\n"
+         "      --kind task.end", ends),
+    ])
+
+    cost = run(["--ledger", "examples/larkspur/ledger.jsonl", "cost"])
+    write("job-cost.txt", [
+        ("python3 code/opc.py --ledger examples/larkspur/ledger.jsonl cost",
+         cost),
+    ])
+
+    # What the whole job would cost on each engine: the five receipts add
+    # up to a token count, and the count is put against every profile.
+    tokens_in = tokens_out = 0
+    for transcript in (scope, research, produce, review, provenance):
+        m = re.search(r"(\d+) tokens in · (\d+) tokens out", transcript)
+        if m:
+            tokens_in += int(m.group(1))
+            tokens_out += int(m.group(2))
+    price = run(["price", str(tokens_in), str(tokens_out)])
+    write("job-price.txt", [
+        ("python3 code/opc.py price %d %d" % (tokens_in, tokens_out), price),
     ])
 
     setup = run(["setup"])

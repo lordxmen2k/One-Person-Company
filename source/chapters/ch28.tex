@@ -28,11 +28,12 @@ The commands are:
 
 \begin{quote}\small\ttfamily
 git clone https://github.com/lordxmen2k/One-Person-Company.git\\
-cd One-Person-Company/code\\
-python3 -m unittest discover -s tests
+cd One-Person-Company\\
+python3 code/opc.py setup\\
+python3 code/opc.py -{}-offline check
 \end{quote}
 
-The test run should end \texttt{OK} with twelve tests; the stand-in runs with no account and no key.
+The check runs with no account and no key, and the stand-in answers at its own price; the suite behind it is twenty-one tests.
 \end{recipe}
 
 \begin{recipe}{How to execute}
@@ -65,7 +66,7 @@ The trade's measurement is of the office, not the job. In the survey of 601 firm
 Four tests, two of them counts:
 
 \begin{itemize}
-\item \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
+\item \texttt{python3 -m unittest discover -s tests} ends with twenty-one tests passing.
 \item \textbf{Hours back, timed.} The ledger's timestamps for one named office task --- estimate, invoicing, chasing --- before and after. The survey's three hours a week is a self-report; yours is a number with a date on it.
 \item \textbf{Source coverage.} Ten lines from the last estimate: each has a measurement or a document the operator made. Ten of ten, or the estimate was priced on a guess.
 \item \textbf{Licence and promise coverage.} Every outgoing document carries the licence number and the qualifying party; zero customer messages sent by the agent; zero unrecorded variations.

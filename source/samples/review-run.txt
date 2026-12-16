@@ -1,0 +1,28 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --offline review examples/larkspur/draft.md \
+      --brief examples/larkspur/brief.txt \
+      --out examples/larkspur/review.json
+engine   stand-in (offline) · model stub-model
+task     review
+run      7c837a40
+
+{
+  "verdict": "revise",
+  "problems": [
+    "The policy says client drawings must not go into cloud AI tools without written permission, but the Friday notes say two people already use an AI chat tool for email drafts; the policy does not say whether internal use is covered or who decides.",
+    "The disclosure paragraph speaks of a statement published to inform the public without naming the documents; the duty turns on that, so name them.",
+    "There is no date, no review point and no named person, so nobody knows who answers a new question."
+  ],
+  "fixes": [
+    "Add a line covering email drafts and other internal use, with the practice manager as the person who decides.",
+    "Name the documents — planning statements and design and access statements — and say the disclosure is one sentence at the foot.",
+    "Put a first-issued date, a review date a year out and the name of the owner at the foot of the page."
+  ]
+}
+
+check    passed — the verdict is one of the three and the problems are named
+receipt  1 call · 716 tokens in · 223 tokens out · $0.0000
+prices   no charge: the stand-in spends nothing (set OPC_PROFILE to price the same usage)
+ledger   examples/larkspur/ledger.jsonl — 4 lines added
+wrote    examples/larkspur/review.json

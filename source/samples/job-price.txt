@@ -1,0 +1,18 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py price 2346 1459
+tokens   2,346 in · 1,459 out
+  profile              provider       model              in       out      cost
+  anthropic-fable      Anthropic      claude-fable-5-2   $8.00    $40.00   $0.0771
+  anthropic-haiku      Anthropic      claude-haiku-5-5   $0.10    $0.50    $0.0010
+  anthropic-opus       Anthropic      claude-opus-5-5    $4.00    $20.00   $0.0386
+  anthropic-sonnet     Anthropic      claude-sonnet-5-5  $2.00    $10.00   $0.0193
+  google-carbon        Google         gemini-4-carbon    $4.00    $20.00   $0.0386
+  google-hydrogen      Google         gemini-4-hydrogen  $1.50    $7.50    $0.0145
+  google-neon          Google         gemini-4-neon      $3.00    $15.00   $0.0289
+  local-gpt-oss-120b   Ollama (local) gpt-oss:120b       $0.00    $0.00    $0.0000
+  local-gpt-oss-20b    Ollama (local) gpt-oss:20b        $0.00    $0.00    $0.0000
+  openai-astra         OpenAI         gpt-6.3-astra      $8.00    $40.00   $0.0771
+  openai-luna          OpenAI         gpt-6-luna         $0.10    $0.50    $0.0010
+  openai-sol           OpenAI         gpt-6.2-sol        $2.00    $10.00   $0.0193
+  prices taken 2026-12-15; the same tokens, the same job, twelve engines

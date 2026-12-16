@@ -1,0 +1,40 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --offline research examples/larkspur/question.txt \
+      --sources examples/larkspur/sources.txt \
+      --out examples/larkspur/research.json
+engine   stand-in (offline) · model stub-model
+task     research
+run      41a7c898
+
+{
+  "question": "What can a nine-person architecture practice tell its staff, its clients and its insurance broker about using AI on client work?",
+  "findings": [
+    {
+      "claim": "A deployer of certain AI systems must disclose generated text published to inform the public on matters of public interest.",
+      "source": "Regulation (EU) 2024/1689, Article 50",
+      "strength": "strong"
+    },
+    {
+      "claim": "The provider assigns output to the user, but says output may not always be accurate and should not be relied on as a sole source of truth or as a substitute for professional advice.",
+      "source": "OpenAI Terms of Use, effective 1 January 2026",
+      "strength": "strong"
+    },
+    {
+      "claim": "In the United Kingdom the author of a computer-generated work is the person who made the arrangements for its creation.",
+      "source": "Copyright, Designs and Patents Act 1988, s. 9(3)",
+      "strength": "strong"
+    }
+  ],
+  "gaps": [
+    "No source in the packet says whether a planning authority expects AI help to be disclosed in a planning statement; ask the local planning authority or a planning consultant.",
+    "No source in the packet covers the practice's professional indemnity policy or what the broker will ask; put the question to the broker in writing and file the answer.",
+    "No source in the packet covers client confidentiality or data protection; the practice's client contracts and privacy notice were not supplied."
+  ]
+}
+
+check    passed — every finding has a source and the gaps are listed
+receipt  1 call · 467 tokens in · 342 tokens out · $0.0000
+prices   no charge: the stand-in spends nothing (set OPC_PROFILE to price the same usage)
+ledger   examples/larkspur/ledger.jsonl — 4 lines added
+wrote    examples/larkspur/research.json

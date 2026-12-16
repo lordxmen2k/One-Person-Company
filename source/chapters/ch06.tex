@@ -14,7 +14,7 @@ It is wrong for a reader still comparing providers: nothing in week one needs a 
 \begin{itemize}
 \item A calendar with three phases: days 1 to 14, 15 to 45, 46 to 90.
 \item The money for the form, before anything else is bought. The cheapest routes cost what the filings say: GBP 100 to incorporate a UK company and GBP 50 a year for the confirmation statement; USD 100 and USD 60 a year for a Wyoming LLC; EUR 2,500 of minimum capital for an Estonian private limited company, reachable through e-Residency. A UK sole trader can start trading with no registration at all.
-\item A working copy of the repository (Chapter~\ref{ch:01}): Python 3.11 or later, the clone, and the twelve tests passing against the local stand-in. No key is needed for the stand-in.
+\item A working copy of the repository (Chapter~\ref{ch:01}): Python 3.11 or later, the clone, and \texttt{python3 code/opc.py -{}-offline check} replying \texttt{ready} against the local stand-in. No key is needed for it.
 \item The ledger, opened on day one. Its default is \texttt{\textasciitilde/opc-ledger.jsonl} and it can be pointed anywhere.
 \item One named prospective client: a person or a firm you can send a scope to in week three.
 \item A price for one job, written as a project and not as an hourly rate.
@@ -45,7 +45,7 @@ The judgement the sequence turns on is what to refuse in the first ninety days: 
 \end{judgement}
 
 \begin{reason}
-The order is the argument. Review is a fixed cost of the arrangement: every professional body places responsibility for the output on the licensed human, who must verify it and supervise the agents \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024} \sref{Resolution 246 (A-24)}{AMA, 2024} \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. In a firm of one the only supervisor is the owner, so the review does not shrink, and a job scoped without its check has priced the review at zero. And confidence is not evidence: in a randomised trial of sixteen experienced developers, early-2025 AI made them 19 per cent slower per task while they believed it had made them 20 per cent faster \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{Becker et al., 2025}. The sequence therefore puts a written check and a paid receipt before any conclusion about the arrangement. The limit: the review duty binds professions that have one, and the developer result is small-sample.
+The order is the argument. Every professional body places responsibility for the output on the licensed human, who must verify it and supervise the agents \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024} \sref{Resolution 246 (A-24)}{AMA, 2024} \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. In a firm of one the only supervisor is the owner, so the review does not shrink, and a job scoped without its check has priced the review at zero. Confidence is not evidence either: sixteen experienced developers were 19 per cent slower per task with early-2025 AI while believing themselves 20 per cent faster \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{Becker et al., 2025}. So the check and the receipt come first. The limit: the duty binds professions that have one, and the trial is small-sample.
 \end{reason}
 
 \handover{one job brief, the standard the firm publishes and the ledger}{the scope with its check, the verdict of that check, and the ledger lines for the work and the payment}

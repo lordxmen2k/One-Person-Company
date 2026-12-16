@@ -1,4 +1,20 @@
-{"at": "2026-12-16T05:38:14", "kind": "task.start", "run": "f797434a", "name": "scope", "max_steps": 3, "max_dollars": 0.25}
-{"at": "2026-12-16T05:38:14", "kind": "task.step", "run": "f797434a", "step": 1, "name": "scope", "output_chars": 1206}
-{"at": "2026-12-16T05:38:14", "kind": "task.check", "run": "f797434a", "step": 1, "name": "scope", "passed": true, "verdict": "the scope names what is delivered, what may go wrong, and how long"}
-{"at": "2026-12-16T05:38:14", "kind": "task.end", "run": "f797434a", "name": "scope", "passed": true, "steps": 1, "verdict": "the scope names what is delivered, what may go wrong, and how long", "calls": 1, "input_tokens": 385, "output_tokens": 301, "cost_usd": 0.0}
+{"at": "2026-12-16T05:54:58", "kind": "task.start", "run": "66413c2b", "name": "scope", "max_steps": 3, "max_dollars": 0.25}
+{"at": "2026-12-16T05:54:58", "kind": "task.step", "run": "66413c2b", "step": 1, "name": "scope", "output_chars": 1206}
+{"at": "2026-12-16T05:54:58", "kind": "task.check", "run": "66413c2b", "step": 1, "name": "scope", "passed": true, "verdict": "the scope names what is delivered, what may go wrong, and how long"}
+{"at": "2026-12-16T05:54:58", "kind": "task.end", "run": "66413c2b", "name": "scope", "passed": true, "steps": 1, "verdict": "the scope names what is delivered, what may go wrong, and how long", "calls": 1, "input_tokens": 385, "output_tokens": 301, "cost_usd": 0.0}
+{"at": "2026-12-16T05:54:59", "kind": "task.start", "run": "41a7c898", "name": "research", "max_steps": 3, "max_dollars": 0.5}
+{"at": "2026-12-16T05:54:59", "kind": "task.step", "run": "41a7c898", "step": 1, "name": "research", "output_chars": 1369}
+{"at": "2026-12-16T05:54:59", "kind": "task.check", "run": "41a7c898", "step": 1, "name": "research", "passed": true, "verdict": "every finding has a source and the gaps are listed"}
+{"at": "2026-12-16T05:54:59", "kind": "task.end", "run": "41a7c898", "name": "research", "passed": true, "steps": 1, "verdict": "every finding has a source and the gaps are listed", "calls": 1, "input_tokens": 467, "output_tokens": 342, "cost_usd": 0.0}
+{"at": "2026-12-16T05:54:59", "kind": "task.start", "run": "fd0fcb23", "name": "produce", "max_steps": 3, "max_dollars": 1.0}
+{"at": "2026-12-16T05:54:59", "kind": "task.step", "run": "fd0fcb23", "step": 1, "name": "produce", "output_chars": 2184}
+{"at": "2026-12-16T05:54:59", "kind": "task.check", "run": "fd0fcb23", "step": 1, "name": "produce", "passed": true, "verdict": "there is a body and every claim has a source"}
+{"at": "2026-12-16T05:54:59", "kind": "task.end", "run": "fd0fcb23", "name": "produce", "passed": true, "steps": 1, "verdict": "there is a body and every claim has a source", "calls": 1, "input_tokens": 596, "output_tokens": 546, "cost_usd": 0.0}
+{"at": "2026-12-16T05:55:00", "kind": "task.start", "run": "7c837a40", "name": "review", "max_steps": 3, "max_dollars": 0.4}
+{"at": "2026-12-16T05:55:00", "kind": "task.step", "run": "7c837a40", "step": 1, "name": "review", "output_chars": 894}
+{"at": "2026-12-16T05:55:00", "kind": "task.check", "run": "7c837a40", "step": 1, "name": "review", "passed": true, "verdict": "the verdict is one of the three and the problems are named"}
+{"at": "2026-12-16T05:55:00", "kind": "task.end", "run": "7c837a40", "name": "review", "passed": true, "steps": 1, "verdict": "the verdict is one of the three and the problems are named", "calls": 1, "input_tokens": 716, "output_tokens": 223, "cost_usd": 0.0}
+{"at": "2026-12-16T05:55:00", "kind": "task.start", "run": "1b24b444", "name": "provenance", "max_steps": 2, "max_dollars": 0.1}
+{"at": "2026-12-16T05:55:00", "kind": "task.step", "run": "1b24b444", "step": 1, "name": "provenance", "output_chars": 189}
+{"at": "2026-12-16T05:55:00", "kind": "task.check", "run": "1b24b444", "step": 1, "name": "provenance", "passed": true, "verdict": "the record names the work, the inputs, the model and the checker"}
+{"at": "2026-12-16T05:55:00", "kind": "task.end", "run": "1b24b444", "name": "provenance", "passed": true, "steps": 1, "verdict": "the record names the work, the inputs, the model and the checker", "calls": 1, "input_tokens": 182, "output_tokens": 47, "cost_usd": 0.0}

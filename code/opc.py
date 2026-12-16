@@ -37,6 +37,14 @@ def read(path):
     return pathlib.Path(path).read_text(encoding="utf-8")
 
 
+def question_of(argument):
+    """A question either as text or as a file, whichever was given."""
+    p = pathlib.Path(argument)
+    if p.is_file():
+        return p.read_text(encoding="utf-8").strip()
+    return argument
+
+
 _SERVERS = []
 
 
@@ -88,7 +96,7 @@ def receipt_line(cost):
                cost["cost_usd"]))
 
 
-def show_run(out, args, ledger_before, artifact_name="", wrote=""):
+def show_run(out, args, ledger_before, artifact_name="", wrote="", body=""):
     print()
     line("engine", engine_label(args))
     line("task", out["task"])
@@ -105,6 +113,8 @@ def show_run(out, args, ledger_before, artifact_name="", wrote=""):
          % (config.LEDGER, after - ledger_before))
     if wrote:
         line("wrote", wrote)
+    if body:
+        line("body", body)
     return 0 if out["passed"] else 1
 
 
@@ -117,6 +127,24 @@ def write_artifact(path, result):
 
 
 # ---------------------------------------------------------------- commands
+
+def cmd_price(args):
+    """A token count, priced at every engine in the profiles."""
+    counts = (args.input_tokens, args.output_tokens)
+    print("tokens   %s in · %s out" % (f"{counts[0]:,}", f"{counts[1]:,}"))
+    print("  %-20s %-14s %-18s %-8s %-8s %s" % (
+        "profile", "provider", "model", "in", "out", "cost"))
+    for name in sorted(config.PROFILES):
+        row = config.PROFILES[name]
+        cost = (counts[0] * row["input_per_mtok"]
+                + counts[1] * row["output_per_mtok"]) / 1000000
+        print("  %-20s %-14s %-18s $%-7.2f $%-7.2f $%.4f" % (
+            name, row["provider"], row["model"], row["input_per_mtok"],
+            row["output_per_mtok"], cost))
+    print("  prices taken %s; the same tokens, the same job, twelve engines"
+          % config.PROFILES["openai-luna"]["taken"])
+    return 0
+
 
 def cmd_setup(args):
     print("engine profiles (list prices published on the date shown, USD "
@@ -177,7 +205,7 @@ def cmd_research(args):
     client, server = build_client(args)
     ledger = agentkit.Ledger(config.LEDGER)
     before = len(ledger.read())
-    out = recipes.research_brief(client, ledger, args.question,
+    out = recipes.research_brief(client, ledger, question_of(args.question),
                                  read(args.sources))
     wrote = write_artifact(args.out, out["result"]) if args.out else ""
     return show_run(out, args, before, wrote=wrote)
@@ -190,7 +218,13 @@ def cmd_produce(args):
     out = recipes.produce(client, ledger, read(args.brief),
                           read(args.sources))
     wrote = write_artifact(args.out, out["result"]) if args.out else ""
-    return show_run(out, args, before, wrote=wrote)
+    body = ""
+    if args.body:
+        p = pathlib.Path(args.body)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(out["result"]["body"].rstrip() + "\n", encoding="utf-8")
+        body = str(p)
+    return show_run(out, args, before, wrote=wrote, body=body)
 
 
 def cmd_review(args):
@@ -255,6 +289,11 @@ def build_parser():
     s = sub.add_parser("setup", help="show the engine profiles and settings")
     s.set_defaults(func=cmd_setup)
 
+    s = sub.add_parser("price", help="price a token count at every engine")
+    s.add_argument("input_tokens", type=int)
+    s.add_argument("output_tokens", type=int)
+    s.set_defaults(func=cmd_price)
+
     s = sub.add_parser("check", help="make one call and read the receipt")
     s.set_defaults(func=cmd_check)
 
@@ -264,7 +303,7 @@ def build_parser():
     s.set_defaults(func=cmd_scope)
 
     s = sub.add_parser("research", help="a sourced brief with a gap list")
-    s.add_argument("question")
+    s.add_argument("question", help="the question, or a file holding it")
     s.add_argument("--sources", required=True)
     s.add_argument("--out", default="")
     s.set_defaults(func=cmd_research)
@@ -273,6 +312,8 @@ def build_parser():
     s.add_argument("brief")
     s.add_argument("--sources", required=True)
     s.add_argument("--out", default="")
+    s.add_argument("--body", default="",
+                   help="write the draft body as a text file too")
     s.set_defaults(func=cmd_produce)
 
     s = sub.add_parser("review", help="a machine read of a draft, with a verdict")

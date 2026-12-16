@@ -21,7 +21,7 @@ So the recipe has three moves in a fixed order: the \idx{external check} first, 
 \item The draft and the brief it was written from, side by side.
 \item The acceptance criterion from Chapter~\ref{ch:12}, and at least one check a program can run that returns pass or fail. The documentation is blunt about why: an agent stops when the work looks done, and if nothing it can run tells it otherwise, the operator becomes the test suite, with every mistake sitting there until it is noticed \sref{Best practices for Claude Code}{Anthropic, 2026}.
 \item The review schema: a verdict with three permitted values --- accept, revise or reject --- a list of problems and a list of fixes.
-\item The four settings of Chapter~\ref{ch:02}, and a cap. The shipped review task stops at three steps and 0.40 dollars.
+\item One engine from Chapter~\ref{ch:07}, or \texttt{-{}-offline}, and a cap: the shipped review task stops at three steps and 0.40 dollars.
 \item The name of the person who will check the deliverable. In a firm of one it is the operator, and it is written down, not assumed.
 \item Time. Half a day for the first deliverable of a kind, and the review share of the week thereafter.
 \end{itemize}
@@ -33,11 +33,18 @@ So the recipe has three moves in a fixed order: the \idx{external check} first, 
 
 \item \textbf{Run the external check first.} If there is one, the number is in. If there is none, write one before going further: a test, a build's exit code, a linter, a script that diffs the output against a fixture. A criterion nobody can run is a preference, and a preference is not a test.
 
-\begin{reason}
-The check is the ceiling of the recipe, because a check is a verifier and a verifier can be wrong. Where a verifier has a non-zero probability of passing a wrong answer, resampling cannot lower that probability, so it puts an upper bound on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limit: reasoning benchmarks with verifiable answers, and a figure of ten that belongs to two of them. The consequence for this recipe is plain: an executable check that is cheap and objective is worth more than a second reader, and a check that accepts a wrong answer will accept it every time it is run.
-\end{reason}
 
-\item \textbf{Run} \texttt{review} \textbf{for the reading.} It is one function in \texttt{recipes.py}. It takes the draft and the brief, and it asks for a verdict, a list of problems and a list of fixes; the instruction also says not to rewrite the draft. Its check fails a verdict that is not one of the three, and fails a negative verdict that names no problem: a revise or a reject with an empty problem list cannot pass. It returns through the same loop as the other recipes, with a cap of three steps and 0.40 dollars. This is the reading that has been delegated, and it is a triage with a list attached, not a decision.
+\item \textbf{Run the review command.} From the repository root:
+
+\begin{quote}\small\ttfamily
+python3 code/opc.py -{}-offline review examples/larkspur/draft.md \\
+\hspace*{1.6em}-{}-brief examples/larkspur/brief.txt \\
+\hspace*{1.6em}-{}-out examples/larkspur/review.json
+\end{quote}
+
+\sampleinput{review-run}{The review command on the Larkspur draft: a verdict of \texttt{revise}, three problems and a fix for each. The check line passes because the artifact is well formed; the verdict is the review's opinion, and the decision is the operator's, at the next step.}
+
+The command asks for a verdict, a list of problems and a list of fixes, and the instruction says not to rewrite the draft. Its check fails a verdict that is not one of the three, and fails a negative verdict that names no problem: a revise or a reject with an empty problem list cannot pass. The verdict here is \texttt{revise}, and the three problems are the ones the Friday notes predict --- internal use in email drafts, the documents a disclosure must name, and a date with a named owner. That is a triage with a list attached, not a decision.
 
 \begin{judgement}
 A model can be used as a \idx{judge}, and the measured case is real: on a chatbot-arena benchmark a GPT-4 judge reached over 80 per cent agreement with human preference, the same level as agreement between humans. The same paper found a strong position bias --- only GPT-4 gave consistent answers in more than 60 per cent of cases --- and recommends the fix of asking twice with the answers in both orders and declaring a tie when the two disagree; it also reports that few-shot examples raise consistency from 65.0 to 77.5 per cent, that consistency is not accuracy, and that the longer prompts cost four times as much \sref{Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena}{Zheng et al., 2023}. The limit is that these are 2023 judges, and the 80 per cent is agreement about open-ended chat, not correctness on a business task. Use the judge to list problems in both orders; do not use it to accept.
@@ -48,7 +55,7 @@ A model can be used as a \idx{judge}, and the measured case is real: on a chatbo
 \item \textbf{Name the checker in the record.} The provenance record of Chapter~\ref{ch:14} has a field for the person who checked the work, and its check fails when the field is empty. The name is not a formality: it is the answer to the question a client's lawyer will ask.
 
 \begin{reason}
-The professional codes put the same sentence in three trades. The American Bar Association's opinion says that regardless of the level of review the lawyer selects, the lawyer is fully responsible for the work on behalf of the client, and that lawyers may not leave it to the tools alone to offer legal advice or perform functions that require a lawyer's personal judgement \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. The American Medical Association's resolution puts the standard of care on the physician \sref{Resolution 246 (A-24)}{AMA, 2024}, and the accountancy body's guidance warns that overreliance on the software can risk a decline in professional competence \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. For a one-person firm the supervision duty cannot be scaled down: the owner is the only supervisor, so review is a fixed cost rather than a variable one, and it does not shrink when the fleet grows. The limit: these are professional bodies, a trade with no professional body answers under the general law of contract and negligence, and a body's opinion binds only its members.
+The American Bar Association's opinion says the lawyer is fully responsible for the work, and may not leave it to the tools alone to offer legal advice or perform functions that require a lawyer's personal judgement \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. The American Medical Association's resolution puts the standard of care on the physician \sref{Resolution 246 (A-24)}{AMA, 2024}, and the accountancy body warns that overreliance on the software can risk a decline in professional competence \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. In a firm of one the owner is the only supervisor, so review is a fixed cost, not a variable one. The limit: a body's opinion binds only its members, and a trade with no body answers under the general law of contract and negligence.
 \end{reason}
 
 \item \textbf{Record the sample and the error rate.} In the ledger, for the period: the number of deliverables a person reviewed, and the number the person changed. The second divided by the first is the \idx{error rate} of whatever the fleet is producing. A review process that cannot state it is a habit.

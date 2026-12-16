@@ -31,7 +31,17 @@ The recipe is wrong for internal working notes and for an engagement that sells 
 \begin{steps}
 \item \textbf{Write the standard in six to ten lines and publish it.} It is the firm's own document, not a certification. What is checked: every deliverable against the acceptance check in the scope, every cited source against the file it came from, every figure against its record. By whom: a named natural person, who in a firm of one is the operator, signing with a name and not a title. What is recorded: the task, the inputs, the model and its version, the tool calls, the checker and the date. What is disclosed: that agents were used, where, and who checked the result. What is not claimed: that any output is human-generated when it is not. Publish it with the proposal.
 
-\item \textbf{Record the five fields while the work runs.} The provenance call takes the task name, the inputs, the model, the tool calls and the checker, and returns the record with a verdict. Write it at the end of the run, not at the end of the job: a model is retired, a price changes, and the fields you can no longer fill are the ones the client will ask for.
+\item \textbf{Record the five fields while the work runs.} The provenance command takes the task name, the inputs, the model, the tool calls and the checker, and returns the record with a verdict. Write it at the end of the run, not at the end of the job: a model is retired, a price changes, and the fields you can no longer fill are the ones the client will ask for.
+
+\begin{quote}\small\ttfamily
+python3 code/opc.py -{}-offline provenance "AI use policy for Larkspur \& Co" \\
+\hspace*{1.6em}-{}-input examples/larkspur/brief.txt \\
+\hspace*{1.6em}-{}-input examples/larkspur/sources.txt \\
+\hspace*{1.6em}-{}-checked-by "the operator" \\
+\hspace*{1.6em}-{}-out examples/larkspur/provenance.json
+\end{quote}
+
+\sampleinput{provenance-run}{The provenance command for the Larkspur job: the five fields, the verdict of the check that fails when the checker is empty, and the receipt.}
 
 \item \textbf{Name the checker in the record itself.} The check in the repository is the minimum: it looks for the presence of five fields and the non-emptiness of the fifth, and it cannot tell whether the name is a person. That is the operator's judgement, and the record should survive the question of who that person is and what they looked at.
 

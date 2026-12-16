@@ -1,0 +1,10 @@
+{
+  "task": "AI use policy for Larkspur & Co",
+  "inputs": [
+    "examples/larkspur/brief.txt",
+    "examples/larkspur/sources.txt"
+  ],
+  "model": "stub-model",
+  "tool_calls": 0,
+  "checked_by": "the operator"
+}

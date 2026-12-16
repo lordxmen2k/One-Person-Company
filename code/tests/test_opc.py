@@ -107,6 +107,14 @@ class TestCli(unittest.TestCase):
         self.assertEqual(code, 0, text)
         self.assertIn("ready", text)
 
+    def test_price_puts_a_token_count_against_every_profile(self):
+        code, text = self.run_cli("price", "2346", "1459")
+        self.assertEqual(code, 0, text)
+        self.assertIn("2,346 in", text)
+        self.assertIn("$0.0193", text)   # Claude Sonnet 5.5
+        self.assertIn("$0.0000", text)   # the local rows
+        self.assertIn("anthropic-sonnet", text)
+
     def test_ledger_and_cost_read_the_file_back(self):
         self.run_cli("scope", str(BRIEF))
         code, text = self.run_cli("ledger")

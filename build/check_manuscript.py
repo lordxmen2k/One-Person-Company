@@ -166,6 +166,14 @@ for f in files:
     if n_idx < 3:
         idx_fail.append("%s: %d index entries" % (f.name, n_idx))
 
+    # the second shape: one short why box a chapter, and no more
+    boxes = re.findall(r"\\begin\{reason\}(.*?)\\end\{reason\}", txt, flags=re.S)
+    if len(boxes) != 1:
+        shape_fail.append("%s: %d why boxes (want 1)" % (f.name, len(boxes)))
+    elif word_count(boxes[0]) > 140:
+        shape_fail.append("%s: why box is %d words (max 140)"
+                          % (f.name, word_count(boxes[0])))
+
     # citations
     cites = re.findall(r"\\sref\{([^{}]*)\}\{([^{}]*)\}", txt)
     if len(cites) < 1:
@@ -275,6 +283,10 @@ check("every printed transcript is a captured run", not bad_samples,
       "%d transcripts printed" % len(samples_used))
 check("no transcript prints a host path", not host_paths,
       "; ".join(sorted(set(host_paths))[:5]))
+orphan_samples = sorted(p.stem for p in sample_dir.glob("*.txt")
+                        if p.stem not in samples_used)
+check("every captured transcript is printed at least once",
+      not orphan_samples, ", ".join(orphan_samples))
 
 # ---------------------------------------------------------------- placeholders
 PLACE = ["TO BE WRITTEN", "TODO", "TBD", "XXX", "PLACEHOLDER", "Lorem ipsum",

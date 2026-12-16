@@ -50,6 +50,7 @@
 \usepackage{enumitem}
 \usepackage{float}
 \usepackage{caption}
+\usepackage{needspace}
 \usepackage{tcolorbox}
 \tcbuselibrary{skins,breakable}
 \usepackage{fancyhdr}
@@ -254,6 +255,7 @@
 
 \newcommand{\sampleinput}[2]{%
   \par\addvspace{9pt}%
+  \Needspace{10\baselineskip}%
   \samplecaption{#2}%
   \VerbatimInput[numbers=none,fontsize=\fontsize{7.2}{8.8}\selectfont,
     frame=leftline,framerule=0.9pt,rulecolor=\color{tomato},framesep=7pt]{samples/#1.txt}%

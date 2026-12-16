@@ -23,29 +23,14 @@ What a client, an insurer or a regulator will ask for is not a dashboard. It is 
 
 The commands, in order, are:
 
-\begin{quote}\small\ttfamily
-git clone https://github.com/lordxmen2k/One-Person-Company.git\\
-cd One-Person-Company/code\\
-python3 -m unittest discover -s tests\\
-python3 stub\_server.py --port 8099
-\end{quote}
-
-With the stand-in running, start a job and read what it wrote:
+From the repository root, one command writes the first four lines:
 
 \begin{quote}\small\ttfamily
-python3 -c "from recipes import make\_client, scope\_engagement; \\
-from agentkit import Ledger; from config import LEDGER; \\
-print(scope\_engagement(make\_client(), Ledger(LEDGER), \\
-'a brief [stub:scope]')['cost'])"
+export OPC\_LEDGER=examples/larkspur/ledger.jsonl\\
+python3 code/opc.py -{}-offline check
 \end{quote}
 
-\begin{quote}\small\ttfamily
-python3 -c "from agentkit import Ledger; from config import LEDGER; \\
-from recipes import ledger\_entries, cost\_of; \\
-rows=ledger\_entries(Ledger(LEDGER)); print(len(rows), cost\_of(rows))"
-\end{quote}
-
-The first prints a receipt; the second prints the number of lines and the cost summed over them. For the scoped task against the stand-in the receipt is one call, 120 input tokens and 60 output tokens, and the file gains four lines: start, step, check and end.
+The loop appends a line at each event --- task start, each step, each check, and the end --- so one finished task is four lines stamped with the time, the kind and an eight-character run identifier. The worked job in \texttt{examples/larkspur/} writes twenty lines across its five tasks.
 \end{recipe}
 
 \begin{recipe}{How to execute}
@@ -55,6 +40,12 @@ The first prints a receipt; the second prints the number of lines and the cost s
 \item \textbf{Let the code write the task lines.} The loop appends a line at each event: task start, with the name, the step limit and the dollar cap; each step, with its number and the length of the output; each check, with whether it passed and the complaint; and the end, with the verdict, the steps and the receipt. The ledger class stamps every line with a time, a kind and an eight-character run identifier.
 
 \item \textbf{Check the receipt against the ledger.} Every finished task writes a \idx{receipt} into its last line: the number of calls, the input tokens, the output tokens and the cost in dollars. The cost of the whole file is the sum of the cost field over all rows. A ledger whose total disagrees with the receipts has lost a line or counted one twice.
+
+\begin{quote}\small\ttfamily
+python3 code/opc.py -{}-ledger examples/larkspur/ledger.jsonl cost
+\end{quote}
+
+\sampleinput{job-cost}{What the five commands of the worked job cost, summed over the ledger. The total is zero because the price row in force was the stand-in's; the same file kept on \texttt{OPC\_PROFILE=anthropic-sonnet} carries that engine's price on every end line (Chapter~\ref{ch:07}).}
 
 \item \textbf{Write the weekly attention line by hand, in the same file.} Once a week append one line of kind attention with the week, the hours at the desk, the hours spent checking and the number of tasks supervised. The code has no opinion about these numbers and cannot observe them; they are the operator's own count, made at the end of the day and not reconstructed on Friday.
 
@@ -73,6 +64,12 @@ The number that changes a decision is the review share: hours spent checking div
 \handover{the task name, the inputs, the model, the number of tool calls and the name of the person who checked}{a record naming all five, appended as one ledger line, and rejected if any field is missing}
 
 \item \textbf{Read the week once, and only then act.} Filter the file to the task-end rows and the attention rows. What you are reading is tasks started against tasks finished, cost against price, hours against invoices.
+
+\begin{quote}\small\ttfamily
+python3 code/opc.py -{}-ledger examples/larkspur/ledger.jsonl ledger -{}-kind task.end
+\end{quote}
+
+\sampleinput{job-ledger}{The worked job as the ledger's end rows: one line a task, with the verdict and the price on it. Five tasks, five lines, every one passed.}
 \end{steps}
 
 \begin{reason}
@@ -95,7 +92,7 @@ Four checks, and the first two are numbers.
 \begin{itemize}
 \item Every task that started has a line that ended. Filter the file on the kind field: the count of task-start rows equals the count of task-end rows. A difference of one is an interrupted run, and it should be visible.
 \item The summed cost reconciles with the receipts. Adding the cost field over every row gives the same figure as adding the costs the tasks returned, to six decimal places, which is the precision the receipt records. On the stand-in, with both prices at zero, the figure is 0.0, which shows only that the arithmetic runs.
-\item The file is append-only. Appending a line leaves the earlier bytes untouched and the earlier lines still parse; the repository ships a test for this, and \texttt{python3 -m unittest discover -s tests} ends \texttt{OK} with twelve tests.
+\item The file is append-only. Appending a line leaves the earlier bytes untouched and the earlier lines still parse; the repository ships a test for this, and \texttt{python3 -m unittest discover -s tests} ends \texttt{OK} with twenty-one tests.
 \item The attention line's hours add up to the hours actually worked. This is the one test no program can run; the operator does it by comparing the line with the diary.
 \end{itemize}
 

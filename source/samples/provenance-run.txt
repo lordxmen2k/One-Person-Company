@@ -1,0 +1,27 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --offline provenance "AI use policy for Larkspur & Co" \
+      --input examples/larkspur/brief.txt \
+      --input examples/larkspur/sources.txt \
+      --checked-by "the operator" \
+      --out examples/larkspur/provenance.json
+engine   stand-in (offline) · model stub-model
+task     provenance
+run      1b24b444
+
+{
+  "task": "AI use policy for Larkspur & Co",
+  "inputs": [
+    "examples/larkspur/brief.txt",
+    "examples/larkspur/sources.txt"
+  ],
+  "model": "stub-model",
+  "tool_calls": 0,
+  "checked_by": "the operator"
+}
+
+check    passed — the record names the work, the inputs, the model and the checker
+receipt  1 call · 182 tokens in · 47 tokens out · $0.0000
+prices   no charge: the stand-in spends nothing (set OPC_PROFILE to price the same usage)
+ledger   examples/larkspur/ledger.jsonl — 4 lines added
+wrote    examples/larkspur/provenance.json

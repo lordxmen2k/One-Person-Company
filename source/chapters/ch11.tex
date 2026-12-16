@@ -20,11 +20,11 @@ So the step is not “put the whole file in”. It is a \idx{research brief} wit
 \begin{itemize}
 \item The question, one sentence, written by the operator, with the quantity in it. “Does AI speed up developers” is not yet a question; “by how much, and in which population” is.
 \item The sources as a list of documents held as text: for each, the file name, the title, the issuer, the date and whether the full text is held.
-\item A working copy of the repository, which is Python and the standard library only. Python 3.11 or later is the whole installation.
-\item The four settings of Chapter~\ref{ch:02}: \texttt{OPC\_BASE\_URL}, \texttt{OPC\_MODEL} and \texttt{OPC\_API\_KEY} in the environment, and the prices in \texttt{config.py}. The local stand-in answers at \texttt{http://127.0.0.1:8099/v1/} without a key.
+\item A working copy of the repository, Python 3 and the standard library only: the command is \texttt{python3 code/opc.py research}.
+\item One engine to answer: an engine profile from Chapter~\ref{ch:07}, or \texttt{-{}-offline} for the stand-in, which answers in the same wire shape at no charge.
 \item A dollar cap. The shipped research task stops at three steps and 0.50 dollars, the cap checked before and after each call.
-\item A ledger file, append-only, one line per event: by default \texttt{\textasciitilde/opc-ledger.jsonl}.
-\item A standard for what counts as a source. The book's own \idx{source ledger} is the model: 209 sources, every title confirmed against the record itself, 186 fetched and confirmed directly and 23 read through a search engine's extraction where the host refused a scripted request. Of the 209, 180 are held as full text in the repository and 29 are not held, and for those nothing may be quoted. Nothing is cited from memory.
+\item A ledger file, append-only: \texttt{export OPC\_LEDGER=examples/larkspur/ledger.jsonl}.
+\item A standard for what counts as a source. The book's own \idx{source ledger} is the model: 209 sources, every title confirmed against the record itself, 186 fetched and confirmed directly and 23 read through a search engine's extraction where the host refused a scripted request. Of the 209, 188 are held as full text in the repository and 21 are not held, and for those nothing may be quoted. Nothing is cited from memory.
 \end{itemize}
 
 “Use the web” is a permission, not an ingredient.
@@ -38,7 +38,17 @@ So the step is not “put the whole file in”. It is a \idx{research brief} wit
 
 \item \textbf{Set the schema and the cap.} The agent is given the question, the list and the schema, and nothing else. The shipped prompt forbids any source that is not in the material it was given, which is a rule in the prompt rather than a rule the check can enforce.
 
-\item \textbf{Run} \texttt{research\_brief} \textbf{.} It is one function in \texttt{recipes.py}. It wraps the call in a task with three fields: a specification, which is the question and the list; a check; and a budget. It returns through \texttt{run\_task}, so what comes back is a dictionary: the result, the verdict of the check, whether the check passed, the number of steps and the receipt with tokens and dollars. The result is the brief, with three required keys: \texttt{question}, \texttt{findings} and \texttt{gaps}. Each finding has a claim, a source and a strength that the schema constrains to one of three words --- strong, weak or contested. The shipped check fails a brief missing a field and fails any finding whose source is empty; it cannot tell whether the source supports the claim, and it will pass a brief in which every claim cites the same document. The check is a floor.
+\item \textbf{Run the research command.} From the repository root:
+
+\begin{quote}\small\ttfamily
+python3 code/opc.py -{}-offline research examples/larkspur/question.txt \\
+\hspace*{1.6em}-{}-sources examples/larkspur/sources.txt \\
+\hspace*{1.6em}-{}-out examples/larkspur/research.json
+\end{quote}
+
+\sampleinput{research-run}{The research command on the Larkspur question and the four-item packet: three findings, each with its source and its strength, and three gaps.}
+
+What comes back is the brief, with three required keys: \texttt{question}, \texttt{findings} and \texttt{gaps}. Each finding has a claim, a source and a strength that the schema constrains to one of three words --- strong, weak or contested. The command wraps the call in a task with three fields --- a specification, which is the question and the list; a check; and a budget --- so the verdict, the steps and the receipt are printed under the artifact. The check fails a brief missing a field and fails any finding whose source is empty; it cannot tell whether the source supports the claim, and it will pass a brief in which every claim cites the same document. The check is a floor.
 
 \item \textbf{Read the gap list first.}
 

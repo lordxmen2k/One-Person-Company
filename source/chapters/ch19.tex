@@ -25,12 +25,12 @@ The commands, in order, are:
 
 \begin{quote}\small\ttfamily
 git clone https://github.com/lordxmen2k/One-Person-Company.git\\
-cd One-Person-Company/code\\
-python3 -m unittest discover -s tests\\
-python3 stub\_server.py --port 8099
+cd One-Person-Company\\
+python3 code/opc.py setup\\
+python3 code/opc.py -{}-offline check
 \end{quote}
 
-The tests should end \texttt{OK} with twelve tests. What the provider sees is the prompt and the material in it, which is why consent is taken before the connection.
+The check names the profile, the task and the verdict; the suite behind it is twenty-one tests, and the check needs no account, no key and no network. What the provider sees is the prompt and the material in it, which is why consent is taken before the connection.
 \end{recipe}
 
 \begin{recipe}{How to execute}
@@ -64,7 +64,7 @@ The trade’s numbers point one way: the agent compresses the reading and leaves
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
-Four tests, all countable: every authority in the deliverable was opened by the operator and exists, counted against the citations in the draft; every proposition traces to a source the agent returned or the operator supplied; the consent is dated before the first prompt and names the tool; and \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
+Four tests, all countable: every authority in the deliverable was opened by the operator and exists, counted against the citations in the draft; every proposition traces to a source the agent returned or the operator supplied; the consent is dated before the first prompt and names the tool; and \texttt{python3 -m unittest discover -s tests} ends with twenty-one tests passing.
 
 The number is your own. The measured saving is 24.1 to 32.1 per cent on two of the four tasks --- law students, simulated tasks, 2023 tools --- so it is a prior, not a result. Compare the ledger’s minutes per deliverable on the first three matters with the last three done unaided. If review has eaten the saving, that is the number the fee must be built on.
 \end{recipe}

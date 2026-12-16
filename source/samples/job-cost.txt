@@ -1,0 +1,4 @@
+$ export OPC_LEDGER=examples/larkspur/ledger.jsonl
+
+$ python3 code/opc.py --ledger examples/larkspur/ledger.jsonl cost
+20 ledger lines · $0.0000 in total

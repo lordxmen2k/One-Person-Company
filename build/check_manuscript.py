@@ -329,6 +329,49 @@ for f in sorted(SRC.glob("*.tex")) + files:
 check("no control characters in the source", not bad_chars,
       "; ".join(bad_chars[:5]))
 
+# ---------------------------------------------------------------- counts
+# The counts the cover and the back matter state are written by hand. They
+# are held here against the repository, so a count cannot go stale when a
+# chapter, a listing or a source is added.
+def spelled(n):
+    small = ("zero", "one", "two", "three", "four", "five", "six", "seven",
+             "eight", "nine", "ten", "eleven", "twelve", "thirteen",
+             "fourteen", "fifteen", "sixteen", "seventeen", "eighteen",
+             "nineteen")
+    tens = ("", "", "twenty", "thirty", "forty", "fifty", "sixty",
+            "seventy", "eighty", "ninety")
+    if n < 20:
+        return small[n]
+    if n < 100:
+        head, tail = divmod(n, 10)
+        return tens[head] + ("-" + small[tail] if tail else "")
+    head, tail = divmod(n, 100)
+    out = small[head] + " hundred"
+    if tail:
+        out += " and " + spelled(tail)
+    return out
+
+
+cover = read(SRC / "cover_front.tex") if (SRC / "cover_front.tex").exists() else ""
+back = read(SRC / "backmatter.tex") if (SRC / "backmatter.tex").exists() else ""
+n_recipes = len(files)
+n_sources = len(json.load((RESEARCH / "sources_checked.json").open(encoding="utf-8")))
+n_listings = (len(json.load(index_path.open(encoding="utf-8")))
+              if index_path.exists() else 0)
+counts_fail = []
+if ("%d RECIPES" % n_recipes) not in cover:
+    counts_fail.append("cover_front: %d RECIPES not stated" % n_recipes)
+if ("%d SOURCES CHECKED" % n_sources) not in cover:
+    counts_fail.append("cover_front: %d SOURCES CHECKED not stated" % n_sources)
+for label, count in (("recipes", n_recipes), ("sources", n_sources),
+                     ("listings", n_listings)):
+    if spelled(count) not in back:
+        counts_fail.append("backmatter: %s is not %s" % (label, spelled(count)))
+check("the counts the covers state match the repository", not counts_fail,
+      "%d recipes, %d sources, %d listings%s"
+      % (n_recipes, n_sources, n_listings,
+         ("; " + "; ".join(counts_fail[:4])) if counts_fail else ""))
+
 # ---------------------------------------------------------------- front/back
 front = read(SRC / "frontmatter.tex") if (SRC / "frontmatter.tex").exists() else ""
 back = read(SRC / "backmatter.tex") if (SRC / "backmatter.tex").exists() else ""

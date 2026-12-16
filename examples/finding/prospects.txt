@@ -1,0 +1,9 @@
+PROSPECT LIST - January 2027
+
+FIRM | SECTOR | STAFF | BUDGET | FIT
+Harlow Logistics | haulage | 48 | 1200 | warm
+Severn Freight | haulage | 120 | 900 | cold
+Larkin & Sons | building | 14 | 1500 | warm
+Northgate Supply | retail | 6 | 600 | cold
+Avonmouth Care | care | 34 | 1100 | warm
+Harlow Building | building | 2 | 400 | cold

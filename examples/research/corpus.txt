@@ -1,0 +1,25 @@
+SOURCE LIST - Larkspur & Co
+
+FILE: census-2026
+TITLE: Business Trends and Outlook Survey
+ISSUER: US Census Bureau
+DATE: 2026
+HELD: yes
+---
+FILE: clio-2026
+TITLE: 2026 Legal Trends Report
+ISSUER: Clio
+DATE: 2026
+HELD: yes
+---
+FILE: houzz-2026
+TITLE: 2026 State of AI in Construction
+ISSUER: Houzz
+DATE: 2026
+HELD: yes
+---
+FILE: terminal-2026
+TITLE: Terminal-Bench
+ISSUER: Merrill et al.
+DATE: 2026
+HELD: no

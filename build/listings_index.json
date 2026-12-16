@@ -23,6 +23,30 @@
   "sha256": "0eea9609bac9b7828ef5f3c4b6e5e88bfd842ca7f26ebecb01a93301513c4b01",
   "lines": 23
  },
+ "ch08_finding": {
+  "module": "chapters/ch08_finding.py",
+  "symbol": null,
+  "sha256": "b7d8280e117b1e2151bb87daab7a71293a2b81cb0da555a1b256640eeaabe838",
+  "lines": 123
+ },
+ "ch09_scoping": {
+  "module": "chapters/ch09_scoping.py",
+  "symbol": null,
+  "sha256": "975ac1fab0defe7d89b55d4c58f307e5ea31477921c60e9f8ea15a5d04c726ed",
+  "lines": 138
+ },
+ "ch10_proposal": {
+  "module": "chapters/ch10_proposal.py",
+  "symbol": null,
+  "sha256": "3b9d8be4c65f60356ff01b57f5924e3dba7aa6c6f25da9fc72b0d7118ec4a933",
+  "lines": 108
+ },
+ "ch11_sources": {
+  "module": "chapters/ch11_sources.py",
+  "symbol": null,
+  "sha256": "33875323a626dca4d36c49ba2abe1a6ddaeffa26ea67e90f08dfd097ef5ae4ac",
+  "lines": 121
+ },
  "ch19_legal": {
   "module": "chapters/ch19_legal.py",
   "symbol": null,

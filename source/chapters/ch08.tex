@@ -49,6 +49,22 @@ The frontier is jagged and the average is not a plan. Among 758 consultants, sub
 
 \item \textbf{Run one unit of the work yourself and read the cost line.} Put a sample of the deliverable through the repository's review recipe, then open the ledger and read what the run cost in tokens and dollars. That is the inference line of the price, small next to the hours the review takes.
 
+\item \textbf{Read the prospect list with the engine and keep the band a firm of one can serve.} The list is the raw document of this trade, and the first count is how many firms on it are shaped like a buyer the operator can be checked on. The program runs the OCR engine over the scan, reads each row from the right --- fit, budget, staff, sector, then the firm's name, which may hold spaces --- keeps the firms inside the staff band and above the budget floor, and prices the month of finding work.
+
+\docinput{../examples/finding/prospects.png}{A prospect list as it arrived: one scanned page of six firms with sector, staff, budget and whether the lead is warm or cold. It is a worked list; the names, the sectors and the amounts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch08\_finding.py
+\end{quote}
+
+\sampleinput{finding-run}{The whole pipeline on the list: the OCR, the six rows, the three firms in the band, the contacts a win takes and the month the fee has to pay for.}
+
+The scan returns six rows and the band takes three: Harlow Logistics at 48 staff, Larkin \& Sons at 14 and Avonmouth Care at 34 are inside a band of 10 to 60 staff with a budget of 800 or more. Severn Freight has the budget and too many staff; the two firms under ten staff fail on both counts. The check line is what catches a bad scan --- a row that loses its sector, its staff count, its budget or its fit word is named rather than dropped, because a list that silently loses a row is a list that silently loses a buyer.
+
+The bottom half is the month. Eight contacts to win one client at thirty minutes each is 4.0 hours of finding; a job is 6.0 hours of delivery and review, so a job costs 10.0 hours of the month and 30.0 hours buys 3.0 jobs. The band holds 3 of the 8 contacts a win takes, so the worked list is a third of one win: it has to be refilled before the month can run. Revenue is 2,700.00 at 900.00 a job, which is 90.00 for every hour of the month, the 12.0 hours of finding included. The floor in the program is 45.00 an hour; at a fee of 300.00 the same month returns 30.00 and the price line fails. That is the arithmetic behind selling a bounded deliverable: a price that leaves the finding and the review unpaid is not an offer.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{ocr} runs the engine; \texttt{parse} reads each row from the right and names any row it could not read; \texttt{in\_band} applies the staff band and the budget floor; \texttt{check} is the four fields, the fit word and the band that holds firms; \texttt{money} is the hours a win takes and the rate the fee leaves; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Log the shortlist.} One line per candidate, with the check and the side of the frontier you put it on.
 
 \begin{quote}\small\ttfamily
@@ -58,6 +74,9 @@ print(Ledger(LEDGER).append('market', buyer='trades', side='inside'))"
 \end{steps}
 
 \handover{the buyer type, the recurring problem in the buyer's own words, and the check the buyer would run}{a ranked shortlist scored on recurrence, checkability, consequence and margin, with one sentence naming the deliverable and one naming the check}
+
+\vspace{2pt}
+\codeinput{ch08_finding}{One prospect list, from the scan to the calls a month of finding work buys. From \texttt{code/chapters/ch08\_finding.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -67,6 +86,7 @@ print(Ledger(LEDGER).append('market', buyer='trades', side='inside'))"
 \item The price covers the estimate in days plus the review, and the operator can point to the ledger line that shows the cost of one unit.
 \item The first deliverable was paid for, and the buyer raised the next recurrence before the invoice was due.
 \item The gain did not have to be given away: among law firms that adopted AI, recorded billable time did not fall and solo and small firms gained more than 4 per cent over comparable non-adopters \sref{2026 Legal Trends Report}{Clio, 2026}; on four simulated legal-analysis tasks, GPT-4 cut time by 24.1, 32.1, 21.1 and 11.8 per cent while quality moved by 0.17, 0.24, 0.07 and minus 0.07 on a four-point scale \sref{Lawyering in the Age of Artificial Intelligence}{Choi, Monahan \& Schwarcz, 2024}. The first is the firm's own customer data, labelled observational; the second used law students.
+\item \texttt{python3 code/chapters/ch08\_finding.py} ends with both checks passed on the operator's own list: every row has its four fields, the band holds firms, and the fee leaves at least the floor an hour once the finding is paid. The count to watch is the band against the contacts a win takes --- on the worked list it is 3 against 8, which is a list to refill rather than a month to book.
 \end{itemize}
 
 The number to fix is the count of candidates that survive all four tests; a shortlist of three that produces one is normal.

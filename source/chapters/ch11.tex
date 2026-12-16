@@ -36,6 +36,20 @@ So the step is not “put the whole file in”. It is a \idx{research brief} wit
 
 \item \textbf{Assemble the corpus and list it.} One line per document: file, title, issuer, date, held or not held. Put the paths in the context, not the titles. A document not held as text may be cited and summarised and may not be quoted, because its words could not be checked against the record.
 
+\item \textbf{Read the list with the engine before the brief is run.} The corpus is a list, and the list is a document: one source per block, with its file, its title, its issuer, its date and whether the full text is held. The program runs the OCR engine over the list, holds every source to its four fields and its held flag, and prices what tracing the findings will cost the operator.
+
+\docinput{../examples/research/corpus.png}{A source list as it was assembled: one scanned page of four sources with the fields every source carries. It is a worked list; the sources are the book's own held sources and the dates are theirs.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch11\_sources.py
+\end{quote}
+
+\sampleinput{sources-run}{The whole pipeline on the list: the four sources, the three held as text, the one that may be cited and not quoted, and the trace time the brief costs.}
+
+Four sources come off the scan: three held as full text and one, Terminal-Bench, cited and not held, which is the paper whose 65 per cent disagrees with the Index's 77.3 in the reason box above --- a source whose words may be cited and may not be quoted, because its text could not be checked. The money model is the trace: five findings in a memo take 175 minutes to read and note by hand against 60 minutes to trace from a brief, and the writing, 120 minutes, does not shorten either way. That is 295 minutes a memo and 12.2 memos a 60-hour month by hand against 180 minutes and 20.0 memos with the brief, 10,983.05 against 18,000.00 at 900.00 a memo. The program also refuses a brief with no trace in it, because an untraced finding is not evidence.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} takes each labelled block as a source and starts a new one on a repeated file; \texttt{check} is the four fields, the held flag and the list that holds at least one full text; \texttt{money} is the minutes a memo takes two ways and the memos the month holds; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Set the schema and the cap.} The agent is given the question, the list and the schema, and nothing else. The shipped prompt forbids any source that is not in the material it was given, which is a rule in the prompt rather than a rule the check can enforce.
 
 \item \textbf{Run the research command.} From the repository root:
@@ -71,6 +85,9 @@ The place where the research for this book found the primary record plainly disa
 
 \vspace{2pt}
 \codeinput{recipes_research}{Research: every finding carries its source, and the gaps are listed. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{ch11_sources}{One source list, from the scan to the trace time a research brief costs. From \texttt{code/chapters/ch11\_sources.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -80,6 +97,7 @@ The place where the research for this book found the primary record plainly disa
 \item A sample of findings traces to the held text. Take five findings, or one in ten, and locate the sentence in the file. If one cannot be located, the finding is deleted before the deliverable is written. This is the test the code does not run, and it decides whether the brief is evidence.
 \item Every source string in the brief appears in the corpus that was supplied, and the question field matches the question asked. A source you did not supply is a failure even when the citation is real.
 \item The ledger carries the task lines, the passed flag, the number of steps and a cost within the cap.
+\item \texttt{python3 code/chapters/ch11\_sources.py} ends with both checks passed on the operator's own list: every source has its four fields and its held flag, at least one is held as full text, and the brief it prices shortens the memo while the trace stays with the operator.
 \end{itemize}
 
 The number to fix at this stage is the trace rate: of five sampled findings, five must be findable in a document the repository holds.

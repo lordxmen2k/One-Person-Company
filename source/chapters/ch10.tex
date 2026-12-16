@@ -36,6 +36,20 @@ This recipe is wrong when there is no scope to price, and wrong when the buyer i
 The evidence that this is a fixed cost is structural rather than measured, and the structure is in three places. The professional rules make the human responsible for supervising the agents (Chapter~\ref{ch:13}). The client relationship, the judgement, the provenance and the liability cannot be held by an agent (Chapter~\ref{ch:04}). And the mix of real AI use is mostly a person working with the tool: 57 per cent augmentation against 43 per cent automation in the one supplier's usage data that was retrieved. None of those makes the review longer or shorter; they make it the one cost that does not fall when the fleet grows.
 \end{reason}
 
+\item \textbf{Read the proposal with the engine before it is sent.} The proposal is this trade's own document: the build, the review, the revisions, the fee and the terms on one page. The program runs the OCR engine over it and holds the page to three rules the buyer will not check: that the review is a line of its own, that the days agree with the estimate in the scope (Chapter~\ref{ch:09}), and that the fee leaves at least 250.00 a day.
+
+\docinput{../examples/proposal/quote.png}{A fee proposal as it was sent: one scanned page of five labelled lines. It is a worked proposal; the client, the dates and the amounts are invented and are those of the Larkspur job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch10\_proposal.py
+\end{quote}
+
+\sampleinput{proposal-run}{The whole pipeline on the proposal: the five lines, the three rules, the day rate and the two prices the buyer would rather compare.}
+
+The page reads 2.0 days of build, 1.0 day of review, 1.0 day of revisions, 1,200.00 and 14 days' terms. 300.00 of the 1,200.00 is the review: a quarter of the fee, which is the named line this recipe asks for, and a fifth day unbilled drops the day rate to 240.00, under the floor the check holds it to. The line that answers the discount lives at the bottom: priced from the two days the build took, the same job at the same day rate is 600.00, which is 150.00 a day over the four days the job takes. That is the hours-priced proposal --- the one that sells the time the agent saved --- written in the operator's own numbers.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{field} and \texttt{number} read the labelled lines; \texttt{parse} collects the five figures and names any it could not find; \texttt{check} is the review line, the days against the scope and the floor; \texttt{money} is the day rate, the review's share and the price built from the build; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Add the liability and the revision allowance.} The risk list from the scope names what can go wrong; the price carries what the firm will be. Insurance does not close the gap cleanly, because most policies do not mention AI and cover is ambiguous and priced as such, so a risk that is written down and not covered is a risk the fee has to absorb. The revision allowance is the second judgement call.
 
 \begin{judgement}
@@ -58,6 +72,9 @@ The revision allowance is the operator's call and it turns on one thing: how tig
 \end{steps}
 
 \handover{the ledger rows for one completed job and the fee invoiced}{the realised fee per hour, the hours spent in review, the hours spent outside the deliverables, and the revision count against the allowance}
+
+\vspace{2pt}
+\codeinput{ch10_proposal}{One fee proposal, from the scan to the day rate it carries and the discount it refuses. From \texttt{code/chapters/ch10\_proposal.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -66,6 +83,7 @@ The revision allowance is the operator's call and it turns on one thing: how tig
 \item The proposal carried the review as its own line, in days, and the buyer accepted it.
 \item The realised rate is at or above the day rate the operator needs, measured from the ledger rather than from the invoice.
 \item The revisions stay inside the allowance. A job that needed more is a scope or a check that failed, not a price that should have been higher.
+\item \texttt{python3 code/chapters/ch10\_proposal.py} ends with \texttt{check} passed on the proposal as sent: the review is a line of its own, the days match the scope's estimate, and the fee clears the day floor. The last line it prints is the number to refuse: the same fee priced from the hours the build took.
 \end{itemize}
 
 The check the buyer reads is the evidence:

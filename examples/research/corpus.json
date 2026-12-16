@@ -1,0 +1,39 @@
+{
+  "scan": "examples/research/corpus.png",
+  "sources": [
+    {
+      "file": "census-2026",
+      "title": "Business Trends and Outlook Survey",
+      "issuer": "US Census Bureau",
+      "date": "2026",
+      "held": "yes"
+    },
+    {
+      "file": "clio-2026",
+      "title": "2026 Legal Trends Report",
+      "issuer": "Clio",
+      "date": "2026",
+      "held": "yes"
+    },
+    {
+      "file": "houzz-2026",
+      "title": "2026 State of AI in Construction",
+      "issuer": "Houzz",
+      "date": "2026",
+      "held": "yes"
+    },
+    {
+      "file": "terminal-2026",
+      "title": "Terminal-Bench",
+      "issuer": "Merrill et al.",
+      "date": "2026",
+      "held": "no"
+    }
+  ],
+  "held": 3,
+  "unheld": 1,
+  "minutes_alone": 295,
+  "minutes_brief": 180,
+  "memos_a_month": 20.0,
+  "problems": []
+}

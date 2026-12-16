@@ -1,0 +1,74 @@
+{
+  "scan": "examples/finding/prospects.png",
+  "rows": [
+    {
+      "firm": "Harlow Logistics",
+      "sector": "haulage",
+      "staff": 48,
+      "budget": 1200.0,
+      "fit": "warm"
+    },
+    {
+      "firm": "Severn Freight",
+      "sector": "haulage",
+      "staff": 120,
+      "budget": 900.0,
+      "fit": "cold"
+    },
+    {
+      "firm": "Larkin & Sons",
+      "sector": "building",
+      "staff": 14,
+      "budget": 1500.0,
+      "fit": "warm"
+    },
+    {
+      "firm": "Northgate Supply",
+      "sector": "retail",
+      "staff": 6,
+      "budget": 600.0,
+      "fit": "cold"
+    },
+    {
+      "firm": "Avonmouth Care",
+      "sector": "care",
+      "staff": 34,
+      "budget": 1100.0,
+      "fit": "warm"
+    },
+    {
+      "firm": "Harlow Building",
+      "sector": "building",
+      "staff": 2,
+      "budget": 400.0,
+      "fit": "cold"
+    }
+  ],
+  "band": [
+    {
+      "firm": "Harlow Logistics",
+      "sector": "haulage",
+      "staff": 48,
+      "budget": 1200.0,
+      "fit": "warm"
+    },
+    {
+      "firm": "Larkin & Sons",
+      "sector": "building",
+      "staff": 14,
+      "budget": 1500.0,
+      "fit": "warm"
+    },
+    {
+      "firm": "Avonmouth Care",
+      "sector": "care",
+      "staff": 34,
+      "budget": 1100.0,
+      "fit": "warm"
+    }
+  ],
+  "jobs_a_month": 3.0,
+  "revenue_a_month": 2700.0,
+  "per_hour": 90.0,
+  "problems": []
+}

@@ -12,7 +12,13 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))), "chapters"))
 
+from chapters import ch08_finding as finding
+from chapters import ch09_scoping as scoping
+from chapters import ch10_proposal as proposal
+from chapters import ch11_sources as sources
 from chapters import ch19_legal as legal
 
 OCR = """ASSURED SHORTHOLD TENANCY AGREEMENT
@@ -356,6 +362,248 @@ class TestTradesSchedule(unittest.TestCase):
         d = tr.parse(SCHEDULE)
         d["total"] = 1000.00
         self.assertTrue(any("covers" in p or "add to" in p for p in tr.check_schedule(d)))
+
+
+
+PROSPECTS = """PROSPECT LIST - January 2027
+
+FIRM SECTOR STAFF BUDGET FIT
+Harlow Logistics haulage 48 1200 warm
+Severn Freight haulage 120 900 cold
+Larkin & Sons building 14 1500 warm
+Northgate Supply retail 6 600 cold
+Avonmouth Care care 34 1100 warm
+Harlow Building building 2 400 cold
+"""
+
+
+class TestProspects(unittest.TestCase):
+    """The list becomes rows, the rows become a band, the band becomes a month."""
+
+    def test_the_rows_come_out_of_the_ocr_text(self):
+        d = finding.parse(PROSPECTS)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(len(d["rows"]), 6)
+        self.assertEqual(d["rows"][0], {"firm": "Harlow Logistics", "sector": "haulage",
+                                        "staff": 48, "budget": 1200.0, "fit": "warm"})
+
+    def test_a_firm_name_may_hold_spaces(self):
+        d = finding.parse(PROSPECTS)
+        self.assertEqual(d["rows"][4]["firm"], "Avonmouth Care")
+        self.assertEqual(d["rows"][5]["firm"], "Harlow Building")
+
+    def test_the_shipped_list_passes(self):
+        self.assertEqual(finding.check(finding.parse(PROSPECTS)), [])
+
+    def test_the_band_keeps_three_of_the_six(self):
+        d = finding.parse(PROSPECTS)
+        self.assertEqual([r["firm"] for r in d["rows"] if finding.in_band(r)],
+                         ["Harlow Logistics", "Larkin & Sons", "Avonmouth Care"])
+
+    def test_a_row_that_lost_its_fit_word_is_named(self):
+        d = finding.parse("Harlow Logistics haulage 48 1200\n")
+        self.assertEqual(d["rows"], [])
+        self.assertTrue(d["missing"])
+
+    def test_an_unknown_fit_word_fails(self):
+        d = finding.parse(PROSPECTS.replace("1200 warm", "1200 hold"))
+        self.assertTrue(any("no fit word" in p for p in finding.check(d)))
+
+    def test_a_list_with_no_firm_in_the_band_fails(self):
+        d = finding.parse(PROSPECTS)
+        for row in d["rows"]:
+            row["staff"], row["budget"] = 2, 400.0
+        self.assertTrue(any("no firm on the list is in the band" in p
+                            for p in finding.check(d)))
+
+    def test_the_month_pays_for_the_finding_hours(self):
+        m = finding.money(30.0, 8, 30, 6.0, 900.0, 45.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["finding"], 4.0)
+        self.assertEqual(m["jobs"], 3.0)
+        self.assertEqual(m["finding_hours"], 12.0)
+        self.assertEqual(round(m["revenue"], 2), 2700.00)
+        self.assertEqual(round(m["hour"], 2), 90.00)
+
+    def test_a_fee_under_the_floor_fails(self):
+        m = finding.money(30.0, 8, 30, 6.0, 300.0, 45.0)
+        self.assertEqual(round(m["hour"], 2), 30.00)
+        self.assertTrue(any("under the 45.00 floor" in p for p in m["problems"]))
+
+    def test_a_month_too_short_for_one_job_fails(self):
+        m = finding.money(5.0, 8, 30, 6.0, 900.0, 45.0)
+        self.assertTrue(any("does not fit" in p for p in m["problems"]))
+
+
+
+CLIENT_BRIEF = """CLIENT BRIEF - Larkspur & Co
+
+Received: 2 March 2027
+Due: 31 March 2027
+Staff: 9
+Drawing: 5
+Budget: GBP 1,200
+Asked: four questions at Friday's meeting
+"""
+
+
+class TestScoping(unittest.TestCase):
+    """One brief becomes the four fields and the day rate behind the estimate."""
+
+    def brief(self, text=CLIENT_BRIEF):
+        return scoping.parse(text)
+
+    def test_the_five_facts_come_out_of_the_labels(self):
+        b = self.brief()
+        self.assertEqual(b["missing"], [])
+        self.assertEqual(b["received"].isoformat(), "2027-03-02")
+        self.assertEqual(b["due"].isoformat(), "2027-03-31")
+        self.assertEqual(b["staff"], 9.0)
+        self.assertEqual(b["budget"], 1200.0)
+        self.assertEqual(b["asked"], "four questions at Friday's meeting")
+
+    def test_the_window_is_counted_in_working_days(self):
+        b = self.brief()
+        self.assertEqual(scoping.working_days(b["received"], b["due"]), 21)
+
+    def test_the_shipped_brief_passes(self):
+        self.assertEqual(scoping.check(self.brief()), [])
+
+    def test_a_deadline_the_days_do_not_fit_fails(self):
+        b = self.brief(CLIENT_BRIEF.replace("Due: 31 March 2027", "Due: 4 March 2027"))
+        self.assertTrue(any("does not fit" in p for p in scoping.check(b)))
+
+    def test_a_budget_under_the_floor_fails(self):
+        b = self.brief(CLIENT_BRIEF.replace("GBP 1,200", "GBP 800"))
+        self.assertTrue(any("under the 250.00 floor" in p for p in scoping.check(b)))
+
+    def test_a_missing_fact_is_named(self):
+        b = self.brief("Staff: 9\nDrawing: 5\n")
+        self.assertIn("budget", b["missing"])
+        self.assertIn("due", b["missing"])
+
+    def test_the_estimate_is_built_from_three_parts(self):
+        self.assertEqual(scoping.estimate(), 4.0)
+
+    def test_the_day_rate_and_the_day_over(self):
+        m = scoping.money(1200.0, 4.0, 6.0, 250.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["rate"], 2), 300.00)
+        self.assertEqual(round(m["hour"], 2), 50.00)
+        self.assertEqual(round(m["over"], 2), 240.00)
+        self.assertEqual(round(m["over_short"], 2), 10.00)
+
+
+FEE_QUOTE = """FEE PROPOSAL - Larkspur & Co
+
+Work: AI use policy, one page
+Build: 2 days
+Review: 1 day
+Revisions: 1 round, 1 day
+Fee: GBP 1,200
+Terms: 14 days from delivery
+"""
+
+
+class TestProposal(unittest.TestCase):
+    """One proposal becomes the day rate, the review's share and the refused discount."""
+
+    def quote(self, text=FEE_QUOTE):
+        d = proposal.parse(text)
+        d["days"] = d["build"] + d["review"] + d["revisions"]
+        return d
+
+    def test_the_five_figures_come_out_of_the_labels(self):
+        d = self.quote()
+        self.assertEqual(d["missing"], [])
+        self.assertEqual((d["build"], d["review"], d["revisions"]), (2.0, 1.0, 1.0))
+        self.assertEqual(d["fee"], 1200.0)
+        self.assertEqual(d["terms"], 14.0)
+        self.assertEqual(d["work"], "AI use policy, one page")
+
+    def test_the_shipped_proposal_passes(self):
+        self.assertEqual(proposal.check(self.quote()), [])
+
+    def test_days_that_disagree_with_the_scope_fail(self):
+        d = self.quote(FEE_QUOTE.replace("Revisions: 1 round, 1 day", "Revisions: 0 day"))
+        self.assertTrue(any("the scope states" in p for p in proposal.check(d)))
+
+    def test_an_unpriced_review_fails(self):
+        d = self.quote(FEE_QUOTE.replace("Review: 1 day", "Review: 0 day"))
+        self.assertTrue(any("review" in p for p in proposal.check(d)))
+
+    def test_a_fee_under_the_floor_fails(self):
+        d = self.quote(FEE_QUOTE.replace("GBP 1,200", "GBP 800"))
+        self.assertTrue(any("under the 250.00 floor" in p for p in proposal.check(d)))
+
+    def test_the_day_rate_the_review_share_and_the_build_price(self):
+        m = proposal.money(2.0, 1.0, 1.0, 1200.0, 6.0, 250.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["days"], 4.0)
+        self.assertEqual(round(m["rate"], 2), 300.00)
+        self.assertEqual(round(m["review_share"], 2), 0.25)
+        self.assertEqual(round(m["from_build"], 2), 600.00)
+        self.assertEqual(round(m["from_build_rate"], 2), 150.00)
+
+
+SOURCE_CORPUS = """SOURCE LIST - Larkspur & Co
+
+FILE: census-2026
+TITLE: Business Trends and Outlook Survey
+ISSUER: US Census Bureau
+DATE: 2026
+HELD: yes
+FILE: clio-2026
+TITLE: 2026 Legal Trends Report
+ISSUER: Clio
+DATE: 2026
+HELD: yes
+FILE: terminal-2026
+TITLE: Terminal-Bench
+ISSUER: Merrill et al.
+DATE: 2026
+HELD: no
+"""
+
+
+class TestSources(unittest.TestCase):
+    """One source list becomes the held and the unheld, and the trace a memo costs."""
+
+    def test_the_sources_come_out_of_the_labelled_blocks(self):
+        d = sources.parse(SOURCE_CORPUS)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(len(d["sources"]), 3)
+        self.assertEqual(d["sources"][0]["file"], "census-2026")
+        self.assertEqual(d["sources"][0]["issuer"], "US Census Bureau")
+        self.assertEqual(len(d["held"]), 2)
+        self.assertEqual([s["file"] for s in d["unheld"]], ["terminal-2026"])
+
+    def test_the_shipped_list_passes(self):
+        self.assertEqual(sources.check(sources.parse(SOURCE_CORPUS)), [])
+
+    def test_a_source_without_an_issuer_is_named(self):
+        d = sources.parse(SOURCE_CORPUS.replace("ISSUER: Clio", "ISSUER:"))
+        self.assertTrue(any("clio-2026 has no issuer" in p for p in sources.check(d)))
+
+    def test_a_list_that_holds_no_full_text_fails(self):
+        d = sources.parse(SOURCE_CORPUS.replace("HELD: yes", "HELD: no"))
+        self.assertTrue(any("held as full text" in p for p in sources.check(d)))
+
+    def test_the_minutes_a_memo_takes_two_ways(self):
+        m = sources.money(5, 35, 12, 120, 900.0, 60.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual((m["read"], m["trace"], m["write"]), (175, 60, 120))
+        self.assertEqual((m["alone"], m["brief"]), (295, 180))
+        self.assertEqual(round(m["memos_alone"], 1), 12.2)
+        self.assertEqual(round(m["revenue_brief"], 2), 18000.00)
+
+    def test_a_brief_with_no_trace_is_refused(self):
+        m = sources.money(5, 35, 0, 120, 900.0, 60.0)
+        self.assertTrue(any("no trace" in p for p in m["problems"]))
+
+    def test_a_brief_that_does_not_shorten_the_memo_fails(self):
+        m = sources.money(5, 5, 12, 120, 900.0, 60.0)
+        self.assertTrue(any("does not shorten" in p for p in m["problems"]))
 
 
 if __name__ == "__main__":

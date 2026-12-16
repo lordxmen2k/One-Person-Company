@@ -1,0 +1,14 @@
+$ python3 code/chapters/ch11_sources.py
+scan      examples/research/corpus.png → 4 sources on the list, tesseract
+corpus    3 held as text, 1 cited and not held: a finding on the second may be cited and not quoted
+check     sources passed — every source has a file, a title, an issuer and a date, and 3 are held as full text
+money     5 findings a memo, 12 minutes to trace one, 35 to read one by hand
+  minutes          alone  brief
+  read and note     175      0
+  trace               0     60
+  write             120    120
+  total             295    180
+  memos a month    12.2   20.0 at 60.0 hours
+  revenue a month 10,983.05 18,000.00 at 900.00 a memo
+check     money passed — the brief shortens the memo and the trace is still the operator's
+wrote     examples/research/corpus.json

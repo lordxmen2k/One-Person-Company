@@ -35,6 +35,10 @@ DOCS = [
     ("commerce", "order"),
     ("recruitment", "cv"),
     ("trades", "schedule"),
+    ("finding", "prospects"),
+    ("scoping", "brief"),
+    ("proposal", "quote"),
+    ("research", "corpus"),
 ]
 
 COLUMNS = [260, 1340, 1700, 1980]   # x of the columns of a " | " table
@@ -63,11 +67,10 @@ def draw(text):
                 w = d.textlength(cells[1], font=mono)
                 d.text((2330 - w, y), cells[1], font=mono, fill=INK)
             else:
-                for i, cell in enumerate(cells[:3]):
+                for i, cell in enumerate(cells[:-1]):
                     d.text((COLUMNS[i], y), cell, font=mono, fill=INK)
-                if len(cells) > 3:
-                    w = d.textlength(cells[-1], font=mono)
-                    d.text((2330 - w, y), cells[-1], font=mono, fill=INK)
+                w = d.textlength(cells[-1], font=mono)
+                d.text((2330 - w, y), cells[-1], font=mono, fill=INK)
             y += 72
             continue
         if line.isupper():

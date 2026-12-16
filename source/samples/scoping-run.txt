@@ -1,0 +1,9 @@
+$ python3 code/chapters/ch09_scoping.py
+scan      examples/scoping/brief.png → 8 lines of the brief, tesseract
+brief     Larkspur & Co, 9 staff, 5 drawing, budget 1,200.00
+          received 2 March 2027, due 31 March 2027: 21 working days
+scope     summary, 2 deliverables, 2 risks, 4.0 days (2.0 build, 1.0 review, 1.0 allowance)
+check     scope passed — five facts, a due date the days fit, and a day rate over the floor
+money     1,200.00 over 4.0 days: 300.00 a day, 50.00 an hour at 6.0 hours
+  a day over        1,200.00 over 5.0 days: 240.00, 10.00 under the floor
+wrote     examples/scoping/scope.json

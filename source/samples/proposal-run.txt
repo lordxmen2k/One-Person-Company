@@ -1,0 +1,9 @@
+$ python3 code/chapters/ch10_proposal.py
+scan      examples/proposal/quote.png → the proposal, tesseract
+quote     AI use policy, one page: build 2.0 days, review 1.0 day, revisions 1.0 day, fee 1200.00, terms 14 days
+check     proposal passed — the review is a priced line, the days match the scope, and the fee clears the floor
+money     1200.00 over 4.0 days: 300.00 a day, 50.00 an hour at 6.0 hours
+  the review's share  300.00 of 1,200.00, 25 per cent of the fee
+  a day over          1200.00 over 5.0 days: 240.00, under the 250.00 floor
+  priced from the build  600.00: 150.00 a day over the 4.0 the job takes
+wrote     examples/proposal/quote.json

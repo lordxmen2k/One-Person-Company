@@ -1,0 +1,16 @@
+{
+  "scan": "examples/proposal/quote.png",
+  "quote": {
+    "build": 2.0,
+    "review": 1.0,
+    "revisions": 1.0,
+    "fee": 1200.0,
+    "terms": 14.0,
+    "work": "AI use policy, one page",
+    "missing": [],
+    "days": 4.0
+  },
+  "day_rate": 300.0,
+  "review_share": 0.25,
+  "problems": []
+}

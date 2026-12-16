@@ -1,0 +1,21 @@
+{
+  "scan": "examples/scoping/brief.png",
+  "received": "2027-03-02",
+  "due": "2027-03-31",
+  "staff": 9.0,
+  "budget": 1200.0,
+  "scope": {
+    "summary": "A one-page AI use policy answering the four questions the staff asked.",
+    "deliverables": [
+      "one page AI use policy in the staff's words",
+      "one page record of the risks"
+    ],
+    "risks": [
+      "the policy could be read as legal advice, so it says it is not",
+      "the client may not accept agent-produced work"
+    ],
+    "estimate_days": 4.0
+  },
+  "day_rate": 300.0,
+  "problems": []
+}

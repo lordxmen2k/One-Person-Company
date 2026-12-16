@@ -29,6 +29,20 @@ The recipe is wrong when the client will not put the scope in writing. Then the 
 
 The words that matter are the client's: four questions asked at Friday's meeting, one page, before 31 March, GBP 1,200, nine people and five of them drawing. A brief rewritten in the operator's vocabulary is the first place a scope drifts from what the buyer thinks they bought.
 
+\item \textbf{Read the brief with the engine and write the four fields from it.} The brief arrives as a scan, and the first artifact of this trade is the scope built from the labels the engine finds in it. The program runs the OCR engine over the brief, reads the five facts it carries --- the day received, the day due, the staff, the drawing hands and the budget --- writes the four fields, and prices the estimate.
+
+\docinput{../examples/scoping/brief.png}{The brief as it arrived: one scanned page of labelled lines. It is a worked brief; the practice, the dates and the budget are invented and are the ones of the Larkspur job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch09\_scoping.py
+\end{quote}
+
+\sampleinput{scoping-run}{The whole pipeline on the brief: the labels, the working days between the brief and the renewal, the four fields at four days, and the rate a day over would leave.}
+
+The scan returns eight lines and the program reads five facts: 9 staff, 5 drawing, 1,200.00, and a window from 2 March 2027 to 31 March 2027, which is 21 working days. The estimate is built rather than guessed --- 2.0 days to build the policy, 1.0 day to review it, 1.0 day of revision allowance --- and the check refuses a scope whose days do not fit the calendar or whose budget leaves less than 250.00 a day. Then the arithmetic the judgement call below turns on: 1,200.00 over four days is 300.00 a day and 50.00 an hour at six hours, and a fifth day leaves 240.00 a day, 10.00 under the floor.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{field}, \texttt{day} and \texttt{number} read a labelled line; \texttt{working\_days} counts the weekdays to the deadline; \texttt{parse} collects the five facts and names any it could not find; \texttt{estimate} is the build, the review and the allowance; \texttt{check} is the facts, the calendar and the floor; \texttt{money} is the day rate and the day over; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Run the recipe on the brief.} One command, one call, and the file it writes:
 
 \begin{quote}\small\ttfamily
@@ -68,6 +82,9 @@ In a benchmark of long-horizon coding agents, every frontier agent saturated the
 
 \vspace{2pt}
 \codeinput{recipes_scope}{Scoping the engagement: the judgement call is the estimate, and the agent drafts the rest. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{ch09_scoping}{One client brief, from the scan to the four-field scope and the day rate it carries. From \texttt{code/chapters/ch09\_scoping.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -88,6 +105,7 @@ Claude stops when the work looks done. If it has nothing to run that tells it wh
 \item The client has signed and can state the acceptance check without looking it up.
 \item At delivery the days recorded in the ledger are at or under the estimate, and the review hours are inside that number rather than beside it.
 \item The count of requests outside the deliverables that were met without an amendment is zero, or the exceptions are written down as gifts.
+\item \texttt{python3 code/chapters/ch09\_scoping.py} ends with \texttt{check} passed on the brief as it arrived: the five facts are found, the days fit before the due date, and the fee leaves at least the floor a day, with the rate a day over printed beside it.
 \end{itemize}
 
 The number to watch is the revision count. Revisions that were outside the deliverables and inside the fee are the quiet cost of a scope written loosely, and they show up later as a realised rate below the day rate (Chapter~\ref{ch:10}): GBP 300 a day in the scope, GBP 240 a day if the fifth day is given away.

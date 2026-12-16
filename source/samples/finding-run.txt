@@ -1,0 +1,14 @@
+$ python3 code/chapters/ch08_finding.py
+scan      examples/finding/prospects.png → 6 rows of firms, tesseract
+band      3 of 6 in the band (staff 10 to 60, budget 800 or more)
+            Harlow Logistics   haulage    48 staff      1200
+            Larkin & Sons      building   14 staff      1500
+            Avonmouth Care     care       34 staff      1100
+check     list passed — every row has a sector, a staff count, a budget and a fit word, and the band holds firms
+outreach  8 contacts to win one at 30 minutes a contact: 4.0 hours, and the band holds 3 of them
+month     30.0 hours, a job takes 10.0 hours (4.0 finding, 6.0 delivering): 3.0 jobs
+  finding hours     12.0 of the 30.0
+  revenue a month    2,700.00 at 900.00 a job
+  per hour            90.00 across the month, floor 45.00
+check     price passed — the fee pays for finding the work as well as delivering it
+wrote     examples/finding/prospects.json

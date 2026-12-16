@@ -1,0 +1,99 @@
+\chapter{What the author would do differently}
+\label{ch:37}
+\recipelead{When the recipes are read and the firm is still arranged as it was, this is the short list of what the author would change, in the order it would be changed.}
+
+\begin{recipe}{The situation}
+This is the last recipe in the book, and the only one whose subject is the book itself. It is for the operator who has read the other thirty-six chapters and has not yet changed anything --- or has changed some of it and wants the order for the rest. It is written in the same five parts as every other recipe because it is the same kind of object: a procedure with a test and a failure. The list is the author's own and it is short on purpose. Every item rests on a finding an earlier chapter has used; none is new evidence, and the chapter that implements each is named beside it.
+
+\begin{reason}
+A book that printed only the first four parts would be an advertisement. The fifth part exists because the recipes work inside a population whose odds are known. In 2023 the European Union counted 21,479,915 enterprises with no employees, 64.5 per cent of the 33,311,582 in its business economy; 78.9 per cent of a birth cohort was still active after one year and 64.44 per cent after two \sref{Business demography by size class and NACE Rev. 2 activity (dataset bd size)}{Eurostat, 2026}. Nothing found here says agents change those odds. The limit: these are no-employee firms, mostly without agents, and no count of one-person agent-run firms exists to compare them with.
+\end{reason}
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The repository, one working ledger, and the chapters named in the table below. This is the one recipe that needs the rest of the book open.
+\item One deliverable from the past month, with the check that accepted it if one exists.
+\item The current terms of business, the last three proposals, and the wording used to describe the agent's part in the work.
+\item The insurance schedule, and the exclusion page that does not mention AI.
+\item A named person who is not the operator, and a way to reach them: item 6 needs a name, and it is not the operator's.
+\item An afternoon, about three hours.
+\end{itemize}
+\end{recipe}
+
+\begin{recipe}{How to execute}
+The eight changes are in the table, with the chapter that gives each its procedure. The order runs from the cheapest change to the one that costs a relationship; an afternoon is better spent on these than on another tool.
+
+\begin{tabularx}{\linewidth}{@{}p{0.3in}>{\RaggedRight\arraybackslash}X>{\RaggedRight\arraybackslash}p{0.85in}@{}}
+\toprule
+\textbf{No.} & \textbf{What to change} & \textbf{Chapter} \\
+\midrule
+1 & Write the check before the work, and keep it & \ref{ch:11}, \ref{ch:12} \\
+2 & Keep the ledger from the first day: provenance and cost in one file & \ref{ch:03}, \ref{ch:13} \\
+3 & Start with the smallest model and the simplest loop & \ref{ch:02}, \ref{ch:17} \\
+4 & Measure the edge with a probe, not a time horizon & \ref{ch:34} \\
+5 & Price the judgement, not the hours & \ref{ch:09} \\
+6 & Write the continuity file now & \ref{ch:35} \\
+7 & Refuse the work that needs an insurance pool or a licensed sign-off & \ref{ch:05}, \ref{ch:32} \\
+8 & Disclose the agent's part in writing & \ref{ch:13}, \ref{ch:33} \\
+\bottomrule
+\end{tabularx}
+
+\begin{steps}
+\item \textbf{Write the check before the work, and keep it.} (20 minutes.) The unit of delegation is a written specification and a check that returns pass or fail, enforced where the work is done rather than asked for in the prompt. The evidence is the check that comes from outside the model: an agent that wrote its own test suite, ran it and revised against the result reached 91 per cent pass@1 on HumanEval against 80 per cent for the GPT-4 of its day \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}. The change: the next task gets its check written in the same file as its acceptance criterion, before the prompt is sent, and the verdict goes in the ledger.
+
+\item \textbf{Keep the ledger from the first day, because provenance and cost are one file.} (20 minutes.) The ledger line records what ran, on what input, with what verdict and at what cost; \texttt{ledger\_entries} and \texttt{cost\_of} in \texttt{recipes.py}, in the repository, read the same file. Keep the ledger from before the first invoice, and the provenance question and the invoice question have one answer. The change: append a line dated today that says the ledger opens here, and accept that the month behind it is gone.
+
+\item \textbf{Start with the smallest model and the simplest loop.} (20 minutes.) The measured result on adding agents runs from +80.8 per cent to -70.0 per cent across 260 configurations, and above 45 per cent single-agent accuracy the extra agents returned less than they cost \sref{Towards a Science of Scaling Agent Systems}{Kim et al., 2026}. The provider guidance says the same in one sentence, and Chapter~\ref{ch:02} costs it. The change: the next task runs on the smallest model and the simplest loop that passes its check; a fleet is hired only against the twenty-task comparison of Chapter~\ref{ch:36}.
+
+\item \textbf{Measure the edge with a probe rather than trusting a time horizon.} (20 minutes.) The metric that reports how much work an agent can finish unaided carries its own warning from its author: a 50 per cent time horizon is not the length of time an AI can work independently but the serial human labour replaced at a 50 per cent success rate, and reliability-critical tasks need 98 per cent or more to be worth automating \sref{Clarifying limitations of time horizon}{Kwa, 2026}. A time horizon is not a decision; a probe\idx{probe} is. The change: take one task already delivered, run the probe of Chapter~\ref{ch:34} on it, and write the score and the date beside the task.
+
+\item \textbf{Price the judgement and not the hours.} (25 minutes.) Clio's 2026 operating data shows that among firms which adopted AI, recorded billable time did not fall, with utilisation 1.3 percentage points higher among adopters than comparable non-adopters \sref{2026 Legal Trends Report}{Clio, 2026}. The report's own summary is blunt: \enquote{Solo and small firms saw the biggest utilization gains, both up more than 4\% over non-adopters.} The report labels the firm-level analysis observational, and it is one vendor's customer base. The change: the next proposal states a fee against the checks, the judgement and the acceptance, and the ledger's cost per task is the floor under it, not the estimate of it (Chapter~\ref{ch:09}).
+
+\item \textbf{Write the continuity file now.} (20 minutes.) The single point of failure of Chapter~\ref{ch:35} is structural rather than measured: in a firm of one, the owner is the only reviewer, the only seller and the only person who can be ill, and no dataset prices that. The change: a continuity file\idx{continuity file} of one page that names the access, the ledger, the clients, the work in progress and the decisions only the owner can make, dated, with the name and number of the person who holds a copy.
+
+\item \textbf{Refuse the work that needs an insurance pool or a licensed sign-off.} (30 minutes.) Every professional body says the licensed human remains responsible for the output, must verify it and must supervise the agents set to work, and Formal Opinion 512 is the clearest statement of it \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. In a firm of one that human is the owner. Chapter~\ref{ch:32} reports the insurance side: most policies do not mention AI, so cover is ambiguous and priced as such. The change: a refusal list\idx{refusal list} of the work the firm will not take, one reason against each line, kept beside the proposal template.
+
+\item \textbf{Disclose the agent's part in writing.} (20 minutes.) The operator is a deployer under the AI Act, which applies from 2 August 2026; a deployer that publishes text with the purpose of informing the public on matters of public interest must disclose that the text was artificially generated or manipulated, and human oversight must be assigned to natural persons with the competence, training and authority to give it \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2026}. The disclosure duty is narrower than the sentence a careful client wants, so write the wider sentence and use it everywhere. The wider claim is also where the fine lands: the FTC's order against DoNotPay required \$193,000 and barred representations that the product operates like a human lawyer \sref{In the Matter of DoNotPay, Inc., Decision and Order}{FTC, 2025}. The order is a consent order and the company was venture-backed rather than a firm of one; the claim, not the AI, was the violation. The change: a disclosure sentence\idx{disclosure} written once and repeated in the proposal, the deliverable and the terms.
+\end{steps}
+
+In order, the eight take about three hours. If the afternoon is shorter, do item 2, then item 1, then item 6: the ledger, the check and the continuity file are the three the others depend on.
+
+\handover{the eight changes, the chapter that implements each, and one afternoon}{a dated list with the one item still undone named at the top}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Eight tests, one per change; each is a thing to look at rather than a thing to believe.
+
+\begin{itemize}
+\item (1) The next task has a check written before the prompt, and its verdict is in the ledger with a date.
+\item (2) The ledger has a line dated today, a line for every run of the past month, and \texttt{cost\_of} on the day's entries returns a number.
+\item (3) The next task ran on the smallest model and the simplest loop that passes its check, and no fleet exists without the comparison of Chapter~\ref{ch:36}.
+\item (4) One task carries a probe result with a date, and a decision was made on it.
+\item (5) The last proposal prices the checks and the judgement, and says how many checks it prices.
+\item (6) The continuity file exists, is dated, and someone other than the operator has read it and can say where the access is kept.
+\item (7) The refusal list has a line in it with a reason, and a proposal that was declined against it.
+\item (8) The disclosure sentence appears in the last deliverable, in the terms, and --- where the published text is of the kind the Act describes --- in the published text.
+\end{itemize}
+
+Two numbers to carry from the rest of the book: the review share of Chapter~\ref{ch:12}, and the ledger's cost per task from Chapter~\ref{ch:03}. If both are written down the list has been applied; if either is a guess, the item that produces it was skipped.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The list is read and not applied.} The symptom is that the operator can recite all eight and no file has changed: the ledger is where it was, the next task has no check. What it costs: the book becomes the advertisement the reason box warned about. The correction: run the afternoon from the ledger, the cheapest of the eight and the one that dates the rest.
+
+\textbf{The check is written after the work.} The symptom is a check that has never failed, because it was written to approve what the draft does. What it costs: the check certifies the mistake, and confidence in it rises. The correction: write the next check before the prompt, and keep one check the agent never sees; a suite the agent can read is a target, not a test (Chapter~\ref{ch:12}).
+
+\textbf{The continuity file is written and never tried.} The symptom is a page nobody has read, carrying a password that has since changed. What it costs: on the day the owner is ill the firm stops, which is the exposure of Chapter~\ref{ch:35}. The correction: the named person opens it and follows it once now, while the owner is watching, and the date of the test goes at the foot of the page.
+
+\textbf{The disclosure is in the proposal and not in the deliverable.} The symptom is a client who learns the agent's part from someone else's account of the work. What it costs: the relationship, and sometimes more, because the claim rather than the AI is what the regulator reaches: the FTC's order against DoNotPay required \$193,000 for advertising that the product operated like a human lawyer \sref{In the Matter of DoNotPay, Inc., Decision and Order}{FTC, 2025}:
+
+\begin{heldquote}{FTC, 2025}
+Respondent must pay to the Commission one-hundred-ninety-three-thousand dollars (\$193,000.00)
+\end{heldquote}
+
+The correction: one sentence, repeated in the three places of item 8.
+
+\textbf{The refusal is not written down, and the work comes back as a favour.} The symptom is a request for the licensed or the insured work, framed as an exception. What it costs: the licence or the insurance pool the arrangement cannot carry. The correction: the refusal list beside the proposal template, and each such request answered from it in writing.
+\end{recipe}
+

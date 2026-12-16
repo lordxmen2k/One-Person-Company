@@ -1,0 +1,80 @@
+{
+ "agentkit_client": {
+  "module": "agentkit.py",
+  "symbol": "Client",
+  "sha256": "3df370ede70a07cb04f2f651df7c2a0e153671cb3b475e04d55ed3e8258c3b32",
+  "lines": 83
+ },
+ "agentkit_ledger": {
+  "module": "agentkit.py",
+  "symbol": "Ledger",
+  "sha256": "82dc9428f35553384c07bbe1d478b25947dade288fda924ce7f62ee6646ef005",
+  "lines": 30
+ },
+ "agentkit_run_task": {
+  "module": "agentkit.py",
+  "symbol": "run_task",
+  "sha256": "69b962a03c74329c8f68b49ba77243ed17b7d001696a9794794426406563a81c",
+  "lines": 71
+ },
+ "agentkit_task": {
+  "module": "agentkit.py",
+  "symbol": "Task",
+  "sha256": "0eea9609bac9b7828ef5f3c4b6e5e88bfd842ca7f26ebecb01a93301513c4b01",
+  "lines": 23
+ },
+ "config": {
+  "module": "config.py",
+  "symbol": null,
+  "sha256": "ebb803c915b28df094076dbec1fe9e8dd6469747d7a7bfe7158dc59481af443b",
+  "lines": 54
+ },
+ "recipes_client": {
+  "module": "recipes.py",
+  "symbol": "make_client",
+  "sha256": "8796f976987c4881ed8442596dd06953397de9c6a5311a173a472dd22c3c1d08",
+  "lines": 8
+ },
+ "recipes_cost": {
+  "module": "recipes.py",
+  "symbol": "cost_of",
+  "sha256": "765eb3d048520e43cfdfb8c099dab63ecfd138a042e3f9c30042031de48f8993",
+  "lines": 6
+ },
+ "recipes_ledger": {
+  "module": "recipes.py",
+  "symbol": "ledger_entries",
+  "sha256": "1339f43f213a6b616f2560a746bc90d9e1bddc289a070662b3335a9922f83ddf",
+  "lines": 6
+ },
+ "recipes_produce": {
+  "module": "recipes.py",
+  "symbol": "produce",
+  "sha256": "fa1764ad128a7f38c1ff71332b7e11af31104f1d60fe4a152cbc39e7764bebd2",
+  "lines": 24
+ },
+ "recipes_provenance": {
+  "module": "recipes.py",
+  "symbol": "provenance",
+  "sha256": "1fd527f6ec8b8c286359ccc48820ca1746ef979ce1c466b2ef2eb9f774af32d0",
+  "lines": 28
+ },
+ "recipes_research": {
+  "module": "recipes.py",
+  "symbol": "research_brief",
+  "sha256": "fc6f2ed63854d0aced54c0000e3cbea2e2499f3a162fb6954eaee21754d1572c",
+  "lines": 21
+ },
+ "recipes_review": {
+  "module": "recipes.py",
+  "symbol": "review",
+  "sha256": "45c4c72ec949de388a98c7ae9598ffb2b06109bb7f7ec2108587228e4bdaee2b",
+  "lines": 21
+ },
+ "recipes_scope": {
+  "module": "recipes.py",
+  "symbol": "scope_engagement",
+  "sha256": "b1fda850d4792b381df615b048a44c0a62cd3ecf00232fbf18544b0323514286",
+  "lines": 21
+ }
+}

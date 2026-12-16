@@ -44,7 +44,9 @@ OpenAI).
 2 This alternative suggestion is a nonstarter because the News cases and the DMCA cases are 
 already pending in the Southern District of New York and thus lack the multidistrict character 
 required by 28 U.S.C. § 1407(a).  
-Case MDL No. 3143   Document 85   Filed 04/03/25   Page 1 of 5\n\n- 2 - 
+Case MDL No. 3143   Document 85   Filed 04/03/25   Page 1 of 5
+
+- 2 - 
  
 efficient conduct of this litigation.  These actions share factual questions arising  from allegations 
 that OpenAI and Microsoft used copyrighted works, without consent or compensation, to train 
@@ -90,7 +92,9 @@ connections drawn from the training data.
  
 4 According to the parties, defendants have already produced petabytes of data from their training 
 sets. 
-Case MDL No. 3143   Document 85   Filed 04/03/25   Page 2 of 5\n\n- 3 - 
+Case MDL No. 3143   Document 85   Filed 04/03/25   Page 2 of 5
+
+- 3 - 
  
 and discovery relating to defendants’ training of their LLMs.5  It is not uncommon for transferee 
 courts to establish separate tracks for actions involving differing claims that allow the actions to 
@@ -136,7 +140,9 @@ create an individual right to centralizati on that may be waived but instead ves
  
 5 Even the most unique of these actions—the Millette YouTube action—will share common factual 
 questions and significant discovery regarding the training of defendants’ LLMs. 
-Case MDL No. 3143   Document 85   Filed 04/03/25   Page 3 of 5\n\n- 4 - 
+Case MDL No. 3143   Document 85   Filed 04/03/25   Page 3 of 5
+
+- 4 - 
  
 power to manage the federal docket by centralizing cases that is unfettered by private 
 agreements.”). 
@@ -166,7 +172,9 @@ pretrial proceedings.
      Nathaniel M. Gorton    Matthew F. Kennelly   
      Roger T. Benitez   Dale A. Kimball  
      Madeline Cox Arleo
-Case MDL No. 3143   Document 85   Filed 04/03/25   Page 4 of 5\n\nIN RE: OPENAI, INC., COPYRIGHT  
+Case MDL No. 3143   Document 85   Filed 04/03/25   Page 4 of 5
+
+IN RE: OPENAI, INC., COPYRIGHT  
 INFRINGEMENT LITIGATION    MDL No. 3143 
  
  

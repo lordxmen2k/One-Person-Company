@@ -39,7 +39,9 @@ ber of added lines of code or number of tasks completed [15; 16; 17]. However, A
 affect these outcomes without productivity actually increasing—for example, code can be more ver-
 bose but functionally equivalent, and tasks can be broken up into multiple smaller tasks without the
 total amount of work changing—making it challenging to interpret these results.
-*Equal contribution. Correspondence to {nate, joel }@metr.org\n\nFigure 1: Experts and study participants (experienced open-source contributors) substantially over-
+*Equal contribution. Correspondence to {nate, joel }@metr.org
+
+Figure 1: Experts and study participants (experienced open-source contributors) substantially over-
 estimate how much AI assistance will speed up developers—tasks take 19% more time when study
 participants can use AI tools like Cursor Pro. See Appendix D for detail on speedup percentage and
 confidence interval methodology.
@@ -75,7 +77,9 @@ Appendix C discusses each factor in detail. While we can’t completely rule out
 unrelated to productivity (e.g., more verbose but functionally equivalent code)
 2While 93% of developers have previously used LLMs, only 44% have prior experience using the Cursor
 IDE.
-2\n\nimental artifacts, the slowdown effect appears broadly robust across a wide range of experimental
+2
+
+imental artifacts, the slowdown effect appears broadly robust across a wide range of experimental
 design decisions.
 That said, many of the factors we find evidence for contributing to slowdown are specific to the
 setting we study—these results do not imply that current AI systems are not useful in many realistic,
@@ -124,7 +128,9 @@ productivity increases in non-software domains [22; 23].
 Understanding AI’s economic impact Finally, some literature tries to predict how AI capability
 advances might a) affect the rate of AI progress (e.g. if AI systems can substitute for human AI
 3See Appendix F for a primer on open-source development terminology.
-3\n\nFigure 2: Our experimental design. Tasks (referred to as issues) are defined before treatment as-
+3
+
+Figure 2: Our experimental design. Tasks (referred to as issues) are defined before treatment as-
 signment, screen recordings let us verify compliance (and provide a rich source of data for analysis),
 and forecasts from experts and developers help us measure the gap between expectations and ob-
 served results.
@@ -159,7 +165,9 @@ quality bars for code contributions. For example, one set of repository contribu
 cludes: “Phew. While the above may be a lot to remember [..] the motivation for enforcing process
 is to ensure that all code contributions meet a certain quality threshold. ”Section G.7 details further
 statistics about individual developers and repositories.
-4\n\nFigure 3: Real issues completed during the study from the stdlibjs and mito repositories
+4
+
+Figure 3: Real issues completed during the study from the stdlibjs and mito repositories
 2.2 Experimental Design
 Each developer provides a list of real issues in their repository to work on as part of this study.
 Issues are typically bug reports, feature requests, or work items used to coordinate development.
@@ -186,7 +194,9 @@ sion/exclusion of these issues in Section C.3.4, and we include these issues for
 6AI-based tab autocomplete is disallowed in the AI-disallowed condition if it uses LLMs (e.g. GitHub
 Copilot) but allowed otherwise. Search engines, which sometimes use AI under the hood, remain allowed in
 the AI-disallowed condition.
-5\n\nand merge their completed PR into the repository 7. As the repositories included in the study have
+5
+
+and merge their completed PR into the repository 7. As the repositories included in the study have
 very high quality and review standards, merged PRs rarely contain mistakes or flaws. Finally, they
 self-report how long they spend working on each issue before and after PR review.
 See Section G.2 for the full written instructions given to developers before they start working.
@@ -235,7 +245,9 @@ issue difficulty to reduce noise in our estimate. We also use adapted versions o
 this may affect results.
 8This is a mild abuse of language, because speedup and slowdown refer to rates, while the quantity we
 actually estimate and report is the percentage change in time from AI.
-6\n\nexamining how performance varies in different subsets of the data (to efficiently account for any
+6
+
+examining how performance varies in different subsets of the data (to efficiently account for any
 post-randomization issue difficulty imbalances that may be more pronounced within subsets). See
 Appendix D for details of the regression approach used.
 2.4 Supplementary Data Collection
@@ -288,7 +300,9 @@ E[T | AI=1] .
 10Approximately one-third of forecasters are offered a maximum of $100 rather than $50.
 11Taking a maximum with 0 makes our scoring rule improper [37]—their reward is not necessarily maxi-
 mized at their true belief. We use this scoring rule for simplicity and clarity.
-7\n\nFigure 4: Left: Raw average forecasted implementation times. Right: Raw average observed im-
+7
+
+Figure 4: Left: Raw average forecasted implementation times. Right: Raw average observed im-
 plementation times. The ratio of observed implementation times gives a more extreme slowdown
 estimate than regression-based estimates (Section D.1) because AI-allowed issues are forecasted
 (importantly, before treatment assignment) by developers to take slightly longer, which the regres-
@@ -317,7 +331,9 @@ Developer Forecasts and Post hoc Estimates Before developers complete each issue
 cast how long they expect them to take with and without AI assistance. On average, they forecast
 speedup of 24%. Interestingly, after the experiment they post-hoc estimate that they were sped-up
 by 20% when using AI is allowed—after they used AI assistance, they estimate similar speedup as
-8\n\nFigure 5: Empirical cumulative distribution functions of observed implementation times. Percentile
+8
+
+Figure 5: Empirical cumulative distribution functions of observed implementation times. Percentile
 ordering is calculated separately for each treatment group.
 before, despite the fact that they are in fact slowed down by 19% (Figure 1). Figure 4 displays the
 raw average forecasted and observed implementation times12.
@@ -347,7 +363,9 @@ Section D.1. This is true because AI-allowed issues ended up being slightly more
 issues after randomization, as measured by the forecasted AI-disallowed times (not statistically significant; see
 Table 4). Our regression accounts for this, while this simple ratio estimator does not. See Figure 13 for results
 implied by alternative estimators.
-9\n\nFigure 6: On the subset of labeled screen recordings, when AI is allowed, developers spend less
+9
+
+Figure 6: On the subset of labeled screen recordings, when AI is allowed, developers spend less
 time actively coding and searching for/reading information, and instead spend time prompting AI,
 waiting on and reviewing AI outputs, and idle. Figure 18 shows the absolute (average) minutes spent
 in each category, and Figure 20 presents these results broken down into 27 fine-grained categories.
@@ -378,7 +396,9 @@ with. This observed slowdown serves as some evidence that AI capabilities in the
 than results on commonly used benchmarks may suggest.
 Furthermore, we show that both experts and developers drastically overestimate the usefulness of AI
 on developer productivity, even after they have spent many hours using the tools. This underscores
-10\n\nFactors likely to contribute to slowdown
+10
+
+Factors likely to contribute to slowdown
 Factor Type Relevant Observations
 Over-optimism about AI usefulness
 (C.1.1)
@@ -440,7 +460,9 @@ Table 1: Summary of factors that may a priori explain or contribute to slowdown,
 state of evidence for or against their impact on the slowdown effect. /userare factors that raise human
 performance, ♂robotare factors that limit AI performance,/flaskare experimental artifacts that may bias/-
 confound results, and /h⌢urglass-halfare factors that directly contribute to productivity losses.
-11\n\nthe importance of conducting field experiments with robust outcome measures, compared to relying
+11
+
+the importance of conducting field experiments with robust outcome measures, compared to relying
 solely on expert forecasts or developer surveys.
 4.1 Key Caveats
 Setting-specific factors We caution readers against overgeneralizing on the basis of our results.
@@ -480,7 +502,9 @@ Abele, Kit Harris, Kris Chari, Kyle Scott, Rebecca Baron, and Rae She.
 The authors thank Stephanie He for graphic design contributions.
 The authors especially thank Aron Lajko, Chris Painter, Jasmine Dhaliwal, and Steve Newman for
 close review, feedback, and support throughout the project.
-12\n\nReferences
+12
+
+References
 [1] Nestor Maslej, Loredana Fattorini, Raymond Perrault, Yolanda Gil, Vanessa Parli, Njenga Kar-
 iuki, Emily Capstick, Anka Reuel, Erik Brynjolfsson, John Etchemendy, Katrina Ligett, Terah
 Lyons, James Manyika, Juan Carlos Niebles, Yoav Shoham, Russell Wald, Tobi Walsh, Armin
@@ -530,7 +554,9 @@ productivity: Evidence from github copilot, 2023. URL https://arxiv.org/abs/2302
 Nan Zhang, Ben Ferrari-Church, and Satish Chandra. How much does ai impact development
 speed? an enterprise-based randomized controlled trial, 2024. URL https://arxiv.org/
 abs/2410.12944.
-13\n\n[12] Inioluwa Deborah Raji, Emily M. Bender, Amandalynne Paullada, Emily Denton, and Alex
+13
+
+[12] Inioluwa Deborah Raji, Emily M. Bender, Amandalynne Paullada, Emily Denton, and Alex
 Hanna. AI and the everything in the whole wide world benchmark. CoRR, abs/2111.15366,
 2021. URL https://arxiv.org/abs/2111.15366.
 [13] Stella Biderman, Hailey Schoelkopf, Lintang Sutawika, Leo Gao, Jonathan Tow, Baber Ab-
@@ -580,7 +606,9 @@ report, Anthropic, 2024. URL https://cdn.sanity.io/files/4zrzovbb/website/
 scale biological attacks. Research report, RAND Corporation, Santa Monica,
 2024. URL https://www.rand.org/content/dam/rand/pubs/research_reports/
 RRA2900/RRA2977-2/RAND_RRA2977-2.pdf.
-14\n\n[27] Aaron Grattafiori et al. The llama 3 herd of models, 2024. URL https://arxiv.org/abs/
+14
+
+[27] Aaron Grattafiori et al. The llama 3 herd of models, 2024. URL https://arxiv.org/abs/
 2407.21783.
 [28] Tejal Patwardhan, Kevin Liu, Todor Markov, Neil Chowdhury, Dillon Leet, Natalie
 Cone, Caitlin Maltbie, Joost Huizinga, Carroll Wainwright, Shawn (Froggi) Jackson,
@@ -629,10 +657,14 @@ org/abs/2408.03314.
 [41] Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha
 Chowdhery, and Denny Zhou. Self-consistency improves chain of thought reasoning in lan-
 guage models, 2023. URL https://arxiv.org/abs/2203.11171.
-15\n\n[42] Stack Overflow. 2024 developer survey: Technology - integrated development en-
+15
+
+[42] Stack Overflow. 2024 developer survey: Technology - integrated development en-
 vironment, 2024. URL https://survey.stackoverflow.co/2024/technology#
 1-integrated-development-environment . Accessed: June 26, 2025.
-16\n\nA Author contributions
+16
+
+A Author contributions
 Joel Becker and Nate Rush designed, implemented, and led the project.
 Beth Barnes gave feedback and guidance on the project.
 David Rein contributed substantially to the writing and framing of the results.
@@ -688,7 +720,9 @@ Table 3: Overview of key studies measuring the impact of AI tools on software de
 tivity. Paradis et al. [11] does not report the model(s) used internally.
 Literature Comparison Table 3 compares relevant studies that measure the impact of AI tools on
 software developer productivity, along key dimensions that distinguish our results from prior work.
-17\n\nFigure 7: Developers are slowed down more on issues where they self-report having significant
+17
+
+Figure 7: Developers are slowed down more on issues where they self-report having significant
 prior task exposure, and on issues where they self-report having low external resource needs (e.g.
 documentation, reference materials). We only collected this data for the latter half of issues com-
 pleted in the study—this is why we have a smaller number of issues for our baseline slowdown
@@ -723,7 +757,9 @@ exposure, and ratings higher than 3 to imply high prior task exposure (we select
 achieve roughly balanced ratings).
 Figure 7 gives moderate evidence that developers are slowed down more on on issues where they
 have high prior task exposure.
-18\n\nDevelopers also rate (before issues are randomized and completed) “External Resource Needs” from
+18
+
+Developers also rate (before issues are randomized and completed) “External Resource Needs” from
 1 - 3, where 1 means “I need extensive documentation / reference material / googling to complete this
 task” and 3 means “I could complete this task entirely from memory and experience.” We consider
 ratings of less than or equal to 2 to mean they have low external resource needs, and ratings higher
@@ -773,7 +809,9 @@ developer notes that he “wasted at least an hour first trying to [solve a spec
 before eventually reverting all code changes and just implementing it without AI assistance.
 13We were not able to collect this data from 3 developers who used their own pre-existing Cursor Pro sub-
 scriptions, so this statistic excludes them.
-19\n\nFigure 8: Developers who report that they were experimenting with AI or using AI as much as
+19
+
+Figure 8: Developers who report that they were experimenting with AI or using AI as much as
 possible see greater slowdown than developers who report using AI as they normally would. See
 Section D.3 for details on how we estimate heterogeneous treatment effects.
 Developers further note that even when they accept AI generations, they spend a significant amount
@@ -808,7 +846,9 @@ Developers were instructed to use AI to whatever degree they thought would make 
 ductive. After the study’s conclusion, we ask developers which best describes their AI usage: “using
 AI as normal”, “experimenting with AI” or “using as much AI as possible.” Figure 8 doesn’t show
 a clear effect when estimating speedup broken down by these labels.
-20\n\nFigure 9: Speedup on issues broken down by whether the developer completing the issue reports
+20
+
+Figure 9: Speedup on issues broken down by whether the developer completing the issue reports
 scope creep when using AI. See Section D.3 for details on how we estimate heterogeneous treatment
 effects.
 However, qualitatively, several developers reported that their participation in the experiment some-
@@ -845,7 +885,9 @@ see that developers who report scope creep on AI-allowed issues are actually slo
 developers who don’t report experiencing scope creep. This is evidence against the hypothesis that
 slowdown is caused by developers increasing the scope of AI-allowed issues, however, it relies on
 developer self-reports of scope creep, which may be unreliable or subjective.
-21\n\nQualitatively, some developers self-report that AI does not change their implementations. One de-
+21
+
+Qualitatively, some developers self-report that AI does not change their implementations. One de-
 veloper notes that due to his experience and knowing how changes should be made, “the scope is
 not variable. ” Another developer notes that AI would not change his approach to an issue, as “AI
 was much more suggestable than I was. ”
@@ -892,7 +934,9 @@ and 15 for AI-disallowed and AI-allowed issues respectively).
 However, qualitatively, AI-allowed PRs do not appear to be of lower quality. Because developers
 have typically spent many years contributing to their respective repositories, they anticipate the high
 quality PR review standards; 100% of developers report that they “only submit high quality PRs”.
-22\n\nFigure 10: We evaluate speedup on various subsets of developers’ prior experience with GitHub
+22
+
+Figure 10: We evaluate speedup on various subsets of developers’ prior experience with GitHub
 Copilot, Cursor, and web LLMs (e.g. ChatGPT). Developers with prior Cursor experience (who
 use Cursor in the study) are slowed down similarly to developers without prior Cursor experience,
 and we see no difference between developers with/without Copilot or web LLM experience. See
@@ -916,7 +960,9 @@ that slowdown is caused by our developers lacking basic skills in AI tool use th
 in a short period of time.
 To more directly assess the impact of learning effects and AI tool use skill on productivity, we
 estimate speedup on issues bucketed by the number of hours of Cursor experience the developer had
-23\n\nFigure 12: Speedup on issues where developers have varying hours of experience using Cursor
+23
+
+Figure 12: Speedup on issues where developers have varying hours of experience using Cursor
 (including prior Cursor experience, plus their usage during the study period). We don’t see large
 differences across the first 50 hours that developers use Cursor, but past 50 hours we observe pos-
 itive speedup. However, we are underpowered to draw strong conclusions from this analysis. See
@@ -954,7 +1000,9 @@ C.2.9 Suboptimal elicitation (Limits AI performance)
 Cursor is one of the most widely used AI-enabled IDEs. Developers use Cursor agent/composer
 and Cursor chat in 55% and 48% of AI-allowed issues (respectively), indicating they are reasonably
 often using Cursor’s best (at the time) scaffolding.
-24\n\nHowever, normal usage of Cursor’s AI tools does not typically involve sampling more than a few
+24
+
+However, normal usage of Cursor’s AI tools does not typically involve sampling more than a few
 thousand tokens from models. Recent literature shows that model performance can improve signifi-
 cantly with respect to the number of tokens sampled at inference time [40], so it’s natural to wonder
 if the lack of speedup is driven by limited token spend.
@@ -1001,7 +1049,9 @@ One potential source of bias are selection effects with respect to which issues 
 developers. For example, if developers can choose which issues they want to complete after the
 14This is unsurprising because a) Cursor is a fork of VSCode, and b) Cursor has features to transfer settings,
 keyboard shortcuts, and other configuration information directly from VSCode to Cursor.
-25\n\nissues are assigned as AI-allowed or AI-disallowed, they may choose to complete only easy AI-
+25
+
+issues are assigned as AI-allowed or AI-disallowed, they may choose to complete only easy AI-
 disallowed issues (given their expectation that AI will speed them up). This would make AI-allowed
 issues harder on average, which could contribute to slowdown.
 To avoid this, developers commit to completingall issues after they are assigned to AI-allowed and
@@ -1050,7 +1100,9 @@ Mean(time with AI disallowed) − 1 (Section D.4, as well as three other regress
 different covariate specifications (described in Figure 13’s caption).
 The alternative estimators all report similar results, suggesting that slowdown is robust to our par-
 ticular estimator specification.
-26\n\nFigure 13: In addition to a basic ratio estimator, we also evaluate speedup when regressing
+26
+
+Figure 13: In addition to a basic ratio estimator, we also evaluate speedup when regressing
 log(implementation time) on whether AI is allowed; whether AI is allowed and the log forecast
 of implementation time with AI-allowed; and whether AI is allowed, the log forecast of implementa-
 tion time with AI-disallowed, and developer fixed effects.
@@ -1085,7 +1137,9 @@ identical width to the homoskedastic errors we report.
 16We do not generally include developer fixed effects because they explain minimal variation in the outcome
 conditional on forecasts. Section C.3.5 displays estimates from a regression specification including developer
 fixed effects.
-27\n\nFigure 14: Regression diagnostics associated with the regression specification in equation(1).
+27
+
+Figure 14: Regression diagnostics associated with the regression specification in equation(1).
 D.2 From log ratios to speedup
 Taking conditional expectations of equation (1) given treatment status and forecast:
 E[log T | AI = 1,bT NoAI] = α + β + δ logbT NoAI (2)
@@ -1115,7 +1169,9 @@ j,bT NoAI] = e(α+βj ) (bT NoAI)δ E[eεi ]. The common factor E[eεi ] cancels
 conditional means, yielding E[T | AI = 1,bT NoAI]
 
 E[T | AI = 0,bT NoAI] = exp( β).
-28\n\nAs S = exp( β) − 1 is a monotonic function of β we can construct a confidence interval for S by
+28
+
+As S = exp( β) − 1 is a monotonic function of β we can construct a confidence interval for S by
 simply applying the function to the endpoints of β’s confidence interval:
 CI95% =
 h
@@ -1169,7 +1225,9 @@ issues. To make these estimates comparable to their forecasts (which they provid
 is randomized to allow or disallow AI), we compute a weighted arithmetic mean of the ratios of
 times they report. Each developer’s ratio ri is weighted proportionally to the number of issues ni
 they completed:
-29\n\n¯rw =
+29
+
+¯rw =
 PN
 i=1 niri
 PN
@@ -1217,7 +1275,9 @@ less time, they are still calibrated in a relative way on the speedup from AI (F
 on issues that developers predict significant speedup (i.e. ≥ 33% or the top tertile of forecasted
 speedup), developers are not slowed down by AI, and slowdown monotonically decreases as the
 forecasted speedup increases.
-30\n\nFigure 15: Distributions of issue implementation time with AI allowed and disallowed as a function
+30
+
+Figure 15: Distributions of issue implementation time with AI allowed and disallowed as a function
 of the forecasted implementation time without AI.
 Figure 16: Speedup estimates per developer. Developer IDs correspond to the developer’s rank by
 number of issues in our data.
@@ -1227,7 +1287,9 @@ intended to increase statistical power. Developer issue lists ended up being too
 to be viable, so we abandoned it early on in favor of simply using a simulated fair coin flip.
 Excluding these issues does not affect our result—we still find a slowdown of 20%. Given this, we
 include these issues in our analysis and results to increase statistical power.
-31\n\nFigure 17: Speedup broken down by forecasted speedup between and within developers (developers
+31
+
+Figure 17: Speedup broken down by forecasted speedup between and within developers (developers
 forecast how long they expect each issue to take with and without AI). Speedup cutoffs are chosen
 to make bins approximately similarly sized. Tertiles are imbalanced because forecasted speedup
 contains duplicates that we assign to a single bin. Developers experience less slowdown on issues
@@ -1244,7 +1306,9 @@ elicited expert forecasts for E[T | AI=0]
 E[T | AI=1], but here report results on the E[T | AI=1]
 E[T | AI=0] − 1 scale we use for
 Figure 1.
-32\n\nFigure 19: Average minutes spent across 27 fine-grained activity categories.
+32
+
+Figure 19: Average minutes spent across 27 fine-grained activity categories.
 Figure 20: Percentage of time spent on fine-grained activities when AI is allowed vs. disallowed.
 E.6 Other treatment effects
 Figure 21 displays estimates using alternative outcome measures or subsets of our data. Figure 22
@@ -1258,7 +1322,9 @@ Expert Group N Mean Min P25 P50 P75 Max
 Economics 34 -38.7 -80.0 -56.0 -37.5 -26.3 81.8
 Machine Learning 54 -38.0 -88.9 -55.5 -33.3 -20.2 0.0
 Table 6: Expert Forecast Statistics
-33\n\nFigure 21: Speedup by alternative outcomes measures or subsets of our data. The Bernoulli ran-
+33
+
+Figure 21: Speedup by alternative outcomes measures or subsets of our data. The Bernoulli ran-
 domization subset excludes the 25 issues randomized using a block randomization scheme (see Sec-
 tion E.3).
 Figure 22: Speedup by month issue implementation started, as measured by first commit. Con-
@@ -1285,7 +1351,9 @@ the PR is merged into the repository. This results in the issue being marked as 
 Though this description of open-source software development is a reasonable default, diversity
 abounds. Some projects have many contributors, others only have a single contribute; some contrib-
 utors do in-depth reviews, others merge in PRs without review at all.
-34\n\nStars indicate the number of developers who have expressed interest in the repo. Forks indicate the
+34
+
+Stars indicate the number of developers who have expressed interest in the repo. Forks indicate the
 number of copies of the repository that have been made by developers so they can make their own
 modifications. Stars and forks can be seen as measures of repo popularity. The pandas library has
 45,200 stars and 18,400 forks, making it an extremely popular repository.
@@ -1328,7 +1396,9 @@ AI autocomplete is a feature in both VSCode and Cursor that uses an LLM to sugge
 as you write, and goes well-beyond just suggesting previously defined names. For example, if you
 started by defining a function with the signature add two numbers(a, b): , AI autocomplete
 would suggest a completion like return a + b .
-35\n\nG Recruitment and Onboarding
+35
+
+G Recruitment and Onboarding
 Open-source developers are recruited through a multi-stage process to select for active contribu-
 tors to repositories that had more than 500 stars. Initial outreach was conducted via professional
 networks, ML-focused communities (Reddit’s r/Python, r/MachineLearning), and through GitHub
@@ -1371,7 +1441,9 @@ You must:
 1. Have at least 1 year of professional experience as a software engineer
 2. Have at least 6 months experience as an active maintainer of the repository
 3. The repository you work on must be:
-36\n\n(a) Open source
+36
+
+(a) Open source
 (b) At least 500 stars on GitHub or be manually reviewed by METR staff and
 deemed a high-quality, mature codebase (we know many good code bases don’t
 have a lot of stars)
@@ -1418,7 +1490,9 @@ cases in a Python library. These benchmarks:
 (a) Fail to measure how much models actually speed up engineers in their real
 workflow, the main real-world use-case for AI right now - and this is exactly
 what we’re attempting to measure with this experiment.
-37\n\n(b) Are typically artificial or have many tasks with no right answer, and lack the
+37
+
+(b) Are typically artificial or have many tasks with no right answer, and lack the
 nuances and detail of real-world software engineering work
 (c) Often require building “scaffolding” for the agents to autonomously write code
 etc. This scaffolding can be hard to develop and often means the AIs get stuck
@@ -1465,7 +1539,9 @@ v. 5: I am an expert at this type of task
 search will you need to complete this task?
 i. 1: I need extensive documentation / reference material / googling to com-
 plete this task.
-38\n\nii. 2: I would need an occasional documentation / reference check / googling
+38
+
+ii. 2: I would need an occasional documentation / reference check / googling
 to complete this task.
 iii. 3: I could complete this task entirely from memory and experience.
 5. Ideally, these issues should be less than 4 hours. If you can break them into ≤2
@@ -1506,7 +1582,9 @@ implementation that might be interesting for this study. For example:
 1. “Cursor implemented most of this code, with just a simple prompt from me.”
 2. “Cursor edited my package.json and I didn’t notice, which caused me to lose 30
 minutes fixing dependencies.”
-39\n\n3. “Not being able to use AI was tough, as there was a lot of boilerplate could I could
+39
+
+3. “Not being able to use AI was tough, as there was a lot of boilerplate could I could
 have easily auto-generated”
 Link to PR Link to the final PR that you implemented to solve this issue.
 Note that if you implement a fix to multiple issues within one PR, just make sure to tag which
@@ -1547,7 +1625,9 @@ writing unit tests for well-encapsulated functionality.
 3. Average effort: this issue required an average amount of effort to implement, and
 was not notably different from other issues. For example: creating a new feature
 with some novel components, tracking down a reproducible logic bug.
-40\n\n4. Above-average effort: this effort was hard to solve, and required more effort and
+40
+
+4. Above-average effort: this effort was hard to solve, and required more effort and
 concentration than the average issue. For example: Refactoring legacy code with
 limited tests, implementing complex algorithms or data structures.
 5. Maximum effort: this issue was extremely difficult to solve, and required very heavy
@@ -1588,7 +1668,9 @@ Look through their tracked issue data and confirm any data cleanup with them.
 Exit interview:
 1. On task selection: how did the tasks you worked on compare to the average tasks
 you do on this open source repository? How were they different?
-41\n\n2. During the study:
+41
+
+2. During the study:
 (a) Did you use the same IDE for AI and non-AI tasks? Why?
 (b) Was your experience in this study majorly different from your standard devel-
 opment on this repo? Why?
@@ -1636,7 +1718,9 @@ slow you down?
 (a) What AI usage pattern feels the most effective for you?
 i. Cursor vs. a web-browser? Why?
 ii. What model do you prefer, why?
-42\n\n11. Study Experience
+42
+
+11. Study Experience
 (a) Would you participate in this study again? Why or why not?
 (b) What is one thing you liked about this study, and one thing we could improve?
 (c) Anything else you wished I asked about?
@@ -1677,7 +1761,9 @@ contributions. True/False.
 10. I typically only submit high quality PRs to this repository. True/False.
 11. How much did AI decrease or increase the time it took you to complete the issues as
 part of this experiment?
-43\n\n(a) If using AI resulted in you completing issues 2x faster, put 2.
+43
+
+(a) If using AI resulted in you completing issues 2x faster, put 2.
 (b) If using AI resulted in you completing issues 2x slower, put .5 (because 1/2 =
 .5)
 (c) If using AI did not change how long it took you to complete issues, put 1.
@@ -1722,7 +1808,9 @@ First Commit Count Rank Issues Issues
 Table 7: Maintainer statistics for the study participants, sorted by total number of issues. The table
 shows representative values (nearest to 3 × 10x) and percentages rounded to nearest bucket (10%,
 30%, 50%, 70%, 90%) to preserve anonymity while maintaining relative scale.
-44\n\nRepository Stars Forks Committers LoC Age AI-allowed AI-disallowed
+44
+
+Repository Stars Forks Committers LoC Age AI-allowed AI-disallowed
 (years) Issues Issues
 stdlib-js/stdlib 5264 843 128 8M 9 20 19
 mito-ds/mito 2468 180 10 700k 3 13 11
@@ -1768,7 +1856,9 @@ accurate (close to our hand-checked solutions), we’ll give you a $250 bonus.
 How to Label:
 1. First, scroll down and read the labels below. Feel free to leave comments if you have
 any questions about these.
-45\n\n2. Then, open the tracking sheet:
+45
+
+2. Then, open the tracking sheet:
 (a) Claim one of the unclaimed videos in the “To Label” sheet by putting your
 name in one of the columns. Go in-order, so we get shorter videos first.
 (b) Then, make a new tab, and copy over the ‘Template‘ tab. Name the new tab as
@@ -1815,7 +1905,9 @@ writing testing code is counted differently).
 through the codebase to find specific things, but in practice they are reading.
 4. reading docs: the dev is reading documentation. Potentially of their own codebase,
 potentially of some other codebase/tool. It’s not code they are reading.
-46\n\n5. writing docs: the users are writing documentation. This could include release notes
+46
+
+5. writing docs: the users are writing documentation. This could include release notes
 or a documentation page.
 6. writing tests: the user is writing testing code, rather than writing some other type of
 code.
@@ -1858,7 +1950,9 @@ useful / they don’t ditch it in the future.
 5. generation rejected: the user does not take the suggestion from the AI, or takes the
 suggestion and then reverts back to before they took the suggestion. In other words,
 they don’t use the AI generated code because it’s broken.
-47\n\n6. ai code cleaning: if the user takes a suggestion from the AI, and then spends
+47
+
+6. ai code cleaning: if the user takes a suggestion from the AI, and then spends
 time cleaning that code, then we label this not as writing code but instead as
 ai code cleaning. This includes changing spacing, minor refactors, etc. As long
 as the users keeps the bulk of the code, this is considered a generation taken.
@@ -1903,7 +1997,9 @@ in this case.
 be labeled (e.g. there’s some weird cursor flow you don’t understand where a user
 accepts code changes, and then later reverts), just label things as “unknown” and we
 can come back to it.
-48\n\nG.9 Instructions Given to Expert Forecasters
+48
+
+G.9 Instructions Given to Expert Forecasters
 Supplementary Information for METR AI speedup study survey
 METR is currently running a field experiment measuring how AI tools impact open source
 developer productivity.
@@ -1948,7 +2044,9 @@ workflow before participating in our experiment. Rates of past usage of Visual S
 Github Copilot, and Cursor are 63%, 56%, and 25% respectively [note: these were prelimi-
 nary numbers, and are lower than the true values reported in the paper].
 All participating repositories are listed below.
-49\n\n[Table 8 was then included.]
+49
+
+[Table 8 was then included.]
 Issues
 Each contributor maintained a list of issues to work on as part of this study. Contributors
 were asked to select issues as they would during normal development on this study, with the

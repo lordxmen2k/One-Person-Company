@@ -1,0 +1,78 @@
+\chapter{Software}
+\label{ch:20}
+\recipelead{Code is the trade where the check can be run by a machine, which makes it the best place to start and the easiest place to accept work that fails its own test.}
+
+\begin{recipe}{The situation}
+A one-person software business sells a product or a patch, and the work arrives as a specification and leaves as a diff. Of all the trades in this part, code is the one where acceptance can be executed: a test fails before the change and passes after it, and no other trade has a check that cheap. That is the opportunity, and it is where the evidence contradicts the feeling.
+
+In a randomised controlled trial, 16 experienced open-source developers completed 246 tasks in mature projects where they averaged five years of prior work; each task was randomly assigned to allow or disallow early-2025 AI tools. Before starting, they forecast that AI would cut completion time by 24 per cent; afterwards they estimated a 20 per cent cut; in fact allowing AI increased completion time by 19 per cent \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{METR, 2025}. The caution is the design: sixteen developers, repositories they knew well, and a February to June 2025 tool frontier of Cursor Pro and Claude 3.5 and 3.7 Sonnet. Do not generalise it to greenfield work or to 2026 agents.
+
+Where the boundary lies is not visible in advance. Among 758 consultants, work inside the model’s capability frontier\idx{capability frontier} completed 12.2 per cent more tasks and 25.1 per cent faster with better quality, and on tasks selected to sit outside the frontier, consultants using the model were 19 per cent less likely to be correct \sref{Navigating the Jagged Technological Frontier: Field Experimental Evidence}{Dell’Acqua et al., 2026}. The caution: consulting tasks at one firm, atypically skilled subjects, and a boundary the authors chose. What transfers to a one-person software business is the sorting, not the percentages.
+
+The benchmarks say the same thing with dates attached. SWE-bench Verified is a 500-task, human-filtered subset of an original set in which more than two thirds of samples were flagged by OpenAI’s own annotators \sref{Introducing SWE-bench Verified}{OpenAI, 2024}; in the 2026 AI Index leaderboard snapshot of February 2026, the best models cluster in the low-to-mid 70s, led by Claude 4.5 Opus with high reasoning at about 76.8 per cent, across runs that use one fixed scaffold \sref{The 2026 AI Index Report}{Stanford HAI, 2026}. Terminal-Bench 2.0, 89 tasks in real terminal environments, was resolved by frontier agents at under 65 per cent at publication, with smaller models near 15 per cent \sref{Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces}{Merrill et al., 2026}; the AI Index reports 77.3 per cent for early 2026, which does not agree. In a simulated small software company, the best agent completed 30 per cent of tasks autonomously \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}.
+
+The method follows from those numbers. The frameworks’ own advice is to find the simplest solution possible and increase complexity only when needed, which may mean not building agentic systems at all \sref{Building effective agents}{Anthropic, 2024}. The measured version of that advice: a fixed three-phase pipeline of localisation, repair and patch validation, with no model deciding its own next action, reached 32.00 per cent, 96 correct fixes, at \$0.70 a task, and beat the open-source software agents of the time on both score and cost \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024}. That result is from 2024 on 2023-era models; the transfer is the shape, not the number.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The codebase and a clean checkout, with its test command run for real. Before anything is delegated, the failing test must be observed to fail.
+\item A written specification, one executable acceptance\idx{acceptance check} check, and one held-out test\idx{held-out test} the agent is never shown.
+\item A working copy of the repository: Python and the standard library only, Python 3.11 or later, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file. Nothing else is installed.
+\item Time to read a diff. The model-written test suite that scored best in a 2024 benchmark reached an average coverage of 35.2 per cent \sref{TestGenEval: A Real World Unit Test Generation and Test Completion Benchmark}{Jain et al., 2024}, so roughly two thirds of the change is not covered by anything the machine wrote.
+\end{itemize}
+
+The commands, in order, are:
+
+\begin{quote}\small\ttfamily
+git clone https://github.com/lordxmen2k/One-Person-Company.git\\
+cd One-Person-Company/code\\
+python3 -m unittest discover -s tests
+\end{quote}
+
+The tests should end \texttt{OK} with twelve tests.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the failing test first.} Write the single check that will decide the work, run it on the current code and capture the failure. A task with no check is not ready to delegate, whatever the model can do.
+
+\item \textbf{Write the specification.} The change, the files it may touch, the acceptance check, the budget. The specification is the unit of delegation, and the check is the part of it that returns pass or fail.
+
+\item \textbf{Give it to a pipeline, not a loop.} Localise the file, repair it, validate the patch: three fixed phases with the model deciding nothing about its own next step. Raise autonomy later, if the check for the task is strong enough to catch the mistakes.
+
+\item \textbf{Run the check before you read a line.} The result comes back as the patch, the test output before and after, the points the agent could not fix, the tokens and the cost in dollars. A result without the test output is not a result.
+
+\begin{judgement}
+The judgement call is what the tests do not reach: which changed lines no test exercises, read against the specification. The suite can be handed over; deciding what lies outside it is the operator’s.
+\end{judgement}
+
+\item \textbf{Validate the validator.} Write a held-out test from the specification, not from the patch, and run it. Across 619 tasks and 82,579 candidate patches, the best configuration that reproduced the reference fail-to-pass transition on 59.29 per cent of tasks reached a joint validation rate of 9.21 per cent: a suite that fails on the bug and passes on the fix can still accept a wrong patch \sref{SWEPatchTest: Evaluating Software Tests Beyond Reproduction}{Lu et al., 2026}. A passing test is weaker evidence than it looks.
+
+\item \textbf{Merge and record the provenance.} The commit names the test and the reviewer; the ledger records the model, the tool calls and the review verdict\idx{provenance}.
+
+\item \textbf{Measure your own minutes.} Take the timestamps from the ledger for the next three tasks and compare them with your forecast. The developers in the trial forecast a 24 per cent cut and got a 19 per cent increase; the forecast is the least reliable number in this trade.
+\end{steps}
+
+\handover{the specification, a clean checkout, the failing test and its captured failure, the output schema and the budget}{the patch, the test output before and after, the lines the tests do not reach, the points it could not fix, the verdict of the check, and the cost in dollars}
+
+\begin{reason}
+The check separates code from the other trades: it runs without the operator, so acceptance can be a fact. It is also the risk, because a passing check invites the operator to skip the reading, and it may have been written by the same system that wrote the patch. The limit: the evidence is from mature repositories, small samples and dated models.
+\end{reason}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Five things are true, or the work is not done: the chosen test fails on the parent commit and passes on the patch, with both outputs saved; the held-out test written from the specification passes; the whole suite passes, not a selected subset; no changed file lies outside the specification; and \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
+
+The number is the ledger’s minutes per accepted change, against your own forecast. Write both down before the task. The belief gap in the trial is the reason: the developers there were wrong about the sign, not merely the size.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The tests pass and the bug is back.} The suite was green, the release went out, and the fault returned where no test was looking. What it costs: a release and the authority of every test you wrote. The cause is rarely the model and usually the validator: one suite reproduced the reference transition on 59.29 per cent of tasks and validated only 9.21 per cent of patches, and the best model-written suite covered 35.2 per cent. The correction: a held-out test from the specification, and a list of the lines the tests do not reach.
+
+\textbf{The diff is plausible and nobody read it.} It is long, it is tidy, it explains itself, and it was merged at eleven at night because the tests were green. What it costs: the one change that looked obvious and was not. The correction: a size gate, written down, above which the diff is read line by line whatever the test says.
+
+\textbf{It felt faster and the dates slipped.} This is the signature of the trade’s own trial: sixteen experienced developers were 19 per cent slower per task while believing they had been sped up by 20 per cent \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{METR, 2025}. What it costs: the delivery date and the trust that goes with it. The correction: the ledger’s timestamps per task, read weekly, not the feeling.
+
+\textbf{The agent chose what to do next.} A loop opened files nobody named, touched a directory outside the specification and spent the budget before it produced a patch. What it costs: the cap, and a change set nobody can review. The evidence for the limit: the best agent in a simulated small software company completed 30 per cent of tasks autonomously \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}. The correction: return to the three phases, and buy autonomy with a stronger check.
+\end{recipe}

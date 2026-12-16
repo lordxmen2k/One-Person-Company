@@ -68,7 +68,9 @@ Section 107 of the Copyright Act.
 STATEMENT 
 Defendant Anthropic PBC is an AI software firm founded by former OpenAI employees 
 in January 2021.  Its core offering is an AI software service called Claude.  When a user 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 1 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 1 of 32
+
+ 
 2 
 1 
 2 
@@ -128,7 +130,9 @@ From the start, Anthropic “ha[d] many places from which” it could have purch
 books, but it preferred to steal them to avoid “legal/practice/business slog,” as cofounder and 
 chief executive officer Dario Amodei put it (see Opp. Exh. 27).  So, in January or February 
 2021, another Anthropic cofounder, Ben Mann, downloaded Books3, an online library of 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 2 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 2 of 32
+
+ 
 3 
 1 
 2 
@@ -192,7 +196,9 @@ partnerships for Google’s book-scanning project, Tom Turvey.  He was tasked wi
  Author Johnson’s The Feather Thief (four copies total) (in Books3, LibGen, PiLiMi). 
 Some evidence suggests Anthropic downloaded still more copies before culling empty files, 
 duplicates, and so on to reach the numbers kept in the central library and counted here. 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 3 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 3 of 32
+
+ 
 4 
 1 
 2 
@@ -257,7 +263,9 @@ information that would be voluminous and that we would use for research,” or o
  Author Johnson’s To Be A Friend Is Fatal;  
  Author Johnson’s The Feather Thief; and, 
  Author Johnson’s The Fishermen. 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 4 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 4 of 32
+
+ 
 5 
 1 
 2 
@@ -321,7 +329,9 @@ of pirated and purchased-and-scanned books to see consequences for training); CC
 0144508–09 (“iterate[d]” selections from library and “train[ed] new models on the best data”); Br. 
 Expert Kaplan ¶¶ 42–45 (explained goals of improving data mixes); Br. Expert Peterson ¶ 14 
 (similar)). 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 5 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 5 of 32
+
+ 
 6 
 1 
 2 
@@ -380,7 +390,9 @@ sequences or “tokens” according to an Anthropic-made dictionary.  The result
 copies were then copied repeatedly during training.  By one account, this process involved the 
 iterative, trial-and-error discovery of contingent statistical relationships between each word 
 fragment and all other word fragments both within any work and across trillions of word 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 6 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 6 of 32
+
+ 
 7 
 1 
 2 
@@ -440,7 +452,9 @@ copy of a pirated or scanned book in the library would not be used for training 
 again, Anthropic still retained that work as a “hard resource” for other uses or future uses.  At 
 least one work from each Author was present in every phase described above.   
 *  *  * 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 7 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 7 of 32
+
+ 
 8 
 1 
 2 
@@ -500,7 +514,9 @@ when Authors earlier interrogated Anthropic in discovery about what library copi
 original copies “obtained or created” by Anthropic) Anthropic had recopied for further uses, 
 Anthropic responded that providing information about any copies made for uses beyond 
 training commercially released LLMs would be overbroad, and that it could not count up all its 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 8 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 8 of 32
+
+ 
 9 
 1 
 2 
@@ -563,7 +579,9 @@ copies for classroom use), scholarship, or research, is not an
 infringement of copyright.  In determining whether the use made 
 of a work in any particular case is a fair use the factors to be 
 considered shall include —   
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 9 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 9 of 32
+
+ 
 10 
 1 
 2 
@@ -626,7 +644,9 @@ personal desk libraries, and used selected copies again in the scientific labora
 use paid for, the second infringing, and the third plausibly fair but in fact a rare occurrence.  
 802 F. Supp. 1, 4–5, 14 (S.D.N.Y. 1992) (Judge Pierre Leval), aff’d, 60 F.3d 913, 918–19, 926 
 (2d Cir. 1994).   
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 10 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 10 of 32
+
+ 
 11 
 1 
 2 
@@ -686,7 +706,9 @@ using works to train LLMs was transformative — spectacularly so.
 To repeat and be clear:  Authors do not allege that any LLM output provided to users 
 infringed upon Authors’ works.  Our record shows the opposite.  Users interacted only with the 
 Claude service, which placed additional software between the user and the underlying LLM to 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 11 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 11 of 32
+
+ 
 12 
 1 
 2 
@@ -746,7 +768,9 @@ public a given work’s creative elements, nor even one author’s identifiable 
 (assuming arguendo that these are even copyrightable).  Yes, Claude has outputted grammar, 
 composition, and style that the underlying LLM distilled from thousands of works.  But if 
 someone were to read all the modern-day classics because of their exceptional expression, 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 12 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 12 of 32
+
+ 
 13 
 1 
 2 
@@ -806,7 +830,9 @@ incentive to create.”  Id. at 531 (emphasis added); see U.S. CONST. art. I, §
 In short, the purpose and character of using copyrighted works to train LLMs to generate 
 new text was quintessentially transformative.  Like any reader aspiring to be a writer, 
 Anthropic’s LLMs trained upon works not to race ahead and replicate or supplant them — but 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 13 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 13 of 32
+
+ 
 14 
 1 
 2 
@@ -865,7 +891,9 @@ interests — it was transformative.
 Anthropic purchased its print copies fair and square.  With each purchase came 
 entitlement for Anthropic to “dispose[ ]” each copy as it saw fit.  17 U.S.C. § 109(a).  So, 
 Anthropic was entitled to keep the copies in its central library for all the ordinary uses.  Yes, 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 14 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 14 of 32
+
+ 
 15 
 1 
 2 
@@ -925,7 +953,9 @@ Pierre Leval).  And, in Sony Betamax, the Supreme Court held that making a recor
 television show in order to instead watch it at a later time was copying but did not usurp any 
 rightful interest of the copyright owner.  464 U.S. at 447, 455.  Important to the Supreme 
 Court’s reasoning was the expectation that most such copiers would not distribute the 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 15 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 15 of 32
+
+ 
 16 
 1 
 2 
@@ -985,7 +1015,9 @@ been barred from the format change.  “But the Constitution’s language [in Cl
 suggests that [the copyright owner’s] limited exclusive right should include a right to divide 
 markets or a concomitant right to charge different purchasers different prices for the same 
 book, [merely] say to increase or to maximize gain.”  See Kirtsaeng v. John Wiley & Sons, 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 16 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 16 of 32
+
+ 
 17 
 1 
 2 
@@ -1048,7 +1080,9 @@ Anthropic of any right to prepare derivative works (id. at § 106(2))” (Dkt. N
 original)).  Whether this concession had consequence for copies tokenized and used for training or 
 “compressed” into the trained LLMs is not reached by this order because Anthropic does not rely 
 on Authors’ concession and those copies were here used transformatively. 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 17 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 17 of 32
+
+ 
 18 
 1 
 2 
@@ -1108,7 +1142,9 @@ This order doubts that any accused infringer could ever meet its burden of expla
 why downloading source copies from pirate sites that it could have purchased or otherwise 
 accessed lawfully was itself reasonably necessary to any subsequent fair use.  There is no 
 decision holding or requiring that pirating a book that could have been bought at a bookstore 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 18 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 18 of 32
+
+ 
 19 
 1 
 2 
@@ -1168,7 +1204,9 @@ substitute for paid copies to do the same thing.  (Of course, if infringement is
 would matter for determining willfulness.  17 U.S.C. § 504(c)(2).) 
 Second, Anthropic argues that its goal to put the copies eventually “to a highly 
 transformative use” requires that each copy and use along the way be justified as having a 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 19 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 19 of 32
+
+ 
 20 
 1 
 2 
@@ -1231,7 +1269,9 @@ U.S. at 585 n.18).  And, recently, the Supreme Court has held squarely that it i
 intent” of a copyist that counts, but the “objective . . . use” of the copy.  Warhol, 598 U.S. at 544–
 45.  This order applies this most recent analysis.  Miller v. Gammie, 335 F.3d 889, 900 (9th Cir. 
 2003) (en banc). 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 20 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 20 of 32
+
+ 
 21 
 1 
 2 
@@ -1295,7 +1335,9 @@ Google [we]re free of copyright issues.  The copyright issue, rather,” was the
 purposes of creating competing software having the same familiar, functional schema.  Oracle 
 Am., Inc. v. Google Inc., 872 F. Supp. 2d 974, 978 (N.D. Cal. 2012), aff’d and rev’d in part, 750 
 F.3d 1339 (Fed. Cir. 2014). 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 21 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 21 of 32
+
+ 
 22 
 1 
 2 
@@ -1358,7 +1400,9 @@ express terms upon submission to a plagiarism-checker service, notwithstanding p
 scrawled on a paper prior to submission).   A.V. ex rel. Vanderhye v. iParadigms, LLC, 562 F.3d 
 630, 635–36 & n.5, 645 n.8 (4th Cir. 2009), aff’g in relevant parts 544 F. Supp. 2d 473, 480 (E.D. 
 Va. 2008) (Judge Claude Hilton).  Anthropic mischaracterizes this case. 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 22 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 22 of 32
+
+ 
 23 
 1 
 2 
@@ -1418,7 +1462,9 @@ needed to pay Authors for a copy.  In theory, argues Anthropic, it could have do
 did in Google Books — find an existing reference library willing to loan its copies for free as 
 source copies.  Or, in theory, it could have done as Anthropic did later — go buy used copies 
 without having to pay Authors at all.  See 17 U.S.C. § 109(a).  But Anthropic did not do those 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 23 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 23 of 32
+
+ 
 24 
 1 
 2 
@@ -1478,7 +1524,9 @@ and the secondary use (next).  E.g., Campbell, 510 U.S. at 586; Kelly, 336 F.3d 
 The second factor points against fair use for all copies alike. 
  
  
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 24 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 24 of 32
+
+ 
 25 
 1 
 2 
@@ -1538,7 +1586,9 @@ just addressed why Authors’ argument is misdirected.  The copies that count fo
 those that would merely serve the same use as the work’s ordinary one.  Authors do not allege 
 such copying.  The accused use here of the incremental copies is as orthogonal as can be 
 imagined to the ordinary use of a book.   
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 25 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 25 of 32
+
+ 
 26 
 1 
 2 
@@ -1599,7 +1649,9 @@ But again, there was a separate use — a distinction that makes some difference
 whether the amount and substantiality of the copying was “reasonable in relation to the 
 purpose of the copying” for the library copies.  Campbell, 510 U.S. at 586. 
  
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 26 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 26 of 32
+
+ 
 27 
 1 
 2 
@@ -1660,7 +1712,9 @@ factor considers whether and to what extent an original work and secondary use [
 could] have substitutable purposes, the fourth factor focuses on actual or potential market 
 substitution.”  Warhol, 598 U.S. at 536 n.12 (emphasis added).   
  
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 27 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 27 of 32
+
+ 
 28 
 1 
 2 
@@ -1721,7 +1775,9 @@ copyright owner cannot rightly expect to control.  See TVEyes, Inc., 883 F.3d at
 right legally reserved to and factually already being licensed by copyright owner); Texaco, 60 
 F.3d 931 (same); Ringgold v. BET, Inc., 126 F.3d 70, 80–81 (2d Cir. 1997) (use of a right 
 legally reserved to and factually likely to be marketable by copyright owner — displaying 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 28 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 28 of 32
+
+ 
 29 
 1 
 2 
@@ -1780,7 +1836,9 @@ plainly displaced demand for Authors’ books — copy for copy.  Not every pers
 intends to make a fair use of a work is thereby entitled to a full copy in the meantime, nor even 
 to steal a copy so that achieving this fair use is especially simple or cost-effective.  Here, the 
 copies employed in training LLMs were one thing, but the copies acquired to assemble a 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 29 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 29 of 32
+
+ 
 30 
 1 
 2 
@@ -1839,7 +1897,9 @@ transformative many of us will see in our lifetimes.
 The copies used to convert purchased print library copies into digital library copies were 
 justified, too, though for a different fair use.  The first factor strongly favors this result, and the 
 third favors it, too.  The fourth is neutral.  Only the second slightly disfavors it.  On balance, as 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 30 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 30 of 32
+
+ 
 31 
 1 
 2 
@@ -1899,7 +1959,9 @@ denies summary judgment for Anthropic that the pirated library copies must be tr
 training copies.   
 We will have a trial on the pirated copies used to create Anthropic’s central library and 
 the resulting damages, actual or statutory (including for willfulness).  That Anthropic later 
-Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 31 of 32\n\n 
+Case 3:24-cv-05417-WHA     Document 231     Filed 06/23/25     Page 31 of 32
+
+ 
 32 
 1 
 2 

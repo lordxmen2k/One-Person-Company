@@ -1,0 +1,125 @@
+% =====================================================================
+%  Front matter
+% =====================================================================
+
+% ---- title page ------------------------------------------------------
+\thispagestyle{empty}
+\vspace*{0.55in}
+{\sffamily\bfseries\fontsize{7.6}{9}\selectfont\addfontfeature{LetterSpace=12}\textcolor{tomato}{A RECIPE BOOK FOR A FIRM OF ONE}\par}
+\vspace{0.30in}
+{\displayfont\fontsize{29}{32}\selectfont\color{ink}The One-Person\par}
+\vspace{0.02in}
+{\displayfont\fontsize{56}{56}\selectfont\color{tomato}Company\par}
+\vspace{0.24in}
+{\itshape\fontsize{12.2}{16.5}\selectfont\color{ink}What It Takes to Run a Business\\ Whose Workers Are Agents\par}
+\vfill
+{\color{tomato}\rule{1.9in}{2pt}}\par
+\vspace{10pt}
+{\sffamily\bfseries\fontsize{10.6}{13}\selectfont\addfontfeature{LetterSpace=5}GERALD ENRIQUE NELSON MC KENZIE\par}
+\vspace{10pt}
+{\sffamily\fontsize{8.6}{11}\selectfont Tico Internet LLC\par 2026\par}
+\vspace{8pt}
+{\ttfamily\fontsize{8}{10}\selectfont\color{inkdim}DOI 10.5281/zenodo.25262987\par}
+\clearpage
+
+% ---- copyright -------------------------------------------------------
+\thispagestyle{empty}
+\vspace*{\fill}
+{\small\color{ink}
+\textbf{The One-Person Company: What It Takes to Run a Business Whose Workers Are Agents}\par
+\vspace{9pt}
+First edition, 2026. Published by Tico Internet LLC.\par
+\vspace{5pt}
+© 2026 Tico Internet LLC. Licensed under the Apache License, Version 2.0.\par
+\vspace{5pt}
+DOI: 10.5281/zenodo.25262987\par
+\vspace{5pt}
+The complete source, the source ledger, the data and the code are published at \url{https://github.com/lordxmen2k/One-Person-Company}.\par
+\vspace{5pt}
+Typeset in Cochineal, Eczar, Archivo and Inconsolata with XeLaTeX. The cover illustration was drawn for this title. British spelling is used throughout.\par
+\vspace{5pt}
+Every source cited in this book was checked against its primary record before it was printed. The source ledger, in the repository, records the address and the check for each of the 209 sources.\par
+}
+\clearpage
+
+% ---- contents --------------------------------------------------------
+\tableofcontents
+\clearpage
+
+\chapter*{How to use this book}
+\addcontentsline{toc}{chapter}{How to use this book}
+\markboth{How to use this book}{}
+
+Every chapter of this book is a recipe. A recipe is not an argument about a dish; it is the shortest honest way to get a result somebody else can get, written so that a reader can follow it and can tell whether it worked. Each of the thirty-seven recipes has the same five parts, in the same order.
+
+\begin{enumerate}[leftmargin=1.85em,itemsep=4pt,label=\textcolor{tomato}{\sffamily\bfseries\theenumi.}]
+\item \textbf{The situation.} When this recipe is the right one, and when it is not. A recipe that applies to everything applies to nothing.
+\item \textbf{What you need.} The judgement you must bring, the information you must already have, the tools with their versions and install commands, the money and the time. Where nothing needs to be installed, the recipe says so.
+\item \textbf{How to execute.} The steps, in order. Where a step is a judgement call, it is marked. Where a step can be handed to an agent, the recipe says what the agent is given and what it returns.
+\item \textbf{How you know it worked.} The test, and the number if there is one. A recipe without a test is a habit.
+\item \textbf{When it goes wrong.} The symptom first, what the failure costs second, the correction third. Every recipe has at least one.
+\end{enumerate}
+
+The argument is carried inside the recipes rather than stated beside them. A claim that generalises beyond the recipe it appears in is set in a box headed \textsc{The reason}, with the evidence and the limit, and the recipe then returns to its instructions. Three other marks recur. \textsc{Judgement call} marks a step that belongs to the operator and cannot be handed over: the recipe says what the judgement turns on. \textsc{Handed to the agent} states what an agent is given and what it returns, because a step handed over without a statement of its input and output is not a step. A held quotation is set in cobalt italic with its source beside it; it is verbatim from a document the repository holds, and the build checks it against the document.
+
+\textbf{Citations.} A source is named in parentheses where the claim is made, and every source printed in the book is listed in \emph{The sources} at the back with its address and the way its title was confirmed against the record. Nothing is cited from memory. A source that is in the ledger but not held in full may be named but not quoted.
+
+\textbf{The code.} The repository carries a working implementation of the recipes in \texttt{code/}. It is Python 3 and the standard library only, so there is nothing to install to run it against a model provider, and it speaks the chat-completions format that the major providers publish. The book prints the central functions where the recipe that uses them is set out. Every listing is taken verbatim from the repository at build time, and the manuscript gate compares what is printed with the code. A local stand-in, \texttt{code/stub\_server.py}, answers in the same wire format, so a reader can run every recipe with no account, no key and no network:
+
+\begin{quote}\small\ttfamily
+python3 code/stub\_server.py --port 8099\\
+cd code \&\& python3 -m unittest discover -s tests
+\end{quote}
+
+\textbf{Three ways through the book.} The whole method is Parts I and II in order, followed by the law in Part IV and the limits in Part V. One trade is Part II first, then the chapter for that trade in Part III, then Part IV. The failure modes alone are the fifth part of every recipe, then Part V. The recipes name the other recipes they depend on, so a reader can move by need rather than by page. The glossary at the back defines every term the book uses in one sense only.
+
+\chapter*{The evidence}
+\addcontentsline{toc}{chapter}{The evidence}
+\markboth{The evidence}{}
+
+This book rests on 209 sources, gathered under one rule: primary sources only, every one fetched, its title and date confirmed against the record itself rather than against somebody's quotation of it.
+
+\textbf{The ledger.} Every source lives in a ledger, and a source that is not in the ledger may not be printed. For each source the ledger records the address, the way its title was confirmed, and whether the full text is held. A title is confirmed in one of five ways: from the record's own title element or embedded metadata (103 sources), from the first page of the document where it names no title (35), from the title appearing in the body of the text (47), from a data file read out on its own (1), or --- where the host refused a scripted request --- from the search index's extraction of the exact address, with the title, issuing body and date read off that record (23). One hundred and eighty-six sources were fetched directly; twenty-three were confirmed through the search index. One hundred and eighty-eight are held in the repository as full text. The printed list at the back of this book is generated from the ledger; the ledger itself is in the repository as \texttt{research/source\_ledger.md}.
+
+\textbf{What held means.} A source that is not held may be named and its finding may be stated, but nothing may be quoted from it, because the words could not be checked. Every passage set as a held quotation is in a held document, and the manuscript gate searches the held texts for it on every build. Where a claim rests on a number, the number is given with its sample and the caveat the source itself gives.
+
+\textbf{Measured and asserted.} Where a figure is an official statistic, a court record, a statute or a controlled experiment, the book calls it what it is and gives the sample. Where a figure is a vendor's claim about its own product, the book says so too. Two of the most quoted numbers about solo founding, for instance, come from companies that sell services to founders, and both point the wrong way for the optimistic story: Stripe Atlas reports solo founders at 63 per cent of the C corporations it formed in the second quarter of 2026, yet median six-month revenue for its solo-founded companies fell 23 per cent year on year while the top decile rose 19 per cent \sref{Solo founding is at an all-time high: Top performers have these traits in common}{Stripe Atlas, 2026}; and Carta reports solo founders at 35 per cent of incorporations but 17 per cent of companies that raised a venture round \sref{Founder Ownership Report 2025}{Carta, 2025}. Neither is a statistic about the economy; both are records of one vendor's customers, and they are used here only as such.
+
+\textbf{Where two primary records disagree.} The time-horizon work is reported in two places, and they disagree because one has not been updated. The arXiv abstract of \emph{Measuring AI Ability to Complete Long Software Tasks} still prints the March 2025 figures: a 50 per cent horizon of around 110 minutes, doubling roughly every seven months. METR's Q4 2026 capability update reports a doubling every 3.61 months and a pooled 50 per cent horizon of 40 hours for one frontier model and 39 for another. Both documents are primary; only one is current. The book prints the current figures and says where the stale ones still circulate.
+
+\textbf{What the evidence refuses.} Six claims are made around one-person companies that no primary source found here supports, and this book does not make them. That one-person companies are growing in number: no count exists, and the nearest official series count enterprises with no employees, not owners. That a one-person business is safer, more profitable or more ethical than a firm with employees: the survival evidence points the other way. That buyers pay less for agent-assisted work: the measured evidence says the same or more. That agents will be good enough by a given date: the frontier moves, and the reliability threshold that delegation needs does not move with it. That the failure statistics of no-employee firms describe one-person firms with agents: they describe firms mostly without them. And that a named solo operator with published agent-based numbers exists in any of the ten trades: none was found.
+
+\textbf{What could not be found.} No published dollar cost exists for one long-horizon agent task; no dataset links a firm's headcount to its agent deployment; no solo-firm outcome data exists in any trade except law, accounting and creative work; no price experiment exists outside legal services, creative work and freelance work; no named solo operator in any of the ten trades publishes agent-based numbers. These absences are part of the evidence, and a note at the back of the book lists them.
+\chapter*{The situation}
+\addcontentsline{toc}{chapter}{The situation}
+\markboth{The situation}{}
+
+A single person, working with a fleet of AI agents, can now operate a business that used to need a firm. That sentence is the premise of this book, and the first thing the book has to do is separate the two questions inside it. One is a question about capability: what can an agent do now? The other is a question about a business: who owns the result, who answers for it, what the customer is buying, how the work is checked, and whether the firm survives. Most writing about the one-person company answers the first and assumes the second. This book is about the second. It uses the evidence on capability only to mark where the line is.
+
+The uncomfortable facts come first, because the recipes that follow are written to work inside them.
+
+\textbf{The form is settled; the odds are not.} In 2023 the European Union counted 21,479,915 enterprises with no employees: 64.5 per cent of the 33,311,582 in its business economy \sref{Business demography by size class and other typologies (Eurostat dataset bd_size), EU27 2020, reference year 2023}{Eurostat, 2023}. The single-owner company is no novelty in the law either; a directive of 1989 gave it a European form, and national statutes from the GmbH to the LLC make it cheap to stand up. Survival is another matter. The same zero-employee enterprises recorded 2,916,161 births and 2,235,301 deaths in 2023, a combined rate of 23.98 per cent against 18.57 per cent for all enterprises, and cohort survival of 78.9 per cent at one year and 64.44 per cent at two \sref{Business demography by size class and other typologies (Eurostat dataset bd_size), EU27 2020, reference year 2023}{Eurostat, 2023}. Eurostat's size-class series says the same in another way: one-year survival for the 2022 cohort was 79.96 per cent for zero-employee enterprises against 86.61 per cent for those with one to four employees, and between 2023 and 2024 the death rate of the zero-employee class rose from 10.41 to 11.73 per cent against 5.05 to 5.98 for one to four \sref{Business demography by size class and NACE Rev. 2 activity (dataset bd size)}{Eurostat, 2026}. Enterprises with no employees are the least likely to survive, and the most likely to die, of any size class. Nothing found in the research for this book says that agents change that. The recipes here are written for an operator who intends to be in the surviving minority.
+
+A second absence is worth recording early. Nobody has published a count of one-person companies. The nearest measured facts are counts of enterprises with no employees: 27,644,187 individual proprietorships among 31,985,874 non-employer businesses in the United States \sref{2024 Nonemployer Statistics, table NS00NONEMP}{US Census Bureau, 2026}, and 4.27 million of 5.69 million private-sector businesses in the United Kingdom \sref{Business population estimates for the UK and regions 2025: statistical release}{DBT, 2025}. They are not counts of one-person owners; the conventions count a company with a single employee-director as having no employees, and the US statistical office publishes no reliable entry, exit or survival rates for nonemployer firms. So the size of the population this book addresses is not known. Its form and its odds are.
+
+\textbf{What changed is what one person can produce.} The strongest measured result is a field experiment with 758 consultants. On eighteen realistic tasks inside the capability frontier of the model, the consultants using it completed 12.2 per cent more tasks and were 25.1 per cent faster, with better quality; on tasks the authors had selected to sit outside the frontier, they were 19 per cent less likely to be correct \sref{Navigating the Jagged Technological Frontier: Field Experimental Evidence}{Dell'Acqua et al., 2026}. The frontier is a cliff, not a slope, and its edge is not visible in advance. The edge can be measured from outside: METR's time-horizon work puts the length of a task a frontier model completes unaided about half the time at roughly forty hours at the end of 2026, doubling every 3.61 months \sref{Measuring AI Ability to Complete Long Software Tasks}{METR, 2026} \sref{AI R\&D-relevant model capabilities are improving rapidly and are getting harder to measure}{METR, 2026}. But the authors of that work say plainly that a 50 per cent time horizon is not the length of time an AI can work independently, and that automating a task reliably needs something closer to 98 per cent success \sref{Clarifying limitations of time horizon}{Kwa, METR, 2026}. The recipes therefore do not ask what an agent can do; they ask where the edge is for this task, and they put a check at the edge.
+
+Two further results keep the recipes honest. In a randomised trial of sixteen experienced open-source developers, allowing early-2025 AI made them 19 per cent slower per task while they believed they had been sped up by 20 per cent \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{Becker et al., 2025}. And in a simulated company built from consequential real-world tasks, an agent working alone completed 30 per cent of them \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}. The tool compresses the experience curve for people who already have enough experience to supervise it. It does not remove the supervision.
+
+\textbf{Nobody is getting a discount.} The sharpest economic result in the whole dossier is that the buyer of agent-assisted work does not pay less for it. In legal services, Clio's operating data shows that among firms that adopted AI, recorded billable time did not fall: utilisation was 1.3 percentage points higher and there was about 6 per cent more billable activity on the hourly matters already on the books, with solo and small firms gaining most, more than 4 per cent above comparable non-adopters \sref{2026 Legal Trends Report}{Clio, 2026}. In an incentive-compatible experiment with 1,025 participants, buyers paid more for AI-designed games than for human-designed ones --- \$0.47 against \$0.37 on average --- and telling them which was which made no difference to what they would pay \sref{Creative destruction: Human-AI competition in an experimental market}{Conlon and Schwardmann, 2026}. In freelance work measured at the point of purchase, fixed-price budgets for AI-related postings were about 52 per cent higher, hourly rates only about 1.5 per cent higher, and clients bought 41 per cent more hours per contract \sref{The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)}{arXiv, 2026}. In accounting, 95 per cent of 486 firms surveyed are using or exploring AI and 27 per cent are solo practitioners, but only one in five can point to a measurable return \sref{The State of AI in Accounting \& Bookkeeping 2026}{Financial Cents, 2026}. The price of the output is not falling because the cost of producing it fell. What the buyer buys is the answer, the check, and a party who can be held to it.
+
+\textbf{The fixed cost is review.} Every professional body says nearly the same thing in nearly the same words: the licensed human remains responsible for the output, must verify it and must supervise the agents set to work. The American Bar Association's Formal Opinion 512 \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}, the American Medical Association's Resolution 246 \sref{Resolution 246 (A-24)}{AMA, 2024} and the accountancy bodies' guidance \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026} each remove the possibility of standing behind the tool rather than the work. In a one-person firm the owner is the only supervisor, so review is a fixed cost of every job and does not scale with the fleet. The economics agree: an agent loop uses about four times the tokens of a chat and a multi-agent system about fifteen times \sref{How we built our multi-agent research system}{Anthropic, 2025}; adding agents to a task is as likely to reduce performance as to raise it, from plus 80.8 per cent to minus 70.0 per cent across 260 controlled configurations, and the sign is predicted by whether the task decomposes, not by the number of agents \sref{Towards a Science of Scaling Agent Systems}{Kim et al., 2026}. Self-critique without feedback from outside the model does not repair its errors; the strongest measured verification results use executable tests \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}. The unit of delegation in this book is therefore a specification and a check, not a prompt.
+
+\textbf{What is left for the owner.} The law starts from the human. In the United States a work must be authored by a human to attract copyright, and the human who operates the model is the candidate author; a sole proprietor cannot claim work made for hire over a freelancer's output without a written instrument \sref{17 U.S.C. §§ 101, 201(b), 204(a)}{17 U.S.C.} \sref{Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)}{Thaler, 2025}. The United Kingdom is the outlier: computer-generated works are protected, with the person who set up the arrangements deemed the author \sref{Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)}{CDPA 1988}. A provider's terms usually assign the output to the user and disclaim it as a sole source of truth. Liability does not move: a tribunal held that the company, not its chatbot, answers for what the chatbot said \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{Moffatt, 2024}; the first serious sanction in the United States was not about the AI but about fake citations a lawyer filed \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443}{Mata, 2023}. And the European AI Act makes the operator a deployer, with duties that include human oversight by a natural person \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2024}. Insurance has not solved it either: most policies say nothing about AI at all \sref{AI Fact Sheet 2026 — Artificial Intelligence Risk Management}{Aon, 2026}. The client relationship, the judgement, the provenance and the liability are the four things an agent cannot hold. They are what the owner owns.
+
+\textbf{The shape of the book.} Part I, \emph{The Kitchen}, sets up the firm of one: what changes, what agent work costs, where the owner's attention goes, what cannot be delegated, when one person is the wrong shape, and the first ninety days. Part II, \emph{The Work}, gives the general recipes in the order the work is done. Part III, \emph{The Trades}, carries them into ten trades and reports where each holds and where it breaks. Part IV, \emph{The Law}, sets out what binds the arrangement: the form, ownership, liability, the professions, the paperwork and the regulator. Part V, \emph{The Limits}, says where it stops: the capability frontier, the single point of failure, why a fleet is not a team, and what the author would do differently.
+
+Every chapter that follows is a recipe. A recipe that cannot be run is wrong; a recipe whose test cannot be measured is untested; and a recipe that only works for the author is not a recipe.
+
+\chapter*{The recipes}
+\addcontentsline{toc}{chapter}{The recipes}
+\markboth{The recipes}{}
+
+The thirty-seven recipes are listed here with the situation each one is for, in the order they are set out in the book. The number is the recipe's chapter number; the five parts of each recipe are always in the same order.
+
+\input{menu}

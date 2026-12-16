@@ -1,0 +1,21 @@
+def review(client, ledger, draft, brief):
+    """Recipe: the machine reads the draft so that the person reads it once.
+
+    This is the step that does not scale with the fleet, and it is the
+    step the operator must not skip. What is delegated here is the
+    reading; the decision to accept is not.
+    """
+    def check(result):
+        if not isinstance(result, dict):
+            return False, "the result was not an object"
+        if result.get("verdict") not in ("accept", "revise", "reject"):
+            return False, "the verdict is not one of the three"
+        if result.get("verdict") in ("revise", "reject") \
+                and not result.get("problems"):
+            return False, "the verdict is negative but no problem is named"
+        return True, "the verdict is one of the three and the problems are named"
+
+    task = Task("review", REVIEW_PROMPT, check, max_steps=3, max_dollars=0.40)
+    return run_task(client, task, ledger=ledger,
+                    context={"draft": draft, "brief": brief},
+                    schema=REVIEW_SCHEMA)

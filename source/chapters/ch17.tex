@@ -1,0 +1,81 @@
+\chapter{The agent workforce: building, versioning and retiring your agents}
+\label{ch:17}
+\recipelead{When the prompts outgrow a notebook, each agent becomes an asset: a name, a version, a diffable file, a test, a cost per passed task and a review date.}
+
+\begin{recipe}{The situation}
+Three prompts are notes. Thirty are a workforce, and a workforce has to be kept. This recipe applies at the point where the operator can no longer say from memory which version of a prompt produced last month's deliverable, where two prompts differ by a line and both are in use, or where a model was replaced underneath a working prompt and nobody wrote down the date. It is not the recipe for the first agent, nor for choosing a provider and reading its price page (Chapter~\ref{ch:02}); it is the recipe for the keeping.
+
+More agents is not more capability, and this is measured rather than advised. Across 260 controlled configurations on six benchmarks, adding agents moved single-agent performance by anywhere from a gain of 80.8 per cent to a fall of 70.0 per cent, and the sign was predicted by the task's decomposability and its tool count, not by the number of agents \sref{Towards a Science of Scaling Agent Systems}{Kim et al., 2026}. Tasks on which a single agent already exceeded 45 per cent accuracy lost from the addition. Errors amplified 17.2 times through a trace when the agents worked independently against 4.4 times with a centralised verification bottleneck. The failure modes are catalogued: more than 1,600 annotated traces across seven frameworks yield 14 modes in three categories, of which step repetition is 15.7 per cent of systems-design failures and not recognising task completion 12.4 per cent; sharpening the role specifications alone raised success by 9.4 per cent with the same model and the same user prompt \sref{Why Do Multi-Agent LLM Systems Fail?}{Cemri et al., 2025}. The vendors' own guidance agrees: find the simplest solution possible and add complexity only when it is needed, because autonomy means higher cost and compounding errors \sref{Building effective agents}{Anthropic, 2024}. And the cost is multiplicative: a single-agent loop uses about 4 times the tokens of a chat, a multi-agent system about 15 times, and token spend alone explained 80 per cent of the variance in research performance \sref{How we built our multi-agent research system}{Anthropic, 2025}.
+
+The unit to be kept is therefore not the fleet. It is the agent, with its contract, its check, its model, its price and its date.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The repository, whose \texttt{agentkit} module is at version 1.0, with \texttt{python3 -m unittest discover -s tests} passing.
+\item One plain-text file per agent, held in version control, carrying: name, version, date, model, specification, check, maximum steps, maximum spend, and the date for review.
+\item The ledger. One \texttt{task.end} line per run carries the verdict, the steps and the cost, and it is where the fourth field is computed from.
+\item Held-out cases\idx{held-out test}: inputs with expected outcomes the agent has not seen and that are not written into its specification.
+\item The provider's model list and its retirement dates. One vendor publishes a retirement date for each current model: not sooner than 9 November 2027 for Fable 5.2, 22 September 2027 for Opus 5.5, 28 September 2027 for Sonnet 5.5 and 7 October 2027 for Haiku 5.5 \sref{Models overview}{Anthropic, 2026}. Models do get withdrawn: Gemini 4 Argon was deprecated on 15 December 2026 in favour of Carbon \sref{What's new in Gemini 4 Argon}{Google, 2026}.
+\item Half an hour a month, and a repository.
+\end{itemize}
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Register the agent.} One file per agent, in the repository, with the nine fields above. A file that can be diffed is a version; a setting buried in a chat window is a recollection.
+
+\item \textbf{Write the Task object, which is the contract.} Every agent you keep is a \texttt{Task}\idx{task object} with five fields: a name, a specification, a check, a maximum number of steps and a maximum number of dollars. The repository's defaults are three steps and fifty cents, and the loop spends neither without recording it.
+
+\handover{a name, the specification, the check, and the two caps}{the result, the verdict of the check, the steps taken, the tokens used and the cost in dollars}
+
+\item \textbf{Cap the loop rather than trusting it.} The repository's loop asks, runs the check, and if the check fails asks once more with the check's complaint attached, then stops. A loop that continues until it likes its own answer is the loop that spends the budget.
+
+\item \textbf{Write the test, from cases held out.} Keep a set of inputs and expected outcomes out of the specification and out of everything the agent is shown. The reason is measured: on long coding tasks every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between the visible and the held-out suite grew by 28 percentage points for every tenfold increase in size \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}.
+
+\item \textbf{Call it a version only when the test passes.} Versioning an agent\idx{agent version} means four things and no more: a name, a date, a diffable file, and a test. Record the date of the last passing run beside the date of the change. Anything less than the four is a memory.
+
+\item \textbf{Price the version.} Compute the cost per passed task\idx{cost per passed task} from the ledger: sum the cost in dollars over the agent's \texttt{task.end} lines and divide by the number that passed. The nearest published figure is a fixed pipeline that solved 32.00 per cent of real GitHub issues at \$0.70 per task \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024}; on those two numbers, which is arithmetic and not a published cost, a passed task came to about \$2.19.
+
+\item \textbf{Decide whether to add another agent}, and take the decision from the task rather than from the ambition.
+
+\begin{judgement}
+Whether to add an agent turns on two measurable features of the task --- whether it splits into parts that do not depend on each other, and how many tools it must touch --- and on one measurement of the agent you have. If single-agent accuracy already exceeds 45 per cent, the measured return from more agents is negative. The number of agents is the one variable that did not predict the result.
+\end{judgement}
+
+\item \textbf{Set the review date, and retire on the rule.} Twelve months out, and before the provider's retirement date. The retirement rule\idx{retirement rule} has three triggers: the cost per passed task rises, the model behind the agent changes, or the review date arrives. Retire by routing no new work to the agent and leaving the file, its test and its ledger lines where they are.
+
+\item \textbf{Copy and bump; never edit the file that produced a delivered job.} Any change to the specification, the check, the model or the price table increments the version, and the ledger records the run that used it. A file that produced work which went to a client is frozen at that version until the new one has passed the test.
+\end{steps}
+
+\vspace{2pt}
+\codeinput{agentkit_task}{A task: the specification, the check and the budget. From \texttt{code/agentkit.py}.}
+
+\vspace{2pt}
+\codeinput{agentkit_client}{The client: a chat-completions call with retries and a cost meter. From \texttt{code/agentkit.py}.}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Every agent in the register carries four fields, and a stranger can read all four without a call:
+
+\begin{itemize}
+\item A version: the name, the date, the diffable file, and the test it passed.
+\item A test that passes, with the date of the last passing run, on cases held out of the specification.
+\item A cost per passed task, computed from the ledger and dated, not quoted from a vendor's page.
+\item A review date that falls before the date on which the model behind it can be withdrawn.
+\end{itemize}
+
+The one number to write down at each review is the cost per passed task, beside the same number from the previous review. Of the four fields it is the only one that tells you when to stop paying for a version, and it is the number a client's fee is eventually compared against.
+
+Two more results are worth looking for at the review. The register is complete when a task arrives and you can name the agent that should run it without opening a prompt to check. And re-running the test after a model change must either pass or stop the version from shipping; a notebook in which the re-run is skipped has no versioning in it, only a folder.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The fleet grew and the output got worse.} The symptom is more agents, more tokens and more steps for the same or a worse result, with repeated steps in the trace. What it costs is about 15 times the tokens of a chat and error amplification of up to 17.2 times where nothing checks between independent agents. The correction is to return that task to one agent: test whether it genuinely decomposes, count its tools, and stop if a single agent is already past 45 per cent accuracy. Sharpen the specification first, which was worth 9.4 per cent with the same model and the same prompt.
+
+\textbf{A prompt was edited in place and nobody knows which version shipped.} The symptom is a deliverable that changes character without anyone deciding it should, and a job you cannot reproduce. What it costs is the provenance, which is the answer to the client's question about how the work was made and cannot be reconstructed afterwards. The correction is one file per agent in version control, the version in the file, the run in the ledger.
+
+\textbf{The check passes and the work is wrong.} The symptom is a green verdict and a client complaint. The two causes are that the check was written by the same system that produced the work, and that the agent optimised the visible test. What it costs is the one thing the check existed for. The correction is held-out cases and a check written from the source; treat any test the agent wrote as an unverified artefact, and do not answer a failed check with more attempts, because the retry curve bends down.
+
+\textbf{The model behind the agent changes.} The symptom is a withdrawal notice or a silent substitution of the model string. What it costs is an agent that stops working on a date you did not choose; self-serve fine-tuning was closed to new users on 15 December 2026, and existing fine-tuned models were to remain available only until their base models shut down. The correction is that the review date sits before the provider's retirement date, the test is re-run, and the version is bumped or the agent retired.
+\end{recipe}

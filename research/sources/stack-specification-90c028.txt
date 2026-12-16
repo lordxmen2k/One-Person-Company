@@ -1,154 +1,111 @@
 ---
-agen :
- ins ruc ions: Use his search API o find relevan con en across his si e wi h keywords or na ural-language queries, ins ead of crawling individual pages. Resul s are re urned in Markdown.
- endpoin : h ps://modelcon ex pro ocol.io/.well-known/search?q={query}
- me hod: GET
- documen a ion: h ps://developers.cloudflare.com/ai-search/how- o/search-for-agen s/
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://modelcontextprotocol.io/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
 ---
-
-> ## Documen a ion Index
-> Fe ch he comple e documen a ion index a : h ps://modelcon ex pro ocol.io/llms. x 
-> Use his file o discover all available pages before exploring fur her.
-
-# Specifica ion
-
-[Model Con ex Pro ocol](h ps://modelcon ex pro ocol.io) (MCP) is an open pro ocol ha 
-enables seamless in egra ion be ween LLM applica ions and ex ernal da a sources and
- ools. Whe her you're building an AI-powered IDE, enhancing a cha in erface, or crea ing
-cus om AI workflows, MCP provides a s andardized way o connec LLMs wi h he con ex 
- hey need.
-
-This specifica ion defines he au hori a ive pro ocol requiremen s, based on he
-TypeScrip schema in
-[schema. s](h ps://gi hub.com/modelcon ex pro ocol/specifica ion/blob/main/schema/2026-07-28/schema. s).
-
-For implemen a ion guides and examples, visi 
-[modelcon ex pro ocol.io](h ps://modelcon ex pro ocol.io).
-
+> ## Documentation Index
+> Fetch the complete documentation index at: https://modelcontextprotocol.io/llms.txt
+> Use this file to discover all available pages before exploring further.
+# Specification
+[Model Context Protocol](https://modelcontextprotocol.io) (MCP) is an open protocol that
+enables seamless integration between LLM applications and external data sources and
+tools. Whether you're building an AI-powered IDE, enhancing a chat interface, or creating
+custom AI workflows, MCP provides a standardized way to connect LLMs with the context
+they need.
+This specification defines the authoritative protocol requirements, based on the
+TypeScript schema in
+[schema.ts](https://github.com/modelcontextprotocol/specification/blob/main/schema/2026-07-28/schema.ts).
+For implementation guides and examples, visit
+[modelcontextprotocol.io](https://modelcontextprotocol.io).
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD
-NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", and "OPTIONAL" in his documen are o be
-in erpre ed as described in [BCP 14](h ps://da a racker.ie f.org/doc/h ml/bcp14)
- [[RFC2119](h ps://da a racker.ie f.org/doc/h ml/rfc2119)]
- [[RFC8174](h ps://da a racker.ie f.org/doc/h ml/rfc8174)] when, and only when, hey
-appear in all capi als, as shown here.
-
+NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
+interpreted as described in [BCP 14](https://datatracker.ietf.org/doc/html/bcp14)
+\[[RFC2119](https://datatracker.ietf.org/doc/html/rfc2119)]
+\[[RFC8174](https://datatracker.ietf.org/doc/html/rfc8174)] when, and only when, they
+appear in all capitals, as shown here.
 ## Overview
-
-MCP provides a s andardized way for applica ions o:
-
-* Share con ex ual informa ion wi h language models
-* Expose ools and capabili ies o AI sys ems
-* Build composable in egra ions and workflows
-
-The pro ocol uses [JSON-RPC](h ps://www.jsonrpc.org/) 2.0 messages o es ablish
-communica ion be ween:
-
-* **Hos s**: LLM applica ions ha ini ia e connec ions
-* **Clien s**: Connec ors wi hin he hos applica ion
-* **Servers**: Services ha provide con ex and capabili ies
-
-MCP akes some inspira ion from he
-[Language Server Pro ocol](h ps://microsof .gi hub.io/language-server-pro ocol/), which
-s andardizes how o add suppor for programming languages across a whole ecosys em of
-developmen ools. In a similar way, MCP s andardizes how o in egra e addi ional con ex 
-and ools in o he ecosys em of AI applica ions.
-
-## Key De ails
-
-### Base Pro ocol
-
-* [JSON-RPC](h ps://www.jsonrpc.org/) message forma 
-* S a eless, self-con ained reques s
-* Per-reques capabili y nego ia ion
-
-### Fea ures
-
-Servers offer any of he following fea ures o clien s:
-
-* **Resources**: Con ex and da a, for he user or he AI model o use
-* **Promp s**: Templa ed messages and workflows for users
-* **Tools**: Func ions for he AI model o execu e
-
-Clien s may offer he following fea ures o servers:
-
-* **Elici a ion**: Server reques s for addi ional informa ion from users
-
-### Addi ional U ili ies
-
-* Progress racking
-* Cancella ion
-* Subscrip ions
-* Comple ion
-* Pagina ion
+MCP provides a standardized way for applications to:
+* Share contextual information with language models
+* Expose tools and capabilities to AI systems
+* Build composable integrations and workflows
+The protocol uses [JSON-RPC](https://www.jsonrpc.org/) 2.0 messages to establish
+communication between:
+* **Hosts**: LLM applications that initiate connections
+* **Clients**: Connectors within the host application
+* **Servers**: Services that provide context and capabilities
+MCP takes some inspiration from the
+[Language Server Protocol](https://microsoft.github.io/language-server-protocol/), which
+standardizes how to add support for programming languages across a whole ecosystem of
+development tools. In a similar way, MCP standardizes how to integrate additional context
+and tools into the ecosystem of AI applications.
+## Key Details
+### Base Protocol
+* [JSON-RPC](https://www.jsonrpc.org/) message format
+* Stateless, self-contained requests
+* Per-request capability negotiation
+### Features
+Servers offer any of the following features to clients:
+* **Resources**: Context and data, for the user or the AI model to use
+* **Prompts**: Templated messages and workflows for users
+* **Tools**: Functions for the AI model to execute
+Clients may offer the following features to servers:
+* **Elicitation**: Server requests for additional information from users
+### Additional Utilities
+* Progress tracking
+* Cancellation
+* Subscriptions
+* Completion
+* Pagination
 * Caching
-* Error repor ing
-
-### Ex ensions
-
-Beyond he core pro ocol, MCP defines op ional [ex ensions](h ps://modelcon ex pro ocol.io/ex ensions/overview.md)
- ha add modular, specialized, or experimen al func ionali y. Ex ensions
-are always op -in and require explici suppor from bo h clien and server, [nego ia ed
- hrough capabili ies](h ps://modelcon ex pro ocol.io/ex ensions/overview.md#nego ia ion) ha clien s declare on each
-reques and servers declare in heir `server/discover` resul .
-No able ex ensions include:
-
-* **[Tasks](h ps://modelcon ex pro ocol.io/ex ensions/ asks/overview.md)**: Asynchronous execu ion of long-running
- opera ions, wi h polling, mid-fligh inpu , and durable handles
-* **[Skills over MCP](h ps://modelcon ex pro ocol.io/ex ensions/skills/overview.md)**: Rich, s ruc ured
- ins ruc ions for agen workflows, discovered and consumed hrough MCP
-* **[MCP Apps](h ps://modelcon ex pro ocol.io/ex ensions/apps/overview.md)**: In erac ive UI elemen s (char s, forms,
- video players) rendered inline wi hin conversa ions
-
-## Securi y and Trus & Safe y
-
-The Model Con ex Pro ocol enables powerful capabili ies hrough arbi rary da a access
-and code execu ion pa hs. Wi h his power comes impor an securi y and rus 
-considera ions ha all implemen ors mus carefully address.
-
+* Error reporting
+### Extensions
+Beyond the core protocol, MCP defines optional [extensions](https://modelcontextprotocol.io/extensions/overview.md)
+that add modular, specialized, or experimental functionality. Extensions
+are always opt-in and require explicit support from both client and server, [negotiated
+through capabilities](https://modelcontextprotocol.io/extensions/overview.md#negotiation) that clients declare on each
+request and servers declare in their `server/discover` result.
+Notable extensions include:
+* **[Tasks](https://modelcontextprotocol.io/extensions/tasks/overview.md)**: Asynchronous execution of long-running
+operations, with polling, mid-flight input, and durable handles
+* **[Skills over MCP](https://modelcontextprotocol.io/extensions/skills/overview.md)**: Rich, structured
+instructions for agent workflows, discovered and consumed through MCP
+* **[MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview.md)**: Interactive UI elements (charts, forms,
+video players) rendered inline within conversations
+## Security and Trust & Safety
+The Model Context Protocol enables powerful capabilities through arbitrary data access
+and code execution paths. With this power comes important security and trust
+considerations that all implementors must carefully address.
 ### Key Principles
-
-1. **User Consen and Con rol**
- * Users mus explici ly consen o and unders and all da a access and opera ions
- * Users mus re ain con rol over wha da a is shared and wha ac ions are aken
- * Implemen ors should provide clear UIs for reviewing and au horizing ac ivi ies
-
-2. **Da a Privacy**
- * Hos s mus ob ain explici user consen before exposing user da a o servers
- * Hos s mus no ransmi resource da a elsewhere wi hou user consen 
- * User da a should be pro ec ed wi h appropria e access con rols
-
-3. **Tool Safe y**
- * Tools represen arbi rary code execu ion and mus be rea ed wi h appropria e
- cau ion.
- * In par icular, descrip ions of ool behavior such as anno a ions should be
- considered un rus ed, unless ob ained from a rus ed server.
- * Hos s mus ob ain explici user consen before invoking any ool
- * Users should unders and wha each ool does before au horizing i s use
-
-### Implemen a ion Guidelines
-
-While MCP i self canno enforce hese securi y principles a he pro ocol level,
-implemen ors **SHOULD**:
-
-1. Build robus consen and au horiza ion flows in o heir applica ions
-2. Provide clear documen a ion of securi y implica ions
-3. Implemen appropria e access con rols and da a pro ec ions
-4. Follow securi y bes prac ices in heir in egra ions
-5. Consider privacy implica ions in heir fea ure designs
-
+1. **User Consent and Control**
+* Users must explicitly consent to and understand all data access and operations
+* Users must retain control over what data is shared and what actions are taken
+* Implementors should provide clear UIs for reviewing and authorizing activities
+2. **Data Privacy**
+* Hosts must obtain explicit user consent before exposing user data to servers
+* Hosts must not transmit resource data elsewhere without user consent
+* User data should be protected with appropriate access controls
+3. **Tool Safety**
+* Tools represent arbitrary code execution and must be treated with appropriate
+caution.
+* In particular, descriptions of tool behavior such as annotations should be
+considered untrusted, unless obtained from a trusted server.
+* Hosts must obtain explicit user consent before invoking any tool
+* Users should understand what each tool does before authorizing its use
+### Implementation Guidelines
+While MCP itself cannot enforce these security principles at the protocol level,
+implementors **SHOULD**:
+1. Build robust consent and authorization flows into their applications
+2. Provide clear documentation of security implications
+3. Implement appropriate access controls and data protections
+4. Follow security best practices in their integrations
+5. Consider privacy implications in their feature designs
 ## Learn More
-
-Explore he de ailed specifica ion for each pro ocol componen :
-
-> [card] [Archi ec ure](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/archi ec ure.md)
-
-> [card] [Base Pro ocol](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/basic.md)
-
-> [card] [Server Fea ures](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/server.md)
-
-> [card] [Clien Fea ures](h ps://modelcon ex pro ocol.io/specifica ion/2026-07-28/clien /elici a ion.md)
-
-> [card] [Con ribu ing](h ps://modelcon ex pro ocol.io/communi y/con ribu ing.md)
-
-
-This documen a ion is buil and hos ed on [Min lify](h ps://min lify.com), a developer documen a ion pla form.
+Explore the detailed specification for each protocol component:
+> [card] [Architecture](https://modelcontextprotocol.io/specification/2026-07-28/architecture.md)
+> [card] [Base Protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic.md)
+> [card] [Server Features](https://modelcontextprotocol.io/specification/2026-07-28/server.md)
+> [card] [Client Features](https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation.md)
+> [card] [Contributing](https://modelcontextprotocol.io/community/contributing.md)
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

@@ -1,1445 +1,160 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2411.17501] The Limi s of Inference Scaling Through Resampling
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
- 
- 
- 
-
-
- 
-
-
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- Search
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
- 
+[2411.17501] The Limits of Inference Scaling Through Resampling
+Skip to main content
+Search
+Submit
+Donate
 Log in
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Machine Learning
-
- 
-
-
- 
-
- 
+Computer Science > Machine Learning
 arXiv:2411.17501
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 26 Nov 2024 (
+(cs)
+[Submitted on 26 Nov 2024 (
 v1
-), las revised 26 Mar 2026 ( his version, v3)]
-
- 
-
-Ti le:
-The Limi s of Inference Scaling Through Resampling
-
- 
-
-Au hors:
-
-Benedik S roebl
-, 
+), last revised 26 Mar 2026 (this version, v3)]
+Title:
+The Limits of Inference Scaling Through Resampling
+Authors:
+Benedikt Stroebl
 Sayash Kapoor
-, 
 Arvind Narayanan
-
- 
-View a PDF of he paper i led The Limi s of Inference Scaling Through Resampling, by Benedik S roebl and 2 o her au hors
-
- 
+View a PDF of the paper titled The Limits of Inference Scaling Through Resampling, by Benedikt Stroebl and 2 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-Recen research has genera ed hope ha inference scaling, such as resampling solu ions un il hey pass verifiers like uni es s, could allow weaker models o ma ch s ronger ones. Beyond inference, his approach also enables raining reasoning models, where da a is cura ed using rejec ion sampling agains a verifier. However, we show ha his approach is fundamen ally limi ed when verifiers are imperfec and have a non-zero probabili y of producing false posi ives. Resampling canno decrease his probabili y, so i imposes an upper bound o he accuracy of resampling-based inference scaling, regardless of compu e budge . Our analysis shows ha here is a s rong correla ion be ween he model's single-sample accuracy and i s false posi ive ra e on HumanEval and MBPP, whose uni es s have limi ed coverage. Therefore, no amoun of inference scaling of weaker models can enable hem o ma ch he single-sample accuracy of a sufficien ly s rong model. Empirical resul s show ha op imal sampling a emp s are of en fewer han 10, as he nega ive u ili y of false posi ives ou weighs benefi s, bending inference scaling curves downward. Finally, false posi ives may have o her undesirable quali ies, like poor adherence o coding s yle conven ions.
- 
-
-
- 
-
- 
-
- 
-
-
- 
-Subjec s:
-
- 
-
- 
+HTML (experimental)
+Abstract:
+Recent research has generated hope that inference scaling, such as resampling solutions until they pass verifiers like unit tests, could allow weaker models to match stronger ones. Beyond inference, this approach also enables training reasoning models, where data is curated using rejection sampling against a verifier. However, we show that this approach is fundamentally limited when verifiers are imperfect and have a non-zero probability of producing false positives. Resampling cannot decrease this probability, so it imposes an upper bound to the accuracy of resampling-based inference scaling, regardless of compute budget. Our analysis shows that there is a strong correlation between the model's single-sample accuracy and its false positive rate on HumanEval and MBPP, whose unit tests have limited coverage. Therefore, no amount of inference scaling of weaker models can enable them to match the single-sample accuracy of a sufficiently strong model. Empirical results show that optimal sampling attempts are often fewer than 10, as the negative utility of false positives outweighs benefits, bending inference scaling curves downward. Finally, false positives may have other undesirable qualities, like poor adherence to coding style conventions.
+Subjects:
 Machine Learning (cs.LG)
-; Ar ificial In elligence (cs.AI)
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+; Artificial Intelligence (cs.AI)
+Cite as:
 arXiv:2411.17501
- [cs.LG]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.LG]
+(or
 arXiv:2411.17501v3
- [cs.LG]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2411.17501
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Benedik S roebl [
+[cs.LG]
+for this version)
+https://doi.org/10.48550/arXiv.2411.17501
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Benedikt Stroebl [
 view email
-] 
- 
-
 [v1]
-
-
- Tue, 26 Nov 2024 15:13:06 UTC (2,982 KB)
-
- 
-
+Tue, 26 Nov 2024 15:13:06 UTC (2,982 KB)
 [v2]
-
-
- Mon, 2 Dec 2024 18:54:28 UTC (2,982 KB)
-
- 
+Mon, 2 Dec 2024 18:54:28 UTC (2,982 KB)
 [v3]
-
- Thu, 26 Mar 2026 17:29:54 UTC (3,632 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Thu, 26 Mar 2026 17:29:54 UTC (3,632 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led The Limi s of Inference Scaling Through Resampling, by Benedik S roebl and 2 o her au hors
-
-
+View a PDF of the paper titled The Limits of Inference Scaling Through Resampling, by Benedikt Stroebl and 2 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.LG
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2024-11
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
 cs.AI
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 NASA ADS
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-IArxiv recommender oggle
-
- 
-
- 
-
- 
-
- 
+What is CORE?
+IArxiv recommender toggle
 IArxiv Recommender
-
- 
-(
-Wha is IArxiv?
-)
-
- 
-
- 
-
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is IArxiv?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from
- our 
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from
+our
 major funders
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
-
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
-
- 
-·
-
- 
-Con ac 
-
- 
-·
-
- 
+Contact
 Subscribe
-
- 
-·
-
- 
-Copyrigh 
-
- 
-·
-
- 
+Copyright
 Privacy
-
- 
-·
-
- 
-Accessibili y
-
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
-
-
- 
-
- 
-
-
- 
-
- 
-Major funding suppor from
+Accessibility
+Operational Status
+(opens in new tab)
+Major funding support from

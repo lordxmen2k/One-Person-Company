@@ -1,1485 +1,171 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2503.13657] Why Do Mul i-Agen LLM Sys ems Fail?
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-
-
- 
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+[2503.13657] Why Do Multi-Agent LLM Systems Fail?
+Skip to main content
 Search
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
-
+Submit
+Donate
 Log in
- 
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Ar ificial In elligence
-
- 
-
-
- 
-
- 
+Computer Science > Artificial Intelligence
 arXiv:2503.13657
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 17 Mar 2025 (
+(cs)
+[Submitted on 17 Mar 2025 (
 v1
-), las revised 26 Oc 2025 ( his version, v3)]
-
- 
-
-Ti le:
-Why Do Mul i-Agen LLM Sys ems Fail?
-
- 
-
-Au hors:
-
-Mer Cemri
-, 
+), last revised 26 Oct 2025 (this version, v3)]
+Title:
+Why Do Multi-Agent LLM Systems Fail?
+Authors:
+Mert Cemri
 Melissa Z. Pan
-, 
 Shuyi Yang
-, 
 Lakshya A. Agrawal
-, 
 Bhavya Chopra
-, 
 Rishabh Tiwari
-, 
-Kur Keu zer
-, 
-Adi ya Parameswaran
-, 
+Kurt Keutzer
+Aditya Parameswaran
 Dan Klein
-, 
 Kannan Ramchandran
-, 
-Ma ei Zaharia
-, 
+Matei Zaharia
 Joseph E. Gonzalez
-, 
-Ion S oica
-
- 
-View a PDF of he paper i led Why Do Mul i-Agen LLM Sys ems Fail?, by Mer Cemri and 12 o her au hors
-
- 
+Ion Stoica
+View a PDF of the paper titled Why Do Multi-Agent LLM Systems Fail?, by Mert Cemri and 12 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-Despi e en husiasm for Mul i-Agen LLM Sys ems (MAS), heir performance gains on popular benchmarks are of en minimal. This gap highligh s a cri ical need for a principled unders anding of why MAS fail. Addressing his ques ion requires sys ema ic iden ifica ion and analysis of failure pa erns. We in roduce MAST-Da a, a comprehensive da ase of 1600+ anno a ed races collec ed across 7 popular MAS frameworks. MAST-Da a is he firs mul i-agen sys em da ase o ou line he failure dynamics in MAS for guiding he developmen of be er fu ure sys ems. To enable sys ema ic classifica ion of failures for MAST-Da a, we build he firs Mul i-Agen Sys em Failure Taxonomy (MAST). We develop MAST hrough rigorous analysis of 150 races, guided closely by exper human anno a ors and valida ed by high in er-anno a or agreemen (kappa = 0.88). This process iden ifies 14 unique modes, clus ered in o 3 ca egories: (i) sys em design issues, (ii) in er-agen misalignmen , and (iii) ask verifica ion. To enable scalable anno a ion, we develop an LLM-as-a-Judge pipeline wi h high agreemen wi h human anno a ions. We leverage MAST and MAST-Da a o analyze failure pa erns across models (GPT4, Claude 3, Qwen2.5, CodeLlama) and asks (coding, ma h, general agen ), demons ra ing improvemen headrooms from be er MAS design. Our analysis provides insigh s revealing ha iden ified failures require more sophis ica ed solu ions, highligh ing a clear roadmap for fu ure research. We publicly release our comprehensive da ase (MAST-Da a), he MAST, and our LLM anno a or o facili a e widespread research and developmen in MAS.
- 
-
-
- 
-
- 
-
- 
- 
-
- 
-Commen s:
-
- 
+HTML (experimental)
+Abstract:
+Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of failure patterns. We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks. MAST-Data is the first multi-agent system dataset to outline the failure dynamics in MAS for guiding the development of better future systems. To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST). We develop MAST through rigorous analysis of 150 traces, guided closely by expert human annotators and validated by high inter-annotator agreement (kappa = 0.88). This process identifies 14 unique modes, clustered into 3 categories: (i) system design issues, (ii) inter-agent misalignment, and (iii) task verification. To enable scalable annotation, we develop an LLM-as-a-Judge pipeline with high agreement with human annotations. We leverage MAST and MAST-Data to analyze failure patterns across models (GPT4, Claude 3, Qwen2.5, CodeLlama) and tasks (coding, math, general agent), demonstrating improvement headrooms from better MAS design. Our analysis provides insights revealing that identified failures require more sophisticated solutions, highlighting a clear roadmap for future research. We publicly release our comprehensive dataset (MAST-Data), the MAST, and our LLM annotator to facilitate widespread research and development in MAS.
+Comments:
 ArXiv v3
-
- 
-
-
-
- 
-Subjec s:
-
- 
-
- 
-Ar ificial In elligence (cs.AI)
-
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+Subjects:
+Artificial Intelligence (cs.AI)
+Cite as:
 arXiv:2503.13657
- [cs.AI]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.AI]
+(or
 arXiv:2503.13657v3
- [cs.AI]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2503.13657
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Mer Cemri [
+[cs.AI]
+for this version)
+https://doi.org/10.48550/arXiv.2503.13657
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Mert Cemri [
 view email
-] 
- 
-
 [v1]
-
-
- Mon, 17 Mar 2025 19:04:38 UTC (4,636 KB)
-
- 
-
+Mon, 17 Mar 2025 19:04:38 UTC (4,636 KB)
 [v2]
-
-
- Tue, 22 Apr 2025 18:37:24 UTC (5,814 KB)
-
- 
+Tue, 22 Apr 2025 18:37:24 UTC (5,814 KB)
 [v3]
-
- Sun, 26 Oc 2025 23:25:18 UTC (653 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Sun, 26 Oct 2025 23:25:18 UTC (653 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led Why Do Mul i-Agen LLM Sys ems Fail?, by Mer Cemri and 12 o her au hors
-
-
+View a PDF of the paper titled Why Do Multi-Agent LLM Systems Fail?, by Mert Cemri and 12 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Addi ional Fea ures
-
- 
-
- 
-
+Additional Features
 Audio Summary
-
-
- 
-
- 
-
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.AI
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2025-03
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 SciX
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from our 
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from our
 major funders
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
- 
-·
-
- 
-Con ac 
- 
-·
-
- 
+Contact
 Subscribe
- 
-·
-
- 
-Copyrigh 
- 
-·
-
- 
+Copyright
 Privacy
- 
-·
-
- 
-Accessibili y
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
-
-
- 
-
- 
-
- 
-
- 
-Major funding suppor from
-
- 
-
- 
-
- 
-
- (opens in new ab)
-
- 
-
- 
-
- 
-
- (opens in new ab)
-
- 
-
- 
-
- 
-
- (opens in new ab)
+Accessibility
+Operational Status
+(opens in new tab)
+Major funding support from
+(opens in new tab)
+(opens in new tab)
+(opens in new tab)

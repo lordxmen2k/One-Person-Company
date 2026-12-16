@@ -64,7 +64,9 @@ State Expenditures $56,286 $0
 Transferred Funds $0 $0 
 Change in TABOR Refunds $0 $0 
 Change in State FTE 0.4 FTE 0.0 FTE 
-Fund sources for these impacts are shown in the table below. \n\n  
+Fund sources for these impacts are shown in the table below. 
+
+  
      
  
  
@@ -140,7 +142,9 @@ Developer Disclosures
 If the deployer uses the ADMT to influence a consequential decision for a covered domain, 
 developers must provide the following technical documentation: 
 • ADMT’s intended uses and known harmful uses; 
-• categories of data used to train the ADMT; \n\n  
+• categories of data used to train the ADMT; 
+
+  
      
  
      
@@ -193,7 +197,9 @@ violation. This right to cure for deployers and developers expires  on  January 
 developer or deployer cures the alleged violation within the time period, the Attorney General 
 shall not seek civil penalties, but may pursue injunctive relief to prevent future violations. The 
 Attorney General is not required to provide the opportunity to cure if they can demonstrate that 
-the deployer or developer knowingly or repeatedly violated the bill’s requirements.  \n\n  
+the deployer or developer knowingly or repeatedly violated the bill’s requirements.  
+
+  
      
  
  
@@ -247,7 +253,9 @@ Since passage of SB 24-205, many consumer and business software products have in
 generative AI features into their core products. The Office of Information Technology (OIT) has 
 worked to catalog these systems, evaluate their risk, and take steps to ensure compliance with 
 SB 24-205. The fiscal note uses the FY 2026-27 Long Bill as the baseline funding level, under the 
-assumption that it reflects the amount needed to begin implementation of SB 24-205. \n\n  
+assumption that it reflects the amount needed to begin implementation of SB 24-205. 
+
+  
      
  
   
@@ -308,7 +316,9 @@ FY 2027-28
 Personal Services $46,190 $0 
 Centrally Appropriated Costs $10,096 $0 
 Total Costs $56,286 $0 
-Total FTE 0.4 FTE 0.0 FTE \n\n  
+Total FTE 0.4 FTE 0.0 FTE 
+
+  
      
  
  
@@ -358,7 +368,9 @@ legislation will result in minimal number of new cases. The fiscal note assumes 
 accomplished within existing resources and that no change in appropriations is required. 
 Department of Regulatory Agencies 
 The bill may minimally increase workload for the Division of Insurance to adopt or update rules 
-related to disclosures by insurers. No change in appropriations is required. \n\n  
+related to disclosures by insurers. No change in appropriations is required. 
+
+  
      
  
  

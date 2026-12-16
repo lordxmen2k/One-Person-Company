@@ -1,0 +1,21 @@
+def scope_engagement(client, ledger, brief):
+    """Recipe: scope the engagement before anything is started.
+
+    The judgement call is the estimate of days, and it belongs to the
+    operator, not to the agent. Everything else is drafting.
+    """
+    def check(result):
+        if not isinstance(result, dict):
+            return False, "the result was not an object"
+        for field in ("summary", "deliverables", "risks", "estimate_days"):
+            if field not in result:
+                return False, "the scope is missing %s" % field
+        if not result.get("risks"):
+            return False, "no risk was stated, so the scope is not a scope"
+        if not isinstance(result.get("estimate_days"), int):
+            return False, "the estimate is not a number of days"
+        return True, "the scope names what is delivered, what may go wrong, and how long"
+
+    task = Task("scope", SCOPE_PROMPT, check, max_steps=3, max_dollars=0.25)
+    return run_task(client, task, ledger=ledger,
+                    context={"client brief": brief}, schema=SCOPE_SCHEMA)

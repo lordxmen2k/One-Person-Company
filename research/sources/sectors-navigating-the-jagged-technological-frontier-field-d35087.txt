@@ -27,7 +27,9 @@ With 12,500 members from nearly 90 countries, INFORMS is the largest internation
 research (O.R.) and analytics professionals and students. INFORMS provides unique networking and learning
 opportunities for individual professionals, and organizations of all types and sizes, to better understand and use
 O.R. and analytics tools and methods to transform strategic visions and achieve better outcomes.
-For more information on INFORMS, its publications, membership, or meetings visit http://www.informs.org\n\nNavigating the Jagged Technological Frontier: Field 
+For more information on INFORMS, its publications, membership, or meetings visit http://www.informs.org
+
+Navigating the Jagged Technological Frontier: Field 
 Experimental Evidence of the Effects of Artificial Intelligence 
 on Knowledge Worker Productivity and Quality
 Fabrizio Dell’Acqua,
@@ -131,7 +133,9 @@ Articles in Advance, pp. 1–21
 ISSN 1047-7039 (print), ISSN 1526-5455 (online) 
 https://pubsonline.informs.org/journal/orsc 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nopportunities, and questions, especially in knowledge- 
+
+
+opportunities, and questions, especially in knowledge- 
 intensive scientific and professional fields. In this 
 paper, we investigate the impact of generative AI on 
 management consulting—a crossdisciplinary field 
@@ -225,7 +229,9 @@ image starting from the authors’ prompts.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 2 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nare novel and unexpected, widely applicable, and in -
+
+
+are novel and unexpected, widely applicable, and in -
 creasing rapidly over short time spans. Recent work has 
 argued that AI performs at a high level in knowledge 
 work contexts ranging from medicine to law (Ali et al. 
@@ -344,7 +350,9 @@ deploy AI to solve tasks that are beyond AI’s capability
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 3 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nfrontier. Moreover, the location of the frontier of AI capa -
+
+
+frontier. Moreover, the location of the frontier of AI capa -
 bility is not immediately obvious to knowledge workers, 
 even though the tasks themselves are quite familiar. Con -
 sultants tended to overrely on AI, leading to a decline in 
@@ -463,7 +471,9 @@ structure. Initially, participants undertook a task without
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 4 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nthe aid of AI, establishing a baseline for performance 
+
+
+the aid of AI, establishing a baseline for performance 
 and enabling within-subject analyses.
 7
 Following this, 
@@ -542,7 +552,9 @@ of equality of means. None are significant at the 5% level.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 5 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nthe first experiment were designed to be within the 
+
+
+the first experiment were designed to be within the 
 potential technological frontier of GPT-4. In contrast, 
 the second experiment was deliberately designed so 
 that human interaction and guidance were necessary to 
@@ -669,7 +681,9 @@ education.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 6 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nIn column (1) in Table 4 , GPT + overview leads to a 1.48 
+
+
+In column (1) in Table 4 , GPT + overview leads to a 1.48 
 increase in scores over the control mean of 4.37, repre -
 senting a 33.9% increase, with GPT only producing a 
 1.31 (or 29.9%) increase. Notably, columns (2), (3), and 
@@ -711,7 +725,9 @@ Note. This figure illustrates the experimental setup utilized in our study.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 7 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nGPT-only treatment. The bottom of Table 4 displays a 
+
+
+GPT-only treatment. The bottom of Table 4 displays a 
 p-value that tests whether the effects of receiving GPT +
 overview were equivalent to those of being assigned to 
 GPT only, showing this value to be below or around the 
@@ -824,7 +840,9 @@ treatment. All regressions include robust standard errors.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 8 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nidentifying productivity gains primarily among lower- 
+
+
+identifying productivity gains primarily among lower- 
 skilled workers, with negligible effects observed among 
 their higher-skilled counterparts. Choi and Schwarcz 
 ( 2024 ) use law school examinations and find that stu -
@@ -892,7 +910,9 @@ experimental task results are in blue.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 9 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nin the realm of high-end knowledge work, narrowing 
+
+
+in the realm of high-end knowledge work, narrowing 
 the performance gap between different skill levels; 
 however, those who were above average also benefited 
 meaningfully through the use of the AI system. 
@@ -1012,7 +1032,9 @@ include robust standard errors.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 10 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nworked on the assessment task, which required them to 
+
+
+worked on the assessment task, which required them to 
 analyze the company’s sales distribution channel per -
 formance. Using insights from interviews and financial 
 data, participants were asked to provide information 
@@ -1130,7 +1152,9 @@ All regressions include robust standard errors.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 11 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\ncoefficients reveals that GPT + overview recorded a 
+
+
+coefficients reveals that GPT + overview recorded a 
 more substantial—and statistically significant—decrease 
 in time spent compared with the GPT-only group.
 Table 9 further examines the persuasiveness and inter -
@@ -1249,7 +1273,9 @@ regressions include robust standard errors.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 12 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\n5.1.1. Data Collection. The data set of shoe design ideas 
+
+
+5.1.1. Data Collection. The data set of shoe design ideas 
 is derived from the first question of the “inside-the- 
 frontier” task. Participants were asked to “generate 
 ideas for a new shoe aimed at a specific market or sport 
@@ -1341,7 +1367,9 @@ only treatment. All regressions include robust standard errors.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 13 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\n5.1.2. Results. The replication results are shown in 
+
+
+5.1.2. Results. The replication results are shown in 
 Table 11 .
 24
 As expected, both treatments—GPT + over -
@@ -1421,7 +1449,9 @@ ranging from 1 to 10.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 14 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\neffects of AI on performance. Across all specifications, 
+
+
+effects of AI on performance. Across all specifications, 
 both the GPT + overview and GPT-only treatments show 
 a significant and substantial improvement in the quality 
 of work produced by participants. The effect sizes are 
@@ -1541,7 +1571,9 @@ analysis. Robust standard errors are reported in parentheses.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 15 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nof our key outcome measures. For tasks inside the fron -
+
+
+of our key outcome measures. For tasks inside the fron -
 tier, our findings have substantial and positive perfor -
 mance implications. Across 18 realistic business tasks— 
 ranging from creative to analytical tasks—AI signifi -
@@ -1603,7 +1635,9 @@ dots) and GPT + overview (red dots). Subj. Coh., subjective coherence.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 16 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\ndifferentials. Additionally, beyond unequal gains, AI 
+
+
+differentials. Additionally, beyond unequal gains, AI 
 may substitute some workers entirely. Recent evidence 
 from online labor markets indicates that generative AI 
 has reduced both employment and earnings for freelan -
@@ -1718,7 +1752,9 @@ and then you can trivially find they make numerical
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 17 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nerrors or counting R’s in strawberry or something, 
+
+
+errors or counting R’s in strawberry or something, 
 which seems to trip up most models or whatever it is. So 
 maybe we should throw that term in there. I feel like we 
 are in the AJI phase where dramatic progress, some 
@@ -1843,7 +1879,9 @@ process for developing new footwear. The only step missing from
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 18 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nthis exercise was an evaluation of how the new product would inte -
+
+
+this exercise was an evaluation of how the new product would inte -
 grate with the company’s existing product lines. Because our exper -
 iment used a fictional company, we did not require participants to 
 present their product suggestions in relation to existing ones.
@@ -1989,7 +2027,9 @@ Cognitive forcing functions can reduce overreliance on AI in
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 19 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nAI-assisted decision-making. Proc. ACM Human-Comput. Inter -
+
+
+AI-assisted decision-making. Proc. ACM Human-Comput. Inter -
 action 5(CSCW1):188.
 C ¸alli E, Sogancioglu E, van Ginneken B, van Leeuwen KG, Murphy 
 K (2021) Deep learning for chest X-ray analysis: A survey. Medi -
@@ -2124,7 +2164,9 @@ submitted November 11, https:/ /arxiv.org/abs/2205.06175.
 Dell’Acqua et al.: Navigating the Jagged Technological Frontier 
 20 Organization Science, Articles in Advance, pp. 1–21, © 2026 The Author(s) 
 Downloaded from informs.org by [199.94.42.12] on 17 March 2026, at 08:00 . For personal use only, all rights reserved. 
-\n\nSchaeffer R, Miranda B, Koyejo S (2023) Are emergent abilities of 
+
+
+Schaeffer R, Miranda B, Koyejo S (2023) Are emergent abilities of 
 large language models a mirage? Adv. Neural Inform. Processing 
 Systems, vol. 36 (Curran Associates Inc., Red Hook, NY), 
 55565–55581.

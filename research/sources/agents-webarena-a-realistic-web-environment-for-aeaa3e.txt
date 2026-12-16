@@ -1,1457 +1,172 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2307.13854] WebArena: A Realis ic Web Environmen for Building Au onomous Agen s
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
- 
- 
- 
-
-
- 
-
-
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- Search
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
- 
+[2307.13854] WebArena: A Realistic Web Environment for Building Autonomous Agents
+Skip to main content
+Search
+Submit
+Donate
 Log in
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Ar ificial In elligence
-
- 
-
-
- 
-
- 
+Computer Science > Artificial Intelligence
 arXiv:2307.13854
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 25 Jul 2023 (
+(cs)
+[Submitted on 25 Jul 2023 (
 v1
-), las revised 16 Apr 2024 ( his version, v4)]
-
- 
-
-Ti le:
-WebArena: A Realis ic Web Environmen for Building Au onomous Agen s
-
- 
-
-Au hors:
-
+), last revised 16 Apr 2024 (this version, v4)]
+Title:
+WebArena: A Realistic Web Environment for Building Autonomous Agents
+Authors:
 Shuyan Zhou
-, 
 Frank F. Xu
-, 
 Hao Zhu
-, 
 Xuhui Zhou
-, 
-Rober Lo
-, 
+Robert Lo
 Abishek Sridhar
-, 
 Xianyi Cheng
-, 
 Tianyue Ou
-, 
-Yona an Bisk
-, 
+Yonatan Bisk
 Daniel Fried
-, 
 Uri Alon
-, 
 Graham Neubig
-
- 
-View a PDF of he paper i led WebArena: A Realis ic Web Environmen for Building Au onomous Agen s, by Shuyan Zhou and 11 o her au hors
-
- 
+View a PDF of the paper titled WebArena: A Realistic Web Environment for Building Autonomous Agents, by Shuyan Zhou and 11 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-Wi h advances in genera ive AI, here is now po en ial for au onomous agen s o manage daily asks via na ural language commands. However, curren agen s are primarily crea ed and es ed in simplified syn he ic environmen s, leading o a disconnec wi h real-world scenarios. In his paper, we build an environmen for language-guided agen s ha is highly realis ic and reproducible. Specifically, we focus on agen s ha perform asks on he web, and crea e an environmen wi h fully func ional websi es from four common domains: e-commerce, social forum discussions, collabora ive sof ware developmen , and con en managemen . Our environmen is enriched wi h ools (e.g., a map) and ex ernal knowledge bases (e.g., user manuals) o encourage human-like ask-solving. Building upon our environmen , we release a se of benchmark asks focusing on evalua ing he func ional correc ness of ask comple ions. The asks in our benchmark are diverse, long-horizon, and designed o emula e asks ha humans rou inely perform on he in erne . We experimen wi h several baseline agen s, in egra ing recen echniques such as reasoning before ac ing. The resul s demons ra e ha solving complex asks is challenging: our bes GPT-4-based agen only achieves an end- o-end ask success ra e of 14.41%, significan ly lower han he human performance of 78.24%. These resul s highligh he need for fur her developmen of robus agen s, ha curren s a e-of- he-ar large language models are far from perfec performance in hese real-life asks, and ha WebArena can be used o measure such progress.
- 
-
-
- 
-
- 
-
- 
- 
-
- 
-Commen s:
-
- 
-Our code, da a, environmen reproduc ion resources, and video demons ra ions are publicly available a 
- his h ps URL
-
-
- 
-
-
-
- 
-Subjec s:
-
- 
-
- 
-Ar ificial In elligence (cs.AI)
-; Compu a ion and Language (cs.CL); Machine Learning (cs.LG)
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+HTML (experimental)
+Abstract:
+With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-world scenarios. In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web, and create an environment with fully functional websites from four common domains: e-commerce, social forum discussions, collaborative software development, and content management. Our environment is enriched with tools (e.g., a map) and external knowledge bases (e.g., user manuals) to encourage human-like task-solving. Building upon our environment, we release a set of benchmark tasks focusing on evaluating the functional correctness of task completions. The tasks in our benchmark are diverse, long-horizon, and designed to emulate tasks that humans routinely perform on the internet. We experiment with several baseline agents, integrating recent techniques such as reasoning before acting. The results demonstrate that solving complex tasks is challenging: our best GPT-4-based agent only achieves an end-to-end task success rate of 14.41%, significantly lower than the human performance of 78.24%. These results highlight the need for further development of robust agents, that current state-of-the-art large language models are far from perfect performance in these real-life tasks, and that WebArena can be used to measure such progress.
+Comments:
+Our code, data, environment reproduction resources, and video demonstrations are publicly available at
+this https URL
+Subjects:
+Artificial Intelligence (cs.AI)
+; Computation and Language (cs.CL); Machine Learning (cs.LG)
+Cite as:
 arXiv:2307.13854
- [cs.AI]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.AI]
+(or
 arXiv:2307.13854v4
- [cs.AI]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2307.13854
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Shuyan Zhou [
+[cs.AI]
+for this version)
+https://doi.org/10.48550/arXiv.2307.13854
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Shuyan Zhou [
 view email
-] 
- 
-
 [v1]
-
-
- Tue, 25 Jul 2023 22:59:32 UTC (9,497 KB)
-
- 
-
+Tue, 25 Jul 2023 22:59:32 UTC (9,497 KB)
 [v2]
-
-
- Tue, 24 Oc 2023 03:19:22 UTC (8,751 KB)
-
- 
-
+Tue, 24 Oct 2023 03:19:22 UTC (8,751 KB)
 [v3]
-
-
- Wed, 25 Oc 2023 01:56:14 UTC (8,751 KB)
-
- 
+Wed, 25 Oct 2023 01:56:14 UTC (8,751 KB)
 [v4]
-
- Tue, 16 Apr 2024 15:13:18 UTC (9,472 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Tue, 16 Apr 2024 15:13:18 UTC (9,472 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led WebArena: A Realis ic Web Environmen for Building Au onomous Agen s, by Shuyan Zhou and 11 o her au hors
-
-
+View a PDF of the paper titled WebArena: A Realistic Web Environment for Building Autonomous Agents, by Shuyan Zhou and 11 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
 view license
-
-
- 
-
- 
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.AI
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2023-07
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
 cs.CL
-
-
- 
 cs.LG
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 NASA ADS
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from
- our 
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from
+our
 major funders
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
-
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
-
- 
-·
-
- 
-Con ac 
-
- 
-·
-
- 
+Contact
 Subscribe
-
- 
-·
-
- 
-Copyrigh 
-
- 
-·
-
- 
+Copyright
 Privacy
-
- 
-·
-
- 
-Accessibili y
-
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
-
-
- 
-
- 
-
-
- 
-
- 
-Major funding suppor from
+Accessibility
+Operational Status
+(opens in new tab)
+Major funding support from

@@ -1,0 +1,80 @@
+\chapter{Ownership: who owns what the agents produced}
+\label{ch:29}
+\recipelead{A firm can sell a deliverable whoever made it; what it cannot sell, licence or defend is a right it cannot name, so the recipe names the human contribution and keeps the provenance.}
+
+\begin{recipe}{The situation}
+What a firm has to sell is not the file but the right to use it, and that right is copyright, which in the United States begins with a human author. In \emph{Thaler v. Perlmutter} the D.C. Circuit affirmed the denial of an application for a work a machine had generated \sref{Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)}{D.C. Cir., 2025}.
+
+\begin{heldquote}{D.C. Circuit, 2025}
+The Creativity Machine cannot be the recognized author of a copyrighted work because the Copyright Act of 1976 requires all eligible work to be authored in the first instance by a human being.
+\end{heldquote}
+
+The court added that the rule requires only that the author be a human being --- the person who created, operated or used the artificial intelligence --- and not the machine itself, and it expressly did not reach the constitutional question. The Copyright Office's January 2025 report on copyrightability supplies the detailed test: AI assistance does not defeat protection; copyright does not extend to purely AI-generated material, or material where there is insufficient human control over the expressive elements; and whether a human contribution is sufficient is decided case by case \sref{Copyright and Artificial Intelligence, Part 2: Copyrightability}{US Copyright Office, 2025}. The report was read through an extraction of its PDF, the Office's site refusing scripted access; the sentences above are its own.
+
+A firm of one that commissions humans has a second instrument to get right. Section 101 defines a work made for hire as a work prepared by an employee within the scope of employment, or a work specially ordered or commissioned for one of nine listed uses --- among them a collective-work contribution, a translation, a compilation or a test --- if the parties expressly agree in a written instrument signed by them. Section 201(b) then vests the copyright in the employer or the person for whom the work was prepared, and section 204(a) requires a writing for a transfer of exclusive rights \sref{17 U.S.C. §§ 101, 201(b), 204(a)}{17 U.S.C., 2023}. A sole proprietor has no employees, and an article or a logo is not on the list of nine; so a human freelancer is papered by a signed assignment, not by the words work made for hire.
+
+The United Kingdom is the outlier in the operator's favour. Section 9(3) of the Copyright, Designs and Patents Act 1988 deems the author of a computer-generated literary, dramatic, musical or artistic work to be the person by whom the arrangements necessary for its creation were undertaken, and section 12(7) gives that work 50 years from the end of the calendar year in which it was made \sref{Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)}{UK CDPA, 1988}. The government's report of 18 March 2026 set out three options --- keep the provision, reform its scope, or remove it --- and chose none; the consultation still describes the question as open \sref{Report on Copyright and Artificial Intelligence}{UK Government, 2026}. The route exists and may change; do not write that the UK has repealed it, and do not build a catalogue on it as though it were settled.
+
+Underneath both statutes sits a contract. The provider's terms, not the law, decide who owns the output: the Terms of Use effective 1 January 2026 provide that the user retains ownership of input and owns the output, and assign to the user all of the provider's right, title and interest, if any, in and to the output; the same terms forbid representing that output was human-generated when it was not, and disclaim it as a sole source of truth \sref{Terms of Use}{OpenAI, 2026}. The qualification matters: the assignment runs to the extent permitted by applicable law, so where the law gives no copyright there is nothing to assign, and these are one provider's terms, amended often.
+
+What the training cases add is provenance. In \emph{Bartz v. Anthropic} the court held that training on books the company had bought was exceedingly transformative and fair use, while rejecting the argument that a central library of copies was fair because some would later train \sref{Bartz v. Anthropic PBC, No. 3:24-cv-05417-WHA, Document 231}{N.D. Cal., 2025}. The piracy question was reserved, and the case settled for a USD 1.5 billion non-reversionary fund finally approved in July 2026, about USD 3,000 a work \sref{Bartz v. Anthropic PBC, Case No. 3:24-cv-05417-AMO, Document 680}{N.D. Cal., 2026}. \emph{Kadrey v. Meta} ended in summary judgment for Meta, no evidence of market dilution having been offered, and bound thirteen authors; in \emph{Thomson Reuters v. Ross} the headnotes were copyrightable and the use was not fair, affirmed on 30 September 2026 \sref{Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc.}{3d Cir., 2026}. The New York Times' actions against Microsoft were consolidated in the Northern District of California in April 2025, so the earlier New York opinion is history \sref{The New York Times Company v. Microsoft Corporation et al}{JPML, 2025}. The rule that survives is the narrow one: train on what you paid for, licensed or wrote.
+
+Which is the break-point. A firm can sell a deliverable whoever made it; what it cannot do is sell, licence and defend a right it cannot name. The three things it must be able to name are the human contribution in each deliverable, the written instrument for every human freelancer, and the provenance of every input.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The human contribution, written down at the time: who prompted, what was selected, what was revised, who decided. That is the candidate authorship \idx{human authorship}.
+\item A signed instrument for every human freelancer --- an assignment of all right, title and interest, or an employment relationship. If the words work made for hire\idx{work made for hire} are used, the work must be one of the nine categories and the writing must be signed by both parties.
+\item A dated copy of the provider's terms under which each output was generated, read for the assignment clause, the no-human-claim clause and the disclaimer.
+\item A provenance record\idx{provenance}: for each deliverable, the model and its version, the date, the inputs and the licence or invoice behind each, the reviewer's name. The repository's ledger of Chapter~\ref{ch:03} is the file; one line per deliverable.
+\item The licences and invoices for any material used to train, fine-tune or supply examples. No licence, no input.
+\item A rule for what the firm will warrant: authorship only for the part the operator authored.
+\end{itemize}
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the authorship note for every deliverable.} Five lines: the prompt or brief; the source material chosen; the order and structure decided; the revisions made; the verdict that accepted it. The note is the claim, and it is written before the client asks.
+
+\item \textbf{Paper the humans.} One page, signed: the freelancer assigns all right, title and interest in the work to the firm, and warrants the work is theirs to assign. Check the nine categories before writing work made for hire over a commission that is not one of them.
+
+\begin{judgement}
+Whether the human contribution is enough for copyright is decided case by case, and the operator has to make the call. The working test: could the operator explain, to a stranger, which expressive choices were theirs? If the answer is a prompt and a button, the claim is weak and the price should be the deliverable's, not the exclusivity's.
+\end{judgement}
+
+\item \textbf{File the terms with the output.} Save the provider terms in force on the day, read the assignment clause and its qualification, and never promise a client what the terms forbid --- including a promise that the work was human-made.
+
+\item \textbf{Keep the provenance record.} One ledger line per deliverable, with the six fields. It is cheap now and cannot be bought later; it answers the client who asks which model wrote paragraph four.
+
+\item \textbf{Train only on what you paid for, licensed or wrote.} Keep the invoice, keep the licence, and keep an inventory of the examples that went into any fine-tune. A dataset with no invoice is not a dataset; it is an exposure.
+
+\item \textbf{Sell inside what you can defend.} The engagement letter states what the firm warrants: authorship of the human contribution, a licence to the rest, no warranty the file cannot show.
+\end{steps}
+
+\handover{the brief, the human choices made in it, the provider terms in force, the input licences}{the authorship note, the assignment to the firm, the provenance line, the warranty the firm is willing to give}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Five tests, and the first is the one that cannot be faked:
+
+\begin{itemize}
+\item \textbf{The one-sentence test.} For each deliverable, the operator can say in one sentence what they chose and wrote. If they cannot, there is no claim to register, licence or defend.
+\item \textbf{Instrument coverage.} Every deliverable a human freelancer touched has a signed assignment in the file. Count the gaps; the target is zero.
+\item \textbf{Provenance fields.} Sample ten deliverables: model and version, date, inputs with licences, reviewer. Six fields of six, ten of ten.
+\item \textbf{Licence coverage.} Every input to a fine-tune has an invoice or a licence, and no example comes from a library whose terms nobody can show.
+\item \textbf{The resale test.} Could the firm licence the same output exclusively to a second client without asking anyone else? If not, the chain of title has a hole.
+\end{itemize}
+
+The number that matters is the share of deliverables with a complete record. It starts at zero, and it is the only number that tells the operator whether the catalogue is an asset or a folder.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The firm sells copyright in what the agents produced.} The client asks for exclusive rights and the file contains prompts and outputs and no record of a human choice. What it costs: the claim does not stand, because a work must be authored by a human and purely AI-generated material is unprotected; the firm has sold a warranty it cannot honour. The correction: sell the deliverable and the human contribution, record the choices, and price the exclusivity only where the note supports it.
+
+\textbf{The freelancer was never papered.} A writer or designer is commissioned by email, delivers, is paid, and no assignment is signed; or the firm writes work made for hire over an article that is not one of the nine categories. What it costs: the right stays with the freelancer, and the client's licence chains to the freelancer rather than to the firm \sref{17 U.S.C. §§ 101, 201(b), 204(a)}{17 U.S.C., 2023}. The correction: a one-page assignment signed before delivery, and the category checked before the words work made for hire are used.
+
+\textbf{The corpus has a hole.} The examples, the fine-tune set or the reference library came from a source with no invoice and no licence. What it costs: the exposure the training cases price. Bartz found training on books that had been bought fair and settled for a USD 1.5 billion fund, about USD 3,000 a work; the cases that went the other way turned on substitution and market harm. The correction: buy it, license it or write it, and keep the invoice in the provenance file.
+
+\textbf{The deemed-author route is treated as settled.} A UK catalogue is built on section 9(3) computer-generated authorship while the government's three options, including removal, remain undecided as of March 2026. What it costs: a title that may not survive the next statute. The correction: keep the human contribution record in the UK too, and re-read the provision before any deal that depends on it.
+\end{recipe}

@@ -1,0 +1,6 @@
+def ledger_entries(ledger, kind=None):
+    """The operator's own view of the work: what was done, in order."""
+    rows = ledger.read()
+    if kind:
+        rows = [row for row in rows if row.get("kind") == kind]
+    return rows

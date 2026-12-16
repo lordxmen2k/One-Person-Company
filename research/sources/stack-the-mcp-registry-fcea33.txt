@@ -1,105 +1,61 @@
 ---
-agen :
- ins ruc ions: Use his search API o find relevan con en across his si e wi h keywords or na ural-language queries, ins ead of crawling individual pages. Resul s are re urned in Markdown.
- endpoin : h ps://modelcon ex pro ocol.io/.well-known/search?q={query}
- me hod: GET
- documen a ion: h ps://developers.cloudflare.com/ai-search/how- o/search-for-agen s/
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://modelcontextprotocol.io/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
 ---
-
-> ## Documen a ion Index
-> Fe ch he comple e documen a ion index a : h ps://modelcon ex pro ocol.io/llms. x 
-> Use his file o discover all available pages before exploring fur her.
-
-# The MCP Regis ry
-
+> ## Documentation Index
+> Fetch the complete documentation index at: https://modelcontextprotocol.io/llms.txt
+> Use this file to discover all available pages before exploring further.
+# The MCP Registry
 > [!NOTE]
->
-> The MCP Regis ry is curren ly in preview. Breaking changes or da a rese s may occur before general availabili y. If you encoun er any issues, please repor hem on [Gi Hub](h ps://gi hub.com/modelcon ex pro ocol/regis ry/issues).
-
-The MCP Regis ry is he official cen ralized me ada a reposi ory for publicly accessible MCP servers, backed by major rus ed con ribu ors o he MCP ecosys em such as An hropic, Gi Hub, PulseMCP, and Microsof .
-
-The MCP Regis ry provides:
-
-* A single place for server crea ors o publish me ada a abou heir servers
-* Namespace managemen hrough DNS verifica ion
-* A REST API for MCP clien s and aggrega ors o discover available servers
-* S andardized ins alla ion and configura ion informa ion
-
-Server me ada a is s ored in a s andardized [`server.json` forma ](h ps://gi hub.com/modelcon ex pro ocol/regis ry/blob/main/docs/reference/server-json/draf /server.schema.json), which con ains:
-
-* The server's unique name (e.g., `io.gi hub.user/server-name`)
-* Where o loca e he server (e.g., npm package name, remo e server URL)
-* Execu ion ins ruc ions (e.g., command-line args, env vars)
-* O her discovery da a (e.g., descrip ion, server capabili ies)
-
-## The MCP Regis ry Ecosys em
-
-The MCP Regis ry is par of an ecosys em ha looks some hing like:
-
-![The MCP Regis ry ecosys em](h ps://min cdn.com/mcp/TuK sYL1h-25zu1M/regis ry/ecosys em-diagram.excalidraw.svg?fi =max &au o=forma &n=TuK sYL1h-25zu1M &q=85 &s=7e700f8b72398e303666dfe17ed3d25b)
-
-### Rela ionship wi h Package Regis ries
-
-Package regis ries — such as npm, PyPI, and Docker Hub — hos packages wi h code and binaries.
-
-The MCP Regis ry hos s me ada a ha poin s o hose packages.
-
-For example, a `wea her-mcp` package could be hos ed on npm, and me ada a in he MCP Regis ry could map he "wea her v1.2.0" server o `npm:wea her-mcp`.
-
-The [Package Types guide](h ps://modelcon ex pro ocol.io/regis ry/package- ypes.md) lis s he suppor ed package ypes and regis ries. More package regis ries may be suppor ed in he fu ure based on communi y demand. If you are in eres ed in building suppor for a package regis ry, please [open an issue](h ps://gi hub.com/modelcon ex pro ocol/regis ry).
-
-### Rela ionship wi h Server Developers
-
-The MCP Regis ry suppor s bo h open-source and closed-source servers. Server developers can publish heir server's me ada a o he regis ry as long as he server's ins alla ion me hod is publicly available (e.g., an npm package or a Docker image on a public regis ry) *or* he server i self is publicly accessible (e.g., a remo e server ha is no res ric ed o priva e ne works).
-
-The MCP Regis ry **does no ** suppor priva e servers. Priva e servers are hose ha are only accessible o a narrow se of users. For example, servers published on a priva e ne work (like `mcp.acme-corp.in ernal`) or on priva e package regis ries (e.g. `npx -y @acme/mcp --regis ry h ps://ar ifac ory.acme-corp.in ernal/npm`). If you wan o publish priva e servers, we recommend ha you hos your own priva e MCP regis ry and add hem here.
-
-### Rela ionship wi h Downs ream Aggrega ors
-
-The MCP Regis ry is in ended o be consumed primarily by downs ream aggrega ors, such as MCP server marke places.
-
-The me ada a hos ed by he MCP Regis ry is delibera ely unopiniona ed. Downs ream aggrega ors can provide cura ion or addi ional me ada a such as communi y ra ings.
-
-We expec ha downs ream aggrega ors will use he MCP Regis ry API o pull new me ada a on a regular bu infrequen basis (for example, once per hour). See he [MCP Regis ry Aggrega ors guide](h ps://modelcon ex pro ocol.io/regis ry/regis ry-aggrega ors.md) for more informa ion.
-
-### Rela ionship wi h O her MCP Regis ries
-
-In addi ion o a public REST API, he MCP Regis ry defines an [OpenAPI spec](h ps://gi hub.com/modelcon ex pro ocol/regis ry/blob/main/docs/reference/api/openapi.yaml) ha o her MCP regis ries can implemen in order o provide a s andardized in erface for MCP hos applica ions.
-
-We expec ha many downs ream aggrega ors will implemen his in erface. Priva e MCP regis ries can implemen i as well o benefi from exis ing hos applica ion suppor .
-
-No e ha he official MCP Regis ry codebase is **no ** designed for self-hos ing, and he regis ry main ainers canno provide suppor for his use case. If you choose o fork i , you would need o main ain and opera e i independen ly.
-
-### Rela ionship wi h MCP Hos Applica ions
-
-The MCP Regis ry is no in ended o be direc ly consumed by hos applica ions. Ins ead, hos applica ions should consume o her MCP regis ries, such as downs ream marke places, via a REST API conforming o he official MCP Regis ry's OpenAPI spec.
-
-## Trus and Securi y
-
-### Verifying Server Au hen ici y
-
-The MCP Regis ry uses namespace au hen ica ion o ensure ha servers come from heir claimed sources. Server names follow a reverse DNS forma (like `io.gi hub.username/server` or `com.example/server`) ha ies hem o verified Gi Hub accoun s or domains.
-
-This namespace sys em ensures ha only he legi ima e owner of a Gi Hub accoun or domain can publish servers under ha namespace, providing rus and accoun abili y in he ecosys em. For de ails on au hen ica ion me hods, see he [Au hen ica ion guide](h ps://modelcon ex pro ocol.io/regis ry/au hen ica ion.md).
-
-### Securi y Scanning
-
-The MCP Regis ry delega es securi y scanning o:
-
-* **Underlying package regis ries** — npm, PyPI, Docker Hub, and o her package regis ries perform heir own securi y scanning and vulnerabili y de ec ion.
-* **Downs ream aggrega ors** — MCP Regis ry aggrega ors and marke places can implemen addi ional securi y checks, ra ings, or cura ion.
-
-The MCP Regis ry focuses on namespace au hen ica ion and me ada a hos ing, while relying on he broader ecosys em for securi y scanning of ac ual server code.
-
-### Spam Preven ion
-
-The MCP Regis ry uses mul iple mechanisms o preven spam:
-
-* **Namespace au hen ica ion requiremen s** — Publishers mus verify ownership of heir namespace hrough Gi Hub, DNS, or HTTP challenges, preven ing arbi rary spam submissions.
-* **Charac er limi s and valida ion** — Free-form fields have s ric charac er limi s and regex valida ion o preven abuse.
-* **Manual akedown** — The regis ry main ainers can manually remove spam or malicious servers. See he [Modera ion Policy](h ps://modelcon ex pro ocol.io/regis ry/modera ion-policy.md) for de ails on wha con en is removed.
-
-Fu ure spam preven ion measures under considera ion include s ric er ra e limi ing, AI-based spam de ec ion, and communi y repor ing capabili ies.
-
-
-This documen a ion is buil and hos ed on [Min lify](h ps://min lify.com), a developer documen a ion pla form.
+> The MCP Registry is currently in preview. Breaking changes or data resets may occur before general availability. If you encounter any issues, please report them on [GitHub](https://github.com/modelcontextprotocol/registry/issues).
+The MCP Registry is the official centralized metadata repository for publicly accessible MCP servers, backed by major trusted contributors to the MCP ecosystem such as Anthropic, GitHub, PulseMCP, and Microsoft.
+The MCP Registry provides:
+* A single place for server creators to publish metadata about their servers
+* Namespace management through DNS verification
+* A REST API for MCP clients and aggregators to discover available servers
+* Standardized installation and configuration information
+Server metadata is stored in a standardized [`server.json` format](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/server-json/draft/server.schema.json), which contains:
+* The server's unique name (e.g., `io.github.user/server-name`)
+* Where to locate the server (e.g., npm package name, remote server URL)
+* Execution instructions (e.g., command-line args, env vars)
+* Other discovery data (e.g., description, server capabilities)
+## The MCP Registry Ecosystem
+The MCP Registry is part of an ecosystem that looks something like:
+![The MCP Registry ecosystem](https://mintcdn.com/mcp/TuKtsYL1h-25zu1M/registry/ecosystem-diagram.excalidraw.svg?fit=max\&auto=format\&n=TuKtsYL1h-25zu1M\&q=85\&s=7e700f8b72398e303666dfe17ed3d25b)
+### Relationship with Package Registries
+Package registries — such as npm, PyPI, and Docker Hub — host packages with code and binaries.
+The MCP Registry hosts metadata that points to those packages.
+For example, a `weather-mcp` package could be hosted on npm, and metadata in the MCP Registry could map the "weather v1.2.0" server to `npm:weather-mcp`.
+The [Package Types guide](https://modelcontextprotocol.io/registry/package-types.md) lists the supported package types and registries. More package registries may be supported in the future based on community demand. If you are interested in building support for a package registry, please [open an issue](https://github.com/modelcontextprotocol/registry).
+### Relationship with Server Developers
+The MCP Registry supports both open-source and closed-source servers. Server developers can publish their server's metadata to the registry as long as the server's installation method is publicly available (e.g., an npm package or a Docker image on a public registry) *or* the server itself is publicly accessible (e.g., a remote server that is not restricted to private networks).
+The MCP Registry **does not** support private servers. Private servers are those that are only accessible to a narrow set of users. For example, servers published on a private network (like `mcp.acme-corp.internal`) or on private package registries (e.g. `npx -y @acme/mcp --registry https://artifactory.acme-corp.internal/npm`). If you want to publish private servers, we recommend that you host your own private MCP registry and add them there.
+### Relationship with Downstream Aggregators
+The MCP Registry is intended to be consumed primarily by downstream aggregators, such as MCP server marketplaces.
+The metadata hosted by the MCP Registry is deliberately unopinionated. Downstream aggregators can provide curation or additional metadata such as community ratings.
+We expect that downstream aggregators will use the MCP Registry API to pull new metadata on a regular but infrequent basis (for example, once per hour). See the [MCP Registry Aggregators guide](https://modelcontextprotocol.io/registry/registry-aggregators.md) for more information.
+### Relationship with Other MCP Registries
+In addition to a public REST API, the MCP Registry defines an [OpenAPI spec](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/api/openapi.yaml) that other MCP registries can implement in order to provide a standardized interface for MCP host applications.
+We expect that many downstream aggregators will implement this interface. Private MCP registries can implement it as well to benefit from existing host application support.
+Note that the official MCP Registry codebase is **not** designed for self-hosting, and the registry maintainers cannot provide support for this use case. If you choose to fork it, you would need to maintain and operate it independently.
+### Relationship with MCP Host Applications
+The MCP Registry is not intended to be directly consumed by host applications. Instead, host applications should consume other MCP registries, such as downstream marketplaces, via a REST API conforming to the official MCP Registry's OpenAPI spec.
+## Trust and Security
+### Verifying Server Authenticity
+The MCP Registry uses namespace authentication to ensure that servers come from their claimed sources. Server names follow a reverse DNS format (like `io.github.username/server` or `com.example/server`) that ties them to verified GitHub accounts or domains.
+This namespace system ensures that only the legitimate owner of a GitHub account or domain can publish servers under that namespace, providing trust and accountability in the ecosystem. For details on authentication methods, see the [Authentication guide](https://modelcontextprotocol.io/registry/authentication.md).
+### Security Scanning
+The MCP Registry delegates security scanning to:
+* **Underlying package registries** — npm, PyPI, Docker Hub, and other package registries perform their own security scanning and vulnerability detection.
+* **Downstream aggregators** — MCP Registry aggregators and marketplaces can implement additional security checks, ratings, or curation.
+The MCP Registry focuses on namespace authentication and metadata hosting, while relying on the broader ecosystem for security scanning of actual server code.
+### Spam Prevention
+The MCP Registry uses multiple mechanisms to prevent spam:
+* **Namespace authentication requirements** — Publishers must verify ownership of their namespace through GitHub, DNS, or HTTP challenges, preventing arbitrary spam submissions.
+* **Character limits and validation** — Free-form fields have strict character limits and regex validation to prevent abuse.
+* **Manual takedown** — The registry maintainers can manually remove spam or malicious servers. See the [Moderation Policy](https://modelcontextprotocol.io/registry/moderation-policy.md) for details on what content is removed.
+Future spam prevention measures under consideration include stricter rate limiting, AI-based spam detection, and community reporting capabilities.
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

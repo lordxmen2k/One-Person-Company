@@ -33,7 +33,9 @@ Fidelity and Responsibility, Integrity, Justice, and Respect
 for People’s Rights and Dignity. They do not reflect standards 
 that are mandatory, exhaustive, or accompanied by an 
 enforcement mechanism, nor are they intended to guide 
-regulatory action. Psychologists are also aware of the \n\nAPA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  2
+regulatory action. Psychologists are also aware of the 
+
+APA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  2
 standards of practice for the settings in which they practice, 
 and they are expected to comply with those standards, 
 including any federal and state laws and regulations.
@@ -116,7 +118,9 @@ advocating for robust cybersecurity strategies to protect
 patient/ client information. Data privacy and security also 
 aligns with professional standards of conduct and the APA 
 Ethics Code (2017) Principles of Beneficence and 
-Nonmaleficence, Fidelity and Responsibility, and Respect \n\nAPA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  3
+Nonmaleficence, Fidelity and Responsibility, and Respect 
+
+APA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  3
 for People’s Rights and Dignity in maintaining privacy, con-
 fidentiality, and trust. 
 Recommendations for Health Service Psychologists:
@@ -203,7 +207,9 @@ managing legal risks and ensuring ethical practice.
 gists should participate in continuing education about 
 developments in mental health AI and how to leverage 
 it in psychological practice. 
-CONCLUSION\n\nAPA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  4
+CONCLUSION
+
+APA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  4
 Health service psychologists have an ethical obligation to 
 prioritize patient/ client safety, protect confidentiality and 
 data privacy, promote equity, and function competently and 
@@ -293,7 +299,9 @@ Describing the Framework for AI T ool Assessment
 in Mental Health and Applying It to a Generative AI 
 Obsessive-Compulsive Disorder Platform
 Readiness Evaluation for AI-Mental Health 
-Deployment and Implementation (READI):  \n\nAPA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  5
+Deployment and Implementation (READI):  
+
+APA.ORG AMERICAN PSYCHOLOGICAL ASSOCIATION  JUNE 2025  5
 A Review and Proposed Framework
 Google Generative AI-Powered Healthcare:  
 The Future is Now

@@ -1,0 +1,248 @@
+% =====================================================================
+%  The One-Person Company — preamble
+%  Identity, type system, and the furniture of a recipe.
+%  Typeset with XeLaTeX; index built with makeindex.
+% =====================================================================
+
+\usepackage[table]{xcolor}
+
+% ---- palette ---------------------------------------------------------
+\definecolor{paper}{HTML}{F4EDDE}
+\definecolor{artpaper}{HTML}{E7DCCA}
+\definecolor{panel}{HTML}{EBE1CE}
+\definecolor{ink}{HTML}{211C16}
+\definecolor{inkdim}{HTML}{6B6152}
+\definecolor{tomato}{HTML}{C8422B}
+\definecolor{cobalt}{HTML}{234F8E}
+\definecolor{mustard}{HTML}{D9A12F}
+\definecolor{rule}{HTML}{D8CCB6}
+
+% ---- type ------------------------------------------------------------
+\usepackage{fontspec}
+\setmainfont{Cochineal}[Path=../fonts/, Extension=.otf,
+  UprightFont=Cochineal-Roman, ItalicFont=Cochineal-Italic,
+  BoldFont=Cochineal-Bold, BoldItalicFont=Cochineal-BoldItalic,
+  Ligatures={TeX}]
+\setsansfont{Archivo}[Path=../fonts/, Extension=.otf,
+  UprightFont=Archiv0-Regular, ItalicFont=Archiv0-Italic,
+  BoldFont=Archiv0-Bold, BoldItalicFont=Archiv0-BoldItalic,
+  Ligatures={TeX}]
+\newfontfamily\sansmed{Archivo}[Path=../fonts/, Extension=.otf,
+  UprightFont=Archiv0-Medium, BoldFont=Archiv0-SemiBold,
+  ItalicFont=Archiv0-Italic]
+\newfontfamily\displayfont{Eczar}[Path=../fonts/, Extension=.otf,
+  UprightFont=Eczar-ExtraBold, BoldFont=Eczar-ExtraBold,
+  ItalicFont=Eczar-SemiBold]
+\newfontfamily\displaysemi{Eczar}[Path=../fonts/, Extension=.otf,
+  UprightFont=Eczar-SemiBold, BoldFont=Eczar-Bold]
+\setmonofont{InconsolataN}[Path=../fonts/, Extension=.otf,
+  UprightFont=InconsolataN-Regular, BoldFont=InconsolataN-Bold,
+  Scale=1.0]
+
+% ---- packages --------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{eso-pic}
+\usepackage{url}
+\urlstyle{tt}
+\usepackage{fvextra}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage{makeidx}
+\usepackage[bookmarksdepth=2,colorlinks=true,linkcolor=tomato,urlcolor=cobalt,
+  pdfborder={0 0 0},pdftitle={The One-Person Company},
+  pdfauthor={Gerald Enrique Nelson Mc Kenzie},
+  pdfsubject={What It Takes to Run a Business Whose Workers Are Agents}]{hyperref}
+\usepackage{xurl}
+
+\makeindex
+
+% ---- page geometry: 6 x 9 in trim ------------------------------------
+\usepackage[
+  paperwidth=6in, paperheight=9in,
+  inner=0.78in, outer=0.62in,
+  top=0.82in, bottom=0.76in,
+  headheight=20pt, headsep=14pt,
+  footskip=27pt
+]{geometry}
+
+% ---- page colour -----------------------------------------------------
+\pagecolor{paper}
+\color{ink}
+
+% ---- paragraph rhythm ------------------------------------------------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.05}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\sloppy
+
+\setlist[itemize]{leftmargin=1.1em,itemsep=2.5pt,topsep=3pt,parsep=0pt,
+  label=\textcolor{tomato}{\textbullet}}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=3pt,topsep=3pt,parsep=0pt,
+  label=\textcolor{tomato}{\sffamily\bfseries\theenumi.}}
+
+% ---- chapter and part openers ----------------------------------------
+\newcommand{\partaccounttext}{}
+\newcommand{\setpartaccount}[1]{\gdef\partaccounttext{#1}}
+\newcommand{\printpartaccount}{%
+  \par\vspace{18pt}\noindent
+  \begin{minipage}{\textwidth}%
+  \normalfont\normalsize\color{ink}\partaccounttext
+  \end{minipage}}
+
+\titleformat{\part}[display]
+  {\normalfont\raggedright\thispagestyle{openpage}}
+  {\sffamily\bfseries\fontsize{9}{11}\selectfont\color{tomato}\MakeUppercase{Part \thepart}}
+  {10pt}
+  {\displayfont\fontsize{33}{37}\selectfont\color{ink}}
+  [\vspace{14pt}{\color{tomato}\rule{\textwidth}{2.4pt}}\printpartaccount]
+\titlespacing*{\part}{0pt}{0.9in}{22pt}
+
+\titleformat{\chapter}[display]
+  {\normalfont\raggedright\thispagestyle{openpage}}
+  {\sffamily\bfseries\fontsize{8.6}{10}\selectfont\color{tomato}\MakeUppercase{Recipe \thechapter}}
+  {7pt}
+  {\displayfont\fontsize{24}{27}\selectfont\color{ink}}
+  [\vspace{9pt}{\color{tomato}\rule{\textwidth}{2pt}}]
+\titlespacing*{\chapter}{0pt}{-0.12in}{14pt}
+
+\titleformat{\section}
+  {\displaysemi\fontsize{16}{19}\selectfont\color{ink}}
+  {\textcolor{tomato}{\thesection.}}{0.45em}{}
+\titlespacing*{\section}{0pt}{16pt}{6pt}
+
+\newcommand{\recipelead}[1]{%
+  \par\vspace{2pt}%
+  {\raggedright\itshape\fontsize{11.4}{15}\selectfont\color{cobalt}#1\par}%
+  \vspace{8pt}}
+
+% ---- the five parts of a recipe --------------------------------------
+\newcounter{recipepart}
+\makeatletter
+\@addtoreset{recipepart}{chapter}
+\makeatother
+
+\newcommand{\recipeheading}[1]{%
+  \par\addvspace{12pt}%
+  \refstepcounter{recipepart}%
+  \noindent{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\color{tomato}%
+  \therecipepart\ \textperiodcentered\ \MakeUppercase{#1}}\par
+  \vspace{1.5pt}%
+  \noindent{\color{tomato}\rule{\textwidth}{0.6pt}}\par\vspace{5pt}}
+
+\newenvironment{recipe}[1]{\recipeheading{#1}\ignorespaces}%
+  {\par\addvspace{5pt}}
+
+\newtcolorbox{reason}{enhanced,breakable,colback=panel,colframe=panel,
+  boxrule=0pt,leftrule=2.4pt,arc=0pt,outer arc=0pt,left=9pt,right=9pt,
+  top=6pt,bottom=6pt,before skip=7pt,after skip=7pt,
+  before upper={\sffamily\bfseries\fontsize{8}{9.5}\selectfont\color{cobalt}THE REASON\par\vspace{2pt}}}
+
+\newtcolorbox{judgement}{enhanced,breakable,colback=paper,colframe=paper,
+  boxrule=0pt,leftrule=2.4pt,arc=0pt,outer arc=0pt,left=9pt,right=4pt,
+  top=4pt,bottom=4pt,before skip=5pt,after skip=5pt,
+  before upper={\sffamily\bfseries\fontsize{8}{9.5}\selectfont\color{tomato}JUDGEMENT CALL\par\vspace{2pt}}}
+
+\newtcolorbox{handoverbox}{enhanced,breakable,colback=paper,colframe=rule,
+  boxrule=0.45pt,arc=0pt,outer arc=0pt,left=8pt,right=8pt,top=4pt,bottom=6pt,
+  before skip=6pt,after skip=6pt,
+  title={Handed to the agent},fonttitle={\sffamily\bfseries\fontsize{8}{9.5}\selectfont},
+  coltitle=cobalt,colbacktitle=paper,titlerule=0pt}
+\newcommand{\handover}[2]{\begin{handoverbox}\textbf{Given:} #1\par\smallskip\textbf{Returns:} #2\end{handoverbox}}
+
+\newenvironment{steps}{\begin{enumerate}[leftmargin=1.75em,labelsep=0.5em,
+  label=\textcolor{tomato}{\sffamily\bfseries\theenumi.},itemsep=3.5pt]}%
+  {\end{enumerate}}
+
+% a verbatim quotation from a document the repository holds
+\newenvironment{heldquote}[1]{%
+  \par\addvspace{6pt}\noindent
+  \begin{minipage}{\textwidth}%
+  \color{cobalt}\small\itshape “\gdef\hqattrib{#1}\ignorespaces}%
+  {\unskip”\hfill{\upshape\sffamily\fontsize{7.6}{9}\selectfont\color{inkdim}\hqattrib}%
+  \end{minipage}\par\addvspace{6pt}}
+
+% a citation: #1 is the title as it appears in the ledger; #2 is what is printed
+\newcommand{\sref}[2]{\textup{(\textcolor{inkdim}{#2})}}
+
+% an index entry
+\newcommand{\idx}[1]{\index{#1}}
+
+% ---- contents, running heads, folios ---------------------------------
+\renewcommand{\cftpartfont}{\sffamily\bfseries\normalsize\color{tomato}}
+\renewcommand{\cftchapfont}{\sffamily\normalsize\color{ink}}
+\renewcommand{\cftpartpagefont}{\sffamily\color{inkdim}}
+\renewcommand{\cftchappagefont}{\sffamily\color{inkdim}}
+\setcounter{tocdepth}{1}
+\renewcommand{\contentsname}{Contents}
+\renewcommand{\indexname}{Index}
+
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhead[LE]{\sffamily\fontsize{7}{8.5}\selectfont\color{inkdim}\MakeUppercase{\bookTitle}}
+\fancyhead[RO]{\sffamily\fontsize{7}{8.5}\selectfont\color{inkdim}\MakeUppercase{\leftmark}}
+\fancyfoot[C]{\sffamily\fontsize{7.6}{9}\selectfont\color{inkdim}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height 0.4pt\hfill}}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{0pt}\renewcommand{\headrule}{}%
+  \fancyfoot[C]{\sffamily\fontsize{7.6}{9}\selectfont\color{inkdim}\thepage}}
+
+\fancypagestyle{openpage}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{0pt}\renewcommand{\headrule}{}%
+  \fancyfoot[C]{\sffamily\fontsize{7.6}{9}\selectfont\color{inkdim}\thepage}}
+
+% ---- captions and code listings --------------------------------------
+\captionsetup{font=footnotesize,labelfont={sf,bf,color=tomato},
+  textfont={color=inkdim},labelsep=period,width=0.96\textwidth,
+  justification=justified,singlelinecheck=false,skip=6pt}
+\DeclareCaptionType{listing}
+\captionsetup[listing]{font=footnotesize,labelfont={sf,bf,color=tomato},
+  textfont={color=inkdim},labelsep=period,width=0.96\textwidth,
+  justification=justified,singlelinecheck=false,skip=6pt}
+\renewcommand{\thelisting}{\thechapter.\arabic{listing}}
+\makeatletter
+\@addtoreset{listing}{chapter}
+\makeatother
+
+\newcommand{\listingcaption}[1]{%
+  \par\noindent
+  \vbox{\hsize=\textwidth\captionof{listing}{#1}}%
+  \par\nobreak}
+
+\fvset{breaklines=true,breakanywhere=true,numbers=left,numbersep=6pt,
+  baselinestretch=1.0}
+\newcommand{\codeinput}[2]{%
+  \par\addvspace{8pt}%
+  \listingcaption{#2}%
+  \VerbatimInput[fontsize=\fontsize{7.4}{9.0}\selectfont]{listings/#1.txt}%
+  \par\addvspace{8pt}}
+
+% ---- tables ----------------------------------------------------------
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{4pt}
+\newcommand{\tablehead}[1]{\sffamily\bfseries\fontsize{7.6}{9}\selectfont\color{tomato}\MakeUppercase{#1}}
+
+% ---- full-bleed helper ------------------------------------------------
+\newcommand{\fullbleed}[1]{%
+  \AddToShipoutPictureBG*{%
+    \AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{#1}}}}

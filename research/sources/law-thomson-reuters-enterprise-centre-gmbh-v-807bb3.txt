@@ -43,7 +43,9 @@ February 11, 2025
  
  
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 1 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 2 
  
 BIBAS, Circuit Judge, sitting by designation. 
@@ -68,7 +70,9 @@ here. Id. Those headnotes summarize key points of law and case holdings. Westlaw
 organizes its content using the Key Number System, a numerical taxonomy. Id. 
 Thomson Reuters owns copyrights in Westlaw’s copyrightable material. Id. 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 2 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 3 
 Ross, a new competitor to Westlaw, made a legal-research search engine that uses 
 artificial intelligence. Id. To train its AI search tool, Ross needed a database of legal 
@@ -93,7 +97,9 @@ judgment briefing. D.I. 663.
 Thomson Reuters once again moved for partial summary judgment on direct copy-
 right infringement and related defenses. D.I. 674. Ross moved for summary judgment 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 3 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 4 
 on Thomson Reuters’s copyright claims. D.I. 683. And both sides again moved for 
 summary judgment on fair use. D.I. 672, 676. I now revise parts of my 2023 summary-
@@ -135,7 +141,9 @@ least some minimal degree
 of creativity.  
  
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 4 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 5 
 As I later explain, I hold that: 
 • Ross infringed 2,243 headnotes. As to those headnotes, the only remaining 
@@ -161,7 +169,9 @@ five years after first publication of the work .” 17 U.S.C. §  410(c). Thomso
 has copyright registrations for Westlaw’s copyrightable content. D.I. 752-1 at 4. And 
 it docketed registrations from 1981 to 20 19. D.I. 1 -1. So it has a valid compilation 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 5 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 6 
 copyright. But if Thomson Reuters chooses to try this case based on a theory of infringe-
 ment of individual headnotes as individual works rather than infringement of the 
@@ -186,7 +196,9 @@ tation marks omitted).
 But the originality threshold is “extremely low,” requiring only “some minimal 
 degree of creativity …. some creative spark.” Id. at 345. The key question, then, is 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 6 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 7 
 whether a work is original, not how much effort went into developing it. Id. at 359–
 60. So I now revise those parts of my prior opinion. Now I see no genuine dispute that 
@@ -210,7 +222,9 @@ an opinion is a carefully chosen fraction of the whole. Identifying which words 
 and chiseling away the surrounding mass expresses the editor’s idea about what the 
 important point of law from the opinion is. That editorial expression has enough 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 7 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 8 
 “creative spark” to be original. Feist, 499 U.S. at 345. So all headnotes, even any that 
 quote judicial opinions verbatim, have original value as individual works.  
@@ -233,7 +247,9 @@ compilation need not be “novel ,” just “independently created by” Thomso
 Id. at 345–46. There are many possible, logical ways to organize legal topics by level 
 of granularity. It is enough that Thomson Reuters chose a particular one.  
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 8 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 9 
 Thus, I grant summary judgment for Thomson Reuters on whether the headnotes 
 and the Key Number System are original enough to prevent Ross from rebutting any 
@@ -259,7 +275,9 @@ decisions, because there are still factual questions about how and how much Ross
 accessed that material. For now, I consider only the batch of 2,830 headnotes identi-
 fied by Thomson Reuters.  
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 9 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 10 
 I leave the 5,367 for trial because Thomson Reuters’s argument for summary judg-
 ment on that batch is flawed. Thomson Reuters points out that after I ordered Ross 
@@ -284,7 +302,9 @@ about which 2,830 (or other number) still have valid copyrights.
 Second, Ross claims that Thomson Reuters never asserted that 1,623 of the 2,830 
 headnotes were infringed, so at first , I denied summary judgment on them. 694 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 10 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 11 
 F. Supp. 3d at 479. Ross says I should again deny summary judgment because Thom-
 son Reuters did not include these 1,623 headnotes when I ordered it to produce a list 
@@ -309,7 +329,9 @@ When evaluating copying, I may consider expert opinions. See Kay Berry, Inc. v.
 Taylor Gifts, Inc., 421 F.3d 199, 208 (3d Cir. 2005). Frederiksen-Cross submitted an 
 expert report stating that the Bulk Memo questions for this batch closely resemble 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 11 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 12 
 the headnotes’ text and that the headnotes differ significantly from the text of the 
 judicial opinions. D.I. 266 -1 at 431, 435; D.I. 675 at 10. Her finding suggests that 
@@ -334,7 +356,9 @@ Having slogged through all 2,830 headnotes, I grant summary judgment to Thom-
 son Reuters on actual copying , finding actual copying of 2,243. Appendix A to this 
 opinion, filed under seal, catalogues the specific headnotes. I grant summary 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 12 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 13 
 judgment only on the headnotes for which actual copying is so obvious that no rea-
 sonable jury could find otherwise. 
@@ -359,7 +383,9 @@ stantial similarity is always a spectrum, whether the copyright is “thin” or
 Copyright § 13D.32[A]. Other terms for this concept include Nimmer’s “supersubstan-
 tial similarity” and the Second Circuit’s “more discerning” ordinary-observer test. Id.; 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 13 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 14 
 Knitwaves, Inc. v. Lollytogs Ltd. , 71 F.3d 996, 1002 –03 (2d Cir. 1995). Though I do 
 not apply the Ninth Circuit’s test explicitly, I do apply the concept underlying all 
@@ -384,7 +410,9 @@ was innocent. As the parties agree, innocent infringement does not limit liabili
 damages. 17 U.S.C. § 504(c)(2). But this limit does not apply when the infringed work 
 bears a copyright notice, as Westlaw’s headnotes do. 17 U.S.C. § 401(d). 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 14 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 15 
 Second, copyright misuse does not apply either. Ross claims that Thomson Reu-
 ters misused its copyright . Copyright misuse is a defense when a copyright holder 
@@ -409,7 +437,9 @@ derstanding, I vacate those sections of that order and its accompanying opinion 
 dressing fair use. Fair use is an affirmative defense, so Ross bears the burden of proof. 
 Video Pipeline, 342 F.3d at 197. 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 15 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 16 
  I must consider at least four fair-use factors: (1) the use’s purpose and character, 
 including whether it is commercial or nonprofit;  (2) the copyrighted work’s nature;  
@@ -435,7 +465,9 @@ poses and Ross’s use is commercial, this factor likely disfavors fair use. Id.
 1. Ross’s use is commercial . Ross admits as much. D.I. 727 at 29.  It “stands to 
 profit from exploitation of the copyrighted material without paying the customary 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 16 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 17 
 price.” Harper & Row, 471 U.S. at 562. But commerciality is not dispositive. I must 
 balance it against how different this work’s purpose or character is. Warhol, 598 U.S. 
@@ -459,7 +491,9 @@ So at first glance, this factor looks simple.
 But, as Ross argues, the headnotes do not appear as part of the final product that 
 Ross put forward to consumers. The copying occurred at an intermediate step: Ross 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 17 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 18 
 turned the headnotes into numerical data about the relationships among legal words 
 to feed into its AI. D.I. 727 at 22.  That makes this factor much trickier.  
@@ -484,7 +518,9 @@ In Google, Google had copied part of a computer-programming language—specifica
 the code that lets programmers speak to software in a particular way . Id. at 6, 29–
 33. That copying was “necessary for different programs to speak to each other.” Id. at 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 18 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 19 
 31. The copying in Sony was also necessary. The Ninth Circuit “appl[ied] fair use to 
 intermediate copying [that was] necessary to reverse engineer access to unprotected 
@@ -509,7 +545,9 @@ expressed “some skepticism about whether bad faith has any role in a fair use 
 sis.” Google, 593 U.S. at 32. If it does, a reasonable jury might find that Ross, by going 
 forward and arguably inducing LegalEase’s copying after Thomson Reuters refused 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 19 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 20 
 to license its content, acted in bad faith. But because Ross’s use was commercial and 
 not transformative, I need not consider this possible element. Even if I found no bad 
@@ -535,7 +573,9 @@ Third, I focus on how much of the work was used and how substantial a part it
 was relative to the whole. 17 U.S.C. § 107(3). I ask whether that usage was “reasona-
 ble in relation to the purpose of the copying.” Campbell v. Acuff-Rose Music, Inc., 510 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 20 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 21 
 U.S. 569, 586 (1994). Courts consider both “the quantity of the materials used” and 
 “their quality and importance.” Id. at 587. To win on this factor, the alleged copier 
@@ -561,7 +601,9 @@ D. Factor four goes to Thomson Reuters
 Factor four “is undoubtedly the single most important element of fair use.” Harper 
 & Row, 471 U.S. at 566. For this factor, I consider the “likely effect [of Ross’s copying] 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 21 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 22 
 on the market for the original.” Campbell, 510 U.S. at 590. I must consider not only 
 current markets but also potential derivative ones “that creators of original works 
@@ -586,7 +628,9 @@ markets do not exist and would not be affected.
 Nor does a possible benefit to the public save Ross. Yes, there is a public interest 
 in accessing the law. But legal opinions are freely available, and “the public’s interest 
 Case 1:20-cv-00613-SB     Document 770     Filed 02/11/25     Page 22 of 23 PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 23 
 in the subject matter” alone is not enough. Harper & Row, 471 U.S. at 569. The public 
 has no right to Thomson Reuters’s parsing of the law. Copyrights encourage people 

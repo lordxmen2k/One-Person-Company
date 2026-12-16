@@ -1,73 +1,43 @@
 ---
-agen :
- ins ruc ions: Use his search API o find relevan con en across his si e wi h keywords or na ural-language queries, ins ead of crawling individual pages. Resul s are re urned in Markdown.
- endpoin : h ps://modelcon ex pro ocol.io/.well-known/search?q={query}
- me hod: GET
- documen a ion: h ps://developers.cloudflare.com/ai-search/how- o/search-for-agen s/
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://modelcontextprotocol.io/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
 ---
-
-> ## Documen a ion Index
-> Fe ch he comple e documen a ion index a : h ps://modelcon ex pro ocol.io/llms. x 
-> Use his file o discover all available pages before exploring fur her.
-
-# Wha is he Model Con ex Pro ocol (MCP)?
-
-MCP (Model Con ex Pro ocol) is an open-source s andard for connec ing AI applica ions o ex ernal sys ems.
-
-Using MCP, AI applica ions like Claude or Cha GPT can connec o da a sources (e.g. local files, da abases), ools (e.g. search engines, calcula ors) and workflows (e.g. specialized promp s)—enabling hem o access key informa ion and perform asks.
-
-Think of MCP like a USB-C por for AI applica ions. Jus as USB-C provides a s andardized way o connec elec ronic devices, MCP provides a s andardized way o connec AI applica ions o ex ernal sys ems.
-
-![Diagram of MCP as a s andardized pro ocol be ween AI applica ions (cha in erfaces, IDEs and code edi ors, and o her AI applica ions) and da a sources and ools (da a and file sys ems, developmen ools, and produc ivi y ools), wi h bidirec ional da a flow on bo h sides](h ps://min cdn.com/mcp/bEUxYpZqie0DsluH/images/mcp-simple-diagram.png?fi =max &au o=forma &n=bEUxYpZqie0DsluH &q=85 &s=35268aa0ad50b8c385913810e7604550)
-
-## Wha can MCP enable?
-
-* Agen s can access your Google Calendar and No ion, ac ing as a more personalized AI assis an .
-* Claude Code can genera e an en ire web app using a Figma design.
-* En erprise cha bo s can connec o mul iple da abases across an organiza ion, empowering users o analyze da a using cha .
-* AI models can crea e 3D designs on Blender and prin hem ou using a 3D prin er.
-
-## Why does MCP ma er?
-
-Depending on where you si in he ecosys em, MCP can have a range of benefi s.
-
-* **Developers**: MCP reduces developmen ime and complexi y when building, or in egra ing wi h, an AI applica ion or agen .
-* **AI applica ions or agen s**: MCP gives hem access o an ecosys em of da a sources, ools and apps, which enhances heir capabili ies and improves he end-user experience.
-* **End-users**: MCP resul s in more capable AI applica ions or agen s ha can access user da a and ake ac ions on he user's behalf when necessary.
-
-## Broad ecosys em suppor 
-
-MCP is an open pro ocol suppor ed across a wide range of clien s and servers. AI assis an s like [Claude](h ps://claude.com/docs/connec ors/building) and [Cha GPT](h ps://developers.openai.com/api/docs/mcp/), developmen ools like [Visual S udio Code](h ps://code.visuals udio.com/docs/copilo /cha /mcp-servers), [Cursor](h ps://cursor.com/docs/con ex /mcp), [MCPJam](h ps://docs.mcpjam.com/ge ing-s ar ed), and many o hers all suppor MCP — making i easy o build once and in egra e everywhere.
-
-## S ar Building
-
-> [card] [Build servers](h ps://modelcon ex pro ocol.io/docs/2026-07-28/develop/build-server.md)
->
-> Crea e MCP servers o expose your da a and ools
-
-> [card] [Build clien s](h ps://modelcon ex pro ocol.io/docs/2026-07-28/develop/build-clien .md)
->
-> Develop applica ions ha connec o MCP servers
-
-> [card] [Build MCP Apps](h ps://modelcon ex pro ocol.io/ex ensions/apps/overview.md)
->
-> Build in erac ive apps ha run inside AI clien s
-
+> ## Documentation Index
+> Fetch the complete documentation index at: https://modelcontextprotocol.io/llms.txt
+> Use this file to discover all available pages before exploring further.
+# What is the Model Context Protocol (MCP)?
+MCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems.
+Using MCP, AI applications like Claude or ChatGPT can connect to data sources (e.g. local files, databases), tools (e.g. search engines, calculators) and workflows (e.g. specialized prompts)—enabling them to access key information and perform tasks.
+Think of MCP like a USB-C port for AI applications. Just as USB-C provides a standardized way to connect electronic devices, MCP provides a standardized way to connect AI applications to external systems.
+![Diagram of MCP as a standardized protocol between AI applications (chat interfaces, IDEs and code editors, and other AI applications) and data sources and tools (data and file systems, development tools, and productivity tools), with bidirectional data flow on both sides](https://mintcdn.com/mcp/bEUxYpZqie0DsluH/images/mcp-simple-diagram.png?fit=max\&auto=format\&n=bEUxYpZqie0DsluH\&q=85\&s=35268aa0ad50b8c385913810e7604550)
+## What can MCP enable?
+* Agents can access your Google Calendar and Notion, acting as a more personalized AI assistant.
+* Claude Code can generate an entire web app using a Figma design.
+* Enterprise chatbots can connect to multiple databases across an organization, empowering users to analyze data using chat.
+* AI models can create 3D designs on Blender and print them out using a 3D printer.
+## Why does MCP matter?
+Depending on where you sit in the ecosystem, MCP can have a range of benefits.
+* **Developers**: MCP reduces development time and complexity when building, or integrating with, an AI application or agent.
+* **AI applications or agents**: MCP gives them access to an ecosystem of data sources, tools and apps, which enhances their capabilities and improves the end-user experience.
+* **End-users**: MCP results in more capable AI applications or agents that can access user data and take actions on the user's behalf when necessary.
+## Broad ecosystem support
+MCP is an open protocol supported across a wide range of clients and servers. AI assistants like [Claude](https://claude.com/docs/connectors/building) and [ChatGPT](https://developers.openai.com/api/docs/mcp/), development tools like [Visual Studio Code](https://code.visualstudio.com/docs/copilot/chat/mcp-servers), [Cursor](https://cursor.com/docs/context/mcp), [MCPJam](https://docs.mcpjam.com/getting-started), and many others all support MCP — making it easy to build once and integrate everywhere.
+## Start Building
+> [card] [Build servers](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md)
+> Create MCP servers to expose your data and tools
+> [card] [Build clients](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client.md)
+> Develop applications that connect to MCP servers
+> [card] [Build MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview.md)
+> Build interactive apps that run inside AI clients
 ## Learn more
-
-> [card] [Archi ec ure](h ps://modelcon ex pro ocol.io/docs/2026-07-28/learn/archi ec ure.md)
->
-> Learn he core concep s and archi ec ure of MCP
-
-> [card] [Securi y](h ps://modelcon ex pro ocol.io/docs/2026-07-28/ u orials/securi y/securi y_bes _prac ices.md)
->
-> Unders and he securi y considera ions and bes prac ices for MCP
-
-## Communi y
-
-> [card] [Con ribu ing](h ps://modelcon ex pro ocol.io/communi y/con ribu ing.md)
->
-> Learn how o ge involved and con ribu e o MCP
-
-
-This documen a ion is buil and hos ed on [Min lify](h ps://min lify.com), a developer documen a ion pla form.
+> [card] [Architecture](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture.md)
+> Learn the core concepts and architecture of MCP
+> [card] [Security](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md)
+> Understand the security considerations and best practices for MCP
+## Community
+> [card] [Contributing](https://modelcontextprotocol.io/community/contributing.md)
+> Learn how to get involved and contribute to MCP
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

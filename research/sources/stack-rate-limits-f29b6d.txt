@@ -1,386 +1,204 @@
 ---
- i le: Ra e limi s
-url: h ps://pla form.claude.com/docs/en/api/ra e-limi s
-descrip ion: To mi iga e misuse and manage capaci y on he API, limi s are in place on how much an organiza ion can use he Claude API.
+title: Rate limits
+url: https://platform.claude.com/docs/en/api/rate-limits
+description: To mitigate misuse and manage capacity on the API, limits are in place on how much an organization can use the Claude API.
 ---
-
-
-
- **[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws):** The ra e limi s on his page apply o Claude Pla form on AWS, bu billing and limi managemen differ. Billing is hrough AWS Marke place (no An hropic credi purchases). New organiza ions on Claude Pla form on AWS are placed on he S ar ier. They can move o a higher ier au oma ically as hey build a his ory of paid AWS Marke place invoices. Per-workspace ra e limi configura ion and [fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) are no available on Claude Pla form on AWS. For de ails, see [Ra e limi s and quo as on Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#ra e-limi s-and-quo as).
-
-
-
-There are wo ypes of limi s:
-
-1. **Spend limi s** se a maximum mon hly cos an organiza ion can incur for API usage.
-2. **Ra e limi s** se he maximum number of API reques s an organiza ion can make over a defined period of ime.
-
-The API enforces service-configured limi s a he organiza ion level, bu you can also se user-configurable limi s for your organiza ion’s workspaces.
-
-## Abou ra e limi s
-
-* Limi s are designed o preven API abuse, while minimizing impac on common cus omer usage pa erns.
-* Limi s are defined by **usage ier**. Organiza ions are placed on a ier au oma ically based on usage his ory and accoun s anding and can move o a higher ier over ime as hey use he API.
-* New organiza ions and organiza ions wi h limi ed usage his ory may s ar in he Evalua ion ier, wi h limi s below he s andard limi s shown on his page while accoun his ory is es ablished. These s ar ing limi s are par of how An hropic preven s fraud and abuse, and hey increase au oma ically as your organiza ion builds usage his ory.
-* Limi s are se a he organiza ion level. You can see your organiza ion’s ier and curren limi s on he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page (`pla form.claude.com/spending/ra e-limi s`) in he [Claude Console](h ps://pla form.claude.com/). On Claude Models on Google Cloud (An hropic managed) and Claude Pla form on AWS, ha page shows **Cus om ier** for every organiza ion, wha ever i s usage ier.
-* You migh hi ra e limi s over shor er ime in ervals. For ins ance, a ra e of 60 reques s per minu e (RPM) migh be enforced as 1 reques per second. Shor burs s of reques s can exceed he limi and rigger ra e limi errors.
-* The following limi s are he s andard limi s for each ier. If you need higher limi s, see [Reques ing higher limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s#reques ing-higher-limi s).
-* The API uses he [ oken bucke algori hm](h ps://en.wikipedia.org/wiki/Token_bucke ) o do ra e limi ing. This means ha your capaci y is con inuously replenished up o your maximum limi , ra her han being rese a fixed in ervals.
-* All limi s described here represen maximum allowed usage, no guaran eed minimums. These limi s are in ended o reduce unin en ional overspend and ensure fair dis ribu ion of resources among users.
-
-## Spend limi s
-
-
-
- **[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws):** The same mon hly spend caps apply, and reques s s op a he cap in he same way. Billing and ier increases work differen ly; see [Spend limi s on Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#spend-limi s).
-
-
-
-Each of he S ar , Build, and Scale iers carries a mon hly spend cap. The cap is he maximum your organiza ion can spend on he API each calendar mon h. You can view your organiza ion’s mon hly spend cap and se your own limi under [Spend limi s in he Claude Console](h ps://pla form.claude.com/spending/spend-limi s) (`pla form.claude.com/spending/spend-limi s`).
-
-| Usage ier | Mon hly spend cap |
+**[Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws):** The rate limits on this page apply to Claude Platform on AWS, but billing and limit management differ. Billing is through AWS Marketplace (not Anthropic credit purchases). New organizations on Claude Platform on AWS are placed on the Start tier. They can move to a higher tier automatically as they build a history of paid AWS Marketplace invoices. Per-workspace rate limit configuration and [fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode) are not available on Claude Platform on AWS. For details, see [Rate limits and quotas on Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws#rate-limits-and-quotas).
+There are two types of limits:
+1. **Spend limits** set a maximum monthly cost an organization can incur for API usage.
+2. **Rate limits** set the maximum number of API requests an organization can make over a defined period of time.
+The API enforces service-configured limits at the organization level, but you can also set user-configurable limits for your organization’s workspaces.
+## About rate limits
+* Limits are designed to prevent API abuse, while minimizing impact on common customer usage patterns.
+* Limits are defined by **usage tier**. Organizations are placed on a tier automatically based on usage history and account standing and can move to a higher tier over time as they use the API.
+* New organizations and organizations with limited usage history may start in the Evaluation tier, with limits below the standard limits shown on this page while account history is established. These starting limits are part of how Anthropic prevents fraud and abuse, and they increase automatically as your organization builds usage history.
+* Limits are set at the organization level. You can see your organization’s tier and current limits on the [Rate limits](https://platform.claude.com/spending/rate-limits) page (`platform.claude.com/spending/rate-limits`) in the [Claude Console](https://platform.claude.com/). On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, that page shows **Custom tier** for every organization, whatever its usage tier.
+* You might hit rate limits over shorter time intervals. For instance, a rate of 60 requests per minute (RPM) might be enforced as 1 request per second. Short bursts of requests can exceed the limit and trigger rate limit errors.
+* The following limits are the standard limits for each tier. If you need higher limits, see [Requesting higher limits](https://platform.claude.com/docs/en/api/rate-limits#requesting-higher-limits).
+* The API uses the [token bucket algorithm](https://en.wikipedia.org/wiki/Token_bucket) to do rate limiting. This means that your capacity is continuously replenished up to your maximum limit, rather than being reset at fixed intervals.
+* All limits described here represent maximum allowed usage, not guaranteed minimums. These limits are intended to reduce unintentional overspend and ensure fair distribution of resources among users.
+## Spend limits
+**[Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws):** The same monthly spend caps apply, and requests stop at the cap in the same way. Billing and tier increases work differently; see [Spend limits on Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws#spend-limits).
+Each of the Start, Build, and Scale tiers carries a monthly spend cap. The cap is the maximum your organization can spend on the API each calendar month. You can view your organization’s monthly spend cap and set your own limit under [Spend limits in the Claude Console](https://platform.claude.com/spending/spend-limits) (`platform.claude.com/spending/spend-limits`).
+| Usage tier | Monthly spend cap |
 | ----- | ----- |
-| S ar | $500 USD |
+| Start | $500 USD |
 | Build | $1,000 USD |
 | Scale | $200,000 USD |
-
-Organiza ions on he Cus om ier have no mon hly spend cap; limi s are arranged wi h heir accoun eam.
-
+Organizations on the Custom tier have no monthly spend cap; limits are arranged with their account team.
 ### Reaching your spend cap
-
-Once you reach your ier’s spend cap, API usage pauses un il 00:00 UTC on he firs day of he nex mon h, unless you reques a higher limi sooner. While usage is paused, API reques s re urn HTTP 429:
-
+Once you reach your tier’s spend cap, API usage pauses until 00:00 UTC on the first day of the next month, unless you request a higher limit sooner. While usage is paused, API requests return HTTP 429:
 ```json
-{
- " ype": "error",
- "error": {
- " ype": "ra e_limi _error",
- "message": "You have reached your API usage limi s: your organiza ion has crossed i s mon hly API usage hreshold, se based on your organiza ion's API ier. You will regain access on 2026-09-01 a 00:00 UTC.",
- "de ails": { "error_code": "enforced_spend_limi _reached" }
- },
- "reques _id": "req_018EeWyXxfu5pfWkrYcMdjWG"
-}
+"type": "error",
+"error": {
+"type": "rate_limit_error",
+"message": "You have reached your API usage limits: your organization has crossed its monthly API usage threshold, set based on your organization's API tier. You will regain access on 2026-09-01 at 00:00 UTC.",
+"details": { "error_code": "enforced_spend_limit_reached" }
+},
+"request_id": "req_018EeWyXxfu5pfWkrYcMdjWG"
 ```
-
-* The error ype is `ra e_limi _error`, he same as for a ra e limi , bu he response has no `re ry-af er` header. Re rying, including he SDK’s au oma ic re ries, fails un il access resumes.
-* On he Messages API, `error.de ails.error_code` is `enforced_spend_limi _reached`. Use i o ell his response apar from a ra e limi .
-* Moving o a higher ier res ores access; see [Reques ing higher limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s#reques ing-higher-limi s).
-
-### Se ing your own spend limi 
-
-You can also se your own spend limi below your ier’s cap o con rol cos s:
-
-
-
- 
-
- Go o [Spend limi s in he Claude Console](h ps://pla form.claude.com/spending/spend-limi s) (`pla form.claude.com/spending/spend-limi s`).
- 
-
-
- 
-
- Nex o your organiza ion’s **Mon hly spend limi **, click **Adjus limi ** or **Se limi **.
- 
-
-
- 
-
- En er a new value. Your spend limi canno exceed your curren ier’s cap.
- 
-
-
-
-
-When usage reaches a spend limi you se , reques s re urn HTTP 400 wi h error ype `invalid_reques _error`. The message s ar s wi h `You have reached your specified API usage limi s`, or `You have reached your specified workspace API usage limi s` for a workspace limi , and s a es when access resumes. Raise or remove he limi o res ore access sooner.
-
-Limi s on he [Claude Code workspace](h ps://pla form.claude.com/docs/en/manage-claude/workspaces#claude-code-workspace) are checked separa ely: Claude Code reques s over ha workspace’s limi can ins ead receive a 429 ha carries a `re ry-af er` header.
-
-## Ra e limi s
-
-The ra e limi s for he Messages API are measured in reques s per minu e (RPM), inpu okens per minu e (ITPM), and ou pu okens per minu e (OTPM) for each model class. If you exceed any of he ra e limi s, you ge a [429 error](h ps://pla form.claude.com/docs/en/api/errors) describing which ra e limi was exceeded. When he response has a `re ry-af er` header, wai ha many seconds before re rying.
-
-
-
- A sharp increase in usage can also cause 429 errors. See [Ramp limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s#ramp-limi s).
-
-
-
+* The error type is `rate_limit_error`, the same as for a rate limit, but the response has no `retry-after` header. Retrying, including the SDK’s automatic retries, fails until access resumes.
+* On the Messages API, `error.details.error_code` is `enforced_spend_limit_reached`. Use it to tell this response apart from a rate limit.
+* Moving to a higher tier restores access; see [Requesting higher limits](https://platform.claude.com/docs/en/api/rate-limits#requesting-higher-limits).
+### Setting your own spend limit
+You can also set your own spend limit below your tier’s cap to control costs:
+Go to [Spend limits in the Claude Console](https://platform.claude.com/spending/spend-limits) (`platform.claude.com/spending/spend-limits`).
+Next to your organization’s **Monthly spend limit**, click **Adjust limit** or **Set limit**.
+Enter a new value. Your spend limit cannot exceed your current tier’s cap.
+When usage reaches a spend limit you set, requests return HTTP 400 with error type `invalid_request_error`. The message starts with `You have reached your specified API usage limits`, or `You have reached your specified workspace API usage limits` for a workspace limit, and states when access resumes. Raise or remove the limit to restore access sooner.
+Limits on the [Claude Code workspace](https://platform.claude.com/docs/en/manage-claude/workspaces#claude-code-workspace) are checked separately: Claude Code requests over that workspace’s limit can instead receive a 429 that carries a `retry-after` header.
+## Rate limits
+The rate limits for the Messages API are measured in requests per minute (RPM), input tokens per minute (ITPM), and output tokens per minute (OTPM) for each model class. If you exceed any of the rate limits, you get a [429 error](https://platform.claude.com/docs/en/api/errors) describing which rate limit was exceeded. When the response has a `retry-after` header, wait that many seconds before retrying.
+A sharp increase in usage can also cause 429 errors. See [Ramp limits](https://platform.claude.com/docs/en/api/rate-limits#ramp-limits).
 ### Cache-aware ITPM
-
-**The API’s defaul ITPM ra e limi s coun only uncached inpu okens.** This makes he ra e limi s effec ively higher han hey migh ini ially appear.
-
-ITPM ra e limi s are es ima ed a he beginning of each reques , and he es ima e is adjus ed during he reques o reflec he ac ual number of inpu okens used.
-
-Here’s wha coun s oward ITPM:
-
-* `inpu _ okens` ( okens af er he las cache breakpoin ) ✓ **Coun oward ITPM**
-* `cache_crea ion_inpu _ okens` ( okens being wri en o cache) ✓ **Coun oward ITPM**
-* `cache_read_inpu _ okens` ( okens read from cache) ✗ **Do NOT coun oward ITPM**
-
-
-
- The `inpu _ okens` field only represen s okens ha appear **af er your las cache breakpoin **, no all inpu okens in your reques . To calcula e o al inpu okens:
-
- ``` ex wrap
- o al_inpu _ okens = cache_read_inpu _ okens + cache_crea ion_inpu _ okens + inpu _ okens
- ```
-
- This means when you have cached con en , `inpu _ okens` is ypically much smaller han your o al inpu . For example, wi h a 200k- oken cached documen and a 50- oken user ques ion, you’d see `inpu _ okens: 50` even hough he o al inpu is 200,050 okens.
-
- For ra e limi purposes, only `inpu _ okens` + `cache_crea ion_inpu _ okens` coun oward your ITPM limi , making [promp caching](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching) an effec ive way o increase your hroughpu .
-
-
-
-**Example:** Wi h a 2,000,000 ITPM limi and an 80 percen cache hi ra e, you could effec ively process 10,000,000 o al inpu okens per minu e (2M uncached + 8M cached), because cached okens don’ coun oward your ra e limi . Those cached okens are billed a he [cache read ra e](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching#pricing), a frac ion of he base inpu price.
-
-To ge he highes hroughpu wi hin your ra e limi s, cache repea ed con en such as sys em ins ruc ions and promp s, large con ex documen s, ool defini ions, and conversa ion his ory; see [Promp caching](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching) for guidance. Wi h effec ive caching, you can subs an ially increase your ac ual hroughpu wi hou raising your ra e limi s. Moni or your cache hi ra e on he [Usage](h ps://pla form.claude.com/spending/api-usage) page in he Claude Console o une your caching s ra egy.
-
-OTPM ra e limi s are evalua ed in real ime as ou pu okens are produced, coun ing only he ac ual okens genera ed. The `max_ okens` parame er does no fac or in o OTPM ra e limi calcula ions, so here is no ra e limi downside o se ing a higher `max_ okens` value.
-
-Each row in he following ables has i s own RPM, ITPM, and OTPM limi s. Some rows cover several models ha share one limi ; see he no es ha follow he ables. You can check your curren ra e limi s and behavior on he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console, or read he configured limi s and se workspace limi s programma ically wi h he [Ra e Limi s API](h ps://pla form.claude.com/docs/en/manage-claude/ra e-limi s-api).
-
-
-
- Ra e limi s are shared across all `inference_geo` values. Reques s wi h `inference_geo: "us"` and `inference_geo: "global"` draw from he same ra e limi pool.
-
-
-
-
-
- 
-
- | Model | Maximum reques s per minu e (RPM) | Maximum inpu okens per minu e (ITPM) | Maximum ou pu okens per minu e (OTPM) |
- | ----- | ----- | ----- | ----- |
- | Claude Fable 5.2 | 4,000 | 500,000 | 100,000 |
- | Claude Fable 5.1 and Claude Fable 5
-1
- | 4,000 | 500,000 | 100,000 |
- | Claude Opus 5.5 | 4,000 | 2,000,000 | 400,000 |
- | Claude Opus 5 | 1,000 | 2,000,000 | 400,000 |
- | Claude Opus 4.x
-2
- | 1,000 | 2,000,000 | 400,000 |
- | Claude Sonne 5.5 | 4,000 | 2,000,000 | 400,000 |
- | Claude Sonne 5 | 1,000 | 2,000,000 | 400,000 |
- | Claude Sonne 4.6 | 1,000 | 2,000,000 | 400,000 |
- | Claude Haiku 5.5 | 4,000 | 2,000,000 | 400,000 |
- | Claude Haiku 4.5 | 1,000 | 2,000,000 | 400,000 |
- 
-
-
- 
-
- | Model | Maximum reques s per minu e (RPM) | Maximum inpu okens per minu e (ITPM) | Maximum ou pu okens per minu e (OTPM) |
- | ----- | ----- | ----- | ----- |
- | Claude Fable 5.2 | 10,000 | 1,500,000 | 300,000 |
- | Claude Fable 5.1 and Claude Fable 5
-1
- | 10,000 | 1,500,000 | 300,000 |
- | Claude Opus 5.5 | 10,000 | 5,000,000 | 1,000,000 |
- | Claude Opus 5 | 5,000 | 5,000,000 | 1,000,000 |
- | Claude Opus 4.x
-2
- | 5,000 | 5,000,000 | 1,000,000 |
- | Claude Sonne 5.5 | 10,000 | 5,000,000 | 1,000,000 |
- | Claude Sonne 5 | 5,000 | 5,000,000 | 1,000,000 |
- | Claude Sonne 4.6 | 5,000 | 5,000,000 | 1,000,000 |
- | Claude Haiku 5.5 | 10,000 | 5,000,000 | 1,000,000 |
- | Claude Haiku 4.5 | 5,000 | 5,000,000 | 1,000,000 |
- 
-
-
- 
-
- | Model | Maximum reques s per minu e (RPM) | Maximum inpu okens per minu e (ITPM) | Maximum ou pu okens per minu e (OTPM) |
- | ----- | ----- | ----- | ----- |
- | Claude Fable 5.2 | 13,000 | 4,000,000 | 800,000 |
- | Claude Fable 5.1 and Claude Fable 5
-1
- | 13,000 | 4,000,000 | 800,000 |
- | Claude Opus 5.5 | 13,000 | 10,000,000 | 2,000,000 |
- | Claude Opus 5 | 10,000 | 10,000,000 | 2,000,000 |
- | Claude Opus 4.x
-2
- | 10,000 | 10,000,000 | 2,000,000 |
- | Claude Sonne 5.5 | 13,000 | 10,000,000 | 2,000,000 |
- | Claude Sonne 5 | 10,000 | 10,000,000 | 2,000,000 |
- | Claude Sonne 4.6 | 10,000 | 10,000,000 | 2,000,000 |
- | Claude Haiku 5.5 | 13,000 | 10,000,000 | 2,000,000 |
- | Claude Haiku 4.5 | 10,000 | 10,000,000 | 2,000,000 |
- 
-
-
- 
-
- If you need limi s higher han he Scale ier, con ac sales hrough he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. On Claude Models on Google Cloud (An hropic managed) and Claude Pla form on AWS, use **Reques higher limi s** on ha page if you see i .
- 
-
-
-
-
-*
-1 Fable ra e limi is a o al limi ha applies o combined raffic across Claude Fable 5.1 and Claude Fable 5. Claude Fable 5.2 has a separa e ra e limi and is no par of his combined bucke . Claude My hos 5.2, Claude My hos 5.1, and Claude My hos 5 share a separa e combined limi .
-*
-
-*
-2 Opus ra e limi is a o al limi ha applies o combined raffic across Claude Opus 4.8, Opus 4.7, Opus 4.6, and Opus 4.5. Claude Opus 4.5 is depreca ed on he Claude API. For o her pla forms, see [Model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions). Claude Opus 5.5 and Claude Opus 5 each have a separa e ra e limi and are no par of his combined bucke .
-*
-
-### Ramp limi s
-
-A ramp limi caps how fas your organiza ion’s oken usage on a model can grow. Af er a sharp increase in usage, reques s can re urn a 429 error even while you’re under your ITPM and OTPM ra e limi s. A burs of reques s wi hin a few seconds can also coun as a sharp increase.
-
-Your ramp limi is your organiza ion’s highes per-minu e usage of he model in he recen pas , plus a s ep. Each minu e you can go up o a s ep above ha peak, so he limi rises as your successful usage grows. I s ops rising a your ra e limi . Af er a period of lower usage, he ramp limi comes back down. The limi never drops below a s ar ing amoun , even if you haven’ used he model recen ly.
-
-* Ramp limi s can apply o any model.
-* Inpu okens and ou pu okens are coun ed separa ely.
-* [Fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) usage has i s own ramp limi s, separa e from he ramp limi s for s andard-speed usage of he same model.
-* As wi h [cache-aware ITPM](h ps://pla form.claude.com/docs/en/api/ra e-limi s#cache-aware-i pm), okens read from he cache don’ coun oward a ramp limi . Uncached inpu okens and okens wri en o he cache do.
-* The s ep and he s ar ing amoun vary by model and can change. The error message usually s a es your curren ramp limi , he s ep, and your ra e limi .
-* The error ype is `ra e_limi _error`, he same as for a ra e limi . On he Messages API, `error.de ails.error_code` is `ramp_limi _exceeded`. Use i o ell his response apar from a ra e limi .
-* The [Message Ba ches API](h ps://pla form.claude.com/docs/en/api/ra e-limi s#message-ba ches-api) isn’ subjec o ramp limi s.
-
-If you ge a 429 from a ramp limi :
-
-* Wai a leas he number of seconds in he `re ry-af er` header before re rying.
-* Hold your raffic a a level where reques s succeed, hen increase i by a mos one s ep per minu e.
-* S ar scheduled or bulk jobs a a low ra e and spread reques s evenly, ra her han sending every hing a once.
-
-### Message Ba ches API
-
-The Message Ba ches API has i s own se of ra e limi s, which are shared across all models. These include a reques s per minu e (RPM) limi o all API endpoin s and a limi on he number of ba ch reques s ha can be in he processing queue a he same ime. A “ba ch reques ” here refers o par of a Message Ba ch. You can crea e a Message Ba ch con aining housands of ba ch reques s, each of which coun s oward his limi . A ba ch reques s ays in he processing queue un il he model has successfully processed i .
-
-
-
- 
-
- | Maximum reques s per minu e (RPM) | Maximum ba ch reques s in processing queue | Maximum ba ch reques s per ba ch |
- | ----- | ----- | ----- |
- | 1,000 | 200,000 | 100,000 |
- 
-
-
- 
-
- | Maximum reques s per minu e (RPM) | Maximum ba ch reques s in processing queue | Maximum ba ch reques s per ba ch |
- | ----- | ----- | ----- |
- | 2,000 | 300,000 | 100,000 |
- 
-
-
- 
-
- | Maximum reques s per minu e (RPM) | Maximum ba ch reques s in processing queue | Maximum ba ch reques s per ba ch |
- | ----- | ----- | ----- |
- | 4,000 | 500,000 | 100,000 |
- 
-
-
- 
-
- If you need limi s higher han he Scale ier, con ac sales hrough he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. On Claude Models on Google Cloud (An hropic managed) and Claude Pla form on AWS, use **Reques higher limi s** on ha page if you see i .
- 
-
-
-
-
-### Managed Agen s
-
-[Claude Managed Agen s](h ps://pla form.claude.com/docs/en/managed-agen s/overview) endpoin s are ra e-limi ed for each organiza ion. These limi s are separa e from he Messages API ra e limi s described earlier on his page.
-
-| Opera ion | Limi |
+**The API’s default ITPM rate limits count only uncached input tokens.** This makes the rate limits effectively higher than they might initially appear.
+ITPM rate limits are estimated at the beginning of each request, and the estimate is adjusted during the request to reflect the actual number of input tokens used.
+Here’s what counts toward ITPM:
+* `input_tokens` (tokens after the last cache breakpoint) ✓ **Count toward ITPM**
+* `cache_creation_input_tokens` (tokens being written to cache) ✓ **Count toward ITPM**
+* `cache_read_input_tokens` (tokens read from cache) ✗ **Do NOT count toward ITPM**
+The `input_tokens` field only represents tokens that appear **after your last cache breakpoint**, not all input tokens in your request. To calculate total input tokens:
+```text wrap
+total_input_tokens = cache_read_input_tokens + cache_creation_input_tokens + input_tokens
+```
+This means when you have cached content, `input_tokens` is typically much smaller than your total input. For example, with a 200k-token cached document and a 50-token user question, you’d see `input_tokens: 50` even though the total input is 200,050 tokens.
+For rate limit purposes, only `input_tokens` + `cache_creation_input_tokens` count toward your ITPM limit, making [prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) an effective way to increase your throughput.
+**Example:** With a 2,000,000 ITPM limit and an 80 percent cache hit rate, you could effectively process 10,000,000 total input tokens per minute (2M uncached + 8M cached), because cached tokens don’t count toward your rate limit. Those cached tokens are billed at the [cache read rate](https://platform.claude.com/docs/en/build-with-claude/prompt-caching#pricing), a fraction of the base input price.
+To get the highest throughput within your rate limits, cache repeated content such as system instructions and prompts, large context documents, tool definitions, and conversation history; see [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) for guidance. With effective caching, you can substantially increase your actual throughput without raising your rate limits. Monitor your cache hit rate on the [Usage](https://platform.claude.com/spending/api-usage) page in the Claude Console to tune your caching strategy.
+OTPM rate limits are evaluated in real time as output tokens are produced, counting only the actual tokens generated. The `max_tokens` parameter does not factor into OTPM rate limit calculations, so there is no rate limit downside to setting a higher `max_tokens` value.
+Each row in the following tables has its own RPM, ITPM, and OTPM limits. Some rows cover several models that share one limit; see the notes that follow the tables. You can check your current rate limits and behavior on the [Rate limits](https://platform.claude.com/spending/rate-limits) page in the Claude Console, or read the configured limits and set workspace limits programmatically with the [Rate Limits API](https://platform.claude.com/docs/en/manage-claude/rate-limits-api).
+Rate limits are shared across all `inference_geo` values. Requests with `inference_geo: "us"` and `inference_geo: "global"` draw from the same rate limit pool.
+| Model | Maximum requests per minute (RPM) | Maximum input tokens per minute (ITPM) | Maximum output tokens per minute (OTPM) |
+| ----- | ----- | ----- | ----- |
+| Claude Fable 5.2 | 4,000 | 500,000 | 100,000 |
+| Claude Fable 5.1 and Claude Fable 5
+| 4,000 | 500,000 | 100,000 |
+| Claude Opus 5.5 | 4,000 | 2,000,000 | 400,000 |
+| Claude Opus 5 | 1,000 | 2,000,000 | 400,000 |
+| Claude Opus 4.x
+| 1,000 | 2,000,000 | 400,000 |
+| Claude Sonnet 5.5 | 4,000 | 2,000,000 | 400,000 |
+| Claude Sonnet 5 | 1,000 | 2,000,000 | 400,000 |
+| Claude Sonnet 4.6 | 1,000 | 2,000,000 | 400,000 |
+| Claude Haiku 5.5 | 4,000 | 2,000,000 | 400,000 |
+| Claude Haiku 4.5 | 1,000 | 2,000,000 | 400,000 |
+| Model | Maximum requests per minute (RPM) | Maximum input tokens per minute (ITPM) | Maximum output tokens per minute (OTPM) |
+| ----- | ----- | ----- | ----- |
+| Claude Fable 5.2 | 10,000 | 1,500,000 | 300,000 |
+| Claude Fable 5.1 and Claude Fable 5
+| 10,000 | 1,500,000 | 300,000 |
+| Claude Opus 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+| Claude Opus 5 | 5,000 | 5,000,000 | 1,000,000 |
+| Claude Opus 4.x
+| 5,000 | 5,000,000 | 1,000,000 |
+| Claude Sonnet 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+| Claude Sonnet 5 | 5,000 | 5,000,000 | 1,000,000 |
+| Claude Sonnet 4.6 | 5,000 | 5,000,000 | 1,000,000 |
+| Claude Haiku 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+| Claude Haiku 4.5 | 5,000 | 5,000,000 | 1,000,000 |
+| Model | Maximum requests per minute (RPM) | Maximum input tokens per minute (ITPM) | Maximum output tokens per minute (OTPM) |
+| ----- | ----- | ----- | ----- |
+| Claude Fable 5.2 | 13,000 | 4,000,000 | 800,000 |
+| Claude Fable 5.1 and Claude Fable 5
+| 13,000 | 4,000,000 | 800,000 |
+| Claude Opus 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+| Claude Opus 5 | 10,000 | 10,000,000 | 2,000,000 |
+| Claude Opus 4.x
+| 10,000 | 10,000,000 | 2,000,000 |
+| Claude Sonnet 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+| Claude Sonnet 5 | 10,000 | 10,000,000 | 2,000,000 |
+| Claude Sonnet 4.6 | 10,000 | 10,000,000 | 2,000,000 |
+| Claude Haiku 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+| Claude Haiku 4.5 | 10,000 | 10,000,000 | 2,000,000 |
+If you need limits higher than the Scale tier, contact sales through the [Rate limits](https://platform.claude.com/spending/rate-limits) page in the Claude Console. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, use **Request higher limits** on that page if you see it.
+1 Fable rate limit is a total limit that applies to combined traffic across Claude Fable 5.1 and Claude Fable 5. Claude Fable 5.2 has a separate rate limit and is not part of this combined bucket. Claude Mythos 5.2, Claude Mythos 5.1, and Claude Mythos 5 share a separate combined limit.
+2 Opus rate limit is a total limit that applies to combined traffic across Claude Opus 4.8, Opus 4.7, Opus 4.6, and Opus 4.5. Claude Opus 4.5 is deprecated on the Claude API. For other platforms, see [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations). Claude Opus 5.5 and Claude Opus 5 each have a separate rate limit and are not part of this combined bucket.
+### Ramp limits
+A ramp limit caps how fast your organization’s token usage on a model can grow. After a sharp increase in usage, requests can return a 429 error even while you’re under your ITPM and OTPM rate limits. A burst of requests within a few seconds can also count as a sharp increase.
+Your ramp limit is your organization’s highest per-minute usage of the model in the recent past, plus a step. Each minute you can go up to a step above that peak, so the limit rises as your successful usage grows. It stops rising at your rate limit. After a period of lower usage, the ramp limit comes back down. The limit never drops below a starting amount, even if you haven’t used the model recently.
+* Ramp limits can apply to any model.
+* Input tokens and output tokens are counted separately.
+* [Fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode) usage has its own ramp limits, separate from the ramp limits for standard-speed usage of the same model.
+* As with [cache-aware ITPM](https://platform.claude.com/docs/en/api/rate-limits#cache-aware-itpm), tokens read from the cache don’t count toward a ramp limit. Uncached input tokens and tokens written to the cache do.
+* The step and the starting amount vary by model and can change. The error message usually states your current ramp limit, the step, and your rate limit.
+* The error type is `rate_limit_error`, the same as for a rate limit. On the Messages API, `error.details.error_code` is `ramp_limit_exceeded`. Use it to tell this response apart from a rate limit.
+* The [Message Batches API](https://platform.claude.com/docs/en/api/rate-limits#message-batches-api) isn’t subject to ramp limits.
+If you get a 429 from a ramp limit:
+* Wait at least the number of seconds in the `retry-after` header before retrying.
+* Hold your traffic at a level where requests succeed, then increase it by at most one step per minute.
+* Start scheduled or bulk jobs at a low rate and spread requests evenly, rather than sending everything at once.
+### Message Batches API
+The Message Batches API has its own set of rate limits, which are shared across all models. These include a requests per minute (RPM) limit to all API endpoints and a limit on the number of batch requests that can be in the processing queue at the same time. A “batch request” here refers to part of a Message Batch. You can create a Message Batch containing thousands of batch requests, each of which counts toward this limit. A batch request stays in the processing queue until the model has successfully processed it.
+| Maximum requests per minute (RPM) | Maximum batch requests in processing queue | Maximum batch requests per batch |
+| ----- | ----- | ----- |
+| 1,000 | 200,000 | 100,000 |
+| Maximum requests per minute (RPM) | Maximum batch requests in processing queue | Maximum batch requests per batch |
+| ----- | ----- | ----- |
+| 2,000 | 300,000 | 100,000 |
+| Maximum requests per minute (RPM) | Maximum batch requests in processing queue | Maximum batch requests per batch |
+| ----- | ----- | ----- |
+| 4,000 | 500,000 | 100,000 |
+If you need limits higher than the Scale tier, contact sales through the [Rate limits](https://platform.claude.com/spending/rate-limits) page in the Claude Console. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, use **Request higher limits** on that page if you see it.
+### Managed Agents
+[Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) endpoints are rate-limited for each organization. These limits are separate from the Messages API rate limits described earlier on this page.
+| Operation | Limit |
 | ----- | ----- |
-| Crea e endpoin s (for example, agen s, sessions, and environmen s) | 300 reques s per minu e |
-| Read endpoin s (for example, re rieve, lis , and s ream) | 1,200 reques s per minu e |
-
+| Create endpoints (for example, agents, sessions, and environments) | 300 requests per minute |
+| Read endpoints (for example, retrieve, list, and stream) | 1,200 requests per minute |
 ### Files API
-
-[Files API](h ps://pla form.claude.com/docs/en/build-wi h-claude/files) reques s have heir own per-organiza ion limi , shared across upload, lis , re rieve, download, and dele e opera ions and separa e from he Messages API limi s described earlier on his page. See [Files API ra e limi s](h ps://pla form.claude.com/docs/en/build-wi h-claude/files#ra e-limi s) for he curren value.
-
-### Fas mode ra e limi s
-
-When you use [fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) wi h `speed: "fas "`, dedica ed ra e limi s apply. These limi s are separa e from s andard ra e limi s. They apply o Claude Fable 5.2, Claude My hos 5.2, Claude Opus 5.5, and Claude Opus 5. Fas mode is in research preview for Claude Opus 5.
-
-Claude Fable 5.2, Claude My hos 5.2, and Claude Opus 5.5 have a defaul fas mode ra e limi . The defaul limi applies in he S ar , Build, and Scale iers. You don’ need o reques fas mode access for hese models. Organiza ions in he Evalua ion ier can use fas mode wi h hese models once hey move o he S ar , Build, or Scale ier.
-
-To see your fas mode ra e limi s, go o he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. When you exceed your fas mode ra e limi s, he API re urns a `429` error wi h a `re ry-af er` header.
-
-The response includes `an hropic-fas -*` headers ha indica e your fas mode ra e limi s a us. See [Fas mode ra e limi s](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode#ra e-limi s) for de ails on hese headers.
-
-### Moni oring your ra e limi s in he Console
-
-You can moni or your ra e limi usage on he [Usage](h ps://pla form.claude.com/spending/api-usage) page of he [Claude Console](h ps://pla form.claude.com/).
-
-In addi ion o providing oken and reques char s, he **Usage** page provides wo separa e ra e limi char s. Use hese char s o see wha headroom you have o grow, iden ify when you migh be hi ing peak use, unders and wha ra e limi s o reques , and learn how o improve your caching ra es. The char s visualize a number of me rics for a given ra e limi (for example, for each model):
-
-* The **Ra e Limi - Inpu Tokens** char includes:
-
- * Hourly maximum uncached inpu okens per minu e
- * Your curren inpu okens per minu e ra e limi 
- * The cache ra e for your inpu okens ( ha is, he percen age of inpu okens read from he cache)
-
-* The **Ra e Limi - Ou pu Tokens** char includes:
-
- * Hourly maximum ou pu okens per minu e
- * Your curren ou pu okens per minu e ra e limi 
-
-## Reques ing higher limi s
-
-To reques higher ra e limi s or a higher mon hly spend cap, use **Reques ier increase** on he [Ra e limi s](h ps://pla form.claude.com/spending/ra e-limi s) page in he Claude Console. An hropic suppor can also raise limi s; for urgen needs, con ac [An hropic suppor ](h ps://suppor .claude.com).
-
-
-
- **[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws):** On he **Ra e limi s** page, he bu on for ra e limi s and he spend cap is **Reques higher limi s**. To use i , you need he [Admin role](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#signing-in) in he Claude Console and he `Lis Accoun Ra eLimi IncreaseReques s` and `Crea eAccoun Ra eLimi IncreaseReques ` IAM ac ions. For wha o include, who can’ use he bu on, and o her ways o ask, see [Ra e limi s and quo as on Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws#ra e-limi s-and-quo as).
-
-
-
-To reques higher limi s on Claude Models on Google Cloud (An hropic managed), see [Ra e limi s on Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed#ra e-limi s).
-
-## Se ing lower limi s for workspaces
-
-For more abou workspaces, see [Workspaces](h ps://pla form.claude.com/docs/en/manage-claude/workspaces).
-
-To pro ec workspaces in your organiza ion from po en ial overuse, you can se cus om spend and ra e limi s for each workspace.
-
-Example: If your organiza ion’s limi is 40,000 inpu okens per minu e and 8,000 ou pu okens per minu e, you migh limi one workspace o 30,000 inpu okens per minu e. This pro ec s o her workspaces from po en ial overuse and shares resources more evenly across your organiza ion. The o her 10,000 inpu okens per minu e, plus any of he 30,000 ha workspace doesn’ use, s ay available o o her workspaces.
-
-No e:
-
-* A spend limi on he defaul workspace is no available on [Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed) or [Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws).
-* A spend limi on he defaul workspace migh no coun or s op some usage in ha workspace. This includes usage from he Claude Console (such as playground) and from Claude Managed Agen s sessions. I also includes Claude Code or Claude Desk op usage when a member signs in wi h a Claude Console accoun and uses he defaul workspace. Your organiza ion’s [spend limi ](h ps://pla form.claude.com/docs/en/api/ra e-limi s#se ing-your-own-spend-limi ) applies o all of his usage.
-* If no se , workspace limi s ma ch he organiza ion’s limi .
-* Workspace limi s are se for each limi er ype (such as reques s per minu e, inpu okens per minu e, or ou pu okens per minu e).
-* Organiza ion-wide limi s always apply, even if workspace limi s add up o more.
-
-To read your curren organiza ion and workspace ra e limi s or se workspace ra e limi s programma ically, use he [Ra e Limi s API](h ps://pla form.claude.com/docs/en/manage-claude/ra e-limi s-api).
-
+[Files API](https://platform.claude.com/docs/en/build-with-claude/files) requests have their own per-organization limit, shared across upload, list, retrieve, download, and delete operations and separate from the Messages API limits described earlier on this page. See [Files API rate limits](https://platform.claude.com/docs/en/build-with-claude/files#rate-limits) for the current value.
+### Fast mode rate limits
+When you use [fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode) with `speed: "fast"`, dedicated rate limits apply. These limits are separate from standard rate limits. They apply to Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, and Claude Opus 5. Fast mode is in research preview for Claude Opus 5.
+Claude Fable 5.2, Claude Mythos 5.2, and Claude Opus 5.5 have a default fast mode rate limit. The default limit applies in the Start, Build, and Scale tiers. You don’t need to request fast mode access for these models. Organizations in the Evaluation tier can use fast mode with these models once they move to the Start, Build, or Scale tier.
+To see your fast mode rate limits, go to the [Rate limits](https://platform.claude.com/spending/rate-limits) page in the Claude Console. When you exceed your fast mode rate limits, the API returns a `429` error with a `retry-after` header.
+The response includes `anthropic-fast-*` headers that indicate your fast mode rate limit status. See [Fast mode rate limits](https://platform.claude.com/docs/en/build-with-claude/fast-mode#rate-limits) for details on these headers.
+### Monitoring your rate limits in the Console
+You can monitor your rate limit usage on the [Usage](https://platform.claude.com/spending/api-usage) page of the [Claude Console](https://platform.claude.com/).
+In addition to providing token and request charts, the **Usage** page provides two separate rate limit charts. Use these charts to see what headroom you have to grow, identify when you might be hitting peak use, understand what rate limits to request, and learn how to improve your caching rates. The charts visualize a number of metrics for a given rate limit (for example, for each model):
+* The **Rate Limit - Input Tokens** chart includes:
+* Hourly maximum uncached input tokens per minute
+* Your current input tokens per minute rate limit
+* The cache rate for your input tokens (that is, the percentage of input tokens read from the cache)
+* The **Rate Limit - Output Tokens** chart includes:
+* Hourly maximum output tokens per minute
+* Your current output tokens per minute rate limit
+## Requesting higher limits
+To request higher rate limits or a higher monthly spend cap, use **Request tier increase** on the [Rate limits](https://platform.claude.com/spending/rate-limits) page in the Claude Console. Anthropic support can also raise limits; for urgent needs, contact [Anthropic support](https://support.claude.com).
+**[Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws):** On the **Rate limits** page, the button for rate limits and the spend cap is **Request higher limits**. To use it, you need the [Admin role](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws#signing-in) in the Claude Console and the `ListAccountRateLimitIncreaseRequests` and `CreateAccountRateLimitIncreaseRequest` IAM actions. For what to include, who can’t use the button, and other ways to ask, see [Rate limits and quotas on Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws#rate-limits-and-quotas).
+To request higher limits on Claude Models on Google Cloud (Anthropic managed), see [Rate limits on Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed#rate-limits).
+## Setting lower limits for workspaces
+For more about workspaces, see [Workspaces](https://platform.claude.com/docs/en/manage-claude/workspaces).
+To protect workspaces in your organization from potential overuse, you can set custom spend and rate limits for each workspace.
+Example: If your organization’s limit is 40,000 input tokens per minute and 8,000 output tokens per minute, you might limit one workspace to 30,000 input tokens per minute. This protects other workspaces from potential overuse and shares resources more evenly across your organization. The other 10,000 input tokens per minute, plus any of the 30,000 that workspace doesn’t use, stay available to other workspaces.
+Note:
+* A spend limit on the default workspace is not available on [Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed) or [Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws).
+* A spend limit on the default workspace might not count or stop some usage in that workspace. This includes usage from the Claude Console (such as playground) and from Claude Managed Agents sessions. It also includes Claude Code or Claude Desktop usage when a member signs in with a Claude Console account and uses the default workspace. Your organization’s [spend limit](https://platform.claude.com/docs/en/api/rate-limits#setting-your-own-spend-limit) applies to all of this usage.
+* If not set, workspace limits match the organization’s limit.
+* Workspace limits are set for each limiter type (such as requests per minute, input tokens per minute, or output tokens per minute).
+* Organization-wide limits always apply, even if workspace limits add up to more.
+To read your current organization and workspace rate limits or set workspace rate limits programmatically, use the [Rate Limits API](https://platform.claude.com/docs/en/manage-claude/rate-limits-api).
 ## Response headers
-
-The API response includes headers ha show you he ra e limi enforced, curren usage, and when he limi rese s.
-
-The following headers are re urned:
-
-| Header | Descrip ion |
+The API response includes headers that show you the rate limit enforced, current usage, and when the limit resets.
+The following headers are returned:
+| Header | Description |
 | ----- | ----- |
-| `re ry-af er` | The number of seconds o wai un il you can re ry he reques . Earlier re ries migh fail. No every 429 carries i ; he spend-cap 429 never does (see [Reaching your spend cap](h ps://pla form.claude.com/docs/en/api/ra e-limi s#reaching-your-spend-cap)). |
-| `an hropic-ra elimi -reques s-limi ` | The maximum number of reques s allowed wi hin any ra e limi period. |
-| `an hropic-ra elimi -reques s-remaining` | The number of reques s remaining before being ra e limi ed. |
-| `an hropic-ra elimi -reques s-rese ` | The ime when he reques ra e limi is fully replenished, provided in RFC 3339 forma . |
-| `an hropic-ra elimi - okens-limi ` | The maximum number of okens allowed wi hin any ra e limi period. |
-| `an hropic-ra elimi - okens-remaining` | The number of okens remaining (rounded o he neares housand) before being ra e limi ed. |
-| `an hropic-ra elimi - okens-rese ` | The ime when he oken ra e limi is fully replenished, provided in RFC 3339 forma . |
-| `an hropic-ra elimi -inpu - okens-limi ` | The maximum number of inpu okens allowed wi hin any ra e limi period. |
-| `an hropic-ra elimi -inpu - okens-remaining` | The number of inpu okens remaining (rounded o he neares housand) before being ra e limi ed. |
-| `an hropic-ra elimi -inpu - okens-rese ` | The ime when he inpu oken ra e limi is fully replenished, provided in RFC 3339 forma . |
-| `an hropic-ra elimi -ou pu - okens-limi ` | The maximum number of ou pu okens allowed wi hin any ra e limi period. |
-| `an hropic-ra elimi -ou pu - okens-remaining` | The number of ou pu okens remaining (rounded o he neares housand) before being ra e limi ed. |
-| `an hropic-ra elimi -ou pu - okens-rese ` | The ime when he ou pu oken ra e limi is fully replenished, provided in RFC 3339 forma . |
-| `an hropic-priori y-inpu - okens-limi ` | The maximum number of Priori y Tier inpu okens allowed wi hin any ra e limi period. (Priori y Tier only) |
-| `an hropic-priori y-inpu - okens-remaining` | The number of Priori y Tier inpu okens remaining (rounded o he neares housand) before being ra e limi ed. (Priori y Tier only) |
-| `an hropic-priori y-inpu - okens-rese ` | The ime when he Priori y Tier inpu oken ra e limi is fully replenished, provided in RFC 3339 forma . (Priori y Tier only) |
-| `an hropic-priori y-ou pu - okens-limi ` | The maximum number of Priori y Tier ou pu okens allowed wi hin any ra e limi period. (Priori y Tier only) |
-| `an hropic-priori y-ou pu - okens-remaining` | The number of Priori y Tier ou pu okens remaining (rounded o he neares housand) before being ra e limi ed. (Priori y Tier only) |
-| `an hropic-priori y-ou pu - okens-rese ` | The ime when he Priori y Tier ou pu oken ra e limi is fully replenished, provided in RFC 3339 forma . (Priori y Tier only) |
-
-The `an hropic-ra elimi - okens-*` headers display he values for he mos res ric ive limi curren ly in effec . For ins ance, if you have exceeded he workspace per-minu e oken limi , he headers con ain he workspace per-minu e oken ra e limi values. If workspace limi s do no apply, he headers re urn he o al okens remaining, where o al is he sum of inpu and ou pu okens. To see which workspace a reques coun ed agains , read he `an hropic-workspace-id` [response header](h ps://pla form.claude.com/docs/en/api/overview#response-headers), which carries he ID of he workspace ha your API key or access oken resolved o.
+| `retry-after` | The number of seconds to wait until you can retry the request. Earlier retries might fail. Not every 429 carries it; the spend-cap 429 never does (see [Reaching your spend cap](https://platform.claude.com/docs/en/api/rate-limits#reaching-your-spend-cap)). |
+| `anthropic-ratelimit-requests-limit` | The maximum number of requests allowed within any rate limit period. |
+| `anthropic-ratelimit-requests-remaining` | The number of requests remaining before being rate limited. |
+| `anthropic-ratelimit-requests-reset` | The time when the request rate limit is fully replenished, provided in RFC 3339 format. |
+| `anthropic-ratelimit-tokens-limit` | The maximum number of tokens allowed within any rate limit period. |
+| `anthropic-ratelimit-tokens-remaining` | The number of tokens remaining (rounded to the nearest thousand) before being rate limited. |
+| `anthropic-ratelimit-tokens-reset` | The time when the token rate limit is fully replenished, provided in RFC 3339 format. |
+| `anthropic-ratelimit-input-tokens-limit` | The maximum number of input tokens allowed within any rate limit period. |
+| `anthropic-ratelimit-input-tokens-remaining` | The number of input tokens remaining (rounded to the nearest thousand) before being rate limited. |
+| `anthropic-ratelimit-input-tokens-reset` | The time when the input token rate limit is fully replenished, provided in RFC 3339 format. |
+| `anthropic-ratelimit-output-tokens-limit` | The maximum number of output tokens allowed within any rate limit period. |
+| `anthropic-ratelimit-output-tokens-remaining` | The number of output tokens remaining (rounded to the nearest thousand) before being rate limited. |
+| `anthropic-ratelimit-output-tokens-reset` | The time when the output token rate limit is fully replenished, provided in RFC 3339 format. |
+| `anthropic-priority-input-tokens-limit` | The maximum number of Priority Tier input tokens allowed within any rate limit period. (Priority Tier only) |
+| `anthropic-priority-input-tokens-remaining` | The number of Priority Tier input tokens remaining (rounded to the nearest thousand) before being rate limited. (Priority Tier only) |
+| `anthropic-priority-input-tokens-reset` | The time when the Priority Tier input token rate limit is fully replenished, provided in RFC 3339 format. (Priority Tier only) |
+| `anthropic-priority-output-tokens-limit` | The maximum number of Priority Tier output tokens allowed within any rate limit period. (Priority Tier only) |
+| `anthropic-priority-output-tokens-remaining` | The number of Priority Tier output tokens remaining (rounded to the nearest thousand) before being rate limited. (Priority Tier only) |
+| `anthropic-priority-output-tokens-reset` | The time when the Priority Tier output token rate limit is fully replenished, provided in RFC 3339 format. (Priority Tier only) |
+The `anthropic-ratelimit-tokens-*` headers display the values for the most restrictive limit currently in effect. For instance, if you have exceeded the workspace per-minute token limit, the headers contain the workspace per-minute token rate limit values. If workspace limits do not apply, the headers return the total tokens remaining, where total is the sum of input and output tokens. To see which workspace a request counted against, read the `anthropic-workspace-id` [response header](https://platform.claude.com/docs/en/api/overview#response-headers), which carries the ID of the workspace that your API key or access token resolved to.

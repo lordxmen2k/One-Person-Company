@@ -1,0 +1,115 @@
+\chapter{The ledger}
+\label{ch:03}
+\recipelead{Once work has started, the firm needs one file that says honestly where the owner's attention went and what that attention produced.}
+
+\begin{recipe}{The situation}
+The first job has been taken and some of the work is done. This recipe is for the point at which the operator needs an honest account --- of hours, of tasks, of cost --- that would survive being read by somebody else. It is not the recipe for the first ledger line (Chapter~\ref{ch:01}) nor for the records the state requires at the year end (Chapter~\ref{ch:32}).
+
+The scarce input is not the model's but the owner's: \idx{attention}, the time spent deciding what is worth doing, checking it and standing behind it. The research for this book found no measured capacity for a working day's attention and no study of a one-person firm supervising a fleet. What the findings give is narrower. In a field experiment across 66 firms and 7,137 knowledge workers, the 80 per cent of treated workers who used the tool spent two fewer hours on email each week in the second half of the trial, with no detectable change in the tasks they did \sref{Shifting Work Patterns with Generative AI}{Dillon et al., 2025}. That is the only measured figure for time returned inside a working week. And the operator's own sense of the day is not evidence: in a randomised trial, sixteen experienced developers were 19 per cent slower per task with early-2025 AI while believing they had been 20 per cent faster \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{Becker et al., 2025}.
+
+Review is the step that does not scale with the agent. Every professional body says the licensed human remains responsible for the output, must verify it and must supervise the agents set to work \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024} \sref{Resolution 246 (A-24)}{AMA, 2024} \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. In a firm of one the owner is the only supervisor, so the checking is a fixed cost of every job. In a simulated software company the strongest agent completed 30 per cent of tasks autonomously \sref{TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks}{Xu et al., 2025}; the author of the time-horizon measure puts reliable automation nearer 98 per cent success than 50 \sref{Clarifying limitations of time horizon}{Kwa, 2026}. What the agent does not finish and does not check is the owner's work.
+
+What a client, an insurer or a regulator will ask for is not a dashboard. It is a record of what was done, on whose instruction, by which model, checked by whom and at what price: an \idx{append-only} ledger in a file the firm owns, one line per event, never edited.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item Python 3.11 or later and the book's repository. The code is the standard library only: nothing else needs installing.
+\item One file per business, append-only, one JSON object per line. The default is \texttt{\textasciitilde/opc-ledger.jsonl}, and \texttt{OPC\_LEDGER} points it anywhere; the path in \texttt{config.py} is the one the code writes and the operator reads.
+\item A first task that has actually run; with none, the file holds one line and the recipe waits.
+\item The judgement to read the result: what the week's numbers are telling you to change.
+\item Ten minutes at the end of each working day, five at the end of each week.
+\end{itemize}
+
+The commands, in order, are:
+
+\begin{quote}\small\ttfamily
+git clone https://github.com/lordxmen2k/One-Person-Company.git\\
+cd One-Person-Company/code\\
+python3 -m unittest discover -s tests\\
+python3 stub\_server.py --port 8099
+\end{quote}
+
+With the stand-in running, start a job and read what it wrote:
+
+\begin{quote}\small\ttfamily
+python3 -c "from recipes import make\_client, scope\_engagement; \\
+from agentkit import Ledger; from config import LEDGER; \\
+print(scope\_engagement(make\_client(), Ledger(LEDGER), \\
+'a brief [stub:scope]')['cost'])"
+\end{quote}
+
+\begin{quote}\small\ttfamily
+python3 -c "from agentkit import Ledger; from config import LEDGER; \\
+from recipes import ledger\_entries, cost\_of; \\
+rows=ledger\_entries(Ledger(LEDGER)); print(len(rows), cost\_of(rows))"
+\end{quote}
+
+The first prints a receipt; the second prints the number of lines and the cost summed over them. For the scoped task against the stand-in the receipt is one call, 120 input tokens and 60 output tokens, and the file gains four lines: start, step, check and end.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Keep the record in the file the firm owns.} The vendor's log records the calls made on its account, under its terms. The \idx{ledger} is a file in the firm's own directory, written by the firm's code, and it is the one that can be handed to a client or produced to an insurer. The ledger is the one that belongs to the business.
+
+\item \textbf{Let the code write the task lines.} The loop appends a line at each event: task start, with the name, the step limit and the dollar cap; each step, with its number and the length of the output; each check, with whether it passed and the complaint; and the end, with the verdict, the steps and the receipt. The ledger class stamps every line with a time, a kind and an eight-character run identifier.
+
+\item \textbf{Check the receipt against the ledger.} Every finished task writes a \idx{receipt} into its last line: the number of calls, the input tokens, the output tokens and the cost in dollars. The cost of the whole file is the sum of the cost field over all rows. A ledger whose total disagrees with the receipts has lost a line or counted one twice.
+
+\item \textbf{Write the weekly attention line by hand, in the same file.} Once a week append one line of kind attention with the week, the hours at the desk, the hours spent checking and the number of tasks supervised. The code has no opinion about these numbers and cannot observe them; they are the operator's own count, made at the end of the day and not reconstructed on Friday.
+
+\begin{quote}\small\ttfamily
+python3 -c "from agentkit import Ledger; from config import LEDGER; \\
+print(Ledger(LEDGER).append('attention', week='2026-W50', \\
+hours\_desk=38.0, hours\_review=12.5, tasks=4))"
+\end{quote}
+
+\begin{judgement}
+The number that changes a decision is the review share: hours spent checking divided by hours at the desk. A high share is corrected by narrowing what is delegated to tasks a program can check, and by raising the price of work that still needs an eye; not by removing the review. It turns on the value of the week's invoices against the hours the week cost.
+\end{judgement}
+
+\item \textbf{Append a provenance line for each delivered job.} Before the work goes to the client, the provenance recipe returns a record naming the task, the inputs, the model, the number of tool calls and the person who checked it; its check rejects a record missing any field, and a missing checker counts as a missing record. The line goes into the ledger beside the task lines.
+
+\handover{the task name, the inputs, the model, the number of tool calls and the name of the person who checked}{a record naming all five, appended as one ledger line, and rejected if any field is missing}
+
+\item \textbf{Read the week once, and only then act.} Filter the file to the task-end rows and the attention rows. What you are reading is tasks started against tasks finished, cost against price, hours against invoices.
+\end{steps}
+
+\begin{reason}
+The ledger is practice, not published evidence. The research for this book found no primary source that treats a business ledger as a first-class agent artefact with correctness guarantees; the nearest published work is on agent memory, which is a different problem. The claim made here is therefore structural: the review cannot be delegated, since the licensed human verifies the output and supervises the agents set to work, and only 30 per cent of tasks were completed autonomously by the strongest agent in a simulated company; and the cost of a fleet is a token bill that multiplies with each loop. Both exist only in a record the owner keeps. The limit: the file proves nothing by itself, and whether it is a good record depends on whether the lines were written at the time.
+\end{reason}
+
+\vspace{2pt}
+\codeinput{agentkit_ledger}{The append-only ledger. From \texttt{code/agentkit.py}.}
+
+\vspace{2pt}
+\codeinput{recipes_cost}{What the work cost, summed over the ledger. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{recipes_ledger}{The operator's own view of the work: what was done, in order. From \texttt{code/recipes.py}.}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Four checks, and the first two are numbers.
+
+\begin{itemize}
+\item Every task that started has a line that ended. Filter the file on the kind field: the count of task-start rows equals the count of task-end rows. A difference of one is an interrupted run, and it should be visible.
+\item The summed cost reconciles with the receipts. Adding the cost field over every row gives the same figure as adding the costs the tasks returned, to six decimal places, which is the precision the receipt records. On the stand-in, with both prices at zero, the figure is 0.0, which shows only that the arithmetic runs.
+\item The file is append-only. Appending a line leaves the earlier bytes untouched and the earlier lines still parse; the repository ships a test for this, and \texttt{python3 -m unittest discover -s tests} ends \texttt{OK} with twelve tests.
+\item The attention line's hours add up to the hours actually worked. This is the one test no program can run; the operator does it by comparing the line with the diary.
+\end{itemize}
+
+Fix two figures after the first month: the review share, and the cost of the work divided by the value invoiced. The ledger exists to make both of them a subtraction rather than an opinion.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The ledger is empty at the end of the week.} Nothing was written because the work was done in a chat window or by hand. What it costs: the provenance a client will ask for when they ask how the work was made, which cannot be bought later at any price. The correction: run the work through the loop, which appends without being asked, and count the end rows against the tasks you commissioned.
+
+\textbf{Two ledgers disagree.} The provider's dashboard shows one total and the firm's file another, because the dashboard counts every call made on the account and the file counts only the runs it recorded. What it costs: confidence in both. The correction: treat the dashboard as the vendor's record and the file as yours; reconcile the two to the cent when the invoice arrives.
+
+\textbf{The hours are recorded and the checking is not.} The week's line says thirty-eight hours at the desk and omits the review. What it costs: the one number that decides the price of the next job. The correction: record the checking as its own field at the end of the day, before the week has blurred it; the review share is the figure the chapter turns on.
+
+\textbf{A line has been edited to fix it.} Somebody corrected a wrong figure in place. What it costs: a record that can be edited is not evidence. The correction: append a correcting line that names the run and the field, and leave the original where it is. The file is append-only for the same reason a receipt is not rewritten on the back.
+
+\textbf{The week looks busier than it was.} The estimate of the week disagrees with the file: sixteen developers were 19 per cent slower while believing they were 20 per cent faster. What it costs: a decision taken on a feeling. The correction: read the file before the memory, and record the estimate beside the measured figure until the two agree.
+\end{recipe}

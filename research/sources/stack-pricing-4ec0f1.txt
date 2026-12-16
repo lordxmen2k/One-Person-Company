@@ -1,1854 +1,257 @@
 Ollama Pricing
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- {
- "@con ex ": "h ps://schema.org",
- "@graph": [
- {
- "@ ype": "Organiza ion",
- "@id": "h ps://ollama.com/#organiza ion",
- "name": "Ollama",
- "legalName": "Ollama Inc.",
- "url": "h ps://ollama.com",
- "logo": "h ps://ollama.com/public/ollama.png",
- "sameAs": ["h ps://gi hub.com/ollama/ollama", "h ps:// wi er.com/ollama"]
- },
- {
- "@ ype": "WebSi e",
- "@id": "h ps://ollama.com/#websi e",
- "name": "Ollama",
- "url": "h ps://ollama.com",
- "publisher": { "@id": "h ps://ollama.com/#organiza ion" }
- }
- ]
- }
- 
-
-
- 
-
- func ion copyToClipboard(elemen ) {
- le commandElemen = null;
- cons preElemen = elemen .closes ('pre');
- cons languageNoneElemen = elemen .closes ('.language-none');
-
- if (preElemen ) {
- commandElemen = preElemen .querySelec or('code');
- } else if (languageNoneElemen ) {
- commandElemen = languageNoneElemen .querySelec or('.command');
- } else {
- cons paren = elemen .paren Elemen ;
- if (paren ) {
- commandElemen = paren .querySelec or('.command');
- }
- }
-
- if (!commandElemen ) {
- console.error('No code or command elemen found');
- re urn;
- }
-
- cons code = commandElemen . ex Con en ? commandElemen . ex Con en . rim() : commandElemen .value;
-
- naviga or.clipboard
- .wri eTex (code)
- . hen(() => {
- cons copyIcon = elemen .querySelec or('.copy-icon')
- cons checkIcon = elemen .querySelec or('.check-icon')
-
- copyIcon.classLis .add('hidden')
- checkIcon.classLis .remove('hidden')
-
- se Timeou (() => {
- copyIcon.classLis .remove('hidden')
- checkIcon.classLis .add('hidden')
- }, 2000)
- })
- }
- 
-
- 
- 
-
- 
- func ion ge Icon(url) {
- url = url. oLowerCase();
- if (url.includes('x.com') || url.includes(' wi er.com')) re urn 'x';
- if (url.includes('gi hub.com')) re urn 'gi hub';
- if (url.includes('linkedin.com')) re urn 'linkedin';
- if (url.includes('you ube.com')) re urn 'you ube';
- if (url.includes('hf.co') || url.includes('huggingface.co') || url.includes('huggingface.com')) re urn 'hugging-face';
- re urn 'defaul ';
- }
-
- func ion se Inpu Icon(inpu ) {
- cons icon = ge Icon(inpu .value);
- cons img = inpu .previousElemen Sibling.querySelec or('img');
- img.src = `/public/social/${icon}.svg`;
- img.al = `${icon} icon`;
- }
-
- func ion se DisplayIcon(imgElemen , url) {
- cons icon = ge Icon(url);
- imgElemen .src = `/public/social/${icon}.svg`;
- imgElemen .al = `${icon} icon`;
- }
- 
-
- 
- 
-
-
- 
-
-
- 
-
- 
- 
-
-
- 
-
- 
-
- 
-
-
-
- 
- 
-
- 
-
- 
-
- 
-
-
-
- 
-Gi Hub
-
- 
+GitHub
 190.3K
-
- 
-
- 
 Download
-
- 
 Models
-
- 
 Docs
-
- 
 Pricing
-
- 
-Talk o us
-
- 
- 
+Talk to us
 Sign in
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
- 
 Download
-
- 
 Models
-
- 
 Docs
-
- 
 Pricing
-
- 
-Talk o us
-
- 
- 
+Talk to us
 Sign in
-
- 
- 
-
- 
-
- 
-
- 
-
-
-
-
-
- (func ion (header) {
- func ion upda e() { header. oggleA ribu e('da a-scrolled', window.scrollY > 0); }
- upda e();
- window.addEven Lis ener('scroll', upda e, { passive: rue });
- })(documen .curren Scrip .previousElemen Sibling);
-
-
-
- 
-
- 
-
-
- 
-
- 
 Pricing
-
- 
-
- 
-
- 
-
- Mon hly
- 
-
- 
-
- Yearly
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
+Monthly
+Yearly
 Pay as you go
-
- 
-
- 
 $0
-
- 
-Pay per oken for every cloud model.
-
- 
-
- 
+Pay per token for every cloud model.
 Includes:
-
- 
-
- 
-
- 
-
-
-
- 
 Run models locally
-
- 
-
- 
- 
-
- 
-
-
-
- 
-No subscrip ion
-
- 
-
- 
-
- 
-
-
-
- 
-3 concurren reques s
-
- 
-
- 
- 
-
- 
-
-
-
- 
+No subscription
+3 concurrent requests
 No service fees
-
- 
-
- 
-
- 
-
- 
-Ge s ar ed
-
- 
-
- 
-
-
- 
-
- 
-
- 
+Get started
 Pro
-
- 
 Max
-
- 
-
- 
-
- Pro
- 
-
- 
-
- Max
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-$20 
-/ mo. or $200/yr billed 
+Pro
+Max
+$20
+/ mo. or $200/yr billed
 annually
-
-
-
- 
-$16.67 
+$16.67
 / mo. billed annually
-
-
- 
-
- 
-For shor er, well-defined day- o-day asks
-
- 
-
- 
-
- 
-$100 
+For shorter, well-defined day-to-day tasks
+$100
 / mo.
-
-
- 
-For power users who run mul iple agen s simul aneously
-
- 
-
- 
-
- 
-
- 
-Every hing in Pay as you go, plus:
-
- 
-
- 
-
- 
-
-
-
- 
-$60 of usage credi s per mon h
-
- 
-
- 
-
- 
-
-
-
- 
-Access o larger pro models
-
- 
-
- 
- 
-
- 
-
-
-
- 
-Fas mode 
+For power users who run multiple agents simultaneously
+Everything in Pay as you go, plus:
+$60 of usage credits per month
+Access to larger pro models
+Fast mode
 (coming soon)
-
-
- 
-
- 
-
- 
-
- 
-
- Ge Pro
- 
-
- 
-
- 
-
- 
-
- 
-Every hing in Pro, plus:
-
- 
-
- 
-
- 
-
-
-
- 
-$300 of usage credi s per mon h
-
- 
-
- 
-
- 
-
-
-
- 
-Early access o he newes models
-
- 
-
- 
-
- 
-
-
-
- 
-10 concurren reques s
-
- 
-
- 
-
- 
-
- 
- 
-
- Ge Max
- 
-
- 
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
+Get Pro
+Everything in Pro, plus:
+$300 of usage credits per month
+Early access to the newest models
+10 concurrent requests
+Get Max
 Team
-
- 
 Early access
-
- 
-
- 
-$500 
+$500
 / mo.
-
-
- 
-For eams scaling wi h open models
-
- 
-
- 
-Every hing in Pro, plus:
-
- 
-
- 
-
- 
-
-
-
- 
-Unlimi ed users
-
- 
-
- 
-
- 
-
-
-
- 
-$1,000 of usage credi s per mon h, shared across he eam
-
- 
-
- 
-
- 
-
-
-
- 
-Cen ralized billing and adminis ra ion
-
- 
-
- 
-
- 
-
-
-
- 
-Priori y suppor 
-
- 
-
- 
-
- 
-
-
-
- 
-Shared projec s, skills, and ins ruc ions 
+For teams scaling with open models
+Everything in Pro, plus:
+Unlimited users
+$1,000 of usage credits per month, shared across the team
+Centralized billing and administration
+Priority support
+Shared projects, skills, and instructions
 (coming soon)
-
-
- 
-
- 
-
- 
-
- 
-
- Ge Team
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-En erprise
-
- 
-
- 
-Cus om
-
- 
-For larger eams wi h volume usage pricing
-
- 
-
- 
-Every hing in Team, plus:
-
- 
-
- 
-
- 
-
-
-
- 
-Model access con rols
- 
-Limi eam access o specific models
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-Se cos budge s for users and API keys
-
- 
-
- 
-
- 
-
-
-
- 
-Priva e Slack channel wi h dedica ed suppor 
-
- 
-
- 
-
- 
-
-
-
- 
-Cus om securi y ques ionnaires
-
- 
-
- 
-
- 
-
- 
-
- Con ac us
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
- 
- func ion ini Tabs(bu ons, abName, onSelec ) {
- var ac iveClasses = ["bg-black/10", " ex -black"];
- var inac iveClasses = [" ex -neu ral-500", "hover: ex -black"];
-
- func ion selec (name, viaUser) {
- bu ons.forEach(func ion (bu on) {
- var ac ive = abName(bu on) === name;
- bu on.se A ribu e("aria-selec ed", ac ive ? " rue" : "false");
- bu on. abIndex = ac ive ? 0 : -1;
- ac iveClasses.forEach(func ion (className) {
- bu on.classLis . oggle(className, ac ive);
- });
- inac iveClasses.forEach(func ion (className) {
- bu on.classLis . oggle(className, !ac ive);
- });
- });
- onSelec (name, viaUser);
- }
-
- bu ons.forEach(func ion (bu on, index) {
- bu on.addEven Lis ener("click", func ion () {
- selec ( abName(bu on), rue);
- });
- bu on.addEven Lis ener("keydown", func ion (even ) {
- var nex Index = index;
- if (even .key === "ArrowRigh ") nex Index = (index + 1) % bu ons.leng h;
- if (even .key === "ArrowLef ") nex Index = (index - 1 + bu ons.leng h) % bu ons.leng h;
- if (even .key === "Home") nex Index = 0;
- if (even .key === "End") nex Index = bu ons.leng h - 1;
- if (nex Index === index) re urn;
- even .preven Defaul ();
- bu ons[nex Index].focus();
- selec ( abName(bu ons[nex Index]), rue);
- });
- });
-
- re urn selec ;
- }
-
- (func ion () {
- var panels = {
- pro: [documen .ge Elemen ById("plan- i le-pro"), documen .ge Elemen ById("plan-header-pro"), documen .ge Elemen ById("plan-body-pro")],
- max: [documen .ge Elemen ById("plan- i le-max"), documen .ge Elemen ById("plan-header-max"), documen .ge Elemen ById("plan-body-max")],
- };
- var selec = ini Tabs(
- Array.from(documen .querySelec orAll("[da a-plan- ab]")),
- func ion (bu on) { re urn bu on.da ase .planTab; },
- func ion (name, upda eHash) {
- Objec .keys(panels).forEach(func ion (panelName) {
- var show = panelName === name;
- panels[panelName].forEach(func ion (el) {
- el.classLis . oggle("hidden", !show);
- });
- 
- panels[panelName][2].classLis . oggle("flex", show);
- });
- if (upda eHash) {
- his ory.replaceS a e(null, "", name === "max" ? "#max" : "#pro");
- }
- }
- );
- documen .addEven Lis ener("DOMCon en Loaded", func ion () {
- selec (window.loca ion.hash === "#max" ? "max" : "pro", false);
- });
- })();
-
- (func ion () {
- ini Tabs(
- Array.from(documen .querySelec orAll("[da a-billing- ab]")),
- func ion (bu on) { re urn bu on.da ase .billingTab; },
- func ion (in erval) {
- documen .querySelec orAll("[da a-billing]").forEach(func ion (el) {
- el.classLis . oggle("hidden", el.da ase .billing !== in erval);
- });
- documen .querySelec orAll("[da a-upgrade-plan]").forEach(func ion (link) {
- var plan = link.da ase .upgradePlan;
- 
- 
- if (plan !== "pro") re urn;
- link.href = "/upgrade?plan=" + plan + (in erval === "year" ? "&in erval=year" : "");
- });
- }
- );
- })();
- 
-
-
- 
-
- 
+Get Team
+Enterprise
+Custom
+For larger teams with volume usage pricing
+Everything in Team, plus:
+Model access controls
+Limit team access to specific models
+Set cost budgets for users and API keys
+Private Slack channel with dedicated support
+Custom security questionnaires
+Contact us
 Model pricing
-
- 
- 
- 
-
- Pay as you go wi h usage credi s. Prices are per million okens.
- Off-peak pricing apply ou side 12:00 and 18:00 UTC on weekdays and all day on weekends.
-
- 
-
- 
-
- 
-
- 
-
- 
+Pay as you go with usage credits. Prices are per million tokens.
+Off-peak pricing apply outside 12:00 and 18:00 UTC on weekdays and all day on weekends.
 Model
-
- 
-Inpu 
-
- 
-Cached inpu 
-
- 
-Ou pu 
-
- 
-
- 
-
- 
-
- 
- 
-
- 
-
+Input
+Cached input
+Output
 beam
-
-
- 
 $0.125
-
- 
 $0.015
-
- 
 $0.40
-
- 
-
- 
- 
- 
-
- 
-
 clef
-
-
- 
 $0.24
-
- 
--
-
- 
--
-
- 
-
- 
- 
- 
-
- 
-
 deepseek-v4.1-flash
-
-
- 
 $0.30
-
- 
 $0.006
-
- 
 $1.20
-
- 
-
- 
- 
-
- 
-
 deepseek-v4.1-flash (Off-Peak)
-
-
- 
 $0.15
-
- 
 $0.003
-
- 
 $0.60
-
- 
-
- 
- 
- 
-
- 
-
 deepseek-v4-pro
-
-
- 
 $1.32
-
- 
 $0.044
-
- 
 $3.96
-
- 
-
- 
- 
-
- 
-
 deepseek-v4-pro (Off-Peak)
-
-
- 
 $0.66
-
- 
 $0.022
-
- 
 $1.98
-
- 
-
- 
- 
- 
-
- 
-
 ergo
-
-
- 
 $1.10
-
- 
 $0.033
-
- 
 $3.30
-
- 
-
- 
- 
- 
-
- 
-
 gemma4
-
-
- 
 $0.14
-
- 
 $0.05
-
- 
 $0.40
-
- 
-
- 
- 
- 
-
- 
-
 glm-5.4
-
-
- 
 $1.40
-
- 
 $0.26
-
- 
 $4.40
-
- 
-
- 
- 
- 
-
- 
-
 glm-5.3
-
-
- 
 $1.40
-
- 
 $0.26
-
- 
 $4.40
-
- 
-
- 
- 
- 
-
- 
-
 glm-5.3-flash
-
-
- 
 $0.15
-
- 
 $0.03
-
- 
 $0.50
-
- 
-
- 
- 
- 
-
- 
-
 glm-5.2
-
-
- 
 $1.40
-
- 
 $0.26
-
- 
 $4.40
-
- 
-
- 
- 
- 
-
- 
-
-gp -oss:120b
-
-
- 
+gpt-oss:120b
 $0.15
-
- 
 $0.014
-
- 
 $0.60
-
- 
-
- 
- 
- 
-
- 
-
-gp -oss:20b
-
-
- 
+gpt-oss:20b
 $0.07
-
- 
 $0.035
-
- 
 $0.30
-
- 
-
- 
- 
- 
-
- 
-
 hy4
-
-
- 
 $0.834
-
- 
 $0.042
-
- 
 $2.501
-
- 
-
- 
- 
- 
-
- 
-
 inkling-2-small
-
-
- 
 $0.30
-
- 
 $0.03
-
- 
 $1.00
-
- 
-
- 
- 
- 
-
- 
-
 kimi-k3.1-pro
-
-
- 
 $2.00
-
- 
 $0.20
-
- 
 $10.00
-
- 
-
- 
- 
- 
-
- 
-
 kimi-k3
-
-
- 
 $3.00
-
- 
 $0.30
-
- 
 $15.00
-
- 
-
- 
- 
- 
-
- 
-
 kimi-k2.7-code
-
-
- 
 $0.95
-
- 
 $0.19
-
- 
 $4.00
-
- 
-
- 
- 
- 
-
- 
-
 kimi-k2.6
-
-
- 
 $0.95
-
- 
 $0.16
-
- 
 $4.00
-
- 
-
- 
- 
- 
-
- 
-
 mimo-v2.6-flash
-
-
- 
 $0.14
-
- 
 $0.0028
-
- 
 $0.28
-
- 
-
- 
- 
- 
-
- 
-
 mimo-v2.6-pro
-
-
- 
 $0.435
-
- 
 $0.0036
-
- 
 $0.87
-
- 
-
- 
- 
- 
-
- 
-
 minimax-m3.1-flash
-
-
- 
 $0.15
-
- 
 $0.015
-
- 
 $0.60
-
- 
-
- 
- 
- 
-
- 
-
 minimax-m3
-
-
- 
 $0.60
-
- 
 $0.12
-
- 
 $2.40
-
- 
-
- 
- 
- 
-
- 
-
-mis ral-large-4
-
-
- 
+mistral-large-4
 $0.70
-
- 
 $0.07
-
- 
 $2.10
-
- 
-
- 
- 
- 
-
- 
-
 muse-spark-open
-
-
- 
 $1.25
-
- 
 $0.15
-
- 
 $4.25
-
- 
-
- 
- 
- 
-
- 
-
-nemo ron-3-super
-
-
- 
+nemotron-3-super
 $0.015
-
- 
 $0.015
-
- 
 $0.60
-
- 
-
- 
- 
- 
-
- 
-
-nemo ron-3-ul ra
-
-
- 
+nemotron-3-ultra
 $0.10
-
- 
 $0.10
-
- 
 $3.00
-
- 
-
- 
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-Frequen ly asked ques ions
-
- 
-
- 
-
- 
+Frequently asked questions
 Team
-
- 
-
- 
-
- 
-Who is he Team plan for?
-
- 
-The Team plan is for eams ha wan shared usage, billing, and adminis ra ion across he whole eam.
-
- 
-
- 
-
- 
+Who is the Team plan for?
+The Team plan is for teams that want shared usage, billing, and administration across the whole team.
 How does Team billing work?
-
- 
-Team s ar s a $500 per mon h wi h unlimi ed users and $1,000 of usage credi s included each mon h, shared across he eam.
-
- 
-Usage beyond he included credi s draws from a shared eam balance billed as you go. You can add a se amoun o he balance and urn off au oma ic usage billing.
-
- 
-
- 
-
- 
-Does joining a eam change my personal accoun ?
-
- 
-Ollama crea es a separa e eam accoun for you when you join. You can swi ch be ween your eam and personal accoun s wi h he same login.
-
- 
-
- 
-
- 
-
-
- 
-
- 
+Team starts at $500 per month with unlimited users and $1,000 of usage credits included each month, shared across the team.
+Usage beyond the included credits draws from a shared team balance billed as you go. You can add a set amount to the balance and turn off automatic usage billing.
+Does joining a team change my personal account?
+Ollama creates a separate team account for you when you join. You can switch between your team and personal accounts with the same login.
 Models
-
- 
-
- 
-
- 
 Which models are available?
-
- 
-See he full lis of cloud-enabled models 
+See the full list of cloud-enabled models
 here
-.
-
- 
-
- 
-
- 
-Do models suppor ool calling?
-
- 
-Yes. Cloud models ha are rained o suppor ools are es ed for ool calling and wi h real agen workflows before hey go live. If some hing isn' working, le us know a 
-suppor @ollama.com
-.
-
- 
-
- 
-
- 
-Wha quan iza ion or da a forma do cloud models use?
-
- 
-Na ive weigh s, as released by he model provider. On modern NVIDIA hardware, models may use accelera ed da a forma s suppor ed by Blackwell and Vera Rubin archi ec ures (e.g. NVFP4).
-
- 
-
- 
-
- 
-How fas is Ollama?
-
- 
-Speed depends on model size, archi ec ure, and hardware op imiza ion. We arge and moni or for low ime- o-firs - oken and high hroughpu across all cloud models. Priori y iers wi h fas er performance may be available in he fu ure.
-
- 
-
- 
-
- 
-
-
- 
-
- 
+Do models support tool calling?
+Yes. Cloud models that are trained to support tools are tested for tool calling and with real agent workflows before they go live. If something isn't working, let us know at
+support@ollama.com
+What quantization or data format do cloud models use?
+Native weights, as released by the model provider. On modern NVIDIA hardware, models may use accelerated data formats supported by Blackwell and Vera Rubin architectures (e.g. NVFP4).
+How fast is Ollama?
+Speed depends on model size, architecture, and hardware optimization. We target and monitor for low time-to-first-token and high throughput across all cloud models. Priority tiers with faster performance may be available in the future.
 Usage
-
- 
-
- 
-
- 
-How does mon hly usage work?
-
- 
-Pro, Max, and Team plans include a se dollar amoun of usage credi s each mon h. Pay as you go accoun s pay for each reques wi h usage credi s. Running models on your own hardware is always unlimi ed.
-
- 
-
- 
-
- 
-When does my mon hly included usage rese ?
-
- 
-On Pro, Max, and Team plans, included usage rese s mon hly on he same day of he mon h your subscrip ion s ar ed, including on annual plans.
-
- 
-
- 
-
- 
-Does unused included usage roll over o he nex mon h?
-
- 
-No. Ins ead, your included amoun refreshes a each mon hly rese .
-
- 
-
- 
-
- 
+How does monthly usage work?
+Pro, Max, and Team plans include a set dollar amount of usage credits each month. Pay as you go accounts pay for each request with usage credits. Running models on your own hardware is always unlimited.
+When does my monthly included usage reset?
+On Pro, Max, and Team plans, included usage resets monthly on the same day of the month your subscription started, including on annual plans.
+Does unused included usage roll over to the next month?
+No. Instead, your included amount refreshes at each monthly reset.
 How is usage measured?
-
- 
-Usage is measured in okens a each model's ra es. The 
-model pricing able
- lis s he inpu , cached inpu , and ou pu price per million okens for every cloud model.
-
- 
-
- 
-
- 
-How do usage credi s work?
-
- 
-Every plan, including Pay as you go, can buy usage credi s. Ollama uses included plan credi s firs , hen draws from he purchased usage credi balance. Team usage draws from one balance shared by he organiza ion.
-
- 
-
- 
-
- 
-How do I know when I've hi my limi ?
-
- 
-Check your usage 
+Usage is measured in tokens at each model's rates. The
+model pricing table
+lists the input, cached input, and output price per million tokens for every cloud model.
+How do usage credits work?
+Every plan, including Pay as you go, can buy usage credits. Ollama uses included plan credits first, then draws from the purchased usage credit balance. Team usage draws from one balance shared by the organization.
+How do I know when I've hit my limit?
+Check your usage
 here
- any ime. On paid plans, Ollama sends an email reminder a 90% of your included mon hly usage. You can urn his off in se ings.
-
- 
-
- 
-
- 
-How many reques s can I run a once?
-
- 
-Concurrency limi s ensure dedica ed capaci y for workflows ha need mul iple reques s running simul aneously. Pay as you go and Pro include 3 concurren reques s, and Max and Team 10.
-
- 
-Reques s beyond your plan's concurrency limi are queued and processed as soon as a slo is available. Queued reques s are held up o a fixed limi - if he queue is full, he reques will be rejec ed un il one of your concurrency slo s opens.
-
- 
-
- 
-
- 
-Wha happens o my usage if I swi ch from an exis ing Pro or Max plan o he new one?
-
- 
-Your usage is rese : he new plan's full mon hly amoun is available as soon as you swi ch, and he session and weekly limi s of he old plans no longer apply. Your rese da e s ays on your subscrip ion's original s ar da e. Swi ch any ime from your 
-billing se ings
-.
-
- 
-
- 
-
- 
-
-
- 
-
- 
-Accoun s
-
- 
-
- 
-
- 
-Can I have mul iple Ollama accoun s?
-
- 
-No. Ollama is one accoun per person.
-
- 
-
- 
-
- 
-
-
- 
-
- 
+anytime. On paid plans, Ollama sends an email reminder at 90% of your included monthly usage. You can turn this off in settings.
+How many requests can I run at once?
+Concurrency limits ensure dedicated capacity for workflows that need multiple requests running simultaneously. Pay as you go and Pro include 3 concurrent requests, and Max and Team 10.
+Requests beyond your plan's concurrency limit are queued and processed as soon as a slot is available. Queued requests are held up to a fixed limit - if the queue is full, the request will be rejected until one of your concurrency slots opens.
+What happens to my usage if I switch from an existing Pro or Max plan to the new one?
+Your usage is reset: the new plan's full monthly amount is available as soon as you switch, and the session and weekly limits of the old plans no longer apply. Your reset date stays on your subscription's original start date. Switch any time from your
+billing settings
+Accounts
+Can I have multiple Ollama accounts?
+No. Ollama is one account per person.
 Privacy
-
- 
-
- 
-
- 
-Where are models hos ed?
-
- 
-Ollama hos s models and compu e resources primarily in he Uni ed S a es. To serve global demand, we may rou e o Europe for addi ional capaci y.
-
- 
-
- 
-
- 
-Is my promp or response da a rained on?
-
- 
-Promp or response da a is never logged or rained on.
-
- 
-
- 
-
- 
-Who does Ollama par ner wi h o hos models?
-
- 
-Ollama collabora es wi h NVIDIA Cloud Providers (NCPs) o hos open models.
-
- 
-When Ollama par ners wi h providers, we require no logging, no raining, and zero da a re en ion policies in place.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
-
- 
- 
-
-
- 
-
- 
+Where are models hosted?
+Ollama hosts models and compute resources primarily in the United States. To serve global demand, we may route to Europe for additional capacity.
+Is my prompt or response data trained on?
+Prompt or response data is never logged or trained on.
+Who does Ollama partner with to host models?
+Ollama collaborates with NVIDIA Cloud Providers (NCPs) to host open models.
+When Ollama partners with providers, we require no logging, no training, and zero data retention policies in place.
 © 2026 Ollama
-
- 
-
- 
-
- 
 Blog
-
- 
-
- 
-
- 
 Docs
-
- 
-
- 
-
- 
-Gi Hub
-
- 
-
- 
-
- 
+GitHub
 Discord
-
- 
-
- 
-
- 
-X (Twi er)
-
- 
-
- 
-
- 
-Suppor 
-
- 
-
- 
-
- 
-Talk o us
-
- 
-
- 
-
- 
-Mee ups
-
- 
-
- 
-
- 
+X (Twitter)
+Support
+Talk to us
+Meetups
 Careers
-
- 
-
- 
-
- 
 Privacy
-
- 
-
- 
-
- 
 Terms

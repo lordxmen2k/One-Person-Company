@@ -1,0 +1,96 @@
+\chapter{What you are buying}
+\label{ch:02}
+\recipelead{Before the first call on a real job the operator needs the unit, the dated price of it, and the arithmetic that turns a task into a bill.}
+
+\begin{recipe}{The situation}
+An operator about to hand work to a model needs to know what a unit of it costs and what sets the price. This recipe is for the moment after the task is chosen and before the first call on a real job. It is not the recipe for whether the model can do the work (Chapter~\ref{ch:34}). It answers two questions: what is billed, and who sets the bill.
+
+The unit is the \idx{token}. Providers charge per million of them, input and output separately, at figures published by the provider and changeable without notice. On 15 December 2026 the Anthropic list ran from Claude Fable 5.2 at \$8 input and \$40 output per million tokens, through Claude Sonnet 5.5 at \$2 and \$10, to Claude Haiku 5.5 at \$0.10 and \$0.50 \sref{Claude API pricing}{Anthropic, 2026}. On the same date OpenAI listed gpt-6.3-astra at \$8 and \$40 and gpt-6-luna at \$0.10 and \$0.50, with a short and a long input rate that split at 272,000 tokens, and Google listed Gemini 4 Carbon at \$4 and \$20 and Gemini 4 Hydrogen at \$1.50 and \$7.50. The cheapest and the dearest entries in one provider's own list differ by a factor of eighty: an \idx{inference price} is a menu, not a rate.
+
+Prices have fallen fast. In its 2025 report the Stanford institute records the cost of querying a model scoring the equivalent of GPT-3.5 on MMLU falling from \$20.00 per million tokens in November 2022 to \$0.07 by October 2024: more than 280-fold in about eighteen months \sref{2025 AI Index Report}{Stanford HAI, 2025}. The 2026 edition does not restate it, and the page has no publication date.
+
+No published dollar cost exists for one long-horizon agent task. The nearest published figure is a per-task price: Agentless, a fixed three-phase pipeline with no autonomy, took the highest score on SWE-bench Lite at 32.00 per cent, 96 correct fixes, at \$0.70 per task \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024}. A task cost seventy cents and two tasks in three went unsolved, on a benchmark from 2024. What sets the bill is the dated list price, the tokens the design takes, and the design itself; no benchmark sets it. It is right when the model is chosen and the number is written before the call, and wrong before the task is chosen.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item Python 3.11 or later, and a working copy of the book's repository, which carries the client, the cost meter and the stand-in server. The code is Python and the standard library only: nothing else needs installing: no framework, no package manager.
+\item A terminal in \texttt{code/}, where the commands below are run.
+\item A stated maximum for the first week's spend, and the four settings in \texttt{config.py} completed for the model in use.
+\item The judgement the arithmetic cannot supply: what the task is worth.
+\end{itemize}
+
+The commands, in order, are:
+
+\begin{quote}\small\ttfamily
+git clone https://github.com/lordxmen2k/One-Person-Company.git\\
+cd One-Person-Company/code\\
+python3 -m unittest discover -s tests\\
+python3 stub\_server.py --port 8099
+\end{quote}
+
+The tests end \texttt{OK} with twelve tests. The stand-in answers in the wire format of a provider and ignores whatever credential is set, so every step below runs with no account, no key and no network.
+
+What it costs to start. Anthropic has no free tier, a \$5 minimum purchase and a \$500 monthly cap on its entry usage tier that returns an error rather than a bill. Google's free tier charges nothing for Gemini 4 Hydrogen and the Flash models, and states on two of them that content is used to improve its products. OpenAI's no-card tier is labelled Free with a hundred dollars per month usage limit, and the page does not say whether that resets.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the price list down with its date.} Open \texttt{config.py} and fill \texttt{PRICES}: \texttt{input\_per\_mtok}, \texttt{output\_per\_mtok} and \texttt{taken}. Read the figures from the provider's page on the day and put that day in \texttt{taken}; the repository ships \texttt{2026-12-15} with both rates at zero, which is right for the stand-in and wrong for anything else. A price with no date is a rumour.
+
+\item \textbf{Set the four settings, only in the environment.} \texttt{OPC\_BASE\_URL} is the API root, ending in a slash; for the stand-in, \texttt{http://127.0.0.1:8099/v1/}. \texttt{OPC\_MODEL} is the name the provider expects, and the stand-in answers to \texttt{stub-model}. \texttt{OPC\_API\_KEY} is the credential, read from the environment and never written to a file: it is a bill that runs while it is there. The fourth is the price list. What the provider sees is the prompt and every token of the material in it.
+
+\begin{judgement}
+Which model to buy turns on the task, not the leaderboard: the spread inside one list is a factor of eighty, and output costs five times input on every list above. Settle it cheaply: run the same three tasks at the top and the bottom of the list, read the receipts, and buy the lowest price that passes the check.
+\end{judgement}
+
+\item \textbf{Buy one small thing and read the receipt.} Point the client at the stand-in and run one scoped task, so the shape of the \idx{receipt} appears before any money moves. The client counts every response in a \idx{cost meter}, adding the prompt and completion token counts the provider returns; the receipt has four fields --- calls, input tokens, output tokens and cost in dollars --- and the task returns it beside the result.
+
+\item \textbf{Do the arithmetic before you commission a long run.} Suppose the work is a chat moving 500,000 input tokens and 50,000 output: at Claude Sonnet 5.5 prices of 15 December 2026 that is 0.5 multiplied by \$2.00 plus 0.05 multiplied by \$10.00, or \$1.50. In one agent loop, at about four times the tokens of a chat, it is 2,000,000 input and 200,000 output: \$4.00 plus \$2.00, or \$6.00. At fifteen times, for a multi-agent system, 7,500,000 and 750,000: \$15.00 plus \$7.50, or \$22.50. Write the sum beside the job.
+
+\begin{reason}
+The cost of an agent is a token bill that behaves multiplicatively. In the provider's own data, agents use about four times the tokens of chat interactions and multi-agent systems about fifteen times, and token usage by itself explained 80 per cent of the variance in research performance, with the number of tool calls and the choice of model the two other factors \sref{How we built our multi-agent research system}{Anthropic, 2025}. That is why the multipliers above are four and fifteen. The limit: one provider's figures from its own research product, not a general law; the only published per-task price found for this book is the \$0.70 above; no primary source states a dollar cost for a finished long-horizon task. A multiplier on a dated price is an estimate, and should be labelled one.
+\end{reason}
+
+\item \textbf{Put the cap on the task, not the month.} Every task carries a \texttt{max\_dollars} budget: the repository's recipes set \$1.00 to produce, \$0.50 to research, \$0.40 to review, \$0.25 to scope and \$0.10 for a provenance record, with \$0.50 as the default. The loop checks the budget before each call and again after it, and raises a budget error rather than buying another attempt.
+
+\item \textbf{Know what is cheap and what is dear before the bill tells you.} Output costs five times input on every list here; cached input is the cheapest token on the menu, at ten per cent of the uncached rate on OpenAI and \$0.10 per million on an Anthropic cache read. The dearest things are not the model: they are reasoning tokens, which Google bills like any other; a prompt crossing a threshold, as Claude Haiku 5.5 does above 100,000 tokens at five times the rate; a fan-out of agents at fifteen times; and a retry loop buying a fourth draft. The cheapest thing to buy is a capped, single-pass call on the smallest model that passes the check. The dearest is an answer that failed its check and was accepted anyway.
+
+\handover{the specification, the material it must be made from, the model name and the dollar cap}{the result, the verdict of the check, the token receipt with its four fields, and the cost in dollars}
+\end{steps}
+
+\begin{reason}
+The cheapest design that works is measured, not merely advised. Two independent studies in 2024 found a fixed multi-stage pipeline, with no agent choosing its own next action, beating more elaborate agent architectures on cost and accuracy, and simple baselines that report their cost outperforming complex designs \sref{Agentless: Demystifying LLM-based Software Engineering Agents}{Xia et al., 2024} \sref{AI Agents That Matter}{Kapoor et al., 2024}. The provider's guidance is the same in one line: find the simplest solution possible, add complexity only when needed, which may mean not building an agentic system at all \sref{Building effective agents}{Anthropic, 2024}. The limit: both are 2024 coding benchmarks with that year's models; they establish that complexity has to be paid for, not that it never pays.
+\end{reason}
+
+\vspace{2pt}
+\codeinput{config}{The four settings, and nothing else. From \texttt{code/config.py}.}
+
+\vspace{2pt}
+\codeinput{recipes_client}{The client the recipes use, built from the four settings. From \texttt{code/recipes.py}.}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Four checks, and the first is a number.
+
+\begin{itemize}
+\item The receipt reconciles. Multiply input tokens by the input price, output tokens by the output price, divide by one million and add: the total equals the cost in the receipt. A run of 80,000 input and 4,000 output at \$2 and \$10 per million is \$0.16 plus \$0.04, or \$0.20, and the receipt prints 0.2.
+\item The price list carries a date, and every figure in it was read on that date. The stand-in with both prices at zero produces a bill of zero and tests only the arithmetic.
+\item A task capped below its cost stops with the budget error and returns no result. Set \texttt{max\_dollars} below the price of one call at your own prices and it must fail that way rather than spend.
+\item \texttt{python3 -m unittest discover -s tests} ends \texttt{OK} with twelve tests, one of which asserts that the cost is counted and reported.
+\end{itemize}
+
+Write the estimate beside each job and, after the run, the actual bill to six decimals. The gap is the estimate's error, and after three jobs it is the number to trust.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The bill is a multiple of the estimate.} The receipt shows more tokens per call than was expected: the context was re-sent on every step, or a fan-out multiplied it, or the retry loop bought three drafts where one was planned. What it costs: the margin on the job, and an invoice that still has to be paid. The correction: read tokens per call rather than per task, cut the material to what the check needs, cache the unchanged prefix, and lower the cap while the cause is found.
+
+\textbf{The task stops with the budget error and no result.} The cap is doing its job, after the call that crossed it. What it costs: an unfinished task and a second pass. The correction: narrow the task to one that fits, or raise the cap and record why. Do not remove the cap; it is the only thing that stops a failing check from spending.
+
+\textbf{The price in \texttt{config.py} is not the price on the page.} The lists above already carry dated changes: Gemini 3.8 Flash is \$0.75 per million tokens through 31 December 2026 and \$1.50 from 1 January 2027. What it costs: every estimate made on the old number. The correction: re-read the page, change \texttt{PRICES} and the date it was taken, and re-run the arithmetic.
+
+\textbf{A client's material is in a prompt.} The provider sees the prompt and the material in it. What it costs: the relationship, and in a regulated trade the licence. The correction: send confidential material only to a provider whose terms the client has accepted in writing, and develop against the stand-in, which sends nothing anywhere.
+
+\textbf{Seventy cents is taken for the cost of the work.} The published per-task figure is \$0.70 at 32.00 per cent solved, from 2024: the cheapest number in this chapter, the nearest to a headline and the furthest from a finished deliverable. What it costs: an estimate that leaves out the retry, the review, and the two tasks in three that needed a person. The correction: put the published figure beside the computed one, and the check's pass rate beside both.
+\end{recipe}

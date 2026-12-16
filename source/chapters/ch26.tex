@@ -1,0 +1,76 @@
+\chapter{Recruitment and human resources}
+\label{ch:26}
+\recipelead{A recruiter's output is a decision about a person, so this recipe fixes the rule before the agent reads a CV, tests the outcome for adverse impact, and counts the candidates who never apply.}
+
+\begin{recipe}{The situation}
+This recipe is for the one-person recruiter, or the solo human-resources consultant, deciding what an agent may do in a search: sourcing, screening\idx{screening} a stack of applications against a specification, drafting the assessment, scheduling and the first message to a candidate. It is not for the payroll and records side of the job. What is produced here is not a document but a decision about a person, and the evidence for the trade measures two different things: what an agent does for a candidate, and what it does to the size of the pool.
+
+In a field experiment at a live recruitment platform, jobseekers given algorithmic writing assistance on their application material experienced an 8 per cent increase in the probability of being hired at all relative to the control group \sref{Algorithmic Writing Assistance on Jobseekers Resumes Increases Hires}{van Inwegen et al., 2023}. It was writing assistance in 2023 at one platform, and it measures a candidate-side outcome, not whether a recruiting business works.
+
+A second pair of field experiments, reported as a preprint in August 2026, tested the other side of the desk. When recruiters were shown an AI interview report, shortlisting rose: the authors print a blind interview at 46 per cent against 29 per cent under screening on the CV alone, a 17.5-percentage-point difference, and the study puts the effect at 17.5 to 20 percentage points. When a 40-minute AI interview became a condition of applying in a live pipeline, participation fell by about 75 per cent, with deterrence concentrated among the most qualified candidates. The caveats are substantial: a preprint from a different platform, standard errors of 8.5 to 11.8 percentage points so the shortlist gain is imprecise, and the two studies must not be netted together.
+
+The break-point is the second result. A tool that enlarges the shortlist while removing three applicants in four from the top of the pool is not a capacity gain for a desk paid on placement; the candidates it scores best are the ones it loses. And the file it produces records an employment decision. The Commission's technical assistance of May 2023 asks whether an employer can assess an algorithmic decision-making tool for adverse impact in the same way as a more traditional selection procedure, and says that if use of such a tool has an adverse impact on individuals of a particular race, colour, religion, sex or national origin, the employer may be liable for disparate impact discrimination \sref{EEOC, Select Issues: Assessing Adverse Impact in Software}{EEOC, 2023}. A solo recruiter who screens with an agent is operating an employment decision tool, and the operator who screens on a client's behalf is the party that carries the theory.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The specification, written before the agent sees a CV: requirements, desirables, disqualifiers, and the order in which they are applied.
+\item The record of each decision: the score, the text on the application that produced it, and the rule applied. A candidate who asks why must be answered from the file.
+\item A notice to candidates about what the tool reads and scores and what a person does. New York City requires an annual bias audit, notice to candidates and a published summary for an automated employment decision tool; a state comptroller's audit of that enforcement found employers not posting them.
+\item A version record: model, prompt, rubric, date, and the candidates it was run over. A bias audit cannot be conducted without one.
+\item The size answer in writing, because small is a legal category and not only a market one. Colorado exempted businesses with fewer than 250 employees and less than \$5 million in annual revenue from the standards of Senate Bill 24-205 and moved their start to 1 August 2027 \sref{Colorado SB 25B-004}{Colorado, 2025}; the bill signed in May 2026 repealed and reenacted them and requires, from 1 January 2027, disclosures about automated decision-making technology in covered domains, employment among them \sref{Colorado SB 26-189}{Colorado, 2026}. The exemption is by size; the disclosure duty may reach a firm that buys the tool rather than building it.
+\item The deployer's duty where the European Union's Act applies: human oversight assigned to a natural person with the competence, training and authority for it \sref{Regulation (EU) 2024/1689 (Artificial Intelligence Act)}{EU, 2024}, with the high-risk duties for systems classified under Article 6(2) and Annex III applying from 2 December 2027.
+\item The fee arithmetic written down. No primary evidence was found on what a client pays when screening is agent-driven. A recruiting platform's own report on single-seat accounts puts the arithmetic plainly on a \$110,000 role at a 20 per cent fee: \$22,000, which is about \$367 an hour at 60 hours of work and about \$122 at 180.
+\item The ledger of Chapter~\ref{ch:03}, one line per requisition and one per version change.
+\end{itemize}
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the rule before the CVs arrive.} Fix requirements, desirables and disqualifiers, and the order they are applied in. Which of the client's wishes is a requirement is the operator's judgement\idx{judgement}; a requirement invented after the stack is read is a post-hoc rule.
+
+\item \textbf{Hand the agent the specification and require the evidence.}
+
+\handover{the specification, the rubric, the applications and the instruction that every score cites the text it came from}{a ranked list with the evidence for each score, the candidates the rubric cannot place, and a reason a rejected candidate could be told}
+
+\item \textbf{Fix the human point.} The agent ranks; the person decides who is put forward; the file records who decided. Whether that decision belongs to the desk or to the client's hiring manager is a judgement call, and the contract should say which.
+
+\item \textbf{Audit the outcome before the pool is closed}: for each requisition, the selection rate by group against the applicant pool\idx{adverse impact}. If the rates differ by a margin the job's requirements do not explain, stop, record it, and change the rule.
+
+\begin{reason}
+The duty attaches to the decision, not to the model. The Commission's technical assistance treats an algorithmic decision-making tool as something an employer can assess for adverse impact in the same way as a more traditional selection procedure, and says a tool with an adverse impact on a protected group may make the employer liable. The limits: it is guidance rather than regulation, it sets no threshold, and the party that carries it is the one that makes the selection decision, which for a sole recruiter is the desk or its client. The measured 75 per cent dropout says the cheap version of the same tool has a cost on the other side of the ledger.
+\end{reason}
+
+\item \textbf{Decide the interview requirement by measuring the loss.} Keep the AI interview optional, or set the mandatory version against a voluntary one and count who disappears. The preprint's number is 75 per cent lost, concentrated among the most qualified.
+
+\item \textbf{Tell the candidate what reviewed them}, and where an audit is required, produce it from the records.
+
+\item \textbf{Keep the version and log every change}: model, prompt, rubric, date. A change of model is a change of the decision rule, and it is dated.
+
+\item \textbf{Price the placement before the tool}: hours worked against the fee, from the two printed cases, \$367 an hour at 60 hours and \$122 at 180.
+\end{steps}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Five measurements, and one of them is a count of people:
+
+\begin{itemize}
+\item \textbf{Dropout at the gate}: applications started and completed, and the difference between the AI interview required and optional. A loss of 75 per cent is the number to fear, not to accept.
+\item \textbf{The adverse-impact record}: selection rate by group per requisition, with counts, recorded before the shortlist closes. The Commission asks whether this can be done as for traditional procedures; the file is the answer.
+\item \textbf{The explanation test}: for ten rejected candidates, the evidence and the rule stated without opening the model.
+\item \textbf{Yield}: interviews per hundred applications and offers per interview, against the previous quarter. The 8 per cent and the 17.5 to 20 percentage points are measurements at platforms, not a promise for a desk.
+\item \textbf{Fee per hour}: hours worked against the fee received, against the two printed cases.
+\end{itemize}
+
+The number that matters is the one the pool reports, not the one the shortlist reports: offers against applications, and the candidates lost at each gate.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The shortlist grows and the pool shrinks.} What it costs: when the AI interview was a condition of applying, participation fell by about 75 per cent, concentrated among the most qualified; the candidates the tool scores best are the ones that leave, and a desk paid on placement depends on them. The correction: keep the interview optional, offer a human route, and count the loss at each gate before it is made mandatory.
+
+\textbf{A rejected candidate asks how the decision was made and the file has a score with no rule.} What it costs: the adverse-impact theory of the Commission's technical assistance, and an audit that cannot be answered from records. The correction: rubric, evidence per score, version log. Do not assume the size exemption settles it: Colorado's 2026 bill puts disclosure duties on developers and deployers of automated decision-making technology in employment from 1 January 2027, and a firm that buys the tool may be a deployer.
+
+\textbf{The client believes the agent decides.} What it costs: a decision about a person attributed to software, and a dispute over who carries it. The correction: the contract says who decides and the notice says what the tool did; the desk ranks and advises, and a named person decides.
+
+\textbf{The two studies are quoted as one promise.} The pitch says AI interviewing lifts hires by 8 per cent and shortlists by 18 points. What it costs: a promise no desk can keep. The 8 per cent is writing assistance for candidates at one platform in 2023; the shortlist gain is a preprint of August 2026 at a different platform, with standard errors of 8.5 to 11.8 percentage points. The correction: quote each with its sample and its error, and never net them.
+\end{recipe}

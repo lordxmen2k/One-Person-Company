@@ -95,7 +95,9 @@ must either affirmatively specify cyber coverage grants
 or include specific cyber exclusions (no more “Silent 
 Cyber” insurance). If we leverage the lessons learned 
 from cyber, we can expedite the AI risk management 
-improvement curve. \n\nThe insurance industry plays a pivotal role with respect 
+improvement curve. 
+
+The insurance industry plays a pivotal role with respect 
 to such novel perils. Insurance does more than transfer 
 risk after the fact; it rewards stronger risk controls, 
 clarifies standards of care, validates operational 
@@ -162,7 +164,9 @@ Better Advised
 Regarding sources of AI liability; 
 risk mitigation best practices; 
 how legacy and new AI specific 
-insurance policies may respond.\n\nBetter Informed5
+insurance policies may respond.
+
+Better Informed5
 Growth of artificial intelligence by AI deployers6
  ● Average enterprise AI spending per organization hit 
 $7 million in 2025, a 180% jump from $2.5 million in 
@@ -244,7 +248,9 @@ Intelligence exposures from Commercial General
 Liability policies. 16
 AI data centers are the insurance market’s biggest-ever opportunity.
 Joe Peiser, Aon Risk Capital CEO
-“\n\nAI deployment and exposures are reaching every industry and geography
+“
+
+AI deployment and exposures are reaching every industry and geography
 AI Risk Perils Across Various Aon Industry Verticals
 Construction and  
 Real Estate 
@@ -411,7 +417,9 @@ materially relative to intangible injury claims; (Tesla
 factory technician sues for $51 million after assembly-
 line robot knocks him unconscious)18 Compare to 
 growth of “Ransomware” claims in cyber insurance 
-relative to privacy/data breach claims.\n\nBetter Advised19
+relative to privacy/data breach claims.
+
+Better Advised19
 Identify and Mitigate the Sources of AI Exposures
 Insurance underwriting, combined with statutes, 
 litigation precedent, contractual allocation of liability, 
@@ -468,7 +476,9 @@ Executive Order)
 Contract
 Litigation
 Sources of 
-AI Liability\n\nT o test whether organizations are implementing risk management best practices related 
+AI Liability
+
+T o test whether organizations are implementing risk management best practices related 
 to AI liability and insurance coverage, insurance carriers are developing AI insurance 
 application questions, such as the following representative sample:25
  ● Are there requirements for evidence of insurance, 
@@ -523,7 +533,9 @@ confidentiality obligations?
 harmless and indemnity?
  ○ Are there Service Level Agreements?
  ● Are there separate agreements for plugins  
-and APIs?\n\nMap Your Organization’s AI Risks to Existing Insurance as AI Exclusions and  
+and APIs?
+
+Map Your Organization’s AI Risks to Existing Insurance as AI Exclusions and  
 sub-limit provisions proliferate27 
 ■ Affirmative AI coverage
 ■ Available, but silent as to AI
@@ -630,7 +642,9 @@ media perils
 Limited to 
 privacy/ 
 security
-Legacy PerilsNew AI Perils\n\nBetter Decisions
+Legacy PerilsNew AI Perils
+
+Better Decisions
 AI experts estimate a varied potential range of AI 
 frequency and severity losses. A white paper titled: 
 “AI 2027”28 posits a range of scenarios involving AI 
@@ -701,7 +715,9 @@ need to consider alternative risk transfer, such as a
 captive or catastrophe bonds. In fact, insurance linked 
 securities are being explored for hyperscale data center 
 risk and the world’s first data center reinsurance treaty 
-has been placed. 36\n\nTechnological innovation throughout history has 
+has been placed. 36
+
+Technological innovation throughout history has 
 been maximized when industry and consumers have 
 confidence that novel developments are balanced 
 with appropriate risk mitigation and controls. Superior 
@@ -772,7 +788,9 @@ decade. Organizations that understand their AI perils
 and risk domains, leverage insurance intelligently, and 
 embed AI into enterprise risk and capital decisions will 
 be better positioned not only to avoid downside, but to 
-capture AI’s upside with confidence.\n\nEndnotes
+capture AI’s upside with confidence.
+
+Endnotes
 1  As of March 2026. 
 2  Making Extreme AI Risk Tradeable. If traditional insurance can’t handle the 
 extreme risks of frontier AI, catastrophe bonds can cover the gap and compel 
@@ -895,7 +913,9 @@ President, shares similar views.
 35  https://www.aon.com/en/capabilities/risk-analytics/overview/cyber-risk-ana -
 lyzer
 36  https://www.reinsurancene.ws/aon-designed-placed-worlds-first-data-cen -
-tre-reinsurance-treaty-says-ceo-case/\n\nAbout Aon
+tre-reinsurance-treaty-says-ceo-case/
+
+About Aon
 Aon plc (NYSE: AON) exists to shape decisions 
 for the better — to protect and enrich the lives 
 of people around the world. Through actionable 

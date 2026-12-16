@@ -1,172 +1,172 @@
 {
  "agents-measuring-ai-ability-to-complete-long-9d44a2": {
   "held": true,
-  "chars": 7022,
+  "chars": 5100,
   "where": "research/sources/"
  },
  "agents-time-horizon-1-1-df7052": {
   "held": true,
-  "chars": 45423,
+  "chars": 14131,
   "where": "research/sources/"
  },
  "agents-ai-r-d-relevant-model-capabilities-5fc49c": {
   "held": true,
-  "chars": 440031,
+  "chars": 188605,
   "where": "research/sources/"
  },
  "agents-clarifying-limitations-of-time-horizon-44123a": {
   "held": true,
-  "chars": 43983,
+  "chars": 13234,
   "where": "research/sources/"
  },
  "agents-introducing-swe-bench-verified-8cee13": {
   "held": true,
-  "chars": 340769,
+  "chars": 25026,
   "where": "research/sources/"
  },
  "agents-swe-bench-verified-374353": {
   "held": true,
-  "chars": 7623,
+  "chars": 3928,
   "where": "research/sources/"
  },
  "agents-the-2026-ai-index-report-fb8399": {
-  "held": true,
-  "chars": 57,
-  "where": "research/sources/"
- },
- "agents-the-swe-bench-illusion-when-state-13725a": {
-  "held": true,
-  "chars": 7141,
-  "where": "research/sources/"
- },
- "agents-terminal-bench-benchmarking-agents-on-hard-cddaad": {
-  "held": true,
-  "chars": 7375,
-  "where": "research/sources/"
- },
- "agents-gaia-a-benchmark-for-general-ai-a1eab5": {
-  "held": true,
-  "chars": 6272,
-  "where": "research/sources/"
- },
- "agents-webarena-a-realistic-web-environment-for-aeaa3e": {
-  "held": true,
-  "chars": 7144,
-  "where": "research/sources/"
- },
- "agents-theagentcompany-benchmarking-llm-agents-on-consequential-762d50": {
-  "held": true,
-  "chars": 7237,
-  "where": "research/sources/"
- },
- "agents-the-illusion-of-diminishing-returns-measuring-24cc8a": {
-  "held": true,
-  "chars": 6882,
-  "where": "research/sources/"
- },
- "agents-why-do-multi-agent-llm-systems-9eaf64": {
-  "held": true,
-  "chars": 7007,
-  "where": "research/sources/"
- },
- "agents-lost-in-the-middle-how-language-b5e5a6": {
-  "held": true,
-  "chars": 6537,
-  "where": "research/sources/"
- },
- "agents-nolima-long-context-evaluation-beyond-literal-d8682e": {
-  "held": true,
-  "chars": 6798,
-  "where": "research/sources/"
- },
- "agents-model-context-protocol-3a99f5": {
-  "held": true,
-  "chars": 101904,
-  "where": "research/sources/"
- },
- "agents-model-context-protocol-250908": {
-  "held": true,
-  "chars": 75315,
-  "where": "research/sources/"
- },
- "agents-introducing-a-new-open-protocol-called-7685a8": {
-  "held": true,
-  "chars": 27123,
-  "where": "research/sources/"
- },
- "agents-linux-foundation-launches-the-agent2agent-protocol-4dadc7": {
-  "held": true,
-  "chars": 19884,
-  "where": "research/sources/"
- },
- "agents-breaking-the-protocol-security-analysis-of-9c4016": {
-  "held": true,
-  "chars": 6744,
-  "where": "research/sources/"
- },
- "agents-how-we-built-our-multi-agent-37ed91": {
-  "held": true,
-  "chars": 153882,
-  "where": "research/sources/"
- },
- "agents-claude-api-pricing-b6f3b9": {
-  "held": true,
-  "chars": 285569,
-  "where": "research/sources/"
- },
- "agents-pricing-c013d1": {
-  "held": true,
-  "chars": 19935,
-  "where": "research/sources/"
- },
- "agents-2025-ai-index-report-d3e365": {
-  "held": true,
-  "chars": 57,
-  "where": "research/sources/"
- },
- "agents-agentic-misalignment-how-llms-could-be-55249b": {
-  "held": true,
-  "chars": 6969,
-  "where": "research/sources/"
- },
- "agents-building-effective-agents-deb334": {
-  "held": true,
-  "chars": 155977,
-  "where": "research/sources/"
- },
- "agents-klarna-ai-assistant-handles-two-thirds-17a705": {
-  "held": true,
-  "chars": 1640,
-  "where": "research/sources/"
- },
- "agents-annual-report-on-form-20-f-aa8d1c": {
   "held": false,
   "chars": 0,
   "where": ""
  },
+ "agents-the-swe-bench-illusion-when-state-13725a": {
+  "held": true,
+  "chars": 5341,
+  "where": "research/sources/"
+ },
+ "agents-terminal-bench-benchmarking-agents-on-hard-cddaad": {
+  "held": true,
+  "chars": 5241,
+  "where": "research/sources/"
+ },
+ "agents-gaia-a-benchmark-for-general-ai-a1eab5": {
+  "held": true,
+  "chars": 4423,
+  "where": "research/sources/"
+ },
+ "agents-webarena-a-realistic-web-environment-for-aeaa3e": {
+  "held": true,
+  "chars": 5308,
+  "where": "research/sources/"
+ },
+ "agents-theagentcompany-benchmarking-llm-agents-on-consequential-762d50": {
+  "held": true,
+  "chars": 5373,
+  "where": "research/sources/"
+ },
+ "agents-the-illusion-of-diminishing-returns-measuring-24cc8a": {
+  "held": true,
+  "chars": 5081,
+  "where": "research/sources/"
+ },
+ "agents-why-do-multi-agent-llm-systems-9eaf64": {
+  "held": true,
+  "chars": 5114,
+  "where": "research/sources/"
+ },
+ "agents-lost-in-the-middle-how-language-b5e5a6": {
+  "held": true,
+  "chars": 4707,
+  "where": "research/sources/"
+ },
+ "agents-nolima-long-context-evaluation-beyond-literal-d8682e": {
+  "held": true,
+  "chars": 4976,
+  "where": "research/sources/"
+ },
+ "agents-model-context-protocol-3a99f5": {
+  "held": true,
+  "chars": 4939,
+  "where": "research/sources/"
+ },
+ "agents-model-context-protocol-250908": {
+  "held": true,
+  "chars": 47656,
+  "where": "research/sources/"
+ },
+ "agents-introducing-a-new-open-protocol-called-7685a8": {
+  "held": true,
+  "chars": 23482,
+  "where": "research/sources/"
+ },
+ "agents-linux-foundation-launches-the-agent2agent-protocol-4dadc7": {
+  "held": true,
+  "chars": 8656,
+  "where": "research/sources/"
+ },
+ "agents-breaking-the-protocol-security-analysis-of-9c4016": {
+  "held": true,
+  "chars": 4965,
+  "where": "research/sources/"
+ },
+ "agents-how-we-built-our-multi-agent-37ed91": {
+  "held": true,
+  "chars": 26711,
+  "where": "research/sources/"
+ },
+ "agents-claude-api-pricing-b6f3b9": {
+  "held": true,
+  "chars": 24629,
+  "where": "research/sources/"
+ },
+ "agents-pricing-c013d1": {
+  "held": true,
+  "chars": 19747,
+  "where": "research/sources/"
+ },
+ "agents-2025-ai-index-report-d3e365": {
+  "held": false,
+  "chars": 0,
+  "where": ""
+ },
+ "agents-agentic-misalignment-how-llms-could-be-55249b": {
+  "held": true,
+  "chars": 5155,
+  "where": "research/sources/"
+ },
+ "agents-building-effective-agents-deb334": {
+  "held": true,
+  "chars": 18980,
+  "where": "research/sources/"
+ },
+ "agents-klarna-ai-assistant-handles-two-thirds-17a705": {
+  "held": true,
+  "chars": 157,
+  "where": "research/sources/"
+ },
+ "agents-annual-report-on-form-20-f-aa8d1c": {
+  "held": true,
+  "chars": 1229371,
+  "where": "research/sources/"
+ },
  "agents-salesforce-delivers-record-third-quarter-fiscal-d422e6": {
   "held": true,
-  "chars": 99618,
+  "chars": 15891,
   "where": "research/sources/"
  },
  "agents-agentforce-metrics-real-impact-results-a85a0a": {
   "held": true,
-  "chars": 133957,
+  "chars": 41140,
   "where": "research/sources/"
  },
  "firm-twelfth-council-company-law-directive-89-893b02": {
   "held": true,
-  "chars": 1300,
+  "chars": 157,
   "where": "research/sources/"
  },
  "firm-directive-2009-102-ec-of-11-5ef6ec": {
   "held": true,
-  "chars": 1300,
+  "chars": 157,
   "where": "research/sources/"
  },
  "firm-gesetz-betreffend-die-gesellschaften-mit-beschrankter-b91972": {
   "held": true,
-  "chars": 619,
+  "chars": 428,
   "where": "research/sources/"
  },
  "firm-code-de-commerce-article-l227-1-ae7707": {
@@ -176,87 +176,87 @@
  },
  "firm-companies-act-2006-section-7-method-83d3ab": {
   "held": true,
-  "chars": 13502,
+  "chars": 9961,
   "where": "research/sources/"
  },
  "firm-companies-house-fees-b4190d": {
   "held": true,
-  "chars": 58798,
+  "chars": 13475,
   "where": "research/sources/"
  },
  "firm-commercial-code-as-sections-135-and-b36255": {
   "held": true,
-  "chars": 1254010,
+  "chars": 1217877,
   "where": "research/sources/"
  },
  "firm-taxation-of-non-resident-s-estonian-bfb3cc": {
   "held": true,
-  "chars": 59824,
+  "chars": 32594,
   "where": "research/sources/"
  },
  "firm-wyoming-limited-liability-company-act-w-1b9d91": {
   "held": true,
-  "chars": 145364,
+  "chars": 145198,
   "where": "research/sources/"
  },
  "firm-wyoming-secretary-of-state-business-division-747e63": {
   "held": true,
-  "chars": 9067,
+  "chars": 9055,
   "where": "research/sources/"
  },
  "firm-26-cfr-301-7701-3-classification-c92677": {
   "held": true,
-  "chars": 123005,
+  "chars": 39854,
   "where": "research/sources/"
  },
  "firm-instructions-for-form-5472-information-return-e6c90e": {
   "held": true,
-  "chars": 64659,
+  "chars": 55436,
   "where": "research/sources/"
  },
  "firm-chapter-117-notaries-public-section-117-ca9e87": {
   "held": true,
-  "chars": 93673,
+  "chars": 82926,
   "where": "research/sources/"
  },
  "firm-2024-nonemployer-statistics-table-ns00nonemp-all-850b2a": {
   "held": true,
-  "chars": 10319517,
+  "chars": 6786478,
   "where": "research/sources/"
  },
  "firm-business-population-estimates-for-the-uk-b8d97b": {
   "held": true,
-  "chars": 161000,
+  "chars": 48296,
   "where": "research/sources/"
  },
  "firm-business-demography-by-size-class-and-8698da": {
   "held": true,
-  "chars": 24787,
+  "chars": 24815,
   "where": "research/sources/"
  },
  "firm-enterprise-statistics-by-size-class-and-aac34f": {
   "held": true,
-  "chars": 2889,
+  "chars": 2896,
   "where": "research/sources/"
  },
  "firm-solo-founding-is-at-an-all-f42225": {
   "held": true,
-  "chars": 38890,
+  "chars": 16164,
   "where": "research/sources/"
  },
  "firm-founder-ownership-report-2025-1beeb5": {
   "held": true,
-  "chars": 50296,
+  "chars": 13780,
   "where": "research/sources/"
  },
  "firm-the-gentle-singularity-de09b1": {
   "held": true,
-  "chars": 74320,
+  "chars": 11288,
   "where": "research/sources/"
  },
  "law-thaler-v-perlmutter-130-f-4th-f8b089": {
   "held": true,
-  "chars": 40344,
+  "chars": 39483,
   "where": "research/sources/"
  },
  "law-copyright-and-artificial-intelligence-part-2-8201d4": {
@@ -266,127 +266,127 @@
  },
  "law-17-u-s-c-101-201-4ed985": {
   "held": true,
-  "chars": 55071,
+  "chars": 55561,
   "where": "research/sources/"
  },
  "law-terms-of-use-8ec6f3": {
   "held": true,
-  "chars": 293837,
+  "chars": 22067,
   "where": "research/sources/"
  },
  "law-17-u-s-c-106a-rights-38a0f4": {
   "held": true,
-  "chars": 6975,
+  "chars": 7055,
   "where": "research/sources/"
  },
  "law-copyright-designs-and-patents-act-1988-5c85d8": {
   "held": true,
-  "chars": 17144,
+  "chars": 13180,
   "where": "research/sources/"
  },
  "law-copyright-designs-and-patents-act-1988-2ff15b": {
   "held": true,
-  "chars": 15214,
+  "chars": 11444,
   "where": "research/sources/"
  },
  "law-report-on-copyright-and-artificial-intelligence-a493cd": {
   "held": true,
-  "chars": 833045,
+  "chars": 345664,
   "where": "research/sources/"
  },
  "law-regulation-eu-2024-1689-artificial-intelligence-e83a7b": {
   "held": true,
-  "chars": 13912,
+  "chars": 11382,
   "where": "research/sources/"
  },
  "law-colorado-senate-bill-24-205-consumer-65f499": {
   "held": true,
-  "chars": 48808,
+  "chars": 48746,
   "where": "research/sources/"
  },
  "law-colorado-sb-25b-004-increase-transparency-e519a5": {
   "held": true,
-  "chars": 14746,
+  "chars": 14730,
   "where": "research/sources/"
  },
  "law-colorado-sb-26-189-1c1ab4": {
   "held": true,
-  "chars": 13635,
+  "chars": 13557,
   "where": "research/sources/"
  },
  "law-bartz-v-anthropic-pbc-no-3-7d0851": {
   "held": true,
-  "chars": 83614,
+  "chars": 82480,
   "where": "research/sources/"
  },
  "law-kadrey-v-meta-platforms-inc-no-32da0f": {
   "held": true,
-  "chars": 103666,
+  "chars": 101958,
   "where": "research/sources/"
  },
  "law-thomson-reuters-enterprise-centre-gmbh-v-807bb3": {
   "held": true,
-  "chars": 42079,
+  "chars": 41535,
   "where": "research/sources/"
  },
  "law-thomson-reuters-enterprise-centre-gmbh-v-50ec46": {
   "held": true,
-  "chars": 47303,
+  "chars": 46442,
   "where": "research/sources/"
  },
  "law-bartz-v-anthropic-pbc-case-no-512cbe": {
   "held": true,
-  "chars": 65180,
+  "chars": 64543,
   "where": "research/sources/"
  },
  "law-the-new-york-times-company-v-ffc932": {
   "held": true,
-  "chars": 125848,
+  "chars": 122911,
   "where": "research/sources/"
  },
  "law-in-re-openai-inc-copyright-infringement-913c30": {
   "held": true,
-  "chars": 12747,
+  "chars": 12651,
   "where": "research/sources/"
  },
  "law-moffatt-v-air-canada-2024-bccrt-72a675": {
   "held": true,
-  "chars": 15350,
+  "chars": 15248,
   "where": "research/sources/"
  },
  "law-mata-v-avianca-inc-678-f-61e819": {
   "held": true,
-  "chars": 5636,
+  "chars": 5591,
   "where": "research/sources/"
  },
  "law-in-the-matter-of-donotpay-inc-db6afb": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 21652,
+  "where": "research/sources/"
  },
  "law-ftc-press-release-ftc-finalizes-order-e93ca4": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 10105,
+  "where": "research/sources/"
  },
  "law-in-the-matter-of-delphia-usa-0b53d3": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 16394,
+  "where": "research/sources/"
  },
  "law-artificial-intelligence-ai-in-the-securities-88e9da": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 42521,
+  "where": "research/sources/"
  },
  "law-regulatory-notice-23-16-artificial-intelligence-2b3832": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 9612,
+  "where": "research/sources/"
  },
  "law-fcc-24-17-declaratory-ruling-wc-92e69f": {
   "held": true,
-  "chars": 24298,
+  "chars": 23995,
   "where": "research/sources/"
  },
  "law-formal-opinion-512-generative-artificial-intelligence-bceb6e": {
@@ -396,177 +396,177 @@
  },
  "law-resolution-246-a-24-augmented-intelligence-c4956e": {
   "held": true,
-  "chars": 20945,
+  "chars": 20903,
   "where": "research/sources/"
  },
  "law-ethics-accountancy-and-ai-powered-tools-d92e42": {
   "held": true,
-  "chars": 257218,
+  "chars": 6328,
   "where": "research/sources/"
  },
  "law-aicpa-releases-guidance-to-help-auditors-15d7f4": {
   "held": true,
-  "chars": 260786,
+  "chars": 6532,
   "where": "research/sources/"
  },
  "law-ai-fact-sheet-2026-artificial-intelligence-17a66e": {
   "held": true,
-  "chars": 37278,
+  "chars": 36795,
   "where": "research/sources/"
  },
  "law-lma-survey-on-ai-risk-management-0d3100": {
   "held": true,
-  "chars": 12726,
+  "chars": 12684,
   "where": "research/sources/"
  },
  "law-lma-press-release-ai-adoption-more-761846": {
   "held": true,
-  "chars": 42863,
+  "chars": 10971,
   "where": "research/sources/"
  },
  "mechanics-towards-a-science-of-scaling-agent-fd4e0b": {
   "held": true,
-  "chars": 7081,
+  "chars": 5218,
   "where": "research/sources/"
  },
  "mechanics-agentless-demystifying-llm-based-software-engineering-5aa2a4": {
   "held": true,
-  "chars": 7242,
+  "chars": 5401,
   "where": "research/sources/"
  },
  "mechanics-ai-agents-that-matter-bf6ff9": {
   "held": true,
-  "chars": 6407,
+  "chars": 4590,
   "where": "research/sources/"
  },
  "mechanics-introducing-structured-outputs-in-the-api-9606a2": {
   "held": true,
-  "chars": 373287,
+  "chars": 25018,
   "where": "research/sources/"
  },
  "mechanics-tool-use-with-claude-232ff8": {
   "held": true,
-  "chars": 27499,
+  "chars": 27153,
   "where": "research/sources/"
  },
  "mechanics-implementing-tool-use-711e14": {
   "held": true,
-  "chars": 27560,
+  "chars": 27096,
   "where": "research/sources/"
  },
  "mechanics-writing-effective-tools-for-agents-with-4f67b0": {
   "held": true,
-  "chars": 165719,
+  "chars": 22215,
   "where": "research/sources/"
  },
  "mechanics-when-can-llms-actually-correct-their-f2af0b": {
   "held": true,
-  "chars": 7001,
+  "chars": 5056,
   "where": "research/sources/"
  },
  "mechanics-reflexion-language-agents-with-verbal-reinforcement-53479f": {
   "held": true,
-  "chars": 6773,
+  "chars": 4913,
   "where": "research/sources/"
  },
  "mechanics-judging-llm-as-a-judge-with-0016bb": {
   "held": true,
-  "chars": 6718,
+  "chars": 4853,
   "where": "research/sources/"
  },
  "mechanics-are-more-llm-calls-all-you-5498b5": {
   "held": true,
-  "chars": 7177,
+  "chars": 5328,
   "where": "research/sources/"
  },
  "mechanics-the-limits-of-inference-scaling-through-f390bd": {
   "held": true,
-  "chars": 6508,
+  "chars": 4655,
   "where": "research/sources/"
  },
  "mechanics-specbench-measuring-reward-hacking-in-long-aeb73d": {
   "held": true,
-  "chars": 6878,
+  "chars": 5104,
   "where": "research/sources/"
  },
  "mechanics-swepatchtest-evaluating-software-tests-beyond-reproduction-e0fe6b": {
   "held": true,
-  "chars": 6289,
+  "chars": 4488,
   "where": "research/sources/"
  },
  "mechanics-testgeneval-a-real-world-unit-test-7644b5": {
   "held": true,
-  "chars": 6543,
+  "chars": 4776,
   "where": "research/sources/"
  },
  "mechanics-niklas-m-ller-jingxuan-he-martin-73d2aa": {
   "held": true,
-  "chars": 6638,
+  "chars": 4803,
   "where": "research/sources/"
  },
  "mechanics-github-spec-kit-readme-repository-github-4d766e": {
   "held": true,
-  "chars": 88477,
+  "chars": 12979,
   "where": "research/sources/"
  },
  "mechanics-best-practices-for-claude-code-fb8dc5": {
   "held": true,
-  "chars": 279739,
+  "chars": 228127,
   "where": "research/sources/"
  },
  "mechanics-ruler-what-s-the-real-context-6e2782": {
   "held": true,
-  "chars": 6695,
+  "chars": 4876,
   "where": "research/sources/"
  },
  "mechanics-effective-context-engineering-for-ai-agents-42516b": {
   "held": true,
-  "chars": 149969,
+  "chars": 21771,
   "where": "research/sources/"
  },
  "mechanics-the-illusion-of-thinking-understanding-the-9af521": {
   "held": true,
-  "chars": 7538,
+  "chars": 5721,
   "where": "research/sources/"
  },
  "mechanics-memgpt-towards-llms-as-operating-systems-a7bf3f": {
   "held": true,
-  "chars": 6448,
+  "chars": 4605,
   "where": "research/sources/"
  },
  "mechanics-a-mem-agentic-memory-for-llm-c51a91": {
   "held": true,
-  "chars": 7479,
+  "chars": 5607,
   "where": "research/sources/"
  },
  "mechanics-mem0-building-production-ready-ai-agents-442f8d": {
   "held": true,
-  "chars": 7033,
+  "chars": 5239,
   "where": "research/sources/"
  },
  "mechanics-claude-code-sandboxing-bash-sandboxing-overview-e2d301": {
   "held": true,
-  "chars": 140069,
+  "chars": 88806,
   "where": "research/sources/"
  },
  "mechanics-agentdojo-a-dynamic-environment-to-evaluate-5e81eb": {
   "held": true,
-  "chars": 6899,
+  "chars": 5112,
   "where": "research/sources/"
  },
  "mechanics-not-what-you-ve-signed-up-f83ccf": {
   "held": true,
-  "chars": 7222,
+  "chars": 5439,
   "where": "research/sources/"
  },
  "mechanics-model-spec-version-2026-10-29-055a4a": {
   "held": true,
-  "chars": 313470,
+  "chars": 248349,
   "where": "research/sources/"
  },
  "mechanics-regulation-eu-2024-1689-artificial-intelligence-8ab58e": {
   "held": true,
-  "chars": 1300,
+  "chars": 157,
   "where": "research/sources/"
  },
  "sectors-lawyering-in-the-age-of-artificial-42b914": {
@@ -580,9 +580,9 @@
   "where": ""
  },
  "sectors-2026-legal-trends-report-b3aadb": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 98046,
+  "where": "research/sources/"
  },
  "sectors-ai-adoption-in-solo-and-small-a6ee29": {
   "held": false,
@@ -591,7 +591,7 @@
  },
  "sectors-the-state-of-ai-in-accounting-96601a": {
   "held": true,
-  "chars": 290237,
+  "chars": 45926,
   "where": "research/sources/"
  },
  "sectors-as-1000-general-responsibilities-of-the-7ac017": {
@@ -601,12 +601,12 @@
  },
  "sectors-measuring-the-impact-of-early-2025-445b5d": {
   "held": true,
-  "chars": 142278,
+  "chars": 141084,
   "where": "research/sources/"
  },
  "sectors-tutor-copilot-a-human-ai-approach-62860d": {
   "held": true,
-  "chars": 7345,
+  "chars": 5564,
   "where": "research/sources/"
  },
  "sectors-generative-ai-without-guardrails-can-harm-498cb0": {
@@ -616,17 +616,17 @@
  },
  "sectors-navigating-the-jagged-technological-frontier-field-d35087": {
   "held": true,
-  "chars": 116050,
+  "chars": 115094,
   "where": "research/sources/"
  },
  "sectors-creative-destruction-human-ai-competition-in-7e8bb8": {
   "held": true,
-  "chars": 5758,
+  "chars": 3974,
   "where": "research/sources/"
  },
  "sectors-ai-adoption-by-uk-journalists-and-4c4c14": {
   "held": true,
-  "chars": 113555,
+  "chars": 112597,
   "where": "research/sources/"
  },
  "sectors-use-of-ambient-ai-scribes-to-52eb3e": {
@@ -636,7 +636,7 @@
  },
  "sectors-artificial-intelligence-enabled-device-software-functions-774575": {
   "held": true,
-  "chars": 27055,
+  "chars": 21983,
   "where": "research/sources/"
  },
  "sectors-randomized-trial-of-a-generative-ai-7f4cd5": {
@@ -646,32 +646,32 @@
  },
  "sectors-ethical-guidance-for-ai-in-the-c4b53d": {
   "held": true,
-  "chars": 16132,
+  "chars": 16027,
   "where": "research/sources/"
  },
  "sectors-ftc-surveillance-pricing-study-indicates-wide-9caf6c": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 13447,
+  "where": "research/sources/"
  },
  "sectors-algorithmic-writing-assistance-on-jobseekers-resumes-488140": {
   "held": true,
-  "chars": 5742,
+  "chars": 3950,
   "where": "research/sources/"
  },
  "sectors-eeoc-select-issues-assessing-adverse-impact-10858e": {
   "held": true,
-  "chars": 24911,
+  "chars": 24703,
   "where": "research/sources/"
  },
  "sectors-2026-u-s-houzz-state-of-c3c27c": {
   "held": true,
-  "chars": 39414,
+  "chars": 39042,
   "where": "research/sources/"
  },
  "sectors-state-contractor-licensing-the-qualifying-party-eff182": {
   "held": true,
-  "chars": 419191,
+  "chars": 410151,
   "where": "research/sources/"
  },
  "sectors-large-firms-with-at-least-20-63efce": {
@@ -681,277 +681,277 @@
  },
  "stack-pricing-0b169c": {
   "held": true,
-  "chars": 19935,
+  "chars": 19747,
   "where": "research/sources/"
  },
  "stack-gpt-6-3-astra-396a89": {
   "held": true,
-  "chars": 3828,
+  "chars": 3884,
   "where": "research/sources/"
  },
  "stack-gpt-6-luna-57977e": {
   "held": true,
-  "chars": 4455,
+  "chars": 4525,
   "where": "research/sources/"
  },
  "stack-rate-limits-da35ea": {
   "held": true,
-  "chars": 26458,
+  "chars": 26674,
   "where": "research/sources/"
  },
  "stack-api-credits-for-chatgpt-subscribers-26ef9a": {
   "held": true,
-  "chars": 9034,
+  "chars": 9221,
   "where": "research/sources/"
  },
  "stack-models-overview-e9cc02": {
   "held": true,
-  "chars": 18805,
+  "chars": 19106,
   "where": "research/sources/"
  },
  "stack-pricing-eb6894": {
   "held": true,
-  "chars": 40765,
+  "chars": 41380,
   "where": "research/sources/"
  },
  "stack-rate-limits-f29b6d": {
   "held": true,
-  "chars": 26424,
+  "chars": 26831,
   "where": "research/sources/"
  },
  "stack-gemini-developer-api-pricing-6d35e9": {
   "held": true,
-  "chars": 96283,
+  "chars": 84674,
   "where": "research/sources/"
  },
  "stack-gemini-models-21938f": {
   "held": true,
-  "chars": 26145,
+  "chars": 24444,
   "where": "research/sources/"
  },
  "stack-what-s-new-in-gemini-4-4e3840": {
   "held": true,
-  "chars": 23141,
+  "chars": 22721,
   "where": "research/sources/"
  },
  "stack-billing-info-b8e9a8": {
   "held": true,
-  "chars": 41832,
+  "chars": 42755,
   "where": "research/sources/"
  },
  "stack-rate-limits-84c80b": {
   "held": true,
-  "chars": 17574,
+  "chars": 15102,
   "where": "research/sources/"
  },
  "stack-get-started-7e23da": {
   "held": true,
-  "chars": 14645,
+  "chars": 13736,
   "where": "research/sources/"
  },
  "stack-api-keys-and-service-accounts-c71468": {
   "held": true,
-  "chars": 6570,
+  "chars": 6717,
   "where": "research/sources/"
  },
  "stack-production-best-practices-d21554": {
   "held": true,
-  "chars": 18506,
+  "chars": 19009,
   "where": "research/sources/"
  },
  "stack-authorization-3343b0": {
   "held": true,
-  "chars": 25550,
+  "chars": 25906,
   "where": "research/sources/"
  },
  "stack-specification-90c028": {
   "held": true,
-  "chars": 6417,
+  "chars": 6494,
   "where": "research/sources/"
  },
  "stack-what-is-the-model-context-protocol-94dcba": {
   "held": true,
-  "chars": 4087,
+  "chars": 4134,
   "where": "research/sources/"
  },
  "stack-security-best-practices-2365dd": {
   "held": true,
-  "chars": 42350,
+  "chars": 43044,
   "where": "research/sources/"
  },
  "stack-the-mcp-registry-fcea33": {
   "held": true,
-  "chars": 7208,
+  "chars": 7301,
   "where": "research/sources/"
  },
  "stack-pypi-json-api-for-each-package-940b09": {
   "held": true,
-  "chars": 823062,
+  "chars": 825301,
   "where": "research/sources/"
  },
  "stack-langgraph-overview-46d288": {
   "held": true,
-  "chars": 165320,
+  "chars": 143869,
   "where": "research/sources/"
  },
  "stack-pydantic-ai-overview-75fc17": {
   "held": true,
-  "chars": 37172,
+  "chars": 37749,
   "where": "research/sources/"
  },
  "stack-crewai-installation-v1-15-52-ad38d8": {
   "held": true,
-  "chars": 120829,
+  "chars": 96699,
   "where": "research/sources/"
  },
  "stack-openai-agents-sdk-8a7174": {
   "held": true,
-  "chars": 19531,
+  "chars": 7288,
   "where": "research/sources/"
  },
  "stack-agent-development-kit-d17c18": {
   "held": true,
-  "chars": 37295,
+  "chars": 11673,
   "where": "research/sources/"
  },
  "stack-pricing-e750ff": {
   "held": true,
-  "chars": 105866,
+  "chars": 4395,
   "where": "research/sources/"
  },
  "stack-pricing-for-aws-secrets-manager-de8c02": {
   "held": true,
-  "chars": 105258,
+  "chars": 12025,
   "where": "research/sources/"
  },
  "stack-vault-product-documentation-0e01b7": {
   "held": true,
-  "chars": 137209,
+  "chars": 4143,
   "where": "research/sources/"
  },
  "stack-pricing-1bdf42": {
   "held": true,
-  "chars": 20743,
+  "chars": 20952,
   "where": "research/sources/"
  },
  "stack-pricing-37116e": {
   "held": true,
-  "chars": 30939,
+  "chars": 5029,
   "where": "research/sources/"
  },
  "stack-pricing-for-cloud-and-vector-database-bcae3d": {
   "held": true,
-  "chars": 14930,
+  "chars": 6755,
   "where": "research/sources/"
  },
  "stack-openai-gpt-oss-120b-model-card-ded423": {
   "held": true,
-  "chars": 6508,
+  "chars": 6493,
   "where": "research/sources/"
  },
  "stack-download-ollama-b1c357": {
   "held": true,
-  "chars": 7558,
+  "chars": 4005,
   "where": "research/sources/"
  },
  "stack-gpu-cloud-pricing-6b8032": {
   "held": true,
-  "chars": 110934,
+  "chars": 12866,
   "where": "research/sources/"
  },
  "stack-pricing-4ec0f1": {
   "held": true,
-  "chars": 13741,
+  "chars": 6522,
   "where": "research/sources/"
  },
  "stack-nvidia-dgx-spark-product-page-57c523": {
   "held": true,
-  "chars": 218500,
+  "chars": 25472,
   "where": "research/sources/"
  },
  "stack-apple-mac-studio-product-page-02e8eb": {
   "held": true,
-  "chars": 89353,
+  "chars": 40637,
   "where": "research/sources/"
  },
  "strategy-companies-act-2006-section-477-small-d81d5b": {
   "held": true,
-  "chars": 16507,
+  "chars": 12650,
   "where": "research/sources/"
  },
  "strategy-become-a-sole-trader-what-a-84bfa3": {
   "held": true,
-  "chars": 27721,
+  "chars": 7703,
   "where": "research/sources/"
  },
  "strategy-26-cfr-301-7701-3-classification-a73cc4": {
   "held": true,
-  "chars": 45782,
+  "chars": 34673,
   "where": "research/sources/"
  },
  "strategy-publication-583-what-new-business-owners-5c2c79": {
   "held": true,
-  "chars": 108221,
+  "chars": 107561,
   "where": "research/sources/"
  },
  "strategy-annual-report-and-tax-instructions-9f907c": {
   "held": true,
-  "chars": 24183,
+  "chars": 6033,
   "where": "research/sources/"
  },
  "strategy-regulation-eu-2024-1689-artificial-intelligence-aa1f04": {
   "held": true,
-  "chars": 1300,
+  "chars": 157,
   "where": "research/sources/"
  },
  "strategy-business-demography-by-size-class-and-091b9f": {
   "held": true,
-  "chars": 684311,
+  "chars": 684412,
   "where": "research/sources/"
  },
  "strategy-structural-business-statistics-overview-statistics-explained-bba97a": {
   "held": true,
-  "chars": 18052,
+  "chars": 17786,
   "where": "research/sources/"
  },
  "strategy-2024-nonemployer-statistics-data-user-guide-9d6a0d": {
   "held": true,
-  "chars": 8755,
+  "chars": 8627,
   "where": "research/sources/"
  },
  "strategy-center-for-economic-studies-research-report-4f8158": {
   "held": true,
-  "chars": 300618,
+  "chars": 298268,
   "where": "research/sources/"
  },
  "strategy-measuring-the-impact-of-early-2025-3e4667": {
   "held": true,
-  "chars": 53530,
+  "chars": 19985,
   "where": "research/sources/"
  },
  "strategy-the-rebundling-of-freelance-work-in-dd348d": {
   "held": true,
-  "chars": 5907,
+  "chars": 4100,
   "where": "research/sources/"
  },
  "strategy-gpts-are-gpts-an-early-look-810762": {
   "held": true,
-  "chars": 7055,
+  "chars": 5222,
   "where": "research/sources/"
  },
  "strategy-shifting-work-patterns-with-generative-ai-4551d3": {
   "held": true,
-  "chars": 5773,
+  "chars": 3952,
   "where": "research/sources/"
  },
  "strategy-the-anthropic-economic-index-b5c67c": {
   "held": true,
-  "chars": 135885,
+  "chars": 13835,
   "where": "research/sources/"
  },
  "strategy-canaries-in-the-coal-mine-six-894ab1": {
   "held": true,
-  "chars": 1448,
+  "chars": 221022,
   "where": "research/sources/"
  },
  "work-generative-ai-at-work-a71467": {
@@ -961,22 +961,22 @@
  },
  "work-measuring-the-impact-of-early-2025-094c50": {
   "held": true,
-  "chars": 6866,
+  "chars": 5050,
   "where": "research/sources/"
  },
  "work-experimental-evidence-on-the-productivity-effects-951e85": {
   "held": true,
-  "chars": 1448,
+  "chars": 32187,
   "where": "research/sources/"
  },
  "work-the-effects-of-generative-ai-on-d41e83": {
   "held": true,
-  "chars": 1448,
+  "chars": 61178,
   "where": "research/sources/"
  },
  "work-canaries-in-the-coal-mine-six-db0d59": {
   "held": true,
-  "chars": 1448,
+  "chars": 221022,
   "where": "research/sources/"
  },
  "work-the-short-term-effects-of-generative-9aa011": {
@@ -991,17 +991,17 @@
  },
  "work-anthropic-economic-index-september-2025-report-edfe31": {
   "held": true,
-  "chars": 323084,
+  "chars": 76065,
   "where": "research/sources/"
  },
  "work-anthropic-economic-index-data-release-december-4bea77": {
   "held": true,
-  "chars": 113198,
+  "chars": 7564,
   "where": "research/sources/"
  },
  "work-the-genai-divide-state-of-ai-d043fb": {
   "held": true,
-  "chars": 54090,
+  "chars": 53896,
   "where": "research/sources/"
  },
  "work-the-state-of-ai-in-2026-bbd5bb": {
@@ -1016,13 +1016,13 @@
  },
  "work-now-decides-next-generating-a-new-1cab34": {
   "held": true,
-  "chars": 76057,
+  "chars": 75405,
   "where": "research/sources/"
  },
  "work-klarna-group-plc-annual-report-2025-2dd6bf": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 442742,
+  "where": "research/sources/"
  },
  "work-the-simple-macroeconomics-of-ai-c1289f": {
   "held": false,
@@ -1030,9 +1030,9 @@
   "where": ""
  },
  "work-gen-ai-artificial-intelligence-and-the-2d1a10": {
-  "held": false,
-  "chars": 0,
-  "where": ""
+  "held": true,
+  "chars": 134276,
+  "where": "research/sources/"
  },
  "work-generative-ai-and-jobs-a-global-772b8c": {
   "held": false,

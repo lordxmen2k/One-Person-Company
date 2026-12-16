@@ -1,2784 +1,380 @@
-Founder Ownership Repor 2025 | Car a
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{"sen ryDsn":"h ps://c98d946d5783e1004c97c3d42bca2eac@o30383.inges .us.sen ry.io/4507606660939776","sen rySampleRa e":0.2," eleme ryEnv":"prod","ddSi e":"da adoghq.com","ddService":"car a-com-marke ing","rumApplica ionId":"ffc3dd03-2964-43ee-8c34-0f390f000c77","rumClien Token":"pub61c493e9d1ea14e6d2faef565e31691a","rumProxy": rue,"rumSampleRa e":20,"rumSessionReplaySampleRa e":20,"rumForceConsen ":false,"marke oProxy": rue,"si eUrl":"h ps://car a.com"}
-
-
-
-
-
-
-
-@fon -face{fon -family:"Plus Jakar a Sans Fallback";src:local("Arial");ascen -override:98.88%;descen -override:21.15%;line-gap-override:0%;size-adjus :104.98%}@fon -face{fon -family:"IBM Plex Mono Fallback";src:local("Arial");ascen -override:76.16%;descen -override:20.43%;line-gap-override:0%;size-adjus :134.59%}@fon -face{fon -family:"sangBleuVersailles Fallback";src:local("Times New Roman");ascen -override:89.53%;descen -override:31.24%;line-gap-override:0%;size-adjus :121.64%}
-
-@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/fd39be1dfc1cd28f.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :200 700;fon -s yle:i alic;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/58889a2fccae39f8.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :200 700;fon -s yle:i alic;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/c2a4691af2efa1bf.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :200 700;fon -s yle:i alic;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/470c174416d1d536.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :200 700;fon -s yle:i alic;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/9ce73eedee408d47.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :200 700;fon -s yle:normal;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/3d4abe6858d39e8d.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :200 700;fon -s yle:normal;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/e3cfa96ce1b48566.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :200 700;fon -s yle:normal;}@fon -face{fon -family:"Plus Jakar a Sans-065526489de64a10";src:url("/_as ro/fon s/ef68fa67170f7655.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :200 700;fon -s yle:normal;}:roo {--fon -plus-jakar a-sans:"Plus Jakar a Sans-065526489de64a10","Plus Jakar a Sans Fallback",sans-serif;}
-
-
-
-@fon -face{fon -family:sangBleuVersailles-deb1c8bd34aecde3;src:url("/_as ro/fon s/6a39573025503c0a.woff2") forma ("woff2");fon -display:swap;fon -weigh :normal;fon -s yle:normal;}@fon -face{fon -family:sangBleuVersailles-deb1c8bd34aecde3;src:url("/_as ro/fon s/4537b8215e3577db.woff2") forma ("woff2");fon -display:swap;fon -weigh :normal;fon -s yle:i alic;}:roo {--fon -sang-bleu-versailles:sangBleuVersailles-deb1c8bd34aecde3,"sangBleuVersailles Fallback",serif;}
-
-
-@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/08adb85a0a64b00f.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :400;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/25b92a0285d7f1a0.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :400;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/8ee01a2dea8ba54d.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :400;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/ffdd67f0d35723c5.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :400;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/121d3c4ae083d4e8.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :400;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/a92c465875402367.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :500;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/b95b009e8d28793f.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :500;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/602c90663780c754.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :500;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/dfe3a39dd8289a3c.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :500;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/b845a071c227efe7.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :500;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/8eb8178085a98db5.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :600;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/2109b210e73f1832.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :600;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/f5ccc8900e06322d.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :600;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/3e6b9c8e3ec8dadc.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :600;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/a51cd8cf8c448d24.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :600;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/bc8d291a31122d8d.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :700;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/f08473da9a3f9a8f.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :700;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/b278913dfb76363c.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :700;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/e26cf6db876577b7.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :700;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/e163ac64f4f6612f.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :700;fon -s yle:i alic;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/76473c256b4c4d30.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :400;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/0231251f25ce2ad3.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :400;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/1584bab566f21fdc.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :400;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/dd751ad3af2de21c.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :400;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/c7badacef09f3c2d.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :400;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/c4a6f14ff81e201a.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :500;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/5e6a824fe1486600.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :500;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/b5308e6c22640ac0.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :500;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/80dfaa09227e213b.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :500;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/d24207bc4518df49.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :500;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/e5b06915abc4a54e.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :600;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/9260bf65524dec41.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :600;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/bdc9fdb108865293.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :600;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/857a6c6dd192f1e3.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :600;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/46a5a390fda0f23a.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :600;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/f9e8f7e481b20785.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;fon -weigh :700;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/925420d29e5d0961.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;fon -weigh :700;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/3261a67d9b811bc8.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;fon -weigh :700;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/b76c614c0823f790.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;fon -weigh :700;fon -s yle:normal;}@fon -face{fon -family:"IBM Plex Mono-9f3906b7425011e2";src:url("/_as ro/fon s/3a8d0931cf8c3ce3.woff2") forma ("woff2");fon -display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;fon -weigh :700;fon -s yle:normal;}:roo {--fon -ibm-plex-mono:"IBM Plex Mono-9f3906b7425011e2","IBM Plex Mono Fallback",monospace;}
-
-
-
-._banner_1ods3_1{cursor:poin er;flex-direc ion:column;jus ify-con en :cen er;align-i ems:cen er;wid h:100%;min-heigh :44px; ex -decora ion:none; ransi ion:background-color .2s;display:flex}._banner_1ods3_1._s rongScheme_1ods3_14{color:#fff;background-color:#1a1a1a}._banner_1ods3_1._s rongScheme_1ods3_14:hover{background-color:#1a1a1af2}._banner_1ods3_1._s rongScheme_1ods3_14:focus-visible{background-color:#1a1a1acc}._banner_1ods3_1._sub leScheme_1ods3_28{color:#1a1a1a;background-color:#e9eaea}._banner_1ods3_1._sub leScheme_1ods3_28:hover{background-color:#e9eaeabf}._banner_1ods3_1._sub leScheme_1ods3_28:focus-visible{background-color:#e9eaea66}._con ainer_1ods3_41{jus ify-con en :cen er;align-i ems:cen er;gap:8px;wid h:100%;max-wid h:1320px;margin:0 au o;padding:8px 16px;display:flex}._ ex _1ods3_52{-webki -line-clamp:2;line-clamp:2; ex -overflow:ellipsis; ex -wrap-s yle:pre y;-webki -box-orien :ver ical;fon -size:14px;line-heigh :21px;display:-webki -box;overflow:hidden}._arrow_1ods3_64{flex-shrink:0;wid h:18px;heigh :18px; ransi ion: ransform .2s}._arrow_1ods3_64 svg{wid h:100%;heigh :100%}@media (hover:hover){._banner_1ods3_1:hover ._arrow_1ods3_64,._banner_1ods3_1:focus-visible ._arrow_1ods3_64{ ransform: ransla e(10px)}}@media (wid h
-h2{fon -family:var(--fon -heading);fon -size:var(-- ex -heading-sm);le er-spacing:-.03em; ex -wrap:pre y;padding- op:2.75rem;fon -weigh :400;line-heigh :1.2}@media (wid h>=80rem){.ar icle-con en {gap:1.125rem}.ar icle-con en >h2{fon -size:var(--ar icle-h2-xl-size)}}.ar icle-con en >h2:firs -child{padding- op:0}.ar icle-con en -res {margin- op:1.25rem}.ar icle-con en -res >.ar icle-con en >h2:firs -child{padding- op:2.75rem}.ar icle-con en >h3{fon -size:var(-- ex -subhead);le er-spacing:-.02em; ex -wrap:balance;padding- op:1.25rem;fon -weigh :500;line-heigh :1.35}.ar icle-con en >h4{fon -size:var(-- ex -subhead-sm);le er-spacing:-.02em;padding- op:1rem;fon -weigh :500;line-heigh :1.35}.ar icle-con en >h5{fon -size:var(-- ex -subhead-xs);le er-spacing:-.02em;padding- op:1rem;fon -weigh :500;line-heigh :1.35}.ar icle-con en >h6{fon -family:var(--fon -mono);fon -size:var(-- ex -eyebrow-sm);le er-spacing:.05em; ex - ransform:uppercase;padding- op:1rem;fon -weigh :400;line-heigh :1.4}.ar icle-con en >:is(p,ul,ol,blockquo e,.ar icle- able,h2,h3,h4,h5,h6) a{fon -weigh :500}.ar icle-con en >:is(p,ul,ol,blockquo e,.ar icle- able,h2,h3,h4,h5,h6) b{fon -weigh :600}.ar icle-con en >:is(p,ul,ol,blockquo e,.ar icle- able,h2,h3,h4,h5,h6) code{fon -family:var(--fon -mono);fon -size:var(-- ex -body-sm);background-color:var(--color-ligh -gray);border-radius:.25rem;padding:.5rem 1rem}.ar icle-con en >hr{border-color:var(--color-ligh -gray)}.ar icle-con en >:is(img,as ro-island>img){wid h:100%;heigh :au o;padding-block:.5rem;display:block}@media (wid h>=80rem){.ar icle-con en >:is(img,as ro-island>img){padding-block:.75rem}}.ar icle-con en >.ar icle- able{margin-block:1.25rem;overflow-x:au o}.ar icle-con en >.ar icle- able> able{border-collapse:collapse;wid h:100%}.ar icle-con en >.ar icle- able> able h,.ar icle-con en >.ar icle- able> able d{fon -size:var(-- ex -body-base);padding-block:.75rem; ex -align:lef ;ver ical-align: op;padding-lef :1.5rem;line-heigh :1.5}.ar icle-con en >.ar icle- able> able h:firs -child,.ar icle-con en >.ar icle- able> able d:firs -child{wid h:12.5rem;padding-lef :0}.ar icle-con en >.ar icle- able> able h{border- op:1px solid var(--color-black);border-bo om:1px solid var(--color-black);fon -weigh :600}.ar icle-con en >.ar icle- able> able d{border-bo om:1px solid var(--color-black)}.ar icle-con en >ul,.ar icle-con en >ol{padding-lef :1.25rem;lis -s yle:none}.ar icle-con en >ol{padding-lef :1rem}.ar icle-con en >:is(ul,ol) li{padding-bo om:1em;padding-lef :.75rem;posi ion:rela ive}.ar icle-con en >:is(ul,ol) li:las -child{padding-bo om:0}.ar icle-con en >:is(ul,ol) li:before{con en :"";background-color:var(--color-black);wid h:.25rem;heigh :.25rem;posi ion:absolu e; op:.75rem;lef :0}.ar icle-con en >:is(ul,ol) li>p{margin- op:0}.ar icle-con en >blockquo e{fon -family:var(--fon -heading);fon -size:var(-- ex -heading-xs);le er-spacing:-.03em; ex -align:cen er; ex -wrap:balance;padding:4rem 2.5rem;fon -weigh :400;line-heigh :1.2}.ar icle-con en >blockquo e p+p{fon -family:var(--fon -mono);fon -size:var(-- ex -body-xs);le er-spacing:.05em; ex - ransform:uppercase;color:var(--color-sub le-dark);margin- op:1.5rem;line-heigh :1.4}
-
-
-
-.app-error{flex-direc ion:column;jus ify-con en :cen er;align-i ems:cen er;gap:1rem;fon -size:1.25rem;line-heigh :1.5;display:flex}.app-error img{heigh :120px}. race{fon -family:monospace;overflow-x:scroll}
-
-
-
-.cards-pagina ion{flex-direc ion:column;align-i ems:cen er;margin- op:40px;display:flex}.cards-pagina ion__bar{background-color:#d3d3d3;wid h:100%;max-wid h:433px;heigh :4px}.cards-pagina ion__bar-inner{background-color:var(--clr-neu ral-black);heigh :4px; ransi ion:wid h .5s}.cards-pagina ion__arrows{jus ify-con en :cen er;margin- op:24px;display:flex}.cards-pagina ion__arrow{background:unse ;border:unse }.cards-pagina ion__arrow:disabled{opaci y:.4}.cards-pagina ion__arrow-icon{border:solid var(--clr-neu ral-black) 1px;border-radius:50%;jus ify-con en :cen er;wid h:48px;heigh :48px;display:flex}.rela ed-cards-grid__con ainer{--columns:1;grid- empla e-columns:repea (var(--columns), 1fr);gap:64px 2rem;display:grid}@media (wid h>=660px){.rela ed-cards-grid__con ainer{--columns:2}}@media (wid h>=64rem){.rela ed-cards-grid__con ainer{--columns:3}}.rela ed-cards-grid__pagina ion-wrapper{display:none}@media (wid h
-
-
-blockquo e.orange-inden ed{border:none;border-lef :4px solid #ff6f43;margin- op:10px;margin-bo om:10px;padding:10px 20px;fon -size:18px;line-heigh :22px;display:flex}
-
-
-
-
-.ca-sec ion-logos{padding:48px 0}.ca-sec ion-logos--side{padding- op:0!impor an ;padding-bo om:0!impor an }.ca-logos{flex-wrap:wrap;jus ify-con en :cen er;align-i ems:cen er;gap:10px 5px;display:flex}.ca-logos>*{min-wid h:64px;max-wid h:145px;heigh :au o;max-heigh :145px}.ca-logos.ca-logos--max-5>*{max-wid h:16%}.ca-logos.ca-logos--side{flex-wrap:nowrap;column-gap:40px}@media (wid h
-
-
-
-
-
-
-
-
-
-
-
-as ro-island,as ro-slo ,as ro-s a ic-slo {display:con en s}
-
-(func ion(){le e=async e=>{awai (awai e())()};(self.As ro||(self.As ro={})).load=e,window.dispa chEven (new Even (`as ro:load`))})();
-
-(func ion(){func ion e( ){"@babel/helpers - ypeof";re urn e= ypeof Symbol==`func ion`&& ypeof Symbol.i era or==`symbol`?func ion(e){re urn ypeof e}:func ion(e){re urn e&& ypeof Symbol==`func ion`&&e.cons ruc or===Symbol&&e!==Symbol.pro o ype?`symbol`: ypeof e},e( )}func ion ( ,n){if(e( )!=`objec `||! )re urn ;var r;if( ypeof Symbol
-a(e),1:e=>n(e),2:e=>new RegExp(e),3:e=>new Da e(e),4:e=>new Map(n(e)),5:e=>new Se (n(e)),6:e=>BigIn (e),7:e=>new URL(e),8:e=>new Uin 8Array(e),9:e=>new Uin 16Array(e),10:e=>new Uin 32Array(e),11:e=>1/0*e}, = =>{le [n,r]= ;re urn n in e?e[n](r):void 0},n=e=>e.map( ),a=e=> ypeof e!=`objec `||!e?e:Objec .fromEn ries(Objec .en ries(e).map(([e,n])=>[e, (n)]));class o ex ends HTMLElemen {cons ruc or(...e){super(...e),r( his,`Componen `,void 0),r( his,`hydra or`,void 0),r( his,`hydra e`,async()=>{var e;if(! his.hydra or||! his.isConnec ed)re urn;le =(e= his.paren Elemen )==null?void 0:e.closes (`as ro-island[ssr]`);if( ){ .addEven Lis ener(`as ro:hydra e`, his.hydra e,{once:!0});re urn}le n= his.querySelec orAll(`as ro-slo `),r={},i= his.querySelec orAll(` empla e[da a-as ro- empla e]`);for(le e of i){le =e.closes ( his. agName); !=null&& .isSameNode( his)&&(r[e.ge A ribu e(`da a-as ro- empla e`)||`defaul `]=e.innerHTML,e.remove())}for(le e of n){le =e.closes ( his. agName); !=null&& .isSameNode( his)&&(r[e.ge A ribu e(`name`)||`defaul `]=e.innerHTML)}le o; ry{o= his.hasA ribu e(`props`)?a(JSON.parse( his.ge A ribu e(`props`))):{}}ca ch(e){le = his.ge A ribu e(`componen -url`)||`
-`,n= his.ge A ribu e(`componen -expor `); hrow n&&( +=` (expor ${n})`),console.error(`[hydra e] Error parsing props for componen ${ }`, his.ge A ribu e(`props`),e),e}awai his.hydra or( his)( his.Componen ,o,r,{clien : his.ge A ribu e(`clien `)}), his.removeA ribu e(`ssr`), his.dispa chEven (new Cus omEven (`as ro:hydra e`))}),r( his,`unmoun `,()=>{ his.isConnec ed|| his.dispa chEven (new Cus omEven (`as ro:unmoun `))})}disconnec edCallback(){documen .removeEven Lis ener(`as ro:af er-swap`, his.unmoun ),documen .addEven Lis ener(`as ro:af er-swap`, his.unmoun ,{once:!0})}connec edCallback(){if(! his.hasA ribu e(`awai -children`)||documen .readyS a e===`in erac ive`||documen .readyS a e===`comple e`) his.childrenConnec edCallback();else{le e=()=>{documen .removeEven Lis ener(`DOMCon en Loaded`,e), .disconnec (), his.childrenConnec edCallback()}, =new Mu a ionObserver(()=>{var ;(( = his.las Child)==null?void 0: .nodeType)===Node.COMMENT_NODE&& his.las Child.nodeValue===`as ro:end`&&( his.las Child.remove(),e())}); .observe( his,{childLis :!0}),documen .addEven Lis ener(`DOMCon en Loaded`,e)}}async childrenConnec edCallback(){le e= his.ge A ribu e(`before-hydra ion-url`);e&&awai impor (e), his.s ar ()}ge Re ryImpor Url(e){le =new URL(e,documen .baseURI);re urn .searchParams.se (`as ro-re ry`,Da e.now(). oS ring()), . oS ring()}async impor Wi hRe ry(e){ ry{re urn awai impor (e)}ca ch( ){re urn awai new Promise(e=>se Timeou (e,1e3)),impor ( his.ge Re ryImpor Url(e))}}handleHydra ionError(e){le = his.ge A ribu e(`componen -url`),n=new Cus omEven (`as ro:hydra ion-error`,{cancelable:!0,bubbles:!0,composed:!0,de ail:{error:e,componen Url: }}); his.dispa chEven (n)&&console.error(`[as ro-island] Error hydra ing ${ }`,e)}async s ar (){le e=JSON.parse( his.ge A ribu e(`op s`)), = his.ge A ribu e(`clien `);if(As ro[ ]===void 0)window.addEven Lis ener(`as ro:${ }`,()=> his.s ar (),{once:!0});else ry{awai As ro[ ](async()=>{le e= his.ge A ribu e(`renderer-url`); ry{le [ ,{defaul :n}]=awai Promise.all([ his.impor Wi hRe ry( his.ge A ribu e(`componen -url`)),e? his.impor Wi hRe ry(e):Promise.resolve({defaul :()=>()=>{}})]),r= his.ge A ribu e(`componen -expor `)||`defaul `;if(r.includes(`.`)){ his.Componen = ;for(le e of r.spli (`.`)){if(i.has(e)||! his.Componen || ypeof his.Componen !=`objec `&& ypeof his.Componen !=`func ion`||!Objec .hasOwn( his.Componen ,e)) hrow Error(`Invalid componen expor pa h: ${r}`); his.Componen = his.Componen [e]}}else{if(i.has(r)) hrow Error(`Invalid componen expor pa h: ${r}`); his.Componen = [r]}re urn his.hydra or=n, his.hydra e}ca ch(e){re urn his.handleHydra ionError(e),()=>{}}},e, his)}ca ch(e){ his.handleHydra ionError(e)}}a ribu eChangedCallback(){ his.hydra e()}}r(o,`observedA ribu es`,[`props`]),cus omElemen s.ge (`as ro-island`)||cus omElemen s.define(`as ro-island`,o)}})();
-
-
-
-
-
-
-Skip o con en 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Produc s
-
-
-
-Solu ions
-
-
-
+Founder Ownership Report 2025 | Carta
+Skip to content
+Products
+Solutions
 Pricing
-
-
-
 Resources
-
-
-
 Company
-
-
-
-
 Sign in
-
-
-
-
-
-Wa ch a video our
-
-
-
-Reques a demo
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Car a Equi y Sui e
-
-
-
-Car a Fund ERP
-
-
-
-Car a Law
-
-
-
-
-
-
-
-
-Issue shares. Raise money. S ay complian .
-
-
-Explore he sui e
-
-
-
-
-
-Produc s
-
-
-
-
-
-Cap Table Managemen 
-
-
-
-Issue, rack, and process paymen s for your company's equi y securely
-
-
-
-
-
-409A Valua ions
-
-
-
-En er audi s wi h confidence wi h ailored, cos -effec ive valua ions
-
-
-
-
-
+Watch a video tour
+Request a demo
+Carta Equity Suite
+Carta Fund ERP
+Carta Law
+Issue shares. Raise money. Stay compliant.
+Explore the suite
+Products
+Cap Table Management
+Issue, track, and process payments for your company's equity securely
+409A Valuations
+Enter audits with confidence with tailored, cost-effective valuations
 SAFE Financings
-
-
-
-Issue SAFEs, collec signa ures, and move money securely on one pla form
-
-
-
-
-
-Financial Repor ing
-
-
-
-Genera e your la es s ock-based compensa ion repor s in a few clicks
-
-
-
-
-
-Equi y Advisory
-
-
-
-Empower your eam wi h ac ionable ax and equi y knowledge from real exper s
-
-
-
-
-
-To al Compensa ion
-
-
-
-Ge reliable salary and equi y benchmarks for every role, level, and region
-
-
-
-
-
-Liquidi y
-
-
-
-Execu e secondary ransac ions ha fully in egra e wi h your cap able
-
-
-
-
-
-QSBS A es a ion
-
-
-
-Op imize your equi y ax benefi wi h he Qualified Small Business S ock (QSBS) ax exemp ion
-
-
-
-
-
-
-Connec ors
-
-
-
+Issue SAFEs, collect signatures, and move money securely on one platform
+Financial Reporting
+Generate your latest stock-based compensation reports in a few clicks
+Equity Advisory
+Empower your team with actionable tax and equity knowledge from real experts
+Total Compensation
+Get reliable salary and equity benchmarks for every role, level, and region
+Liquidity
+Execute secondary transactions that fully integrate with your cap table
+QSBS Attestation
+Optimize your equity tax benefit with the Qualified Small Business Stock (QSBS) tax exemption
+Connectors
 Cap Table Plugin for Claude
-
-
-
-
-
-In egra ions
-
-
-
-Car a 401K powered by Ves well
-
-
-
-Es a e planning wi h Ge Dynas y
-
-
-
-Weal h managemen by Morgan S anley
-
-
-
-
-
-Fea ured
-
-
-
-
-
-
-
-
-Car a Launch—free
-
-
-For early-s age founders o manage equi y and build heir firs cap able
-
-
-
-
-
-
-
-
-
+Integrations
+Carta 401K powered by Vestwell
+Estate planning with GetDynasty
+Wealth management by Morgan Stanley
+Featured
+Carta Launch—free
+For early-stage founders to manage equity and build their first cap table
 AppliedAI
-
-
-Learn how AppliedAI uses Car a Plugins o keep i s cap able diligence-ready
-
-
-
-
-
-
-
-
-
-
-
-Change Agen s: Car a’s weekly AI release briefing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Source deals. Manage LPs. Model and audi .
-
-
-Explore he sui e
-
-
-
-
-
-Produc s
-
-
-
-
-
-Fund Adminis ra ion
-
-
-
-Au oma e your back office wi h solu ions from repor ing o closings
-
-
-
-
-
-Fund Forecas ing
-
-
-
-Guide your fund's s ra egy wi h da a-driven precision from forecas ing o modeling
-
-
-
-
-
+Learn how AppliedAI uses Carta Plugins to keep its cap table diligence-ready
+Change Agents: Carta’s weekly AI release briefing
+Source deals. Manage LPs. Model and audit.
+Explore the suite
+Products
+Fund Administration
+Automate your back office with solutions from reporting to closings
+Fund Forecasting
+Guide your fund's strategy with data-driven precision from forecasting to modeling
 Fund Tax
-
-
-
-Unlock a seamless ax season wi h your fund accoun ing and axes in one place
-
-
-
-
-
-Por folio Valua ions
-
-
-
-Unlock accura e valua ions wi h cen ralized da a collec ion, calcula ions, and repor ing
-
-
-
-
-
+Unlock a seamless tax season with your fund accounting and taxes in one place
+Portfolio Valuations
+Unlock accurate valuations with centralized data collection, calculations, and reporting
 SPVs
-
-
-
-Form, close, and adminis er your SPV on a pla form build for every inves or
-
-
-
-
-
-Loan Opera ions
-
-
-
-Au oma e every s ep and workflow wi h a connec ed loan solu ion
-
-
-
-
-
+Form, close, and administer your SPV on a platform build for every investor
+Loan Operations
+Automate every step and workflow with a connected loan solution
 Deal CRM
-
-
-
-Turn your collec ive ne work in o a deal-winning rela ionship engine
-
-
-
-
-
+Turn your collective network into a deal-winning relationship engine
 LP CRM
-
-
-
-Cen ralize inves or in elligence and au oma e your fundraising flywheel
-
-
-
-
-
-LP Por folio Analy ics
-
-
-
-Tap in o priva e marke AI o manage your al erna ive inves men da a
-
-
-
-
-
-Capi al Call Lines of Credi 
-
-
-
-Capi alize on any inves men wi h access o capi al ou side your regular call cadence
-
-
-
-
-
-
-Connec ors
-
-
-
-Inves ors Plugin for Claude
-
-
-
+Centralize investor intelligence and automate your fundraising flywheel
+LP Portfolio Analytics
+Tap into private market AI to manage your alternative investment data
+Capital Call Lines of Credit
+Capitalize on any investment with access to capital outside your regular call cadence
+Connectors
+Investors Plugin for Claude
 CRM Plugin for Claude
-
-
-
-
-
-In egra ions
-
-
-
-Expense managemen wi h Ramp
-
-
-
-
-
-Fea ured
-
-
-
-
-
-
-
-
-ERP for priva e capi al
-
-
-Run fund admin, por folio analy ics, and valua ions in one in elligen sys em
-
-
-
-
-
-
-
-
-
-Del a-v Capi al
-
-
-Learn how Del a-v Capi al saves ime and cu s cos s wi h Car a Plugins
-
-
-
-
-
-
-
-
-
-
-
-Change Agen s: Car a’s weekly AI release briefing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-AI-powered workflows. Exper oversigh . Scalable legal ops.
-
-
-Explore he sui e
-
-
-
-
-
-Produc s
-
-
-
-
-
+Integrations
+Expense management with Ramp
+Featured
+ERP for private capital
+Run fund admin, portfolio analytics, and valuations in one intelligent system
+Delta-v Capital
+Learn how Delta-v Capital saves time and cuts costs with Carta Plugins
+Change Agents: Carta’s weekly AI release briefing
+AI-powered workflows. Expert oversight. Scalable legal ops.
+Explore the suite
+Products
 Compliance
-
-
-
-Drive defensible decisions wi h au oma ed AML, KYC, and inves or onboarding
-
-
-
-
-
-Con rac s
-
-
-
-Elimina e deal fric ion wi h AI-powered redlining and rapid con rac execu ion
-
-
-
-
-
+Drive defensible decisions with automated AML, KYC, and investor onboarding
+Contracts
+Eliminate deal friction with AI-powered redlining and rapid contract execution
 Fund Services
-
-
-
-Simplify complex ransfers wi h a fully managed, exper -led LP ransfer service
-
-
-
-
-
-Ven ure Financing
-
-
-
-Raise your nex round wi h proprie ary AI and a orney-led legal execu ion
-
-
-
-
-
-
-Fea ured
-
-
-
-
-
-
-
-
-Car a Law: Ven ure Financing
-
-
-In roducing Ven ure Financing: a fas er, predic able way o close your round.
-
-
-
-
-
-
-
-
-
-Inves indus rial
-
-
-Learn how Inves indus rial uses Car a Law o handle i s high volume background checks.
-
-
-
-
-
-
-
-
-
-
-
-Change Agen s: Car a’s weekly AI release briefing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Simplify complex transfers with a fully managed, expert-led LP transfer service
+Venture Financing
+Raise your next round with proprietary AI and attorney-led legal execution
+Featured
+Carta Law: Venture Financing
+Introducing Venture Financing: a faster, predictable way to close your round.
+Investindustrial
+Learn how Investindustrial uses Carta Law to handle its high volume background checks.
+Change Agents: Carta’s weekly AI release briefing
 By Business Type
-
-
-
-
-
-Priva e Equi y
-
-
-
-
-
-
-
-Ven ure Capi al
-
-
-
-
-
-
-
-Priva e Corpora ions
-
-
-
-
-
-
-
-Priva e Credi 
-
-
-
-
-
-
-
+Private Equity
+Venture Capital
+Private Corporations
+Private Credit
 Fund of Funds
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Car a Plugins for Claude
-
+Carta Plugins for Claude
 NEW
-
-
-Empower your eam o query live books, model complex scenarios, and au oma e asks righ inside your daily workspace.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Empower your team to query live books, model complex scenarios, and automate tasks right inside your daily workspace.
 Pricing and Plans
-
-
-
-
-
-Equi y Managemen 
-
-
-
-Find he solu ions you need o drive your business forward a any s age
-
-
-
-
-
-Fund Managemen 
-
-
-
-Scale funds of any size wi h unified, end- o-end workflows
-
-
-
-
-
-
-
-
-
-
-
-
-
+Equity Management
+Find the solutions you need to drive your business forward at any stage
+Fund Management
+Scale funds of any size with unified, end-to-end workflows
 Launch
-
 Free
-
-
-For early-s age founders o manage equi y and build heir cap able
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Produc 
-
-
-
+For early-stage founders to manage equity and build their cap table
+Product
 Explore
-
-
-
-
-
-Produc demo library
-
-
-
-
-
-
-
-Case s udies
-
-
-
-
-
-
-
-Produc hub
-
-
-
-
-
-
-
-
-
+Product demo library
+Case studies
+Product hub
 Learn
-
-
-
-Educa ion & even s
-
-
-
-
-
-Car a Classroom
-
-
-
-
-
-
-
-Vir ual even s
-
-
-
-
-
-
-
+Education & events
+Carta Classroom
+Virtual events
 AI Lab
-
-
 New
-
-
-
-
-
-
-Insigh s
-
-
-
-
-
+Insights
 Blog
-
-
-
-
-
-
-
-Da a Desk
-
-
-
-
-
-
-
+Data Desk
 Policy Desk
-
-
-
-
-
-
-
-
-
-Ecosys em
-
-
-
-Par ners
-
-
-
-
-
-Par ners
-
-
-
-
-
-
-
-Accelera ors
-
-
-
-
-
-
-
-S ar up S ack
-
-
-
-
-
-
-
-Communi y
-
-
-
-
-
-Communi y
-
-
-
-
-
-
-
+Ecosystem
+Partners
+Partners
+Accelerators
+Startup Stack
+Community
+Community
 Training
-
-
-
-
-
-
-
-
-
-Suppor 
-
-
-
-Connec 
-
-
-
-
-
-Con ac suppor 
-
-
-
-
-
-
-
-Suppor ar icles
-
-
-
-
-
-
-
+Support
+Connect
+Contact support
+Support articles
 Developers
-
-
-
-
-
-API Developer Pla form
-
-
-
-
-
-
-
-API documen a ion
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+API Developer Platform
+API documentation
 Company
-
-
-
-
-
-Abou us
-
-
-
-
-
-
-
-Execu ive eam
-
-
-
-
-
-
-
-Diversi y, equi y, and inclusion
-
-
-
-
-
-
-
+About us
+Executive team
+Diversity, equity, and inclusion
 People
-
-
-
-
-
-Life a Car a
-
-
-
-
-
-
-
+Life at Carta
 Careers
-
-
-
-
-
-
-
 Engineering
-
-
-
-
-
-
-
 News
-
-
-
-
-
-Produc release no es
-
-
-
-
-
-
-
+Product release notes
 Press
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-PE Execu ive Equi y Repor 
-
-
-Da a on how PE-backed firms use equi y o a rac and re ain alen 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Issue shares. Raise money. S ay complian .
-
-
-Explore he sui e
-
-
-
-
-Produc s
-
-
-
-
-
-Cap Table Managemen 
-
-
-
-Issue, rack, and process paymen s for your company's equi y securely
-
-
-
-
-
-409A Valua ions
-
-
-
-En er audi s wi h confidence wi h ailored, cos -effec ive valua ions
-
-
-
-
-
+PE Executive Equity Report
+Data on how PE-backed firms use equity to attract and retain talent
+Issue shares. Raise money. Stay compliant.
+Explore the suite
+Products
+Cap Table Management
+Issue, track, and process payments for your company's equity securely
+409A Valuations
+Enter audits with confidence with tailored, cost-effective valuations
 SAFE Financings
-
-
-
-Issue SAFEs, collec signa ures, and move money securely on one pla form
-
-
-
-
-
-Financial Repor ing
-
-
-
-Genera e your la es s ock-based compensa ion repor s in a few clicks
-
-
-
-
-
-Equi y Advisory
-
-
-
-Empower your eam wi h ac ionable ax and equi y knowledge from real exper s
-
-
-
-
-
-To al Compensa ion
-
-
-
-Ge reliable salary and equi y benchmarks for every role, level, and region
-
-
-
-
-
-Liquidi y
-
-
-
-Execu e secondary ransac ions ha fully in egra e wi h your cap able
-
-
-
-
-
-QSBS A es a ion
-
-
-
-Op imize your equi y ax benefi wi h he Qualified Small Business S ock (QSBS) ax exemp ion
-
-
-
-
-
-Connec ors
-
-
-
-
-
+Issue SAFEs, collect signatures, and move money securely on one platform
+Financial Reporting
+Generate your latest stock-based compensation reports in a few clicks
+Equity Advisory
+Empower your team with actionable tax and equity knowledge from real experts
+Total Compensation
+Get reliable salary and equity benchmarks for every role, level, and region
+Liquidity
+Execute secondary transactions that fully integrate with your cap table
+QSBS Attestation
+Optimize your equity tax benefit with the Qualified Small Business Stock (QSBS) tax exemption
+Connectors
 Cap Table Plugin for Claude
-
-
-
-
-
-
-
-In egra ions
-
-
-
-
-
-Car a 401K powered by Ves well
-
-
-
-
-
-
-
-Es a e planning wi h Ge Dynas y
-
-
-
-
-
-
-
-Weal h managemen by Morgan S anley
-
-
-
-
-
-
-
-Fea ured
-
-
-
-
-
-
-
-
-Car a Launch—free
-
-
-For early-s age founders o manage equi y and build heir firs cap able
-
-
-
-
-
-
-
-
-
+Integrations
+Carta 401K powered by Vestwell
+Estate planning with GetDynasty
+Wealth management by Morgan Stanley
+Featured
+Carta Launch—free
+For early-stage founders to manage equity and build their first cap table
 AppliedAI
-
-
-Learn how AppliedAI uses Car a Plugins o keep i s cap able diligence-ready
-
-
-
-
-
-
-
-
-
-
-Change Agen s: Car a’s weekly AI release briefing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Source deals. Manage LPs. Model and audi .
-
-
-Explore he sui e
-
-
-
-
-Produc s
-
-
-
-
-
-Fund Adminis ra ion
-
-
-
-Au oma e your back office wi h solu ions from repor ing o closings
-
-
-
-
-
-Fund Forecas ing
-
-
-
-Guide your fund's s ra egy wi h da a-driven precision from forecas ing o modeling
-
-
-
-
-
+Learn how AppliedAI uses Carta Plugins to keep its cap table diligence-ready
+Change Agents: Carta’s weekly AI release briefing
+Source deals. Manage LPs. Model and audit.
+Explore the suite
+Products
+Fund Administration
+Automate your back office with solutions from reporting to closings
+Fund Forecasting
+Guide your fund's strategy with data-driven precision from forecasting to modeling
 Fund Tax
-
-
-
-Unlock a seamless ax season wi h your fund accoun ing and axes in one place
-
-
-
-
-
-Por folio Valua ions
-
-
-
-Unlock accura e valua ions wi h cen ralized da a collec ion, calcula ions, and repor ing
-
-
-
-
-
+Unlock a seamless tax season with your fund accounting and taxes in one place
+Portfolio Valuations
+Unlock accurate valuations with centralized data collection, calculations, and reporting
 SPVs
-
-
-
-Form, close, and adminis er your SPV on a pla form build for every inves or
-
-
-
-
-
-Loan Opera ions
-
-
-
-Au oma e every s ep and workflow wi h a connec ed loan solu ion
-
-
-
-
-
+Form, close, and administer your SPV on a platform build for every investor
+Loan Operations
+Automate every step and workflow with a connected loan solution
 Deal CRM
-
-
-
-Turn your collec ive ne work in o a deal-winning rela ionship engine
-
-
-
-
-
+Turn your collective network into a deal-winning relationship engine
 LP CRM
-
-
-
-Cen ralize inves or in elligence and au oma e your fundraising flywheel
-
-
-
-
-
-LP Por folio Analy ics
-
-
-
-Tap in o priva e marke AI o manage your al erna ive inves men da a
-
-
-
-
-
-Capi al Call Lines of Credi 
-
-
-
-Capi alize on any inves men wi h access o capi al ou side your regular call cadence
-
-
-
-
-
-Connec ors
-
-
-
-
-
-Inves ors Plugin for Claude
-
-
-
-
-
-
-
+Centralize investor intelligence and automate your fundraising flywheel
+LP Portfolio Analytics
+Tap into private market AI to manage your alternative investment data
+Capital Call Lines of Credit
+Capitalize on any investment with access to capital outside your regular call cadence
+Connectors
+Investors Plugin for Claude
 CRM Plugin for Claude
-
-
-
-
-
-
-
-In egra ions
-
-
-
-
-
-Expense managemen wi h Ramp
-
-
-
-
-
-
-
-Fea ured
-
-
-
-
-
-
-
-
-ERP for priva e capi al
-
-
-Run fund admin, por folio analy ics, and valua ions in one in elligen sys em
-
-
-
-
-
-
-
-
-
-Del a-v Capi al
-
-
-Learn how Del a-v Capi al saves ime and cu s cos s wi h Car a Plugins
-
-
-
-
-
-
-
-
-
-
-Change Agen s: Car a’s weekly AI release briefing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-AI-powered workflows. Exper oversigh . Scalable legal ops.
-
-
-Explore he sui e
-
-
-
-
-Produc s
-
-
-
-
-
+Integrations
+Expense management with Ramp
+Featured
+ERP for private capital
+Run fund admin, portfolio analytics, and valuations in one intelligent system
+Delta-v Capital
+Learn how Delta-v Capital saves time and cuts costs with Carta Plugins
+Change Agents: Carta’s weekly AI release briefing
+AI-powered workflows. Expert oversight. Scalable legal ops.
+Explore the suite
+Products
 Compliance
-
-
-
-Drive defensible decisions wi h au oma ed AML, KYC, and inves or onboarding
-
-
-
-
-
-Con rac s
-
-
-
-Elimina e deal fric ion wi h AI-powered redlining and rapid con rac execu ion
-
-
-
-
-
+Drive defensible decisions with automated AML, KYC, and investor onboarding
+Contracts
+Eliminate deal friction with AI-powered redlining and rapid contract execution
 Fund Services
-
-
-
-Simplify complex ransfers wi h a fully managed, exper -led LP ransfer service
-
-
-
-
-
-Ven ure Financing
-
-
-
-Raise your nex round wi h proprie ary AI and a orney-led legal execu ion
-
-
-
-
-
-Fea ured
-
-
-
-
-
-
-
-
-Car a Law: Ven ure Financing
-
-
-In roducing Ven ure Financing: a fas er, predic able way o close your round.
-
-
-
-
-
-
-
-
-
-Inves indus rial
-
-
-Learn how Inves indus rial uses Car a Law o handle i s high volume background checks.
-
-
-
-
-
-
-
-
-
-
-Change Agen s: Car a’s weekly AI release briefing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-(func ion(){le e=(e, ,n)=>{le r=async()=>{awai (awai e())()},i= ypeof .value==`objec `? .value:void 0,a={roo Margin:i==null?void 0:i.roo Margin},o=new In ersec ionObserver(e=>{for(le of e)if( .isIn ersec ing){o.disconnec (),r();break}},a);for(le e of n.children)o.observe(e)};(self.As ro||(self.As ro={})).visible=e,window.dispa chEven (new Even (`as ro:visible`))})();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{"@con ex ":"h ps://schema.org","@graph":[{"@con ex ":"h ps://schema.org","@ ype":"Organiza ion","@id":"h ps://car a.com/#organiza ion","name":"Car a","url":"h ps://car a.com/","sameAs":["h ps://en.wikipedia.org/wiki/Car a_(sof ware_company)","h ps://www.linkedin.com/company/car a--/","h ps://www.facebook.com/car ahq/","h ps://x.com/car ainc","h ps://www.you ube.com/@Car aInc","h ps://www.ins agram.com/car ainc/"],"logo":{"@ ype":"ImageObjec ","@id":"h ps://car a.com/#logo","url":"h ps://car a.com/logo.svg","con en Url":"h ps://car a.com/logo.svg","cap ion":"Car a","wid h":"99","heigh ":"43"}},{"@con ex ":"h ps://schema.org","@ ype":"WebSi e","@id":"h ps://car a.com/#websi e","url":"h ps://car a.com/","name":"Car a","inLanguage":"en-US","publisher":{"@ ype":"Organiza ion","@id":"h ps://car a.com/#organiza ion"}},{"@con ex ":"h ps://schema.org","@ ype":"WebPage","@id":"h ps://car a.com/da a/founder-ownership/#webpage","url":"h ps://car a.com/da a/founder-ownership/","name":"Founder Ownership Repor 2025","da ePublished":"2025-01-21T06:00-08:00","da eModified":"2026-10-27T00:50:23.585Z","descrip ion":"How do s ar ups divide heir equi y among co-founders and o her key shareholders? This firs -of-i s-kind da a repor offers a comprehensive guide.","primaryImageOfPage":{"@ ype":"ImageObjec ","url":"h ps://images.c fasse s.ne /y88 d1zx1ufe/5qycfVxBVe8YCWmfp8JC4d/cb86cff3beda6b72f7f7dcc3d93424b3/Founder_Ownership_Repor .png","heigh ":1350,"wid h":2400,"cap ion":"Founder Ownership Repor "},"inLanguage":"en-US","isPar Of":{"@id":"h ps://car a.com/#websi e"}},{"@con ex ":"h ps://schema.org","@ ype":"Ar icle","@id":"h ps://car a.com/da a/founder-ownership/#ar icle","headline":"Founder Ownership Repor 2025","da ePublished":"2025-01-21T06:00-08:00","da eModified":"2026-10-27T00:50:23.585Z","descrip ion":"How do s ar ups divide heir equi y among co-founders and o her key shareholders? This firs -of-i s-kind da a repor offers a comprehensive guide.","name":"Founder Ownership Repor 2025","inLanguage":"en-US","au hor":[{"@ ype":"Person","@id":"h ps://car a.com/au hor/pe er-walker/","name":"Pe er Walker","descrip ion":"Pe er Walker runs he Insigh s eam a Car a, focused on discovering key da a and narra ives across he priva e capi al ecosys em. In a former life, he was a marke ing execu ive for a media analy ics s ar up and led he da a visualiza ion eam a he Covid Tracking Projec .","url":"h ps://car a.com/au hor/pe er-walker/","image":{"@ ype":"ImageObjec ","url":"h ps://images.c fasse s.ne /y88 d1zx1ufe/9dWuVII7uk2F GRyZ1nNN/9c1dc2e5b64ff5035b87e3d4691fe568/pe er-walker.png","wid h":512,"heigh ":512,"cap ion":"Pe er Walker"}},{"@ ype":"Person","@id":"h ps://car a.com/au hor/kevin-dowd/","name":"Kevin Dowd","descrip ion":"Kevin Dowd is a senior wri er covering he priva e marke s. Prior o joining Car a, he repor ed on ven ure capi al and priva e equi y a Forbes, where he wro e he Deal Flow newsle er, and a Pi chBook, where he wro e The Weekend Pi ch.","url":"h ps://car a.com/au hor/kevin-dowd/","image":{"@ ype":"ImageObjec ","url":"h ps://images.c fasse s.ne /y88 d1zx1ufe/2VOc9qKpDZiT47qRF2hFWR/6db15c4232c12c0789385f5d473aeebd/Screensho _2023-04-03_a _12.36.54_PM.png","wid h":252,"heigh ":253,"cap ion":"Kevin Dowd"}}],"image":[{"@ ype":"ImageObjec ","url":"h ps://images.c fasse s.ne /y88 d1zx1ufe/5qycfVxBVe8YCWmfp8JC4d/cb86cff3beda6b72f7f7dcc3d93424b3/Founder_Ownership_Repor .png","heigh ":1350,"wid h":2400,"cap ion":"Founder Ownership Repor "}],"publisher":{"@ ype":"Organiza ion","@id":"h ps://car a.com/#organiza ion"},"isPar Of":{"@ ype":"WebPage","@id":"h ps://car a.com/da a/founder-ownership/#webpage"},"mainEn i yOfPage":{"@ ype":"WebPage","@id":"h ps://car a.com/da a/founder-ownership/#webpage","url":"h ps://car a.com/da a/founder-ownership/","name":"Founder Ownership Repor 2025","isPar Of":{"@ ype":"WebSi e","@id":"h ps://car a.com/#websi e","url":"h ps://car a.com/"}}," imeRequired":"PT13M","wordCoun ":2640}]}
-
-
-{"@con ex ":"h ps://schema.org","@ ype":"BreadcrumbLis ","i emLis Elemen ":[{"@ ype":"Lis I em","posi ion":1,"name":"Da a","i em":"h ps://car a.com/da a/"},{"@ ype":"Lis I em","posi ion":2,"name":"Founder Ownership Repor 2025"}]}
-
-
-
-Da a
-
-/
-
-
-
-Da a
-
-/
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Founder Ownership Repor 2025
-
-
-
-How do s ar ups divide heir equi y among co-founders and o her key shareholders? This firs -of-i s-kind da a repor offers a comprehensive guide.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Simplify complex transfers with a fully managed, expert-led LP transfer service
+Venture Financing
+Raise your next round with proprietary AI and attorney-led legal execution
+Featured
+Carta Law: Venture Financing
+Introducing Venture Financing: a faster, predictable way to close your round.
+Investindustrial
+Learn how Investindustrial uses Carta Law to handle its high volume background checks.
+Change Agents: Carta’s weekly AI release briefing
+Data
+Data
+Founder Ownership Report 2025
+How do startups divide their equity among co-founders and other key shareholders? This first-of-its-kind data report offers a comprehensive guide.
 January 21, 2025
-
-
-
-
-
-
-Au hors
-
-
-
-
-
-Pe er Walker
-
-
-
-
-
-
+Authors
+Peter Walker
 Kevin Dowd
-
-
-
-
-
-
-Read ime
-
-
-
+Read time
 13 min
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 January 21, 2025
-
-
-
-
-
-
-
-Au hors
-
-
-
-
-
-Pe er Walker
-
-
-
-
-
-
+Authors
+Peter Walker
 Kevin Dowd
-
-
-
-
-
-
-Read ime
-
-
-
+Read time
 13 min
-
-
-
-
-
-
-
-
-
-
-
-Founder Ownership Repor 2025
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Jump o
-
-
-
-
-
-
-
-
-Execu ive summary
-
-
-
-Repor highligh s
-
-
-
-
-
-
-
-
-Unlock full repor 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Founder Ownership Repor 2025
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Jump o
-
-
-
-
-
-
-
-
-Execu ive summary
-
-
-
-Repor highligh s
-
-
-
-
-
-
-
-
-
-
-
-
-Execu ive summary
-
-
-Every s ar up begins wi h an idea. And ha idea begins wi h he founding eam. 
-
-In some cases, ha founding eam is one individual—a solo en repreneur wi h an appe i e o do i all. In o her cases, he eam includes mul iple co-founders who hope o use heir complemen ary skills o conquer a marke . 
-
-In he beginning, he founding eam ypically owns all of he s ar up’s equi y. Bu his s a e of affairs rarely las s for long. From he ou se , deciding how o divide equi y among co-founders, inves ors, employees, and o her s akeholders is a s ra egic choice—and i remains cri ical as a company con inues o grow. 
-
-This repor uses anonymized da a from more han 45,000 s ar ups incorpora ed from 2015 hrough 2024 o shed new ligh on how founder ownership works across he U.S. ven ure ecosys em, digging in o firs -of-i s-kind da a on he composi ion of founding eams, how founding eams divide heir ini ial pool of equi y, and how equi y ownership evolves as s ar ups move hrough heir fundraising journeys. 
-
-How should a company spend his precious equi y resource? We hope his da a can help founding eams and heir inves ors as hey consider his ques ion a every s age of he ven ure-backed journey.
-
-
-Repor highligh s
-
-
-
-
-
-Solo founders are s epping up
-: The percen age of all s ar ups incorpora ed on Car a ha are led by a solo founder has more han doubled over he pas decade, reaching 35% in 2024. Over his same span, s ar ups wi h hree, four, and five founders have become less prevalen . 
-
-
-
-
-Solo founders are less likely o raise VC funding
-: Compared o larger founding eams, solo founders are less successful in raising ven ure capi al. While solo founders comprised 35% of all companies incorpora ed in 2024, hey accoun ed for jus 17% of all companies launched in 2024 ha also closed a VC round before he end of he year. 
-
-
-
-
-Equal equi y spli s are becoming more common
-: While mos founding eams choose o divide equi y among hemselves on an unequal basis, a growing number of co-founders are op ing for an even spli . In 2024, 45.9% of wo-person founder eams divided up heir equi y equally, compared o 31.5% back in 2015. 
-
-
-
-
-Founder ownership declines mos a early s ages
-: Af er raising a seed round, he median founding eam collec ively owns 56.2% of heir s ar up’s equi y. A Series A, ha figure falls o 36.1%, and a Series B, i ’s 23%. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Au hors
-
-
-
-
-
-
-
-
-
-Pe er Walker
-
-
-Pe er Walker runs he Insigh s eam a Car a, focused on discovering key da a and narra ives across he priva e capi al ecosys em. In a former life, he was a marke ing execu ive for a media analy ics s ar up and led he da a visualiza ion eam a he Covid Tracking Projec .
-
-
-
-
-
-
-
-
-
-
-
+Founder Ownership Report 2025
+Jump to
+Executive summary
+Report highlights
+Unlock full report
+Founder Ownership Report 2025
+Jump to
+Executive summary
+Report highlights
+Executive summary
+Every startup begins with an idea. And that idea begins with the founding team.
+In some cases, that founding team is one individual—a solo entrepreneur with an appetite to do it all. In other cases, the team includes multiple co-founders who hope to use their complementary skills to conquer a market.
+In the beginning, the founding team typically owns all of the startup’s equity. But this state of affairs rarely lasts for long. From the outset, deciding how to divide equity among co-founders, investors, employees, and other stakeholders is a strategic choice—and it remains critical as a company continues to grow.
+This report uses anonymized data from more than 45,000 startups incorporated from 2015 through 2024 to shed new light on how founder ownership works across the U.S. venture ecosystem, digging into first-of-its-kind data on the composition of founding teams, how founding teams divide their initial pool of equity, and how equity ownership evolves as startups move through their fundraising journeys.
+How should a company spend this precious equity resource? We hope this data can help founding teams and their investors as they consider this question at every stage of the venture-backed journey.
+Report highlights
+Solo founders are stepping up
+: The percentage of all startups incorporated on Carta that are led by a solo founder has more than doubled over the past decade, reaching 35% in 2024. Over this same span, startups with three, four, and five founders have become less prevalent.
+Solo founders are less likely to raise VC funding
+: Compared to larger founding teams, solo founders are less successful in raising venture capital. While solo founders comprised 35% of all companies incorporated in 2024, they accounted for just 17% of all companies launched in 2024 that also closed a VC round before the end of the year.
+Equal equity splits are becoming more common
+: While most founding teams choose to divide equity among themselves on an unequal basis, a growing number of co-founders are opting for an even split. In 2024, 45.9% of two-person founder teams divided up their equity equally, compared to 31.5% back in 2015.
+Founder ownership declines most at early stages
+: After raising a seed round, the median founding team collectively owns 56.2% of their startup’s equity. At Series A, that figure falls to 36.1%, and at Series B, it’s 23%.
+Authors
+Peter Walker
+Peter Walker runs the Insights team at Carta, focused on discovering key data and narratives across the private capital ecosystem. In a former life, he was a marketing executive for a media analytics startup and led the data visualization team at the Covid Tracking Project.
 Kevin Dowd
-
-
-Kevin Dowd is a senior wri er covering he priva e marke s. Prior o joining Car a, he repor ed on ven ure capi al and priva e equi y a Forbes, where he wro e he Deal Flow newsle er, and a Pi chBook, where he wro e The Weekend Pi ch.
-
-
-
-
-
-Ca egories
-
-
-
-Equi y
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Da a Minu e Newsle er
-
-
-Weekly da a insigh s
-
-One compelling char per week from across Car a's 50,000+ s ar ups and VC funds.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Rela ed ar icles
-
-
-
-
-
+Kevin Dowd is a senior writer covering the private markets. Prior to joining Carta, he reported on venture capital and private equity at Forbes, where he wrote the Deal Flow newsletter, and at PitchBook, where he wrote The Weekend Pitch.
+Categories
+Equity
+Data Minute Newsletter
+Weekly data insights
+One compelling chart per week from across Carta's 50,000+ startups and VC funds.
+Related articles
 View more
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Oc 29, 2026
-
-
-
-
-Founder Ownership Repor 2026: APAC & MEA
-
-
-
-
-Equi y
-
-
-
-
-
-
-
-
-
-
-
-
+Oct 29, 2026
+Founder Ownership Report 2026: APAC & MEA
+Equity
 Dec 09, 2026
-
-
-
-
 VC Fund Performance: Q3 2026
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Dec 03, 2026
-
-
-
-
-Fund Economics Repor 2026
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Fund Economics Report 2026
 Nov 19, 2026
-
-
-
-
-AI Adop ion in he Priva e Capi al Tech S ack
-
-
-
-
-Fund managemen 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-DISCLOSURE: This communica ion is on behalf of eShares, Inc. dba Car a, Inc. ("Car a"). This communica ion is for informa ional purposes only, and con ains general informa ion only. Car a is no , by means of his communica ion, rendering accoun ing, business, financial, inves men , legal, ax, or o her professional advice or services. This publica ion is no a subs i u e for such professional advice or services nor should i be used as a basis for any decision or ac ion ha may affec your business or in eres s. Before making any decision or aking any ac ion ha may affec your business or in eres s, you should consul a qualified professional advisor. This communica ion is no in ended as a recommenda ion, offer or solici a ion for he purchase or sale of any securi y. Car a does no assume any liabili y for reliance on he informa ion provided herein. © 2026 Car a. All righ s reserved. Reproduc ion prohibi ed.
-
-
-
-
-
-{"coun ry":"us","lang":"en","slug":["founder-ownership"]}
-
-
-
-
-
-
-
-
-
-
-
-Car a For
-
-
-
-
-
-
-
-
-
-
-Car a For
-
-
-
-
-
-Priva e Equi y
-
-
-
-Ven ure Capi al
-
-
-
-Priva e Corpora ions
-
-
-
+AI Adoption in the Private Capital Tech Stack
+Fund management
+DISCLOSURE: This communication is on behalf of eShares, Inc. dba Carta, Inc. ("Carta"). This communication is for informational purposes only, and contains general information only. Carta is not, by means of this communication, rendering accounting, business, financial, investment, legal, tax, or other professional advice or services. This publication is not a substitute for such professional advice or services nor should it be used as a basis for any decision or action that may affect your business or interests. Before making any decision or taking any action that may affect your business or interests, you should consult a qualified professional advisor. This communication is not intended as a recommendation, offer or solicitation for the purchase or sale of any security. Carta does not assume any liability for reliance on the information provided herein. © 2026 Carta. All rights reserved. Reproduction prohibited.
+Carta For
+Carta For
+Private Equity
+Venture Capital
+Private Corporations
 LLCs
-
-
-
-Priva e Credi 
-
-
-
+Private Credit
 Fund of Funds
-
-
-
-
-
-
-
-
-
-
-Produc s
-
-
-
-
-
-
-
-
-
-
-Produc s
-
-
-
-
-
-Car a Equi y Sui e
-
-
-
-Cap Table Managemen 
-
-
-
-409A Valua ions
-
-
-
+Products
+Products
+Carta Equity Suite
+Cap Table Management
+409A Valuations
 SAFE Financings
-
-
-
-Financial Repor ing
-
-
-
-Equi y Advisory
-
-
-
-To al Compensa ion
-
-
-
-Liquidi y
-
-
-
-QSBS A es a ion
-
-
-
-
-
-Car a Fund ERP
-
-
-
-Fund Adminis ra ion
-
-
-
+Financial Reporting
+Equity Advisory
+Total Compensation
+Liquidity
+QSBS Attestation
+Carta Fund ERP
+Fund Administration
 Deal CRM
-
-
-
 Fund Tax
-
-
-
 SPVs
-
-
-
-Fund Forecas ing
-
-
-
-Por folio Valua ions
-
-
-
-Loan Opera ions
-
-
-
-LP Por folio Analy ics
-
-
-
-
-
-Car a Law
-
-
-
+Fund Forecasting
+Portfolio Valuations
+Loan Operations
+LP Portfolio Analytics
+Carta Law
 Compliance
-
-
-
-Con rac s
-
-
-
+Contracts
 Fund Services
-
-
-
-Ven ure Financing
-
-
-
-
-
-
-
-
-
-
-
-
+Venture Financing
 Company
-
-
-
-
-
-
-
-
-
-
 Company
-
-
-
-
-
-Abou Us
-
-
-
-Execu ive Team
-
-
-
+About Us
+Executive Team
 Careers
-
-
-
 Press
-
-
-
-Suppor 
-
-
-
-
-
-
-
-
-
-
+Support
 Resources
-
-
-
-
-
-
-
-
-
-
 Resources
-
-
-
-
-
-Da a Desk
-
-
-
+Data Desk
 Blog
-
-
-
 Policy Desk
-
-
-
-Produc Hub
-
-
-
-Vir ual Even s
-
-
-
-Case S udies
-
-
-
-
-
-
-
-
-
-
-Educa ion
-
-
-
-
-
-
-
-
-
-
-Educa ion
-
-
-
-
-
-Car a Classroom
-
-
-
-Equi y Managemen Guide
-
-
-
+Product Hub
+Virtual Events
+Case Studies
+Education
+Education
+Carta Classroom
+Equity Management Guide
 Cap Table Guide
-
-
-
-409A Valua ion Guide
-
-
-
+409A Valuation Guide
 QSBS Guide
-
-
-
-Fund Managemen Guide
-
-
-
-Fund Adminis ra ion Guide
-
-
-
-Priva e Equi y Guide
-
-
-
-Ven ure Capi al Guide
-
-
-
+Fund Management Guide
+Fund Administration Guide
+Private Equity Guide
+Venture Capital Guide
 See more >
-
-
-
-
-
-
-
-
-
-
 Compare
-
-
-
-
-
-
-
-
-
-
 Compare
-
-
-
-
-
-Bes Cap Table Sof ware
-
-
-
-Bes Ven ure Capi al Fund Adminis ra ion Sof ware
-
-
-
-Bes Priva e Equi y Fund Adminis ra ion Sof ware
-
-
-
-Bes Priva e Equi y CRM
-
-
-
-Car a vs. Pulley
-
-
-
-Car a vs. AngelLis 
-
-
-
-Car a vs. Shareworks
-
-
-
-Car a vs. Pave
-
-
-
-Car a vs. Aduro
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-© 
+Best Cap Table Software
+Best Venture Capital Fund Administration Software
+Best Private Equity Fund Administration Software
+Best Private Equity CRM
+Carta vs. Pulley
+Carta vs. AngelList
+Carta vs. Shareworks
+Carta vs. Pave
+Carta vs. Aduro
 2026
- eShares, Inc. dba Car a, Inc.
-
-
-
+eShares, Inc. dba Carta, Inc.
 Legal
-
 Privacy
-
-Securi y & Trus 
-
-
-
-
-
-
-
-Uni ed S a es / Americas
-
-
-
-
-
-
-
-
-
-
-
-Uni ed S a es / Americas
-
-
-
-
-
-Uni ed Kingdom / Europe
-
-
-
-
-
-Asia Pacific / Middle Eas / Africa
-
-
-
-
-
-
-
-
-
-
-
-[{"a ribu es":{}," ex ":"(func ion(w,l){w[l]=w[l]||[];w[l].push({'g m.s ar ':new Da e().ge Time(),even :'g m.js'});})(window,'da aLayer');"},{"a ribu es":{"src":"h ps://www.google agmanager.com/g m.js?id=GTM-TBVBP67"}},{"a ribu es":{"src":"h ps://ob.heal hroundprince.com/i/42c6d20ba3b16fa05b1958b032657267.js","da a-ch":"cheq4ppc","da a-jsonp":"onCheqResponse"}},{"a ribu es":{"id":"munchkin-ini "}," ex ":"\n(func ion () {\nif (window.Munchkin) re urn;\nvar s = documen .crea eElemen ( "scrip ");\ns. ype = " ex /javascrip ";\ns.async = rue;\ns.src = "//munchkin.marke o.ne /munchkin.js ";\ns.onload = func ion () {\nif (window.Munchkin) window.Munchkin.ini ( "214-BTD-103 ");\n};\ndocumen .head.appendChild(s);\n})();\n"},{"a ribu es":{"src":"h ps://cookie-cdn.cookiepro.com/scrip empla es/o SDKS ub.js"," ype":" ex /javascrip ","charse ":"UTF-8","da a-language":"en","da a-domain-scrip ":"9756c2a5-6479-40f6-b2d4-5441e6c76113"}},{"a ribu es":{"id":"op anon-wrapper"}," ex ":"\nfunc ion Op anonWrapper() {\n// Fire even ha OneTrus is ready, for use in es ing\ncons oneTrus LoadedEven = new Cus omEven ( "one rus loaded ");\nwindow.dispa chEven (oneTrus LoadedEven );\n"}]
-
-(func ion(){ ry{var e= ypeof globalThis
-{for(le {a ribu es:n, ex :r}of e){le e= .crea eElemen (`scrip `);for(le [ ,r]of Objec .en ries(n))e.se A ribu e( ,r);r&&(e. ex Con en =r), .body.appendChild(e)}},n=documen .ge Elemen ById(e);n?. ex Con en && (JSON.parse(n. ex Con en ),documen );
-
-
-
-
-
-(func ion(){func ion c(){var b=a.con en Documen ||(a.con en Window&&a.con en Window.documen );if(b){var d=b.crea eElemen ('scrip ');d.innerHTML="window.__CF$cv$params={r:'a6a911d149e45c80', :'MTc5NzM3NTY4MA=='};var l=window.paren .loca ion,o; ry{o=new URL(l.origin).origin}ca ch(e){ ry{o=new URL(new URL(l.href).origin).origin}ca ch(e){o=''}}var u='/cdn-cgi/challenge-pla form/scrip s/jsd/main.js?ray=a6a911d149e45c80',a=documen .crea eElemen ('scrip ');a.src=o?new URL(u,o).href:u;documen .ge Elemen sByTagName('head')[0].appendChild(a);";b.ge Elemen sByTagName('head')[0].appendChild(d)}}if(documen .body){var a=documen .crea eElemen ('iframe');a.heigh =1;a.wid h=1;a.s yle.posi ion='absolu e';a.s yle. op=0;a.s yle.lef =0;a.s yle.border='none';a.s yle.visibili y='hidden';documen .body.appendChild(a);if('loading'!==documen .readyS a e)c();else if(window.addEven Lis ener)documen .addEven Lis ener('DOMCon en Loaded',c);else{var e=documen .onreadys a echange||func ion(){};documen .onreadys a echange=func ion(b){e(b);'loading'!==documen .readyS a e&&(documen .onreadys a echange=e,c())}}}})();
+Security & Trust
+United States / Americas
+United States / Americas
+United Kingdom / Europe
+Asia Pacific / Middle East / Africa

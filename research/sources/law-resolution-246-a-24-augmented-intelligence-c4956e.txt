@@ -52,7 +52,9 @@ and Drug Administration. 36
 known risks. These risks should be recognized, and legal and ethical responsibility for the 38 
 use and output of these products must be assumed by, including but not limited to, 39 
 developers, distributors, and users with each entity owning responsibility for its respective 40 
-DRAFT\n\nResolution: 246 (A-24) 
+DRAFT
+
+Resolution: 246 (A-24) 
 Page 2 of 6 
  
  
@@ -108,7 +110,9 @@ Containing costs, promoting high-quality care for all patients, and sustaining p
 are important goals. Models for financing and organizing the delivery of health care services often aim to 
 promote patient safety and to improve quality and efficiency. However, they can also pose ethical 
 challenges for physicians that could undermine the trust essential to patient-physician relationships.  
-DRAFT\n\nResolution: 246 (A-24) 
+DRAFT
+
+Resolution: 246 (A-24) 
 Page 3 of 6 
  
  
@@ -166,7 +170,9 @@ effectiveness of AI instruction in medical education on learning and clinical ou
 programs to be deliberative in the determination of when AI-assisted technologies should be taught, 
 including consideration of established evidence-based treatments, and including consideration regarding 
 what other curricula may need to be eliminated in order to accommodate new training modules; (5) 
-DRAFT\n\nResolution: 246 (A-24) 
+DRAFT
+
+Resolution: 246 (A-24) 
 Page 4 of 6 
  
  
@@ -227,7 +233,9 @@ designed for small physician practices and patients and not limited to large pra
 Government-conferred exclusivities and intellectual property laws are meant to foster innovation, but 
 constitute interventions into the free market, and therefore, should be appropriately balanced with the 
 need for competition, access, and affordability. 
-DRAFT\n\nResolution: 246 (A-24) 
+DRAFT
+
+Resolution: 246 (A-24) 
 Page 5 of 6 
  
  
@@ -290,7 +298,9 @@ AI.
 5. Explore the legal implications of health care AI, such as issues of liability or intellectual property, and 
 advocate for appropriate professional and governmental oversight for safe, effective, and equitable 
 use of and access to health care AI. [BOT Rep. 41, A-18] 
-DRAFT\n\nResolution: 246 (A-24) 
+DRAFT
+
+Resolution: 246 (A-24) 
 Page 6 of 6 
  
  

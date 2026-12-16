@@ -1,0 +1,222 @@
+# Citation index — every title the book may print
+
+Copy the title exactly from this list into the first argument of \sref{title}{display}.
+The display argument is what the reader sees, e.g. \sref{Time Horizon 1.1}{METR, 2026}.
+A source not on this list may not be cited.
+
+## agents
+- 2025 AI Index Report
+- Agentforce Metrics: Real Impact & Results
+- Agentic Misalignment: How LLMs Could Be Insider Threats
+- AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure
+- Annual Report on Form 20-F for the fiscal year ended December 31, 2025
+- Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents
+- Building effective agents
+- Clarifying limitations of time horizon
+- Claude API pricing
+- GAIA: a benchmark for General AI Assistants
+- How we built our multi-agent research system
+- Introducing a new open protocol called Agent2Agent (A2A)
+- Introducing SWE-bench Verified
+- Klarna AI assistant handles two-thirds of customer service chats in its first month
+- Linux Foundation Launches the Agent2Agent Protocol Project...
+- Lost in the Middle: How Language Models Use Long Contexts
+- Measuring AI Ability to Complete Long Software Tasks
+- Model Context Protocol
+- NoLiMa: Long-Context Evaluation Beyond Literal Matching
+- Pricing
+- Salesforce Delivers Record Third Quarter Fiscal 2027 Results
+- SWE-bench Verified
+- Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces
+- The 2026 AI Index Report
+- The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs
+- The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason
+- TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+- Time Horizon 1.1
+- WebArena: A Realistic Web Environment for Building Autonomous Agents
+- Why Do Multi-Agent LLM Systems Fail?
+
+## firm
+- 2024 Nonemployer Statistics, table NS00NONEMP (All Sectors: Nonemployer Statistics by Legal Form of Organization and Receipts Size Class for
+- 26 CFR 301.7701-3, Classification of certain business entities
+- Business demography by size class and NACE Rev. 2 activity (dataset bd size)
+- Business population estimates for the UK and regions 2025: statistical release
+- Chapter 117, Notaries Public, section 117.05(4) (Use of notary commission; duties)
+- Code de commerce, Article L227-1 and Article L223-1
+- Commercial Code (AS), sections 135 and 136 (Part VI, Private Limited Company)
+- Companies Act 2006, section 7 (Method of forming company)
+- Companies House fees
+- Directive 2009/102/EC of 11 September 2009 on corporate law codification
+- Enterprise statistics by size class and NACE Rev. 2 activity (from 2021 onwards), dataset sbs sc ovw
+- Founder Ownership Report 2025
+- Gesetz betreffend die Gesellschaften mit beschrankter Haftung (GmbHG), consolidated text
+- Instructions for Form 5472, Information Return of a 25% Foreign-Owned U.S. Corporation or a Foreign-Owned U.S. Disregarded Entity
+- Solo founding is at an all-time high: Top performers have these traits in common
+- Taxation of non-resident's Estonian income
+- The Gentle Singularity
+- Twelfth Council Company Law Directive 89/667/EEC of 21 December 1989 on single-member private limited-liability companies
+- Wyoming Limited Liability Company Act, W.S. 17-29-104 (Nature, purpose and duration of limited liability company), 17-29-102 (Definitions),
+- Wyoming Secretary of State Business Division Filing Fee Schedule, 'Effective July 1st, 2026', 'Revised: June 2026
+
+## law
+- 17 U.S.C. § 106A, "Rights of certain authors to attribution and integrity
+- 17 U.S.C. §§ 101, 201(b), 204(a)
+- AI Fact Sheet 2026 — Artificial Intelligence Risk Management
+- AICPA Releases Guidance to Help Auditors Address the Use of AI in Financial Reporting and Auditing
+- Artificial Intelligence (AI) in the Securities Industry — Key Challenges and Regulatory Considerations
+- Bartz v. Anthropic PBC, Case No. 3:24-cv-05417-AMO, Document 680 (Order Granting Final Approval of Class Action Settlement … and Judgment)
+- Bartz v. Anthropic PBC, No. 3:24-cv-05417-WHA, Document 231 (Order on Fair Use)
+- Colorado SB 25B-004 ("Increase Transparency for Algorithmic Systems")
+- Colorado SB 26-189
+- Colorado Senate Bill 24-205 ("Consumer Protections for Artificial Intelligence")
+- Copyright and Artificial Intelligence, Part 2: Copyrightability — A Report of the Register of Copyrights
+- Copyright, Designs and Patents Act 1988, s. 9(3) and s. 12(7)
+- Copyright, Designs and Patents Act 1988, ss. 79, 81, 87
+- Ethics, accountancy, and AI-powered tools
+- FCC 24-17, Declaratory Ruling (WC Docket No. 02-278), "AI-Generated Voices and the Telephone Consumer Protection Act
+- Formal Opinion 512, "Generative Artificial Intelligence Tools
+- FTC press release, "FTC Finalizes Order with DoNotPay That Prohibits Deceptive 'AI Lawyer' Claims, Imposes Monetary Relief and Requires Busi
+- In re OpenAI, Inc., Copyright Infringement Litigation, MDL No. 3143, Document 85 (Transfer Order)
+- In the Matter of Delphia (USA) Inc., Advisers Act Release No. 6573, File No. 3-21894 (Order Instituting Administrative and Cease-and-Desist
+- In the Matter of DoNotPay, Inc., Decision and Order
+- Kadrey v. Meta Platforms, Inc., No. 3:23-cv-03417-VC, Document 598 (Order Denying the Plaintiffs' Motion for Partial Summary Judgment and Gr
+- LMA press release, "AI adoption more than doubles across the Lloyd's market in 12 months, with 93% of survey respondents building governance
+- LMA Survey on AI Risk Management
+- Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023), No. 1:22-cv-01461-PKC, Document 54 (Opinion and Order on Sanctions)
+- Moffatt v. Air Canada, 2024 BCCRT 149
+- Regulation (EU) 2024/1689 (Artificial Intelligence Act), Arts. 3(4), 4, 26, 50, 53, 113, as amended by Regulation (EU) 2026/1744 of 8 July 2
+- Regulatory Notice 23-16, "Artificial Intelligence (AI) in the Securities Industry
+- Report on Copyright and Artificial Intelligence
+- Resolution 246 (A-24), "Augmented Intelligence in Health Care
+- Terms of Use
+- Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)
+- The New York Times Company v. Microsoft Corporation et al, Nos. 23-cv-11195 (SHS), 24-cv-3285 (SHS), 24-cv-4872 (SHS)
+- Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc., No. 1:20-cv-00613-SB, Document 770
+- Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc., No. 25-2153, Document 214
+
+## mechanics
+- A-MEM: Agentic Memory for LLM Agents
+- AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+- Agentless: Demystifying LLM-based Software Engineering Agents
+- AI Agents That Matter
+- Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems
+- Best practices for Claude Code
+- Claude Code sandboxing (Bash sandboxing overview)
+- Effective context engineering for AI agents
+- GitHub Spec Kit (README, repository github/spec-kit)
+- Implementing tool use
+- Introducing Structured Outputs in the API
+- Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+- Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory
+- MemGPT: Towards LLMs as Operating Systems
+- Model Spec (version 2026-10-29)
+- Niklas Müller, Jingxuan He, Martin Vechev
+- Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection
+- Reflexion: Language Agents with Verbal Reinforcement Learning
+- Regulation (EU) 2024/1689 (Artificial Intelligence Act)
+- RULER: What's the Real Context Size of Your Long-Context Language Models?
+- SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents
+- SWEPatchTest: Evaluating Software Tests Beyond Reproduction
+- TestGenEval: A Real World Unit Test Generation and Test Completion Benchmark
+- The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity
+- The Limits of Inference Scaling Through Resampling
+- Tool use with Claude
+- Towards a Science of Scaling Agent Systems
+- When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs
+- Writing effective tools for agents - with agents
+
+## sectors
+- 2026 Legal Trends Report
+- 2026 U.S. Houzz State of AI in Construction & Design
+- AI Adoption by UK Journalists and their Newsrooms: Surveying Applications, Approaches, and Attitudes (report series: AI and the Future of Ne
+- AI adoption in solo and small law firms: lawyers' AI attitudes, access and literacy as determinants of the willingness to use, learn, and pa
+- Algorithmic Writing Assistance on Jobseekers Resumes Increases Hires
+- Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations, Draft Guidance for
+- AS 1000, General Responsibilities of the Auditor in Conducting an Audit
+- Creative destruction: Human-AI competition in an experimental market
+- EEOC, Select Issues: Assessing Adverse Impact in Software, Algorithms, and Artificial Intelligence Used in Employment Selection Procedures U
+- Ethical Guidance for AI in the Professional Practice of Health Service Psychologists
+- Formal Opinion 512, Generative Artificial Intelligence Tools
+- FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices (press release) and FTC Surv
+- Generative AI without guardrails can harm learning: Evidence from high school mathematics
+- Large Firms With at Least 20 Employees Biggest AI Users (analysis of the US Census Bureau Business Trends and Outlook Survey, data collected
+- Lawyering in the Age of Artificial Intelligence
+- Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+- Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Prod
+- Randomized Trial of a Generative AI Chatbot for Mental Health Treatment
+- State contractor licensing. The qualifying party in a licensed contracting business is a licensed human who is responsible for the work, and
+- The State of AI in Accounting & Bookkeeping 2026
+- Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise
+- Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout
+
+## stack
+- Agent Development Kit
+- API credits for ChatGPT subscribers
+- API keys and service accounts
+- Apple Mac Studio product page
+- Authorization
+- Billing info
+- CrewAI installation (v1.15.52)
+- Download Ollama
+- Gemini Developer API pricing
+- Gemini models
+- Get started
+- GPT-6 Luna
+- GPT-6.3 Astra
+- GPU Cloud Pricing
+- LangGraph overview
+- Models overview
+- NVIDIA DGX Spark product page
+- OpenAI Agents SDK
+- openai/gpt-oss-120b model card
+- Pricing
+- Pricing for AWS Secrets Manager
+- Pricing for Cloud and Vector Database Solutions
+- Production best practices
+- Pydantic AI overview
+- PyPI JSON API for each package
+- Rate limits
+- Security Best Practices
+- Specification
+- The MCP Registry
+- Vault product documentation
+- What is the Model Context Protocol (MCP)?
+- What's new in Gemini 4 Argon
+
+## strategy
+- 2024 Nonemployer Statistics Data User Guide
+- 26 CFR 301.7701-3, Classification of certain business entities
+- Annual Report and Tax Instructions
+- Become a sole trader: What a sole trader is
+- Business demography by size class and other typologies (Eurostat dataset bd size), EU27 2020, reference year 2023
+- Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence
+- Center for Economic Studies Research Report: 2024, chapter "Improving Measurement of Nonemployer Businesses: Integrating the Job and Busines
+- Companies Act 2006, section 477 (Small companies: conditions for exemption from audit)
+- GPTs are GPTs: An Early Look at the Productivity Effects of Generative Artificial Intelligence (arXiv:2303.10130)
+- Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+- Publication 583, What New Business Owners Need To Know
+- Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14 (Human oversight)
+- Shifting Work Patterns with Generative AI (arXiv:2504.11436)
+- Structural business statistics overview (Statistics Explained)
+- The Anthropic Economic Index
+- The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)
+
+## work
+- Anthropic Economic Index data release: December 2026
+- Anthropic Economic Index: September 2025 report
+- Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence
+- Driving Sustained Structural Cost Advantage with Applied AI
+- Experimental evidence on the productivity effects of generative artificial intelligence
+- Gen-AI: Artificial Intelligence and the Future of Work
+- Generative AI and jobs: A global analysis of potential effects on job quantity and quality
+- Generative AI and Jobs: A Refined Global Index of Occupational Exposure
+- Generative AI at Work
+- Klarna Group plc Annual Report 2025", filed with the SEC as Form 6-K exhibit 99.3 on 27 May 2026
+- Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+- Now decides next: Generating a new future -- Deloitte's State of Generative AI in the Enterprise, Quarter four report
+- The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork
+- The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers
+- The GenAI Divide: State of AI in Business 2025
+- The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market
+- The simple macroeconomics of AI
+- The state of AI in 2026: On the road to ROI

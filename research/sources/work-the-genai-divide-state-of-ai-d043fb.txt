@@ -16,7 +16,9 @@ Chris Pease
 Ramesh Raskar 
 Pradyumna Chari 
 July 2025 
-\n\npg. 2 
+
+
+pg. 2 
  
  
  
@@ -47,7 +49,9 @@ reviewers and do not reflect the positions of any affiliated employers.
  Confidentiality Note: All company-specific data and quotes have been 
 anonymized to maintain compliance with corporate disclosure policies and 
 confidentiality agreements, ensure neutrality, and prevent any perception of 
-commercial advancement or opinion. \n\npg. 3 
+commercial advancement or opinion. 
+
+pg. 3 
  
 1 CONTENTS 
 1. Executive Summary 
@@ -83,7 +87,9 @@ The core barrier to scaling is not infrastructure, regulation, or talent. It is 
 GenAI systems do not retain feedback, adapt to context, or improve over time. 
 A small group of vendors and buyers are achieving faster progress by addressing these 
 limitations directly. Buyers who succeed demand process-specific customization and 
-evaluate tools based on business outcomes rather than software benchmarks. They expect \n\npg. 4 
+evaluate tools based on business outcomes rather than software benchmarks. They expect 
+
+pg. 4 
  
 systems that integrate with existing processes and improve over time. Vendors meeting 
 these expectations are securing multi-million-dollar deployments within months. 
@@ -121,7 +127,9 @@ Index. Each industry was scored from 0 to 5 based on five observable indicators.
 scores represent normalized averages across five dimensions, triangulated from public 
 indicators and interview-derived assessments. Alternative weighting schemes were tested 
 to confirm consistency of industry rankings: 
-1. Market share volatility among top incumbents (2022 to 2025) \n\npg. 5 
+1. Market share volatility among top incumbents (2022 to 2025) 
+
+pg. 5 
  
 2. Revenue growth of AI-native firms founded after 2020 
 3. Emergence of new AI-driven business models 
@@ -156,7 +164,9 @@ Healthcare & Pharma
 Consumer & Retail
 Financial Services
 Advanced Industries
-Energy & Materials\n\npg. 6 
+Energy & Materials
+
+pg. 6 
  
 Sensitivity Analysis: We tested alternative weightings for the five disruption indicators. 
 Technology and Media & Telecom maintained top rankings across all reasonable weighting 
@@ -191,7 +201,9 @@ the GenAI divide
 60%
 20% 5%
 Investigated Piloted Successfully Implemented
-General-Purpose LLMs Embedded or Task-Specific GenAI\n\npg. 7 
+General-Purpose LLMs Embedded or Task-Specific GenAI
+
+pg. 7 
  
 Research Note: We define successfully implemented for task-specific GenAI tools as ones 
 users or executives have remarked as causing a marked and sustained productivity and/or 
@@ -229,7 +241,9 @@ levels over the next 3-5 years.
 transformation is rare. Only 5% of enterprises have AI tools integrated in 
 workflows at scale and 7 of 9 sectors show no real structural change. 
 3. Enterprises are slow in adopting new tech → Enterprises are extremely eager 
-to adopt AI and 90% have seriously explored buying an AI solution. \n\npg. 8 
+to adopt AI and 90% have seriously explored buying an AI solution. 
+
+pg. 8 
  
 4. The biggest thing holding back AI is model quality, legal, data, risk → What's 
 really holding it back is that most AI tools don't learn and don’t integrate 
@@ -263,7 +277,9 @@ Forward-thinking organizations are beginning to bridge this gap by learning from
 usage and analyzing which personal tools deliver value before procuring enterprise 
 alternatives. 
 Employees who use LLMs regularly, 90%
-Companies who have purchased LLM subscription, 40%\n\npg. 9 
+Companies who have purchased LLM subscription, 40%
+
+pg. 9 
  
 3.4 INVESTMENT PATTERNS REFLECT THE DIVIDE 
 Takeaway: Investment allocation reveals the GenAI Divide in action, 50% of GenAI budgets 
@@ -314,7 +330,9 @@ automati
 on
 Sales & Marketing Operations
 Customer Service Finance & 
-Procurement\n\npg. 10 
+Procurement
+
+pg. 10 
  
 Research Notes: While the general functional allocation of GenAI investment (e.g., ~50% to 
 Sales & Marketing) was relatively consistent across executive interviews, the sub-category and 
@@ -353,7 +371,9 @@ The primary factor keeping organizations on the wrong side of the GenAI Divide i
 learning gap, tools that don't learn, integrate poorly, or match workflows. Users prefer 
 ChatGPT for simple tasks, but abandon it for mission-critical work due to its lack of memory. 
 What's missing is systems that adapt, remember, and evolve, capabilities that define the 
-difference between the two sides of the divide. \n\npg. 11 
+difference between the two sides of the divide. 
+
+pg. 11 
  
 4.1 THE BARRIERS KEEPING ORGANIZATIONS TRAPPED 
 Takeaway: The top barriers reflect the fundamental learning gap that defines the GenAI 
@@ -387,7 +407,9 @@ Model output quality concerns
 Poor user experience
 Lack of executive sponsorship
 Challenging change management
-0 1 2 3 4 5 6 7 8 9 10\n\npg. 12 
+0 1 2 3 4 5 6 7 8 9 10
+
+pg. 12 
  
 4.2 WHY GENERIC TOOLS WIN, AND LOSE 
 Takeaway: The GenAI Divide manifests in user preferences: ChatGPT beats enterprise tools 
@@ -420,7 +442,9 @@ Exhibit: Barriers to core workflow integration
 "The answers are better"
 "Already familiar with the interface"
 "Trust it more"
-0% 10% 20% 30% 40% 50% 60% 70% 80% 90%\n\npg. 13 
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90%
+
+pg. 13 
  
  
 The same lawyer who favored ChatGPT for initial drafts drew a clear line at sensitive 
@@ -454,7 +478,9 @@ capability, the exact characteristics that separate the two sides of the GenAI D
 Quick tasks (emails, summaries, basic analysis)
 Complex projects (multi-week work, client
 management)
-AI Preferred Human Preferred\n\npg. 14 
+AI Preferred Human Preferred
+
+pg. 14 
  
 Agentic AI, the class of systems that embeds persistent memory and iterative learning by 
 design, directly addresses the learning gap that defines the GenAI Divide. Unlike current 
@@ -489,7 +515,9 @@ aggressively solving for learning, memory, and workflow adaptation, while those 
 either building generic tools or trying to develop capabilities internally. 
 Winning startups build systems that learn from feedback (66% of executives want this), 
 retain context (63% demand this), and customize deeply to specific workflows. They start at 
-workflow edges with significant customization, then scale into core processes. \n\npg. 15 
+workflow edges with significant customization, then scale into core processes. 
+
+pg. 15 
  
 5.1 WHAT ENTERPRISES ACTUALLY WANT: THE BRIDGE ACROSS THE DIVIDE 
 The most successful vendors understand that crossing the GenAI Divide requires building 
@@ -532,7 +560,9 @@ Minimal disruption to current tools
 Clear data boundaries
 The ability to improve over time
 Flexibility when things change
-0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%\n\npg. 16 
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+
+pg. 16 
  
 Flexibility when things 
 change 
@@ -573,7 +603,9 @@ support, or optimization based on proprietary heuristics. These tools frequently
 friction due to deep enterprise specificity. 
 Some startups have excelled by dominating small but critical workflows, especially in sales 
 and marketing, and then expanding. Top-quartile GenAI startups are reaching $1.2M in 
-annualized revenue within 6–12 months of launch. \n\npg. 17 
+annualized revenue within 6–12 months of launch. 
+
+pg. 17 
  
  
 Narrow Scope Broad Scope 
@@ -608,7 +640,9 @@ Industry publications or
 webinars, 6%
 Cold Inbound Other
 Vendor Relationships Peer Networks
-Events & Media Internal Processes\n\npg. 18 
+Events & Media Internal Processes
+
+pg. 18 
  
 5.3 THE NARROWING WINDOW TO CROSS THE DIVIDE 
 Takeaway: The window for crossing the GenAI Divide is rapidly closing. Enterprises are 
@@ -647,7 +681,9 @@ adoption from the front lines, and hold vendors accountable to business metrics.
 successful buyers understand that crossing the divide requires partnership, not just 
 purchase. 
 Across our interviews, one insight was clear: the most effective AI-buying organizations no 
-longer wait for perfect use cases or central approval. Instead, they drive adoption through \n\npg. 19 
+longer wait for perfect use cases or central approval. Instead, they drive adoption through 
+
+pg. 19 
  
 distributed experimentation, vendor partnerships, and clear accountability. These buyers 
 are not just more eager, they are more strategically adaptive. 
@@ -691,7 +727,9 @@ than those building internally. The correlation between external partnerships an
 not necessarily prove causation. 
 Strategic partnerships achieved a significantly higher share of successful deployments than 
 internal development efforts. While we observed far more BUILD initiatives than BUY 
-initiatives in our sample, with many more organizations exploring internal development, the \n\npg. 20 
+initiatives in our sample, with many more organizations exploring internal development, the 
+
+pg. 20 
  
 success rates favored external partnerships. Though we lack precise data on total initiative 
 volumes, the pattern suggests that internal development efforts have substantially lower 
@@ -730,7 +768,9 @@ with executives), some of the most dramatic cost savings we documented came from
 office automation. While front-office gains are visible and board-friendly, the back-office 
 deployments often delivered faster payback periods and clearer cost reductions. 
 Best-in-class organizations are generating measurable value across both areas: 
-Front-office wins: \n\npg. 21 
+Front-office wins: 
+
+pg. 21 
  
 • Lead qualification speed: 40% faster 
 • Customer retention: 10% improvement through AI-powered follow-ups and 
@@ -769,7 +809,9 @@ admitted that they currently do not have the systems in place to accurately pred
 where it could happen. Healthcare executives, for example, express no expectation of 
 reducing physician or clinical staff hiring. 
 Conversely, in Technology and Media sectors where GenAI has demonstrated measurable 
-impact, >80% of executives anticipate reduced hiring volumes within 24 months.  \n\npg. 22 
+impact, >80% of executives anticipate reduced hiring volumes within 24 months.  
+
+pg. 22 
  
 Critical finding: This dynamic remains concentrated among advanced AI adopters, and only 
 in industries that are currently experiencing significant disruption with GenAI (tech, media). 
@@ -808,7 +850,9 @@ enabled smart contracts, and develop emergent workflows that self-optimize
 across multiple platforms and organizational boundaries. Early experiments show 
 procurement agents identifying new suppliers and negotiating terms independently, 
 customer service systems coordinating seamlessly across platforms, and content 
-creation workflows spanning multiple providers with automated quality assurance \n\npg. 23 
+creation workflows spanning multiple providers with automated quality assurance 
+
+pg. 23 
  
 and payment. This represents a fundamental shift from today's human-mediated 
 business processes to autonomous systems that operate across the entire internet 
@@ -847,7 +891,9 @@ technology, partnerships, and organizational design.
 8.1 ACKNOWLEDGMENTS 
 Produced in collaboration with Project NANDA out of MIT: NANDA (Networked Agents 
 And Decentralized Architecture) builds on Anthropic's Model Context Protocol (MCP) and 
-the Google/Linux Foundation A2A to create infrastructure for distributed agent intelligence \n\npg. 24 
+the Google/Linux Foundation A2A to create infrastructure for distributed agent intelligence 
+
+pg. 24 
  
 at scale. Our research focuses on translating AI capabilities into measurable business 
 outcomes across enterprise and mid-market organizations. We acknowledge the generous 
@@ -882,7 +928,9 @@ External Factors Not Fully Addressed:
  
  This study used two semi-structured protocols: 
 • Executive interviews focused on investment decisions, organizational design, and 
-vendor selection \n\npg. 25 
+vendor selection 
+
+pg. 25 
  
 • Functional leader interviews explored user preferences, workflow fit, and friction in 
 daily usage 
@@ -914,7 +962,9 @@ Section 6: Workforce and Governance
 16. Who leads implementation efforts (e.g., IT, line managers, AI CoE)? 
 17. How are responsibilities distributed across teams? 
 8.3.2 Functional Leader / User Interview Questionnaire 
-Focus: Tool usability, friction, and performance in day-to-day workflows \n\npg. 26 
+Focus: Tool usability, friction, and performance in day-to-day workflows 
+
+pg. 26 
  
 Section 1: Personal Use and Preferences 
 1. Do you personally use GenAI tools like ChatGPT or Claude? For what tasks? 

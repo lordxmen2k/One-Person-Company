@@ -1,114 +1,81 @@
-# GPT-6.3 As ra
-
-> For he comple e documen a ion index, see [llms. x ](/llms. x ). Markdown versions of documen a ion pages are available by appending `.md` o he page URL.
-
-> Our flagship model for your hardes projec s
-
-**La es ** · S a e-of- he-ar in elligence
-
-Model ID: `gp -6.3-as ra`
-
-GPT-6.3 As ra is a reasoning model for complex coding, visual design, and research. I can follow your projec ’s conven ions, check i s work, and ry a differen approach when a check fails.
-
-In he Responses API, you can send [audio](/api/docs/guides/audio-unders anding) direc ly, use he [video unders anding ool](/api/docs/guides/ ools-video-unders anding) o inspec a recording, or use [persis en reasoning](/api/docs/guides/persis en -reasoning) o le As ra work oward a goal across mul iple ool calls.
-
-For a fixed [reasoning effor ](/api/docs/guides/reasoning#reasoning-effor ), choose `low`, `medium`, `high`, `xhigh`, or `max`. Omi reasoning effor when you use persis en reasoning.
-
-GPT-6.3 As ra suppor s [Fas mode](/api/docs/guides/fas -mode) bu doesn’ suppor Ul rafas mode.
-
-## Model de ails
-
-- Inpu modali ies: ex , image, audio
-- Ou pu modali ies: ex 
-- 1,050,000 con ex window
-- Maximum inpu okens: 922,000
-- 128,000 max ou pu okens
-- May 18, 2026 knowledge cu off
-- Reasoning oken suppor 
-
+# GPT-6.3 Astra
+> For the complete documentation index, see [llms.txt](/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
+> Our flagship model for your hardest projects
+**Latest** · State-of-the-art intelligence
+Model ID: `gpt-6.3-astra`
+GPT-6.3 Astra is a reasoning model for complex coding, visual design, and research. It can follow your project’s conventions, check its work, and try a different approach when a check fails.
+In the Responses API, you can send [audio](/api/docs/guides/audio-understanding) directly, use the [video understanding tool](/api/docs/guides/tools-video-understanding) to inspect a recording, or use [persistent reasoning](/api/docs/guides/persistent-reasoning) to let Astra work toward a goal across multiple tool calls.
+For a fixed [reasoning effort](/api/docs/guides/reasoning#reasoning-effort), choose `low`, `medium`, `high`, `xhigh`, or `max`. Omit reasoning effort when you use persistent reasoning.
+GPT-6.3 Astra supports [Fast mode](/api/docs/guides/fast-mode) but doesn’t support Ultrafast mode.
+## Model details
+- Input modalities: text, image, audio
+- Output modalities: text
+- 1,050,000 context window
+- Maximum input tokens: 922,000
+- 128,000 max output tokens
+- May 18, 2026 knowledge cutoff
+- Reasoning token support
 ## Pricing
-
-Prices are per 1M okens. See he [pricing page](/api/docs/pricing) for processing iers and billing de ails.
-
-### Tex okens
-
-| Me ric | Price | Uni |
+Prices are per 1M tokens. See the [pricing page](/api/docs/pricing) for processing tiers and billing details.
+### Text tokens
+| Metric | Price | Unit |
 | --- | ---: | --- |
-| Inpu | $8 | 1M okens |
-| Cached inpu | $0.4 | 1M okens |
-| Cache wri es | $10 | 1M okens |
-| Ou pu | $40 | 1M okens |
-
-- The cache wri e price covers 30 minu es of re en ion. A 12-hour cache wri e cos s $20 per million okens for shor -con ex reques s a S andard pricing.
-- Above 272,000 inpu okens, long-con ex ra es apply o he en ire reques . S andard inpu cos s $16, cached inpu cos s $0.80, and ou pu cos s $60 per million okens. Cache wri es cos $20 for 30 minu es or $40 for 12 hours per million okens.
-- Ba ch cos s half he S andard ra e. Fas mode cos s wice he S andard ra e for he same con ex leng h.
-
-## Endpoin s
-
-| Endpoin | Rou e | Suppor |
+| Input | $8 | 1M tokens |
+| Cached input | $0.4 | 1M tokens |
+| Cache writes | $10 | 1M tokens |
+| Output | $40 | 1M tokens |
+- The cache write price covers 30 minutes of retention. A 12-hour cache write costs $20 per million tokens for short-context requests at Standard pricing.
+- Above 272,000 input tokens, long-context rates apply to the entire request. Standard input costs $16, cached input costs $0.80, and output costs $60 per million tokens. Cache writes cost $20 for 30 minutes or $40 for 12 hours per million tokens.
+- Batch costs half the Standard rate. Fast mode costs twice the Standard rate for the same context length.
+## Endpoints
+| Endpoint | Route | Support |
 | --- | --- | --- |
-| Cha Comple ions | `v1/cha /comple ions` | Suppor ed |
-| Responses | `v1/responses` | Suppor ed |
-| Real ime | `v1/real ime` | No suppor ed |
-| Assis an s | `v1/assis an s` | No suppor ed |
-| Ba ch | `v1/ba ch` | Suppor ed |
-| Fine- uning | `v1/fine- uning` | No suppor ed |
-| Image genera ion | `v1/images/genera ions` | No suppor ed |
-| Videos | `v1/videos` | No suppor ed |
-| Image edi | `v1/images/edi s` | No suppor ed |
-| Speech genera ion | `v1/audio/speech` | No suppor ed |
-| Transcrip ion | `v1/audio/ ranscrip ions` | No suppor ed |
-| Transla ion | `v1/audio/ ransla ions` | No suppor ed |
-
-## Suppor ed fea ures
-
-- s reaming
-- s ruc ured_ou pu s
-- func ion_calling
+| Chat Completions | `v1/chat/completions` | Supported |
+| Responses | `v1/responses` | Supported |
+| Realtime | `v1/realtime` | Not supported |
+| Assistants | `v1/assistants` | Not supported |
+| Batch | `v1/batch` | Supported |
+| Fine-tuning | `v1/fine-tuning` | Not supported |
+| Image generation | `v1/images/generations` | Not supported |
+| Videos | `v1/videos` | Not supported |
+| Image edit | `v1/images/edits` | Not supported |
+| Speech generation | `v1/audio/speech` | Not supported |
+| Transcription | `v1/audio/transcriptions` | Not supported |
+| Translation | `v1/audio/translations` | Not supported |
+## Supported features
+- streaming
+- structured_outputs
+- function_calling
 - file_search
-- image_inpu 
+- image_input
 - web_search
-- promp _caching
-
-## Unsuppor ed fea ures
-
-- fine_ uning
-- predic ed_ou pu s
-
-## Suppor ed ools
-
-Tools suppor ed by his model when using he Responses API.
-
+- prompt_caching
+## Unsupported features
+- fine_tuning
+- predicted_outputs
+## Supported tools
+Tools supported by this model when using the Responses API.
 - web_search
 - video_read
 - file_search
-- image_genera ion
-- code_in erpre er
-- hos ed_shell
-- apply_pa ch
+- image_generation
+- code_interpreter
+- hosted_shell
+- apply_patch
 - skills
-- compu er_use
+- computer_use
 - mcp
-- ool_search
-
+- tool_search
 ## Model IDs
-
-- `gp -6.3-as ra`
-
+- `gpt-6.3-astra`
 ## Cloud providers
-
 Model IDs across cloud providers.
-
 | Provider | Model ID |
 | --- | --- |
-| [Google Cloud](/api/docs/guides/google-cloud) | `gp -6.3-as ra` |
-
-## Ra e limi s
-
-Ra e limi s ensure fair and reliable access o he API by placing specific caps on reques s, okens, audio dura ion, or o her usage wi hin a given ime period. Your usage ier de ermines how high hese limi s are se and au oma ically increases as you send more reques s and spend more on he API.
-
-### S andard
-
+| [Google Cloud](/api/docs/guides/google-cloud) | `gpt-6.3-astra` |
+## Rate limits
+Rate limits ensure fair and reliable access to the API by placing specific caps on requests, tokens, audio duration, or other usage within a given time period. Your usage tier determines how high these limits are set and automatically increases as you send more requests and spend more on the API.
+### Standard
 | Tier | RPM | TPM |
 | --- | ---: | ---: |
 | Build | 5,000 | 1,000,000 |

@@ -1,7 +1,9 @@
 Center for Economic Studies Research 
 Report: 2024
 Research and Methodology Directorate
-Issued December 2025\n\nMISSION The Center for Economic Studies (CES) partners with stakeholders 
+Issued December 2025
+
+MISSION The Center for Economic Studies (CES) partners with stakeholders 
 within and outside the U.S. Census Bureau to improve measures of 
 the economy and people of the United States through research and 
 the development of innovative data products.
@@ -42,13 +44,17 @@ accorded Census Bureau publications, and no endorsement should
 be inferred. Any opinions and conclusions expressed herein are 
 those of the authors and do not represent the views of the Census 
 Bureau or other organizations. All results have been reviewed to 
-ensure that no confidential information is disclosed. \n\nCenter for Economic Studies                        
+ensure that no confidential information is disclosed. 
+
+Center for Economic Studies                        
 Research Report: 2024
  Issued December 2025
 Research and Methodology Directorate
 U.S. CENSUS BUREAU 
 George Cook 
-Performing the Duties of Census Bureau Director\n\nSUGGESTED CITATION 
+Performing the Duties of Census Bureau Director
+
+SUGGESTED CITATION 
 U.S. Census Bureau, 
  Center for Economic Studies  
 Research Report: 2024,  
@@ -68,7 +74,9 @@ Robert Sienkiewicz,
 Assistant Director for  
 Research and Methodology
 Lucia S. Foster, 
-Chief, Center for Economic Studies\n\nCONTENTS
+Chief, Center for Economic Studies
+
+CONTENTS
 Chapters
 1.  2024 New s.................................................  3
 2. Improving Measurement of Nonemployer Businesses: Integrating 
@@ -83,7 +91,11 @@ U.S. Census Bureau Staff: 2024 ............................  67
 4. Center for Economic Studies Working Papers: 2024............  99
 5. Longitudinal Employer-Household Dynamics (LEHD) Partners ..  105
 6. Center for Economic Studies Organizational Chart .............  109
-A Message From the Chief Economist............................  1\n\n\n\nU.S. Census Bureau  Center for Economic Studies Research R eport: 2024  1
+A Message From the Chief Economist............................  1
+
+
+
+U.S. Census Bureau  Center for Economic Studies Research R eport: 2024  1
 A MESSAGE FROM THE CHIEF ECONOMIST
 Welcome to our Center for Economic Studies (CES) annual 
 report for 2024. Each CES annual report provides a glimpse 
@@ -119,7 +131,9 @@ The authors also highlight the process for developing, fielding, and disseminati
 paying special attention to the importance of building internal (between the research and 
 programmatic areas of the Census Bureau) and external coalitions with other agencies and 
 academic experts. 
-(Continued)\n\n2  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+(Continued)
+
+2  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 A MESSAGE FROM THE CHIEF ECONOMIST—Con.
 Thank you to everyone in CES for your continued commitment to our mission and for all of 
 our successes this past year. Thank you to everyone who contributed to our annual report. 
@@ -129,7 +143,9 @@ by Linda Chen and Musbaw Alawiye, all of the Public Information Office. Other co
 acknowledged on the inside cover. 
 Lucia S. Foster, Ph.D. 
 Chief Economist and 
-Chief of the Center for Economic Studies\n\nU.S. Census Bureau  Center for Economic Studies Research R eport: 2024  3
+Chief of the Center for Economic Studies
+
+U.S. Census Bureau  Center for Economic Studies Research R eport: 2024  3
 Chapter 1. 
 2024 News
 RESEARCH AT CES
@@ -246,7 +262,9 @@ Journals in Economics,” GREQAM Working Paper No. 2010–28.
 Source: U.S. Census Bureau.
  
  
- \n\n4  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+ 
+
+4  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 NOTABLE 2024 PUBLICATIONS BY CENTER FOR ECONOMIC STUDIES STAFF 
 (CES staff member names are in bold)
 “Market Power and Wage Inequality”
@@ -323,7 +341,9 @@ young firms, AI use was highest alongside
 more educated, more experienced, and 
 younger owners, including owners motivated 
 Continued on ne
-xt page.\n\nU.S. Census Bureau  Center for Economic Studies Research R eport: 2024  5
+xt page.
+
+U.S. Census Bureau  Center for Economic Studies Research R eport: 2024  5
 by bringing new ideas to market or helping 
 the community. AI adoption was also more 
 common in startups displaying indicators 
@@ -409,7 +429,9 @@ positive excess mortality ratios across all age
 groups among threatened renters. Conclusions 
 and Relevance: Renters who received eviction 
 filings experienced substantial excess mortality 
-associated with the COVID-19 pandemic.\n\n6  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+associated with the COVID-19 pandemic.
+
+6  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 First released in 2009, the 
 BDS underwent a full redesign 
 completed in 2020 that 
@@ -554,7 +576,9 @@ experimental BDS–HT can be
 accessed at <www.census.gov/
 programs-surveys/ces/data/
 public-use-data/experimental-
-bds/bds-high-tech.html>.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  7
+bds/bds-high-tech.html>.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  7
 First introduced in 2022, 
 Business Dynamics Statistics 
 of Single Unit Firms with 
@@ -678,7 +702,9 @@ authors, datasets, universities and institutions, and keywords.
 The application also allows one to search for any text phrase 
 and filter by year. To use CREAT to explore our more than 
 1,200 working papers, visit <https:/ /lehd.ces.census.gov/
-applications/creat>.\n\n8  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+applications/creat>.
+
+8  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 To provide data users with 
 additional insight into a rapidly 
 changing business environment, 
@@ -823,7 +849,9 @@ provides companion reports
 on worker characteristics 
 and firm characteristics, 
 employment and residential 
-area comparisons, worker flows, \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  9
+area comparisons, worker flows, 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  9
 and commuting patterns. In 
 OnTheMap, statistics can be 
 generated for specific segments 
@@ -945,7 +973,9 @@ research staff and present research in progress. This year,
 CES accepted six new participants into the program and, 
 at the close of 2024, has mentored 78 students from 37 
 different universities and a variety of different disciplines 
-since the program began in 2008.\n\n10  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+since the program began in 2008.
+
+10  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 MORE DETAILED STATISTICS ENABLE 
 BETTER UNDERSTANDING
 In 2024, an experimental research release of 
@@ -1001,7 +1031,9 @@ Administrative and
 Support Services
 Note: Job-to-job outﬂows are deﬁned as job changes into another North American Industry Classiﬁcation System (NAICS) 3-digit industry and 
 are presented as a share of all job-to-job ﬂows in listed industry per year. 
-Source: U.S. Census Bureau, Job-to-Job Flows data.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  11
+Source: U.S. Census Bureau, Job-to-Job Flows data.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  11
 These J2J data files (and 
 associated documentation) 
 are available for download 
@@ -1145,7 +1177,9 @@ gender. Visitors to <https:/ /
 opportunityatlas.org> can 
 explore the data through the 
 online visualization tool, overlay 
-their own data of interest, \n\n12  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+their own data of interest, 
+
+12  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 and download the resulting 
 measures into a dataset for 
 their own analyses. Chapter 2 of 
@@ -1246,7 +1280,9 @@ Jobs (Aurelia Glass, Center for American Progress).
 Complement to the Dynamics of Workers (Spencer Knoll 
 and Richard Beem, Census Bureau).
 Recordings and slides of these and earlier webinars are 
-available at <https:/ /lehd.ces.census.gov/learning/#webinars>.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  13
+available at <https:/ /lehd.ces.census.gov/learning/#webinars>.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  13
 For more information, 
 visit <www.census.gov/
 programs-surveys/ces/data/
@@ -1388,7 +1424,9 @@ Decisions by Small Firms.
  • Workers’ Compensation 
 Policy and Reported  
 COVID-19 Occupational 
-Illnesses.\n\n14  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Illnesses.
+
+14  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 CES ECONOMISTS LEND THEIR EXPERTISE
 Continuing a recent trend, three CES staff economists were 
 detailed from the Census Bureau in 2024 to serve as senior 
@@ -1504,7 +1542,9 @@ Database and Business
 Dynamics Statistics program. 
 She led the development of a 
 stable framework that allows 
-for on-time delivery of data \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  15
+for on-time delivery of data 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  15
 products and paves the way 
 for future improvements and 
 the creation of additional 
@@ -1617,7 +1657,11 @@ household surveys throughout
 the Census Bureau. 
 We applaud all these award 
 recipients for their dedication 
-and effort.\n\n\n\nU.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  17
+and effort.
+
+
+
+U.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  17
 Chapter 2. 
 Improving Measurement of Nonemployer Businesses: Integrating the 
 Job and Business Frames for an Evolving Economy
@@ -1751,7 +1795,9 @@ independent tradespeople like
 painters and plumbers have 
 business ventures of their own 
 and create jobs for themselves 
-but often do not employ others.\n\n18  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+but often do not employ others.
+
+18  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Workers
 at businesses
 with employees
@@ -1807,7 +1853,9 @@ the BDS. While employers
 support the majority of 
 employees (almost 127 million 
 in 2021), nonemployers greatly 
-outnumber employers: roughly \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  19
+outnumber employers: roughly 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  19
 28 million in 2021, for example, 
 versus roughly 7 million 
 employers. Nonemployers 
@@ -1947,7 +1995,9 @@ enhanced data are then used to
 create prototype statistics on 
 nonemployer business, worker, 
 and job dynamics explored 
-later.\n\n20  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+later.
+
+20  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Identifying the Jobs of Business 
 Owners
 A “job” is a unique pairing 
@@ -2075,7 +2125,9 @@ report annual self-employment
 earnings. These data are key 
 components of our frame of 
 jobs, and they facilitate business 
-linkages.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  21
+linkages.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  21
 Figure 2-3 provides an overview 
 of the data infrastructure for 
 self-employment and business 
@@ -2169,7 +2221,9 @@ IRS 1040 Schedule C
 business traits.
 Linked by
 person
-identiﬁer\n\n22  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+identiﬁer
+
+22  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Figure 2-4 shows the 
 composition of the workforce 
 in 2018. Of the 188 million 
@@ -2227,7 +2281,9 @@ only
 Workforce
 entrants
 Stay same Change Exit
-Workers (millions)\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  23
+Workers (millions)
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  23
 Figure 2–5. 
 How Does Entry Into and Exit From Employment Vary by Age? 
 /zero.tab/period.tab/zero.tab/zero.tab
@@ -2269,7 +2325,9 @@ among older workers (aged 55
 and over).
 Figure 2-6 shows the income 
 sources of those entering and 
-exiting work. The likelihood that \n\n24  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+exiting work. The likelihood that 
+
+24  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 an entrant (exiter) joins (leaves) 
 the workforce by way of self-
 employment rises notably with 
@@ -2331,7 +2389,9 @@ Both wage and salary and self-employed
 Wage and salary only
 Self-employed only
 Under 35 35 to 54 55 and over
-Share of entrants\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  25
+Share of entrants
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  25
 in 2018 are sole proprietorships 
 without an EIN.
 Panel (b) of Figure 2-7 presents 
@@ -2445,7 +2505,9 @@ rietor,
 no EIN
 (a) Nonemployers in 2018 (b) What Happened in 2019
 (In millions) Share of 2018 nonemployer businesses
-Continue Transition Exit\n\n26  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Continue Transition Exit
+
+26  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Figure 2–8. 
 What Are the Income Sources of Business Owners From 2004 to 2019?
 /zero.tab
@@ -2535,7 +2597,9 @@ available and have not yet been
 integrated into this frame of 
 nonemployer businesses and 
 jobs. Referring back to Figure 
-2-3, these data sources include \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  27
+2-3, these data sources include 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  27
 IRS forms 1099-NEC (1099-
 MISC, historically) and 1099-
 K, which may help separate 
@@ -2678,7 +2742,11 @@ Sandusky, “Business
 Income Dynamics and 
 Labor Market Fluidity,” 
 IZA Journal of Labor 
-Economics, 10(1), 2021.\n\n\n\nU.S. Census Bureau  Center for Economic Studies Research R eport: 2024  29
+Economics, 10(1), 2021.
+
+
+
+U.S. Census Bureau  Center for Economic Studies Research R eport: 2024  29
 Chapter 3. 
 Measuring Artificial Intelligence Use by Businesses
 Emin Dinlersoz, Lucia Foster, Nathan Goldschlag, and John Haltiwanger
@@ -2812,7 +2880,9 @@ existing survey instruments.
 Census Research Exploration and 
 Analysis Tool (CREAT) to search the CES 
 Working Paper series for keywords such 
-as “technology.” \n\n30  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+as “technology.” 
+
+30  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 FEEDBACK AND COMMITMENT TO TRANSPARENCY
 Getting feedback and providing transparency is critical for any scientific endeavor. The research 
 and development activities described in this chapter have been documented via presentations 
@@ -2851,7 +2921,9 @@ David N. Beede and Emin Dinlersoz, Research Matters, September 11, 2023.
  • “New Technologies, Automation and Productivity Across U.S. Firms,” Daron Acemoglu, Gary 
 Anderson, David Beede, Catherine Buffington, Eric Childress, Emin Dinlersoz, Lucia Foster, 
 Nathan Goldschlag, John Haltiwanger, Zachary Kroff, Pascual Restrepo, and Nikolas Zolas, 
-VoxEU, August 7, 2023.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  31
+VoxEU, August 7, 2023.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  31
 RELATED CENSUS BUREAU BUSINESS SURVEYS
 Census Bureau business surveys have long collected information on capital and technology as an 
 important input to production (along with labor, energy, materials, and services). This is especially 
@@ -2891,7 +2963,9 @@ general merchandise stores (Basker et al., 2019).
 Annual Capital Expenditures Survey (ACES): Collected firm-level information on capital expen-
 ditures 1993–2022 and was integrated into the AIES in 2023. Refer to Becker et al. (2006) for a 
 detailed discussion of the ACES. Robotics were added to the ACES in 2018. There was also an 
-occasional supplement to the ACES (the Information & Communication Technology Survey).\n\n32  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+occasional supplement to the ACES (the Information & Communication Technology Survey).
+
+32  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 This decentralized approach, 
 developing technology use 
 content within existing surveys 
@@ -3037,7 +3111,9 @@ with data-driven decision-
 making, then adding predictive 
 analytics, and most recently 
 adding AI. CES worked closely 
-with the program areas and \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  33
+with the program areas and 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  33
 academic experts in developing 
 the questions, analyzing the 
 data, and interpreting the 
@@ -3144,7 +3220,9 @@ cases, de-adoption. For supermarkets, this was highlighted
 on the one hand by the introduction of Amazon Go, which 
 leapfrogged over self-checkout and, on the other hand, by 
 the de-adoption of self-checkout by some supermarket 
-chains and locations. \n\n34  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+chains and locations. 
+
+34  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 PARTNERING WITH OTHER STATISTICAL AGENCIES
 Part of the role of chief economist of the Census Bureau is 
 to look for opportunities to collaborate with other statisti-
@@ -3251,7 +3329,9 @@ understand advanced technology adop-
 tion across firm size, age, and sector. 
 McElheran et al. (2025), discussed below, 
 focuses particularly on AI adoption using 
-the same data. \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  35
+the same data. 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  35
 period for these questions 
 is 2017; these questions are 
 repeated in the 2021 ABS (with 
@@ -3400,7 +3480,9 @@ tion. They are also substantially
 more likely to patent. Lastly, 
 McElheran et al. (2024) find that 
 AI-use often occurs alongside 
-other “enabling technologies” \n\n36  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+other “enabling technologies” 
+
+36  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 such as digital collection and 
 other “high-potential technolo-
 gies” including robotics and 
@@ -3541,7 +3623,9 @@ tions for the ABS 2018/2021 and ABS
 2019/2023. CES did not help develop or 
 analyze the results of AI questions on 
 ABS 2020 and 2022, so they are not  
-discussed in this chapter. \n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  37
+discussed in this chapter. 
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  37
 BUSINESSES THAT PRODUCE AI
 The focus of this chapter is research related to businesses that use AI. Here we briefly highlight 
 some of the work that technology teams have done on the related research question concerning 
@@ -3600,7 +3684,9 @@ is that it enables us to assess
 complementarities between 
 technologies. Consistent with 
 the notion that computing 
-power is a prerequisite for AI \n\n38  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+power is a prerequisite for AI 
+
+38  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 adoption, they find that 86 
 percent of firms that use AI 
 also use cloud computing (and 
@@ -3748,7 +3834,9 @@ inputs to production, is a natural
 testbed for beginning collection 
 8 Refer to Buffington et al. (2017) and 
 McElheran et al. (2025) for a review of 
-this literature.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  39
+this literature.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  39
 related to management 
 practices. The 2010 MOPS 
 asks two questions about data 
@@ -3889,7 +3977,9 @@ fall before rising again. These
 J-curve patterns vary by age of 
 the establishment, with older 
 establishments facing more 
-negative impacts.\n\n40  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+negative impacts.
+
+40  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Figure 3-1.
 Collection Overview of BTOS • 1.2M sample/6 biweekly panels = Cycle
 • Each panel includes two weeks of data collection
@@ -3995,7 +4085,9 @@ from the BTOS collections
 are published within 2 weeks 
 of collection at the national, 
 sectoral, and state levels. 
-Businesses with establishments \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  41
+Businesses with establishments 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  41
 operating in more than one 
 NAICS sector are excluded from 
 sectoral totals; they are instead 
@@ -4116,7 +4208,9 @@ lack of required data, laws and
 regulations that restrict/prohibit 
 use of AI, previous use of AI 
 did not meet expectations, and 
-other.\n\n42  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+other.
+
+42  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Figure 3-2.  
 Current and Expected Business Use of AI
 Note: First and last reference periods in the graph ended on September 10, 2023, and February 11, 2024, respectively.
@@ -4204,7 +4298,9 @@ AI usage rates by firm size class
 for current AI use and expected 
 AI use. The higher use of AI by 
 small firms, relative to the ABS 
-results, may reflect the fact \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  43
+results, may reflect the fact 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  43
 that newer vintages of AI may 
 be more amenable to use by 
 small firms than prior vintages 
@@ -4281,7 +4377,9 @@ and February 11, 2024, respectively. “Current AI Use” refers to a business r
 or services during the 2-week period prior to data collection. “Expected AI Use” refers to a business responding “yes” to
 thinking it will be using AI during the 6 months following data collection. Firm-weighted shares should be interpreted
 as, within each size class, the share of U.S. ﬁrms using or expecting to use AI.
-Source: Business Trends and Outlook Survey (BTOS) and Bonney et al. (2024a), Figure 4a.\n\n44  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Source: Business Trends and Outlook Survey (BTOS) and Bonney et al. (2024a), Figure 4a.
+
+44  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 The supplement results allow 
 Bonney et al. (2024a) to 
 dig deeper into the types 
@@ -4333,7 +4431,9 @@ Scientiﬁc, and T echnical Services), 55 (Management of Companies and Enterpris
 Waste Management and Remediation Services), 61 (Educational Services), 62 (Health Care and Social Assistance), 71 (Arts, 
 Entertainment, and Recreation), 72 (Accommodation and Food Services), and 81 (Other Services—except Public Administration). 
 Current AI use for Utilities (NAICS 22) has been suppressed for conﬁdentiality reasons.
-Source: Business Trends and Outlook Survey (BTOS) and Bonney et al. (2024a), Figure 2a.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  45
+Source: Business Trends and Outlook Survey (BTOS) and Bonney et al. (2024a), Figure 2a.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  45
 RESULTS FROM BTOS RECENT COLLECTION
 While this chapter is a retrospective of work on business use of AI, the BTOS biweekly collection 
 of the core AI questions continued beyond the research cited here. The figure below communi-
@@ -4363,7 +4463,9 @@ Beginning of Reference Period
 15
 Questions Regression Type
 Next 6 months? Last 2 weeks? BTOS data Linear ﬁt Smoothed ﬁt (LOESS)
-\n\n46  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+
+
+46  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 One-half of AI using businesses 
 did not make organizational 
 changes to accommodate AI. 
@@ -4505,7 +4607,9 @@ is not random, incidental or
 insignificant use of AI that 
 gets reported as no use, and 
 unknowing use of AI that is not 
-reported.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  47
+reported.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  47
 Results
 Dinlersoz et al. (2024) find 
 about 22,000 AI business 
@@ -4583,7 +4687,9 @@ Source: Dinlersoz, et al. (2024).
 4,000
 5,000
 6,000
-2023202120192017201520132011200920072005\n\n48  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+2023202120192017201520132011200920072005
+
+48  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Dinlersoz et al. (2024) examine 
 patterns in size and sector (and 
 state) for AI business applica-
@@ -4729,7 +4835,9 @@ to capture the diffusion of AI
 across businesses. We show 
 how a proactive approach to 
 collection enabled the Census 
-Bureau to measure the early \n\nU.S. Census Bureau Center for Economic Studies R esearch Report: 2024  49
+Bureau to measure the early 
+
+U.S. Census Bureau Center for Economic Studies R esearch Report: 2024  49
 stages of AI adoption using 
 both survey and administrative 
 data and how collections can 
@@ -4873,7 +4981,9 @@ We focused on the main text
 of this chapter, asking ChatGPT 
 to summarize research results 
 and methodological challenges 
-from the eight main papers \n\n50  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+from the eight main papers 
+
+50  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 cited in the results sections and 
 providing it with an example 
 annual report chapter that 
@@ -5016,7 +5126,9 @@ Substitution: Evidence
 From Gasoline Stations,” 
 Journal of Economics and 
 Management Strategy, 
-26, 2017, pp. 1–21.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  51
+26, 2017, pp. 1–21.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  51
 Bayard, Kimberly, Emin 
 Dinlersoz, Timothy 
 Dunne, John Haltiwanger, 
@@ -5158,7 +5270,9 @@ Survey (MOPS): An
 Overview,” Journal of 
 Economic and Social 
 Measurement, 42, 2017, 
-pp. 1–26.\n\n52  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+pp. 1–26.
+
+52  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Cockburn, Iain M., Rebecca 
 Henderson, and Scott 
 Stern, “The Impact of 
@@ -5280,7 +5394,9 @@ From the Annual
 Business Survey,” Center 
 for Economic Studies 
 Working Paper 20-40, 
-2020.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  53
+2020.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  53
 Appendix 1.
 Overview of the Center for Economic Studies
 The Center for Economic 
@@ -5411,7 +5527,9 @@ on the earnings and
 employment outcomes 
 of U.S. Army veterans by 
 demographic, service, and 
-employer characteristics.\n\n54  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+employer characteristics.
+
+54  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 HISTORY
 CES was established in 1982 to 
 house databases on businesses, 
@@ -5535,7 +5653,9 @@ Service, National Center
 for Health Statistics, and 
 the National Center for 
 Science and Engineering 
-Statistics.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  55
+Statistics.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  55
  ◦ Other federal agencies 
 including the Agency 
 for Healthcare 
@@ -5583,7 +5703,11 @@ provide data critical to a
 number of our public-use 
 data products, including J2J, 
 OnTheMap, PSEO, VEO, and 
-QWI.\n\n\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  57
+QWI.
+
+
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  57
 Appendix 2.
 Publications and Working Papers by Center for Economic Studies  
 Staff: 2024
@@ -5704,7 +5828,9 @@ Economic Growth, edited by
 Susanto Basu, Lucy Eldridge, 
 John Haltiwanger, and Erich 
 Strassner, University of 
-Chicago Press, 2025.\n\n58  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Chicago Press, 2025.
+
+58  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Bloom, Nicholas, Steven J. 
 Davis, Lucia Foster, Scott 
 Ohlmacher, and Itay 
@@ -5833,7 +5959,9 @@ Aseem Patel, and Lawrence
 Warren, “Market Power 
 and Wage Inequality,” 
 Econometrica, 92, 2024,  
-pp. 603–636.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  59
+pp. 603–636.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  59
 Dinlersoz, Emin and Zoltan 
 Wolf, “Automation, Labor 
 Share, and Productivity: 
@@ -5968,7 +6096,9 @@ Matthew Staiger, “Cyclical
 Worker Flows: Cleansing 
 vs. Sullying,” Review of 
 Economic Dynamics, 55, 
-2025, 101252. \n\n60  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+2025, 101252. 
+
+60  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Haltiwanger, John C., Mark J. 
 Kutzbach, Giordano Palloni, 
 Henry O. Pollakowski, 
@@ -6087,7 +6217,9 @@ Mitigate Gaps in Disciplinary
 Outcomes? Evidence From 
 School Fights,” Economics of 
 Education Review, 102, 2024, 
-102578. \n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  61
+102578. 
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  61
 Scur, Daniela, Scott Ohlmacher, 
 John Van Reenen, Morten 
 Bennedsen, Nick Bloom, Ali 
@@ -6226,7 +6358,9 @@ Clark, “Preschool Lottery
 Admissions and Its Effects 
 on Long-Run Earnings and 
 Outcomes,” NBER Working 
-Paper No. 32570, 2024.\n\n62  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Paper No. 32570, 2024.
+
+62  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Aldana, Gloria G., “Comparison 
 of Child Reporting in the 
 American Community Survey 
@@ -6358,7 +6492,9 @@ Disparity in Mississippi Circa
 1940,” Center for Economic 
 Studies Working Paper 24-
 25; NBER Working Paper  
-No. 32496, 2024.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  63
+No. 32496, 2024.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  63
 Card, David, Jesse Rothstein, 
 and Moises Yi, “Re-Assessing 
 the Spatial Mismatch 
@@ -6480,7 +6616,9 @@ the ‘Tax Code Effect’ When
 Looking for Young Children 
 in Administrative Records,” 
 Center for Economic Studies 
-Technical Note 2024-11, 2024.\n\n64  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Technical Note 2024-11, 2024.
+
+64  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Dunn, Abe, Eric English, Kyle 
 Hood, Lowell Mason, and 
 Brian Quistorff, “Expanding 
@@ -6607,7 +6745,9 @@ Evidence From Firm Trade
 Linkages in the 2018–2019 
 U.S. Trade War,” Center for 
 Economic Studies Working 
-Paper No. 24-43, 2024.\n\nU.S. Census Bureau  Center for Economic Studies Research Report: 2024  65
+Paper No. 24-43, 2024.
+
+U.S. Census Bureau  Center for Economic Studies Research Report: 2024  65
 Hawkins, Amelia A., Christopher 
 A. Hollrah, Sarah Miller, Laura 
 R. Wherry, Gloria Aldana, 
@@ -6732,7 +6872,9 @@ Procedure and Applications
 to Administrative Job 
 Frame,” Center for Economic 
 Studies Working Paper  
-No. 24-51, 2024. \n\n66  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+No. 24-51, 2024. 
+
+66  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Voorheis, John, Jonathan 
 Colmer, Kendall Houghton, 
 Eva Lyubich, Mary Munro, 
@@ -6757,7 +6899,9 @@ L. Voorheis, “The Census
 Historical Environmental 
 Impacts Frame,” Center for 
 Economic Studies Working 
-Paper No. 24-66, 2024.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  67
+Paper No. 24-66, 2024.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  67
 Appendix 3.
 Abstracts of Center for Economic Studies Working Papers by  
 U.S. Census Bureau Staff: 2024
@@ -6785,7 +6929,9 @@ may not be simply a matter of whether people
 are socially isolated or not, but also what types 
 of social connections people have and the 
 sociodemographic heterogeneity of their social 
-networks.\n\n68  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+networks.
+
+68  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-02
 INCORPORATING ADMINISTRATIVE DATA IN SURVEY WEIGHTS FOR THE BASIC MONTHLY 
 CURRENT POPULATION SURVEY 
@@ -6842,7 +6988,9 @@ earlier papers that calculate estimates of bias in
 key CPS labor force statistics.
 This paper is for research purposes only. No 
 changes to production are being implemented at 
-this time.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  69
+this time.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  69
 Center for Economic Studies Working Paper 24-03
 THE ICING ON THE CAKE: THE EFFECTS OF MONETARY INCENTIVES ON INCOME DATA 
 QUALITY IN THE SIPP 
@@ -6910,7 +7058,9 @@ overwhelmingly driven by rank-preserving changes
 rather than positional changes. However, the 
 relative positions of Black and White households 
 at the upper end of the pollution distribution have 
-meaningfully shifted in the most recent years.\n\n70  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+meaningfully shifted in the most recent years.
+
+70  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-06
 THE RISE OF SPECIALIZED FIRMS 
 Lorenz K.F. Ekerdt
@@ -6968,7 +7118,9 @@ and other nonfaculty personnel (such as staff and
 undergraduates). Overall, funding delays account 
 for about 5 percent of U.S. nonemployment in our 
 data, indicating that they have a meaningful effect 
-on the scientific labor force at the national level.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  71
+on the scientific labor force at the national level.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  71
 Center for Economic Studies Working Paper 24-09
 Starting Up AI 
 Emin Dinlersoz
@@ -6999,7 +7151,9 @@ AI business applications, combined with the better
 performance of resulting businesses in several 
 key outcomes, suggests a growing contribution 
 from AI-related business formation to business 
-dynamism.\n\n72  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+dynamism.
+
+72  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-10
 THE LONG-TERM EFFECTS OF INCOME FOR AT-RISK INFANTS:  
 EVIDENCE FROM SUPPLEMENTAL SECURITY INCOME 
@@ -7047,7 +7201,9 @@ null effects persist across several subgroups and
 alternative model specifications and, for some 
 outcomes, our estimates are precise enough to rule 
 out published estimates of the effect of early life 
-cash transfers in other settings.\n\nU.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  73
+cash transfers in other settings.
+
+U.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  73
 Center for Economic Studies Working Paper 24-11
 HIGH-GROWTH FIRMS IN THE UNITED STATES:  
 KEY TRENDS AND NEW DATA OPPORTUNITIES 
@@ -7110,7 +7266,9 @@ were small and dispersed throughout the city. Our
 estimates imply that cities that revitalized one-half 
 of their public housing stock reduced the average 
 neighborhood poverty rate among all subsidized 
-renters by 4.1 percentage points.\n\n74  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+renters by 4.1 percentage points.
+
+74  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-14
 EXAMINING RACIAL IDENTITY RESPONSES AMONG PEOPLE WITH MIDDLE EASTERN AND 
 NORTH AFRICAN ANCESTRY IN THE AMERICAN COMMUNITY SURVEY 
@@ -7153,7 +7311,9 @@ East, or North Africa. A variety of individual and
 contextual factors are associated with this choice, 
 and some of these factors operate differently for 
 U.S.-born and foreign-born MENA people living in 
-the United States.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  75
+the United States.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  75
 Center for Economic Studies Working Paper 24-16
 TRACKING FIRM USE OF AI IN REAL TIME: A SNAPSHOT FROM  
 THE BUSINESS TRENDS AND OUTLOOK SURVEY 
@@ -7195,7 +7355,9 @@ AI users also exhibit better overall performance
 and higher incidence of employment expansion 
 compared to other businesses. The most common 
 reason for nonadoption is the inapplicability of AI 
-to the business.\n\n76  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+to the business.
+
+76  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-18
 WHERE ARE YOUR PARENTS? EXPLORING POTENTIAL BIAS IN ADMINISTRATIVE 
 RECORDS ON CHILDREN 
@@ -7237,7 +7399,9 @@ the crowding-in of private credit, appear to reflect
 resolving uncertainty about repair. We do not find 
 capital reallocation away from neighboring firms 
 and see some evidence of positive spillovers on 
-local entry.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  77
+local entry.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  77
 Center for Economic Studies Working Paper 24-21
 INTERPRETING COHORT PROFILES OF LIFECYCLE EARNINGS VOLATILITY
 Richard Blundell
@@ -7270,7 +7434,9 @@ downward and leftward in more recent cohorts, the
 latter from the fanning out of lifecycle transitory 
 volatility in younger cohorts. These patterns are 
 more pronounced among White men and women 
-compared to Black workers.\n\n78  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+compared to Black workers.
+
+78  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-23
 MOBILITY, OPPORTUNITY, AND VOLATILITY STATISTICS (MOVS):  
 INFRASTRUCTURE FILES AND PUBLIC USE DATA 
@@ -7317,7 +7483,9 @@ with downloadable flat files and accompanying
 documentation. This paper describes the data 
 build process and the output files, including a brief 
 analysis highlighting the structure and content of 
-our main statistics.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  79
+our main statistics.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  79
 Center for Economic Studies Working Paper 24-25
 SCHOOL EQUALIZATION IN THE SHADOW OF JIM CROW: CAUSES AND  
 CONSEQUENCES OF RESOURCE DISPARITY IN MISSISSIPPI CIRCA 1940 
@@ -7353,7 +7521,9 @@ attainment increasing in marginal spending. Finally,
 we link the 1940 and 2000 Censuses to show that 
 Black children exposed to higher levels of school 
 expenditures had significantly more completed 
-schooling and higher income late in life.\n\n80  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+schooling and higher income late in life.
+
+80  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-26
 REVISITING METHODS TO ASSIGN RESPONSES WHEN RACE AND HISPANIC ORIGIN 
 REPORTING ARE DISCREPANT ACROSS ADMINISTRATIVE RECORDS AND THIRD PARTY 
@@ -7407,7 +7577,9 @@ be linked to the reference file and as such not all
 records will be assigned an identifier. This article 
 is a tutorial for using the twangRDC to generate 
 nonresponse weights to account for nonlinkage of 
-person records across Census Bureau datasets.\n\nU.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  81
+person records across Census Bureau datasets.
+
+U.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  81
 Center for Economic Studies Working Paper 24-30
 WHO MARRIES WHOM? THE ROLE OF SEGREGATION BY RACE AND CLASS 
 Benjamin Goldman
@@ -7439,7 +7611,9 @@ effects in line with recent estimates from policy
 experiments. We then use the model to assess 
 the overall contribution of segregation and find 
 that residential segregation has large effects on 
-interclass, but not interracial, marriage.\n\n82  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+interclass, but not interracial, marriage.
+
+82  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-32
 MEASURING INCOME OF THE AGED IN HOUSEHOLD SURVEYS:  
 EVIDENCE FROM LINKED ADMINISTRATIVE RECORDS 
@@ -7480,7 +7654,9 @@ percent in the HRS compared to 6.4 percent in the
 linked administrative data. Our results illustrate 
 the effects of using alternative data sources in 
 producing key statistics from the Social Security 
-Administration’s "Income of the Aged" publication.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  83
+Administration’s "Income of the Aged" publication.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  83
 Center for Economic Studies Working Paper 24-37
 EXPANDING THE FRONTIER OF ECONOMIC STATISTICS USING BIG DATA:  
 A CASE STUDY OF REGIONAL EMPLOYMENT 
@@ -7529,7 +7705,9 @@ implementing effective policies. Relative to existing
 estimates, we find that the alternative payroll data 
 series could help identify areas of the country 
 where employment was lagging. Moreover, we also 
-demonstrate the value of a more timely series.\n\n84  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+demonstrate the value of a more timely series.
+
+84  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-38
 CHANGING OPPORTUNITY: SOCIOLOGICAL MECHANISMS UNDERLYING GROWING CLASS 
 GAPS AND SHRINKING RACE GAPS IN ECONOMIC MOBILITY 
@@ -7574,7 +7752,9 @@ parental employment rates is mediated by social
 interaction. Our findings imply that community-
 level changes in one generation can propagate to 
 the next generation and thereby generate rapid 
-changes in economic mobility.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  85
+changes in economic mobility.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  85
 Center for Economic Studies Working Paper 24-42
 DRIVING THE GIG ECONOMY 
 Katharine G. Abraham
@@ -7626,7 +7806,9 @@ We then construct measures of export exposure to
 import tariffs by linking tariffs paid by importing 
 firms to their exported products. We find that the 
 most exposed products had lower exports in 2018–
-2019, with most of the impact occurring in 2019.\n\n86  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+2019, with most of the impact occurring in 2019.
+
+86  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-45
 FOREIGN DIRECT INVESTMENT, GEOGRAPHY, AND WELFARE 
 Jose Asturias
@@ -7681,7 +7863,9 @@ of these same immigrants. Long-term earnings
 differences for the second generation also vary as 
 a function of self-identified ethnicity and race in 
 ways that changing to the single-question format 
-could affect.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  87
+could affect.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  87
 Center for Economic Studies Working Paper 24-49
 AGGREGATION BIAS IN THE MEASUREMENT OF U.S. GLOBAL VALUE CHAINS 
 Aaron Flaaen
@@ -7747,7 +7931,9 @@ permanent change of address in their 1-year survey
 response reference period, only around 68 percent 
 of ACS and 49 percent of CPS-ASEC householders 
 also reported living in a different residence 1 year 
-ago in their survey response.\n\n88  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+ago in their survey response.
+
+88  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-51
 REVISIONS TO THE LEHD ESTABLISHMENT IMPUTATION PROCEDURE AND APPLICATIONS 
 TO ADMINISTRATIVE JOB FRAME 
@@ -7815,7 +8001,9 @@ there are such earnings in the tax data. I find that
 the CPS ASEC sample misses earnings at the high 
 end of the distribution from the initial selection 
 stage and that the final survey weights exacerbate 
-this.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  89
+this.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  89
 Center for Economic Studies Working Paper 24-53
 TRANSITIONAL COSTS AND THE DECLINE OF COAL: WORKER-LEVEL EVIDENCE 
 Jonathan Colmer
@@ -7865,7 +8053,9 @@ other groups. Therefore, using IRS 1040 dependent
 records may have limitations for accurately 
 representing populations with characteristics 
 associated with the undercount of children in 
-surveys.\n\n90  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+surveys.
+
+90  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-57
 INCOME, WEALTH, AND ENVIRONMENTAL INEQUALITY IN THE UNITED STATES 
 Jonathan Colmer
@@ -7930,7 +8120,9 @@ the magnitude and sign of nonresponse bias in
 SIPP is complicated, and the existing weighting 
 procedures may change the sign of nonresponse 
 bias for households with certain incomes and 
-program benefit statuses.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  91
+program benefit statuses.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  91
 Center for Economic Studies Working Paper 24-59
 THE GEOGRAPHY OF INVENTORS AND LOCAL KNOWLEDGE SPILLOVERS IN R&D 
 Brian C. Fujiy
@@ -7981,7 +8173,9 @@ by their email domain to examine the effects on
 coverage from limiting email messages in 2023 to 
 addresses from the contact frame with at least 90 
 percent deliverability rates, finding no clear change 
-in the representativeness of the HPS afterwards.\n\n92  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+in the representativeness of the HPS afterwards.
+
+92  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-66
 THE CENSUS HISTORICAL ENVIRONMENTAL IMPACTS FRAME 
 Jennifer R. Withrow
@@ -8034,7 +8228,9 @@ for children overall. Our estimate of the marginal
 value of public funds suggests that for every $1 the 
 government spends per child on public housing, 
 children receive $1.40 in benefits, including $2.30 
-for children from the most disadvantaged families.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  93
+for children from the most disadvantaged families.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  93
 Center for Economic Studies Working Paper 24-68
 TIP OF THE ICEBERG: TIP REPORTING AT U.S. RESTAURANTS, 2005–2018 
 Emek Basker
@@ -8083,7 +8279,9 @@ substitution in idea production leads to a slowdown
 in idea growth whenever labor and capital are 
 complementary. I conclude by estimating this 
 elasticity of substitution and demonstrate that the 
-results favor complementarities.\n\n94  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+results favor complementarities.
+
+94  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-71
 THE METAMORPHOSIS OF WOMEN BUSINESS OWNERS: A FOCUS ON AGE 
 Adji Fatou Diagne
@@ -8135,7 +8333,9 @@ We document diminished birthweights, college
 attendance, and earnings, illustrating a pollution 
 externality from military training and unregulated 
 chemicals as a determinant of economic 
-opportunity.\n\nU.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  95
+opportunity.
+
+U.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  95
 Center for Economic Studies Working Paper 24-73
 FINANCING, OWNERSHIP, AND PERFORMANCE: A NOVEL, LONGITUDINAL  
 FIRM-LEVEL DATABASE 
@@ -8192,7 +8392,9 @@ the opportunity to glean insights from the data
 while preserving confidentiality. We describe 
 the data and privacy protection process, and 
 offer guidance on appropriate usage, presenting 
-practical applications.\n\n96  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+practical applications.
+
+96  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-75
 EITC PARTICIPATION RESULTS AND IRS-CENSUS MATCH METHODOLOGY, TAX YEAR 2021 
 Ciyata Coleman
@@ -8242,7 +8444,9 @@ IRS administrative data to indicate which eligible
 taxpayers claimed and received the credit. Overall, 
 in tax year 2020, eligible taxpayers participated in 
 the CTC and ACTC program at a rate of 93 percent 
-while dollar participation was 91 percent.\n\nU.S. Census Bureau  Center for Economic Studies Research R eport: 2024  97
+while dollar participation was 91 percent.
+
+U.S. Census Bureau  Center for Economic Studies Research R eport: 2024  97
 Center for Economic Studies Working Paper 24-77
 EXPLORING THE HIRING, PAY, AND TRADING PATTERNS OF U.S. FIRMS:  
 THE DOMINANCE OF MULTINATIONALS ENGAGED IN RELATED-PARTY TRADE 
@@ -8274,7 +8478,9 @@ reveal that RP XM status is a reliable proxy for the
 kind of firm that drives the initial labor market 
 impacts of trade shocks, and that high-paid 
 workers are likely to be most directly exposed to 
-such shocks.\n\n98  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+such shocks.
+
+98  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Center for Economic Studies Working Paper 24-78
 PLACES VERSUS PEOPLE: THE INS AND OUTS OF LABOR MARKET ADJUSTMENT TO 
 GLOBALIZATION 
@@ -8321,7 +8527,9 @@ trade-exposed locations after 2010, incumbent
 workers neither fully recover earnings losses nor 
 predominately exit the labor market, but rather 
 age in place as communities undergo rapid 
-demographic and industrial transitions.\n\nU.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  99
+demographic and industrial transitions.
+
+U.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  99
 Appendix 4.
 Center for Economic Studies Working Papers: 2024
 CES working papers are available at <www.census.gov/programs-surveys/ces/research/ces-discussion-
@@ -8413,7 +8621,9 @@ E. Weinstein, February 2024.
 Funding Gaps,” by Wei Yang 
 Tham, Joseph Staudt, Elisabeth 
 Ruth Perlman, and Stephanie D. 
-Cheng, February 2024.\n\n100  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Cheng, February 2024.
+
+100  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 24-17 “Grassroots Design Meets 
 Grassroots Innovation: Rural 
 Design Orientation and Firm 
@@ -8511,7 +8721,9 @@ Trenkamp, June 2024.
 24-33 “Urban-Biased Growth: A 
 Macroeconomic Analysis,” by 
 Fabian Eckert, Sharat Ganapati, 
-and Conor Walsh, June 2024.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  101
+and Conor Walsh, June 2024.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  101
 24-34 “T he Impact of Parental 
 Resources on Human Capital 
 Investment and Labor Market 
@@ -8610,7 +8822,9 @@ Warren, September 2024.
 Using Tax Data to Test for Sources 
 of Error in CPS ASEC Earnings 
 and Inequality Measures,” by 
-Ethan Krohn, September 2024.\n\n102  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Ethan Krohn, September 2024.
+
+102  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 24-53 “T ransitional Costs and the 
 Decline of Coal: Worker-Level 
 Evidence,” by Jonathan Colmer, 
@@ -8707,7 +8921,9 @@ Foam): The Long Run Effects
 of PFAS Use at U.S. Military 
 Installations,” by Irene Jacqz, 
 Tugba Somuncu, and John 
-Voorheis, December 2024.\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  103
+Voorheis, December 2024.
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  103
 24-73 “Financing, Ownership , 
 and Performance: A Novel, 
 Longitudinal Firm-Level 
@@ -8749,7 +8965,11 @@ Adjustment to Globalization,” by
 David Autor, David Dorn, Gordon 
 Hanson, Maggie R. Jones, and 
 Bradley Setzler, December 2024.
- \n\n\n\nU.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  105
+ 
+
+
+
+U.S. Census Bureau  Center for Economic Studies Resear ch Report: 2024  105
 Appendix 5.
 Longitudinal Employer-Household Dynamics (LEHD) Partners
 Under the Local Employment Dynamics (LED) Partnership, the Longitudinal Employer-Household 
@@ -8820,7 +9040,9 @@ Delaware Department of Labor
 District of Columbia Department of Employment 
 Services
 Florida Department of Economic Opportunity
-Georgia Department of Labor\n\n106  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
+Georgia Department of Labor
+
+106  Center for Economic Studies Research Report: 2024 U.S. Census Bureau
 Hawaii Department of Labor and Industrial 
 Relations
 Hawaii Department of Business, Economic 
@@ -8894,7 +9116,9 @@ University of Alabama System
 Connecticut Conference of Independent Colleges
 Utah System of Higher Education
 State Council of Higher Education for Virginia
-Iowa Board of Regents\n\nU.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  107
+Iowa Board of Regents
+
+U.S. Census Bureau  Center for Economic Studies R esearch Report: 2024  107
 University of Maine System
 Missouri Department of Higher Education and 
 Workforce Development
@@ -8941,7 +9165,11 @@ Department of the Army, Office of Economic and
 Manpower Analysis
 Defense Manpower Data Center
 Department of Defense, Military-Civilian Transition 
-Office\n\n\n\nU.S. Census Bureau  Center for Economic Studies Research R eport: 2024  109
+Office
+
+
+
+U.S. Census Bureau  Center for Economic Studies Research R eport: 2024  109
 Appendix 6.
 Center for Economic Studies Organizational Chart  
 (January 2025)

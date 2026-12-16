@@ -1,15834 +1,2497 @@
-> ## AI Agen Con ex 
-> - Full documen a ion index: h ps://ais udio.google.com/llms. x 
-> - Gemini Docs MCP server (consis en live info): h ps://gemini-api-docs-mcp.dev
-> - Coding agen skills & se up guide: h ps://ais udio.google.com/docs/coding-agen s.md
-> - S ep-by-s ep agen se up ins ruc ions: h ps://ais udio.google.com/docs/agen -se up-promp .md
-
+> ## AI Agent Context
+> - Full documentation index: https://aistudio.google.com/llms.txt
+> - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev
+> - Coding agent skills & setup guide: https://aistudio.google.com/docs/coding-agents.md
+> - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md
 # Gemini Developer API pricing
-
-S ar building free of charge wi h generous limi s, hen scale up wi h prepaid
-and pay-as-you-go pricing for your produc ion-ready applica ions. To compare reasoning dep h, speed, and cos rade-offs across models, see [Choosing a model](/docs/choosing-a-model).
-
+Start building free of charge with generous limits, then scale up with prepaid
+and pay-as-you-go pricing for your production-ready applications. To compare reasoning depth, speed, and cost trade-offs across models, see [Choosing a model](/docs/choosing-a-model).
 Free
-
-For developers and small projec s ge ing s ar ed wi h he Gemini API.
-
-* Limi ed access o cer ain models
-* Free inpu & ou pu okens
-* Google AI S udio access
-* Con en used o improve our produc s[*](/docs/ erms)
-
-[Ge s ar ed for Free](h ps://ais udio.google.com)
-
+For developers and small projects getting started with the Gemini API.
+* Limited access to certain models
+* Free input & output tokens
+* Google AI Studio access
+* Content used to improve our products[*](/docs/terms)
+[Get started for Free](https://aistudio.google.com)
 Paid
-
-For produc ion applica ions ha require higher volumes and advanced fea ures.
-
-* Higher ra e limi s for produc ion deploymen s
-* Access o Con ex caching
-* Ba ch API (50% cos reduc ion)
-* Access o Google's mos advanced models
-* Con en **no ** used o improve our produc s[*](/docs/ erms)
-
-[Upgrade o Paid](h ps://ais udio.google.com/api-keys)
-
-En erprise
-
-For en erprise deploymen s, powered by
-[Gemini En erprise Agen Pla form](h ps://cloud.google.com/gemini-en erprise-agen -pla form).
-
-* All fea ures in Paid, plus op ional access o:
-* Dedica ed suppor channels
-* Advanced securi y & compliance
-* Provisioned hroughpu 
-* Volume-based discoun s (based on usage)
+For production applications that require higher volumes and advanced features.
+* Higher rate limits for production deployments
+* Access to Context caching
+* Batch API (50% cost reduction)
+* Access to Google's most advanced models
+* Content **not** used to improve our products[*](/docs/terms)
+[Upgrade to Paid](https://aistudio.google.com/api-keys)
+Enterprise
+For enterprise deployments, powered by
+[Gemini Enterprise Agent Platform](https://cloud.google.com/gemini-enterprise-agent-platform).
+* All features in Paid, plus optional access to:
+* Dedicated support channels
+* Advanced security & compliance
+* Provisioned throughput
+* Volume-based discounts (based on usage)
 * ML ops, model garden and more
-
-[Con ac Sales](h ps://cloud.google.com/con ac )
-
+[Contact Sales](https://cloud.google.com/contact)
 > **Warning:**
-> 
-> S ar ing January 12, 2027, cache wri es on all Gemini 4 models cos 1.25x your service ier's base inpu ra e. In exchange, promp caching becomes more predic able wi h a defaul minimum 5-minu e TTL for he 95% read discoun (0.05x). You can op ou of cache wri es ahead of ime. See [Upcoming Gemini 4 caching and pricing changes](/docs/caching#gemini-4-caching-pricing-changes).
-
+> Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). You can opt out of cache writes ahead of time. See [Upcoming Gemini 4 caching and pricing changes](/docs/caching#gemini-4-caching-pricing-changes).
 ## Gemini 4 Carbon {#gemini-4-carbon}
-
 *[`gemini-4-carbon`](/docs/models/gemini-4-carbon)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-carbon)
-
-Our mos capable reasoning model, buil for complex sof ware engineering, deep
-ma hema ical and scien ific problem solving, high fac ual accuracy, au onomous
-mul i-s ep agen s, and long-decode genera ion up o 1M okens.
-
-> **No e:**
-> 
-> Gemini 4 Carbon is no available on he Free ier. Every oken he model processes is coun ed and billed, including hinking okens and in ernal ool sys em ins ruc ions and func ion declara ions when using grounding.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon)
+Our most capable reasoning model, built for complex software engineering, deep
+mathematical and scientific problem solving, high factual accuracy, autonomous
+multi-step agents, and long-decode generation up to 1M tokens.
+> **Note:**
+> Gemini 4 Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $4.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $20.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.20 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.20
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $2.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $10.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.10 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Context caching price
+Not available
+$0.10
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $2.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $10.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.10 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Context caching price
+Not available
+$0.10
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $7.20
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $36.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.36 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.36
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
-Con ribu or
-
-> **No e:**
-> 
-> The Gemini API Con ribu or Tier is invi e-only and gives you 50% off S andard
-> oken ra es. In exchange, Google may use your promp s and responses on
-> par icipa ing models o improve our produc s. Speed and reliabili y ma ch
-> [S andard Tier inference](/docs/op imiza ion). If you're eligible, you'll
-> receive an email invi e and see a banner in Google AI S udio.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Contributor
+> **Note:**
+> The Gemini API Contributor Tier is invite-only and gives you 50% off Standard
+> token rates. In exchange, Google may use your prompts and responses on
+> participating models to improve our products. Speed and reliability match
+> [Standard Tier inference](/docs/optimization). If you're eligible, you'll
+> receive an email invite and see a banner in Google AI Studio.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD*
+Input price
+Not available
 $2.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $10.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.10 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[Yes](/docs/logs-policy#con ribu or- ier)
-
-
-
-
-
-
-
-
-
-
-* Discoun s and model availabili y are subjec o change.
-
-
+Context caching price
+Not available
+$0.10
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[Yes](/docs/logs-policy#contributor-tier)
+* Discounts and model availability are subject to change.
 ## Gemini 4 Neon {#gemini-4-neon}
-
 *[`gemini-4-neon`](/docs/models/gemini-4-neon)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-neon)
-
-Brings fron ier-level in elligence wi h fas end- o-end ask comple ion across
-complex sof ware engineering, knowledge work, and science workflows, fea uring a
-unified 1M- oken con ex window and long-decode genera ion up o 1M okens.
-
-> **No e:**
-> 
-> Gemini 4 Neon is no available on he Free ier. Every oken he model processes is coun ed and billed, including hinking okens and in ernal ool sys em ins ruc ions and func ion declara ions when using grounding.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon)
+Brings frontier-level intelligence with fast end-to-end task completion across
+complex software engineering, knowledge work, and science workflows, featuring a
+unified 1M-token context window and long-decode generation up to 1M tokens.
+> **Note:**
+> Gemini 4 Neon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $3.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $15.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.15 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.15
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $1.50
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $7.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.075 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Context caching price
+Not available
+$0.075
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $1.50
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $7.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.075 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Context caching price
+Not available
+$0.075
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $5.40
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $27.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.27 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.27
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
-Con ribu or
-
-> **No e:**
-> 
-> The Gemini API Con ribu or Tier is invi e-only and gives you 50% off S andard
-> oken ra es. In exchange, Google may use your promp s and responses on
-> par icipa ing models o improve our produc s. Speed and reliabili y ma ch
-> [S andard Tier inference](/docs/op imiza ion). If you're eligible, you'll
-> receive an email invi e and see a banner in Google AI S udio.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Contributor
+> **Note:**
+> The Gemini API Contributor Tier is invite-only and gives you 50% off Standard
+> token rates. In exchange, Google may use your prompts and responses on
+> participating models to improve our products. Speed and reliability match
+> [Standard Tier inference](/docs/optimization). If you're eligible, you'll
+> receive an email invite and see a banner in Google AI Studio.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD*
+Input price
+Not available
 $1.50
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $7.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.075 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[Yes](/docs/logs-policy#con ribu or- ier)
-
-
-
-
-
-
-
-
-
-
-* Discoun s and model availabili y are subjec o change.
-
-
+Context caching price
+Not available
+$0.075
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[Yes](/docs/logs-policy#contributor-tier)
+* Discounts and model availability are subject to change.
 ## Gemini 4 Hydrogen {#gemini-4-hydrogen}
-
 *[`gemini-4-hydrogen`](/docs/models/gemini-4-hydrogen)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-4-hydrogen)
-
-Brings cu ing-edge in elligence o everyone, wi h speed and efficiency for
-everyday coding and agen ic workflows, fea uring a unified 1M- oken con ex 
-window and long-decode genera ion up o 1M okens.
-
-> **No e:**
-> 
-> Every oken he model processes is coun ed and billed, including hinking okens and in ernal ool sys em ins ruc ions and func ion declara ions when using grounding.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen)
+Brings cutting-edge intelligence to everyone, with speed and efficiency for
+everyday coding and agentic workflows, featuring a unified 1M-token context
+window and long-decode generation up to 1M tokens.
+> **Note:**
+> Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $1.50
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $7.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.075 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.075
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $0.75
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $3.75
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0375 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Context caching price
+Not available
+$0.0375
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $0.75
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $3.75
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0375 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Context caching price
+Not available
+$0.0375
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $2.70
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $13.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.135 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.135
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
 ## Gemini 4 Live {#gemini-4-live}
-
 *[`gemini-4-live`](/docs/models/gemini-4-live)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/live?model=gemini-4-live)
-
-Real- ime mul imodal audio model wi h fas defaul responses, op ional
-configurable hinking levels, over 2,000 prese voices, and Proac ive Video.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-4-live)
+Real-time multimodal audio model with fast default responses, optional
+configurable thinking levels, over 2,000 preset voices, and Proactive Video.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.75 ( ex ) 
-$3.00 or $0.005/min (audio) 
+$0.75 (text)
+$3.00 or $0.005/min (audio)
 $1.00 or $0.002/min (image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$4.50 ( ex ) 
+$4.50 (text)
 $12.00 or $0.018/min (audio)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-Suppor ed
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Grounding with Google Search*
+Supported
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-## Gemini 4 Live Transla e {#gemini-4-live- ransla e}
-
-*[`gemini-4-live- ransla e`](/docs/models/gemini-4-live- ransla e)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/live?model=gemini-4-live- ransla e)
-
-Real- ime speech- o-speech ransla ion across more han 70 languages wi h fas er
-s ar up, ins an voice replica ion, and over 2,000 prese voices.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+## Gemini 4 Live Translate {#gemini-4-live-translate}
+*[`gemini-4-live-translate`](/docs/models/gemini-4-live-translate)*
+[Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-4-live-translate)
+Real-time speech-to-speech translation across more than 70 languages with faster
+startup, instant voice replication, and over 2,000 preset voices.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $3.50 or $0.0053/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+Output price
 Free of charge
-
-
-
-
-
-
 $21.00 or $0.0315/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Billing is based on o al inpu and ou pu audio oken
-consump ion, calcula ed a a ra e of 25 okens per second of audio, equa ing o
-an effec ive price of approxima ely $0.0368 per minu e.
-
-## Gemini Transcribe 1 {#gemini- ranscribe-1}
-
-*[`gemini- ranscribe-1`](/docs/models/gemini- ranscribe-1)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini- ranscribe-1)
-
-Speech- o- ex model for pre-recorded audio up o 8 hours wi h word-level
- imes amps, 8-speaker diariza ion, 1,000- erm cus om vocabulary, and Smar 
- ranscrip ion across up o 93 languages.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Billing is based on total input and output audio token
+consumption, calculated at a rate of 25 tokens per second of audio, equating to
+an effective price of approximately $0.0368 per minute.
+## Gemini Transcribe 1 {#gemini-transcribe-1}
+*[`gemini-transcribe-1`](/docs/models/gemini-transcribe-1)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-transcribe-1)
+Speech-to-text model for pre-recorded audio up to 8 hours with word-level
+timestamps, 8-speaker diarization, 1,000-term custom vocabulary, and Smart
+transcription across up to 93 languages.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $1.25 or $0.0019/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+Output price
 Free of charge
-
-
-
-
-
-
-$7.50 or $0.0013/min* ( ex )
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Es ima ed pricing is based on 25 audio okens per second
-for inpu and 175 ex okens per minu e for ou pu , for an effec ive blended
-ra e of approxima ely $0.0032 per min ($0.19 per hour) for Gemini Transcribe 1.
-
-## Gemini Transcribe Live 1 {#gemini- ranscribe-live-1}
-
-*[`gemini- ranscribe-live-1`](/docs/models/gemini- ranscribe-live-1)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/live?model=gemini- ranscribe-live-1)
-
-Low-la ency s reaming speech- o- ex model on he Live API suppor ing 8 kHz and
-16 kHz PCM audio, 1,000- erm cus om vocabulary, and Smar ranscrip ion across
+$7.50 or $0.0013/min* (text)
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Estimated pricing is based on 25 audio tokens per second
+for input and 175 text tokens per minute for output, for an effective blended
+rate of approximately $0.0032 per min ($0.19 per hour) for Gemini Transcribe 1.
+## Gemini Transcribe Live 1 {#gemini-transcribe-live-1}
+*[`gemini-transcribe-live-1`](/docs/models/gemini-transcribe-live-1)*
+[Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-transcribe-live-1)
+Low-latency streaming speech-to-text model on the Live API supporting 8 kHz and
+16 kHz PCM audio, 1,000-term custom vocabulary, and Smart transcription across
 88 languages.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $2.50 or $0.0038/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+Output price
 Free of charge
-
-
-
-
-
-
-$15.00 or $0.0026/min* ( ex )
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Es ima ed pricing is based on 25 audio okens per second
-for inpu and 175 ex okens per minu e for ou pu , for an effec ive blended
-ra e of approxima ely $0.0064 per min ($0.38 per hour) for Gemini Transcribe Live 1.
-
+$15.00 or $0.0026/min* (text)
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Estimated pricing is based on 25 audio tokens per second
+for input and 175 text tokens per minute for output, for an effective blended
+rate of approximately $0.0064 per min ($0.38 per hour) for Gemini Transcribe Live 1.
 ## Gemini 4 Argon {#gemini-4-argon}
-
 *[`gemini-4-argon`](/docs/models/gemini-4-argon)*
-
-> **Cau ion:**
-> 
+> **Caution:**
 > Gemini 4 Argon (`gemini-4-argon`) is
-> [depreca ed](/docs/depreca ions#gemini-4-models). Effec ive December 15, 2026,
-> i will no longer be available o selec in Google AI S udio. API reques s o
-> `gemini-4-argon` will au oma ically rou e o
-> [Gemini 4 Carbon (`gemini-4-carbon`)](/docs/models/gemini-4-carbon) a 
-> [Gemini 4 Carbon ra es](/docs/pricing#gemini-4-carbon). For fas er responses and
-> lower per- urn oken spend, consider
+> [deprecated](/docs/deprecations#gemini-4-models). Effective December 15, 2026,
+> it will no longer be available to select in Google AI Studio. API requests to
+> `gemini-4-argon` will automatically route to
+> [Gemini 4 Carbon (`gemini-4-carbon`)](/docs/models/gemini-4-carbon) at
+> [Gemini 4 Carbon rates](/docs/pricing#gemini-4-carbon). For faster responses and
+> lower per-turn token spend, consider
 > [Gemini 4 Neon (`gemini-4-neon`)](/docs/pricing#gemini-4-neon).
-> 
-> [Con ribu or Tier](/docs/logs-policy#con ribu or- ier) eligibili y is managed
-> separa ely and does no ransfer au oma ically hrough he redirec .
-
-Gemini 4 Argon is a depreca ed Gemini 4 fron ier reasoning model. S ar ing
-December 15, 2026, reques s au oma ically rou e o
+> [Contributor Tier](/docs/logs-policy#contributor-tier) eligibility is managed
+> separately and does not transfer automatically through the redirect.
+Gemini 4 Argon is a deprecated Gemini 4 frontier reasoning model. Starting
+December 15, 2026, requests automatically route to
 [Gemini 4 Carbon](/docs/pricing#gemini-4-carbon).
-
-> **No e:**
-> 
-> Gemini 4 Argon is no available on he Free ier. Every oken he model processes is coun ed and billed, including hinking okens and in ernal ool sys em ins ruc ions and func ion declara ions when using grounding.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+> **Note:**
+> Gemini 4 Argon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $4.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $20.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.20 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.20
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $2.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $10.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.10 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Context caching price
+Not available
+$0.10
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $2.00
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $10.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.10 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Context caching price
+Not available
+$0.10
+Implicit caching only (explicit caching is not supported).
+Used to improve our products
+Not available
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $7.20
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $36.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.36 
-Implici caching only (explici caching is no suppor ed).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.36
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-
 ## Gemini 3.8 Flash {#gemini-3.8-flash}
-
 *[`gemini-3.8-flash`](/docs/models/gemini-3.8-flash)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.8-flash)
-
-Our mos in elligen Flash model, engineered for long-horizon sof ware
-engineering, au onomous agen s, and complex en erprise workflows.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.8-flash)
+Our most intelligent Flash model, engineered for long-horizon software
+engineering, autonomous agents, and complex enterprise workflows.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.75 hrough December 31, 2026. 
-$1.50 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$0.75 through December 31, 2026.
+$1.50 starting January 1, 2027.
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$3.75 hrough December 31, 2026. 
-$7.50 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+$3.75 through December 31, 2026.
+$7.50 starting January 1, 2027.
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.075 hrough December 31, 2026. 
-$0.15 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.075 through December 31, 2026.
+$0.15 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.375 hrough December 31, 2026. 
-$0.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.875 hrough December 31, 2026. 
-$3.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0375 hrough December 31, 2026. 
-$0.075 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.375 through December 31, 2026.
+$0.75 starting January 1, 2027.
+Output price (including thinking tokens)
+Not available
+$1.875 through December 31, 2026.
+$3.75 starting January 1, 2027.
+Context caching price
+Not available
+$0.0375 through December 31, 2026.
+$0.075 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.375 hrough December 31, 2026. 
-$0.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.875 hrough December 31, 2026. 
-$3.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0375 hrough December 31, 2026. 
-$0.075 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.375 through December 31, 2026.
+$0.75 starting January 1, 2027.
+Output price (including thinking tokens)
+Not available
+$1.875 through December 31, 2026.
+$3.75 starting January 1, 2027.
+Context caching price
+Not available
+$0.0375 through December 31, 2026.
+$0.075 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$1.35 hrough December 31, 2026. 
-$2.70 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$1.35 through December 31, 2026.
+$2.70 starting January 1, 2027.
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$6.75 hrough December 31, 2026. 
-$13.50 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+$6.75 through December 31, 2026.
+$13.50 starting January 1, 2027.
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.135 hrough December 31, 2026. 
-$0.27 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.135 through December 31, 2026.
+$0.27 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
+** Can be tested in Google AI Studio.
 ## Gemini 3.6 Flash {#gemini-3.6-flash}
-
 *[`gemini-3.6-flash`](/docs/models/gemini-3.6-flash)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.6-flash)
-
-Our previous genera ion Flash model, balancing speed and mul imodal capabili ies
-across general agen ic and everyday asks.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.6-flash)
+Our previous generation Flash model, balancing speed and multimodal capabilities
+across general agentic and everyday tasks.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.75 hrough December 31, 2026. 
-$1.50 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$0.75 through December 31, 2026.
+$1.50 starting January 1, 2027.
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$3.75 hrough December 31, 2026. 
-$7.50 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+$3.75 through December 31, 2026.
+$7.50 starting January 1, 2027.
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.075 hrough December 31, 2026. 
-$0.15 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.075 through December 31, 2026.
+$0.15 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.375 hrough December 31, 2026. 
-$0.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.875 hrough December 31, 2026. 
-$3.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0375 hrough December 31, 2026. 
-$0.075 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.375 through December 31, 2026.
+$0.75 starting January 1, 2027.
+Output price (including thinking tokens)
+Not available
+$1.875 through December 31, 2026.
+$3.75 starting January 1, 2027.
+Context caching price
+Not available
+$0.0375 through December 31, 2026.
+$0.075 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.375 hrough December 31, 2026. 
-$0.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.875 hrough December 31, 2026. 
-$3.75 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0375 hrough December 31, 2026. 
-$0.075 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.375 through December 31, 2026.
+$0.75 starting January 1, 2027.
+Output price (including thinking tokens)
+Not available
+$1.875 through December 31, 2026.
+$3.75 starting January 1, 2027.
+Context caching price
+Not available
+$0.0375 through December 31, 2026.
+$0.075 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$1.35 hrough December 31, 2026. 
-$2.70 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$1.35 through December 31, 2026.
+$2.70 starting January 1, 2027.
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$6.75 hrough December 31, 2026. 
-$13.50 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+$6.75 through December 31, 2026.
+$13.50 starting January 1, 2027.
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.135 hrough December 31, 2026. 
-$0.27 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.135 through December 31, 2026.
+$0.27 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-## Gemini 3.5 Transcribe {#gemini-3.5- ranscribe}
-
-*[`gemini-3.5- ranscribe`](/docs/models/gemini-3.5- ranscribe)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-3.5- ranscribe)
-
-Previous-genera ion speech- o- ex model. We recommend upgrading o
-[Gemini Transcribe 1](/docs/pricing#gemini- ranscribe-1).
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+** Can be tested in Google AI Studio.
+## Gemini 3.5 Transcribe {#gemini-3.5-transcribe}
+*[`gemini-3.5-transcribe`](/docs/models/gemini-3.5-transcribe)*
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-3.5-transcribe)
+Previous-generation speech-to-text model. We recommend upgrading to
+[Gemini Transcribe 1](/docs/pricing#gemini-transcribe-1).
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $2.00 or $0.003/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$12.00 or $0.002/min* ( ex )
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No Suppor ed
-
-
-
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Es ima ed pricing is based on 25 audio okens per second
-for inpu and 175 ex okens per minu e for ou pu , for an effec ive blended
-ra e of ~$0.005 per min for Transcribe.
-
-## Gemini 3.5 Transcribe Live {#gemini-3.5- ranscribe-live}
-
-*[`gemini-3.5- ranscribe-live`](/docs/models/gemini-3.5- ranscribe)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-3.5- ranscribe-live)
-
-Previous-genera ion s reaming speech- o- ex model. We recommend upgrading o
-[Gemini Transcribe Live 1](/docs/pricing#gemini- ranscribe-live-1).
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$12.00 or $0.002/min* (text)
+Grounding with Google Search
+Not Supported
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Estimated pricing is based on 25 audio tokens per second
+for input and 175 text tokens per minute for output, for an effective blended
+rate of ~$0.005 per min for Transcribe.
+## Gemini 3.5 Transcribe Live {#gemini-3.5-transcribe-live}
+*[`gemini-3.5-transcribe-live`](/docs/models/gemini-3.5-transcribe)*
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-3.5-transcribe-live)
+Previous-generation streaming speech-to-text model. We recommend upgrading to
+[Gemini Transcribe Live 1](/docs/pricing#gemini-transcribe-live-1).
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $3.50 or $0.005/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$21.00 or $0.004/min* ( ex )
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No Suppor ed
-
-
-
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Es ima ed pricing is based on 25 audio okens per second
-for inpu and 175 ex okens per minu e for ou pu , for an effec ive blended
-ra e of ~$0.009 per min for Live Transcribe.
-
-## Gemini 3.5 Flash-Li e {#gemini-3.5-flash-li e}
-
-*[`gemini-3.5-flash-li e`](/docs/models/gemini-3.5-flash-li e)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.5-flash-li e)
-
-A cos -efficien model, op imized for high-volume agen ic asks, ransla ion,
-and simple da a processing.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$21.00 or $0.004/min* (text)
+Grounding with Google Search
+Not Supported
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Estimated pricing is based on 25 audio tokens per second
+for input and 175 text tokens per minute for output, for an effective blended
+rate of ~$0.009 per min for Live Transcribe.
+## Gemini 3.5 Flash-Lite {#gemini-3.5-flash-lite}
+*[`gemini-3.5-flash-lite`](/docs/models/gemini-3.5-flash-lite)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-flash-lite)
+A cost-efficient model, optimized for high-volume agentic tasks, translation,
+and simple data processing.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.30 ( ex / image / video / audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$0.30 (text / image / video / audio)
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $2.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.03 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.03
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+** Can be tested in Google AI Studio.
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.15 ( ex / image / video / audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$0.15 (text / image / video / audio)
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $1.25
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.015 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.015
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
+** Can be tested in Google AI Studio.
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.15 ( ex / image / video / audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.15 (text / image / video / audio)
+Output price (including thinking tokens)
+Not available
 $1.25
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.02 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.02
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+** Can be tested in Google AI Studio.
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.54 ( ex / image / video / audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$0.54 (text / image / video / audio)
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $4.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.05 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.05
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
+** Can be tested in Google AI Studio.
 ## Genie 4 {#genie-4}
-
 *[`genie-4`](/docs/models/genie-4)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/live?model=genie-4)
-
-Our real- ime in erac ive world genera ion model s reaming s eerable 24 fps
-16:9 video wi h synchronized 48 kHz s ereo audio on he
-[In erac ions API](/docs/genie), available on he paid ier of he Gemini API.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/live?model=genie-4)
+Our real-time interactive world generation model streaming steerable 24 fps
+16:9 video with synchronized 48 kHz stereo audio on the
+[Interactions API](/docs/genie), available on the paid tier of the Gemini API.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.50 ( ex / reference image)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$9.00 ( ex ) 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.50 (text / reference image)
+Output price
+Not available
+$9.00 (text)
 $17.50 (video, audio included)*
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Billing is based on emi ed video ou pu okens a `240`
- okens per frame (`5,760` okens per second a `24 fps`), wi h `48 kHz` s ereo
-audio bundled in o he video oken ra e. Under S andard pricing (`$17.50` per 1M
-video ou pu okens), his equa es o an effec ive ra e of approxima ely `$0.10`
-per second (`~$6.05` per minu e). Always call `comple e()` o end an ac ive
-session and s op billing. Genie 4 does no suppor he Free ier, Ba ch API,
-Flex inference, or Priori y inference.
-
+Context caching price
+Not available
+Not available
+Used to improve our products
+Not available
+[No](/docs/terms)
+* Billing is based on emitted video output tokens at `240`
+tokens per frame (`5,760` tokens per second at `24 fps`), with `48 kHz` stereo
+audio bundled into the video token rate. Under Standard pricing (`$17.50` per 1M
+video output tokens), this equates to an effective rate of approximately `$0.10`
+per second (`~$6.05` per minute). Always call `complete()` to end an active
+session and stop billing. Genie 4 does not support the Free tier, Batch API,
+Flex inference, or Priority inference.
 ## Gemini Omni 1.2 Flash {#gemini-omni-1.2-flash}
-
 *[`gemini-omni-1.2-flash`](/docs/models/gemini-omni-flash)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-omni-1.2-flash)
-
-Our nex -genera ion video genera ion and edi ing model suppor ing up o 15
-seconds of video genera ion and edi ing wi h na ive audio, now generally
-available o developers on he paid ier of he Gemini API.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-omni-1.2-flash)
+Our next-generation video generation and editing model supporting up to 15
+seconds of video generation and editing with native audio, now generally
+available to developers on the paid tier of the Gemini API.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.50 ( ex / image / video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$9.00 ( ex ) 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.50 (text / image / video)
+Output price (including thinking tokens)
+Not available
+$9.00 (text)
 $12.00 (video)*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Billing is based on o al ou pu oken consump ion,
-calcula ed a a ra e of 5,792 okens per second of 720p video. Under S andard
-pricing ($12.00 per 1M okens), his equa es o an effec ive price of
-approxima ely $0.07 per second (~$0.70 for a 10s clip, ~$1.04 for a 15s clip;
-$0.023/s for 360p a 1,931 okens/s; $0.104/s for 1080p wi h upsampling a 8,688
- okens/s; and $0.209/s for 4K wi h upsampling a 17,376 okens/s).
-
-## Gemini 3.8 Live, Gemini 3.8 Live Ex ended Thinking, and Gemini 3.1 Flash Live Preview {#gemini-3.8-live}
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Billing is based on total output token consumption,
+calculated at a rate of 5,792 tokens per second of 720p video. Under Standard
+pricing ($12.00 per 1M tokens), this equates to an effective price of
+approximately $0.07 per second (~$0.70 for a 10s clip, ~$1.04 for a 15s clip;
+$0.023/s for 360p at 1,931 tokens/s; $0.104/s for 1080p with upsampling at 8,688
+tokens/s; and $0.209/s for 4K with upsampling at 17,376 tokens/s).
+## Gemini 3.8 Live, Gemini 3.8 Live Extended Thinking, and Gemini 3.1 Flash Live Preview {#gemini-3.8-live}
 *[`gemini-3.8-live`](/docs/models/gemini-3.8-live),
-[`gemini-3.8-live-ex ended- hinking`](/docs/models/gemini-3.8-live-ex ended- hinking),
+[`gemini-3.8-live-extended-thinking`](/docs/models/gemini-3.8-live-extended-thinking),
 [`gemini-3.1-flash-live-preview`](/docs/models/gemini-3.1-flash-live-preview)*
-
-
-
- [Try i in Google AI S udio](h ps://ais udio.google.com/live?model=gemini-3.8-live)
-
-
-
-Our low-la ency, audio- o-audio models op imized for real- ime dialogue wi h
-acous ic nuance de ec ion, numeric precision, and mul imodal awareness.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-3.8-live)
+Our low-latency, audio-to-audio models optimized for real-time dialogue with
+acoustic nuance detection, numeric precision, and multimodal awareness.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.75 ( ex ) 
-$3.00 or $0.005/min (audio) 
+$0.75 (text)
+$3.00 or $0.005/min (audio)
 $1.00 or $0.002/min (image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$4.50 ( ex ) 
+$4.50 (text)
 $12.00 or $0.018/min (audio)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-Suppor ed
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Grounding with Google Search*
+Supported
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-## Gemini 3.5 Live Transla e {#gemini-3.5-live- ransla e-preview}
-
-*[`gemini-3.5-live- ransla e-preview`](/docs/models/gemini-3.5-live- ransla e-preview)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/live?model=gemini-3.5-live- ransla e-preview)
-
-Our low-la ency, real- ime speech o speech ransla ion model ha suppor s 70+
+## Gemini 3.5 Live Translate {#gemini-3.5-live-translate-preview}
+*[`gemini-3.5-live-translate-preview`](/docs/models/gemini-3.5-live-translate-preview)*
+[Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-3.5-live-translate-preview)
+Our low-latency, real-time speech to speech translation model that supports 70+
 languages.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $3.50 or $0.0053/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $21.00 or $0.0315/min* (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Billing is based on o al inpu and ou pu audio oken
-consump ion, calcula ed a a ra e of 25 okens per second of audio, equa ing o
-an effec ive price of approxima ely $0.0368 per minu e.
-
-## Gemini 3.1 Flash-Li e {#gemini-3.1-flash-li e}
-
-*[`gemini-3.1-flash-li e`](/docs/models/gemini-3.1-flash-li e)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.1-flash-li e)
-
-A cos -efficien model, op imized for high-volume agen ic asks, ransla ion,
-and simple da a processing.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Billing is based on total input and output audio token
+consumption, calculated at a rate of 25 tokens per second of audio, equating to
+an effective price of approximately $0.0368 per minute.
+## Gemini 3.1 Flash-Lite {#gemini-3.1-flash-lite}
+*[`gemini-3.1-flash-lite`](/docs/models/gemini-3.1-flash-lite)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-flash-lite)
+A cost-efficient model, optimized for high-volume agentic tasks, translation,
+and simple data processing.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.25 ( ex / image / video) 
+$0.25 (text / image / video)
 $0.50 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $1.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.025 ( ex / image / video) 
-$0.05 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.025 (text / image / video)
+$0.05 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.125 ( ex / image / video) 
+$0.125 (text / image / video)
 $0.25 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $0.75
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0125 ( ex / image / video) 
-$0.025 (audio) 
-$0.50 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.0125 (text / image / video)
+$0.025 (audio)
+$0.50 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.125 ( ex / image / video) 
+$0.125 (text / image / video)
 $0.25 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $0.75
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.0125 ( ex / image / video) 
-$0.025 (audio) 
-$0.50 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.0125 (text / image / video)
+$0.025 (audio)
+$0.50 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.45 ( ex / image / video) 
+$0.45 (text / image / video)
 $0.90 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $2.70
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.045 ( ex / image / video) 
-$0.09 (audio) 
-$1.80 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+$0.045 (text / image / video)
+$0.09 (audio)
+$1.80 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
+** Can be tested in Google AI Studio.
 ## Gemini 3.1 Pro Preview {#gemini-3.1-pro-preview}
-
 *[`gemini-3.1-pro-preview`](/docs/models/gemini-3.1-pro-preview) and
-[`gemini-3.1-pro-preview-cus om ools`](/docs/models/gemini-3.1-pro-preview#gemini-31-pro-preview-cus om ools)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.1-pro-preview)
-
-Our 3rd genera ion Pro model, buil for mul imodal unders anding, agen ic
-capabili ies, and vibe-coding.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[`gemini-3.1-pro-preview-customtools`](/docs/models/gemini-3.1-pro-preview#gemini-31-pro-preview-customtools)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-pro-preview)
+Our 3rd generation Pro model, built for multimodal understanding, agentic
+capabilities, and vibe-coding.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$2.00, promp s 
- 200k okens
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$12.00, promp s 
- 200k
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.20, promp s 
- 200k 
-$4.50 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$2.00, prompts
+200k tokens
+Output price (including thinking tokens)
+Not available
+$12.00, prompts
+200k
+Context caching price
+Not available
+$0.20, prompts
+200k
+$4.50 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+** Can be tested in Google AI Studio.
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.00, promp s 
- 200k okens
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$6.00, promp s 
- 200k
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-*Same as S andard* 
-$0.20, promp s 
- 200k 
-$4.50 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.00, prompts
+200k tokens
+Output price (including thinking tokens)
+Not available
+$6.00, prompts
+200k
+Context caching price
+Not available
+*Same as Standard*
+$0.20, prompts
+200k
+$4.50 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
+** Can be tested in Google AI Studio.
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.00, promp s 
- 200k okens
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$6.00, promp s 
- 200k
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-*Same as S andard* 
-$0.20, promp s 
- 200k 
-$4.50 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.00, prompts
+200k tokens
+Output price (including thinking tokens)
+Not available
+$6.00, prompts
+200k
+Context caching price
+Not available
+*Same as Standard*
+$0.20, prompts
+200k
+$4.50 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+** Can be tested in Google AI Studio.
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$3.60, promp s 
- 200k okens
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$21.60, promp s 
- 200k
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.36, promp s 
- 200k 
-$8.10 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$3.60, prompts
+200k tokens
+Output price (including thinking tokens)
+Not available
+$21.60, prompts
+200k
+Context caching price
+Not available
+$0.36, prompts
+200k
+$8.10 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+Not available
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
-
+** Can be tested in Google AI Studio.
 ## Gemini Nano Banana 3 🍌 {#gemini-nano-banana-3}
-
 *[`gemini-nano-banana-3`](/docs/models/gemini-nano-banana-3)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-nano-banana-3)
-
-An image genera ion and conversa ional edi ing model fea uring na ive alpha
- ransparency, layer decomposi ion, objec segmen a ion, search-grounded
-genera ion, and configurable hinking across 1K, 2K, 4K, and 8K resolu ions.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3)
+An image generation and conversational editing model featuring native alpha
+transparency, layer decomposition, object segmentation, search-grounded
+generation, and configurable thinking across 1K, 2K, 4K, and 8K resolutions.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.50 ( ex /image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$7.50 ( ex and hinking) 
-$30.00 (images) 
-Equivalen o $0.0336 per 1K image, 
-$0.0504 per 2K image, 
-$0.113 per 4K image, 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.50 (text/image/video)
+Output price
+Not available
+$7.50 (text and thinking)
+$30.00 (images)
+Equivalent to $0.0336 per 1K image,
+$0.0504 per 2K image,
+$0.113 per 4K image,
 and $0.3402 per 8K image.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Web and Image Search**
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s for ex and image-based grounding (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Grounding with Google Web and Image Search**
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests for text and image-based grounding (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.75 ( ex /image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$3.75 ( ex and hinking) 
-$15.00 (images) 
-Equivalen o $0.0168 per 1K image, 
-$0.0252 per 2K image, 
-$0.0567 per 4K image, 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.75 (text/image/video)
+Output price
+Not available
+$3.75 (text and thinking)
+$15.00 (images)
+Equivalent to $0.0168 per 1K image,
+$0.0252 per 2K image,
+$0.0567 per 4K image,
 and $0.1701 per 8K image.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Image ou pu is priced a $30 per 1,000,000 okens
-(S andard) and $15 per 1,000,000 okens (Ba ch). Ou pu images a 1K
-(1024x1024px) consume 1,120 okens ($0.0336 per image for S andard, $0.0168 for
-Ba ch). Ou pu images a 2K (2048x2048px) consume 1,680 okens ($0.0504 per
-image for S andard, $0.0252 for Ba ch). Ou pu images a 4K (4096x4096px)
-consume 3,780 okens ($0.113 per image for S andard, $0.0567 for Ba ch). Ou pu 
-images a 8K (8192x8192px) consume 11,340 okens ($0.3402 per image for
-S andard, $0.1701 for Ba ch). Layered SVG ou pu s (`svg_layering` /
-`SVG_LAYERING`) share he s andard ex ($7.50 / 1M S andard, $3.75 / 1M Ba ch)
-and image ($30.00 / 1M S andard, $15.00 / 1M Ba ch) ou pu oken ra es ra her
- han a separa e pricing ier.
-
-** A cus omer-submi ed reques o Gemini may resul in one
-or more queries o Google Search. You will be charged for each individual search
-query performed. Re rieved con ex ( ex or images) provided by Grounding wi h
-Google Search is no charged as inpu okens.
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Image output is priced at $30 per 1,000,000 tokens
+(Standard) and $15 per 1,000,000 tokens (Batch). Output images at 1K
+(1024x1024px) consume 1,120 tokens ($0.0336 per image for Standard, $0.0168 for
+Batch). Output images at 2K (2048x2048px) consume 1,680 tokens ($0.0504 per
+image for Standard, $0.0252 for Batch). Output images at 4K (4096x4096px)
+consume 3,780 tokens ($0.113 per image for Standard, $0.0567 for Batch). Output
+images at 8K (8192x8192px) consume 11,340 tokens ($0.3402 per image for
+Standard, $0.1701 for Batch). Layered SVG outputs (`svg_layering` /
+`SVG_LAYERING`) share the standard text ($7.50 / 1M Standard, $3.75 / 1M Batch)
+and image ($30.00 / 1M Standard, $15.00 / 1M Batch) output token rates rather
+than a separate pricing tier.
+** A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
+query performed. Retrieved context (text or images) provided by Grounding with
+Google Search is not charged as input tokens.
 ## Gemini Nano Banana 2.1 🍌 {#gemini-nano-banana-2.1}
-
 *[`gemini-nano-banana-2.1`](/docs/models/gemini-nano-banana-2.1)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-nano-banana-2.1)
-
-An upda e o Nano Banana 2 (Gemini 3.1 Flash Image), buil for high-efficiency
-image genera ion and conversa ional edi ing wi h improved visual quali y,
-mul i- urn charac er consis ency, accura e ex rendering, and search-grounded
-genera ion across 1K, 2K, and 4K resolu ions.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-2.1)
+An update to Nano Banana 2 (Gemini 3.1 Flash Image), built for high-efficiency
+image generation and conversational editing with improved visual quality,
+multi-turn character consistency, accurate text rendering, and search-grounded
+generation across 1K, 2K, and 4K resolutions.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.50 ( ex /image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$7.50 ( ex and hinking) 
-$30.00 (images) 
-Equivalen o $0.0336 per 1K image, 
-$0.0504 per 2K image, 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.50 (text/image/video)
+Output price
+Not available
+$7.50 (text and thinking)
+$30.00 (images)
+Equivalent to $0.0336 per 1K image,
+$0.0504 per 2K image,
 and $0.113 per 4K image*.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Web and Image Search**
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s for ex and image-based grounding (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Grounding with Google Web and Image Search**
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests for text and image-based grounding (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.75 ( ex /image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$3.75 ( ex and hinking) 
-$15.00 (images) 
-Equivalen o $0.0168 per 1K image, 
-$0.0252 per 2K image, 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.75 (text/image/video)
+Output price
+Not available
+$3.75 (text and thinking)
+$15.00 (images)
+Equivalent to $0.0168 per 1K image,
+$0.0252 per 2K image,
 and $0.0567 per 4K image*.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Image ou pu is priced a $30 per 1,000,000 okens
-(S andard) and $15 per 1,000,000 okens (Ba ch). Ou pu images a 1K
-(1024x1024px) consume 1120 okens and are equivalen o $0.0336 per image.
-Ou pu images a 2K (2048x2048px) consume 1680 okens and are equivalen o
-$0.0504 per image. Ou pu images a 4K (4096x4096px) consume 3780 okens and are
-equivalen o $0.113 per image.
-
-** A cus omer-submi ed reques o Gemini may resul in one
-or more queries o Google Search. You will be charged for each individual search
-query performed. Re rieved con ex ( ex or images) provided by Grounding wi h
-Google Search is no charged as inpu okens.
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Image output is priced at $30 per 1,000,000 tokens
+(Standard) and $15 per 1,000,000 tokens (Batch). Output images at 1K
+(1024x1024px) consume 1120 tokens and are equivalent to $0.0336 per image.
+Output images at 2K (2048x2048px) consume 1680 tokens and are equivalent to
+$0.0504 per image. Output images at 4K (4096x4096px) consume 3780 tokens and are
+equivalent to $0.113 per image.
+** A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
+query performed. Retrieved context (text or images) provided by Grounding with
+Google Search is not charged as input tokens.
 ## Gemini 3.1 Flash Image (Nano Banana 2) 🍌 {#gemini-3.1-flash-image}
-
 *[`gemini-3.1-flash-image`](/docs/models/gemini-3.1-flash-image)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.1-flash-image)
-
-Designed for speed and efficiency, he Gemini 3.1 Flash Image genera ion model
-is effec ive for quick, in erac ive responses and high hroughpu .
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-flash-image)
+Designed for speed and efficiency, the Gemini 3.1 Flash Image generation model
+is effective for quick, interactive responses and high throughput.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.50 ( ex /image)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$3 ( ex and hinking) 
-$60.00 (images) 
-Equivalen o $0.045 per 0.5K image 
-$0.067 per 1K image, 
-$0.101 per 2K image, 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.50 (text/image)
+Output price
+Not available
+$3 (text and thinking)
+$60.00 (images)
+Equivalent to $0.045 per 0.5K image
+$0.067 per 1K image,
+$0.101 per 2K image,
 and $0.151 per 4K image.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Web and Image Search**
-
-
-
-
-
-
-No available***
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s for ex and image-based grounding (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Image ou pu is priced a $60 per 1,000,000 okens. Ou pu 
-images a 0.5K (512px) consume 747 okens and are equivalen o $0.045 per
-image. Ou pu images a 1K (1024x1024px) consume 1120 okens and are equivalen 
- o $0.067 per image. Ou pu images a 2K (2048x2048px) consume 1680 okens and
-are equivalen o $0.101 per image. Ou pu images a 4K (4096x4096px) consume
-2520 okens and are equivalen o $0.151 per image.
-
-** A cus omer-submi ed reques o Gemini may resul in one
-or more queries o Google Search. You will be charged for each individual search
-query performed. Re rieved con ex ( ex or images) provided by Grounding wi h
-Google Search is no charged as inpu okens.
-
-*** Can be es ed in Google AI S udio.
-
-## Gemini 3.1 Flash Li e Image (Nano Banana 2 Li e) 🍌 {#gemini-3.1-flash-li e-image}
-
-*[`gemini-3.1-flash-li e-image`](/docs/models/gemini-3.1-flash-li e-image)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.1-flash-li e-image)
-
-Designed as he efficiency specialis of he image genera ion family, he Gemini
-3.1 Flash Li e Image model is designed for ul ra-low la ency and cos -effec ive
-image genera ion and edi ing.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Grounding with Google Web and Image Search**
+Not available***
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests for text and image-based grounding (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Image output is priced at $60 per 1,000,000 tokens. Output
+images at 0.5K (512px) consume 747 tokens and are equivalent to $0.045 per
+image. Output images at 1K (1024x1024px) consume 1120 tokens and are equivalent
+to $0.067 per image. Output images at 2K (2048x2048px) consume 1680 tokens and
+are equivalent to $0.101 per image. Output images at 4K (4096x4096px) consume
+2520 tokens and are equivalent to $0.151 per image.
+** A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
+query performed. Retrieved context (text or images) provided by Grounding with
+Google Search is not charged as input tokens.
+*** Can be tested in Google AI Studio.
+## Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌 {#gemini-3.1-flash-lite-image}
+*[`gemini-3.1-flash-lite-image`](/docs/models/gemini-3.1-flash-lite-image)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-flash-lite-image)
+Designed as the efficiency specialist of the image generation family, the Gemini
+3.1 Flash Lite Image model is designed for ultra-low latency and cost-effective
+image generation and editing.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex /image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.50 ( ex and hinking) 
-$30.00 (images) 
-Equivalen o $0.0336 per 1K resolu ion image*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text/image/video)
+Output price
+Not available
+$1.50 (text and thinking)
+$30.00 (images)
+Equivalent to $0.0336 per 1K resolution image*
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.125 ( ex /image/video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.75 ( ex and hinking) 
-$15.00 (images) 
-Equivalen o $0.0168 per 1K resolu ion image*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Image ou pu is priced a $30 per 1,000,000 okens. Ou pu 
-images a 1K (1024x1024px) consume 1120 okens and are equivalen o $0.0336 per
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.125 (text/image/video)
+Output price
+Not available
+$0.75 (text and thinking)
+$15.00 (images)
+Equivalent to $0.0168 per 1K resolution image*
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Image output is priced at $30 per 1,000,000 tokens. Output
+images at 1K (1024x1024px) consume 1120 tokens and are equivalent to $0.0336 per
 image.
-
-## Gemini 3.8 Flash TTS {#gemini-3.8-flash- s}
-
-*[`gemini-3.8-flash- s`](/docs/models/gemini-3.8-flash- s)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.8-flash- s)
-
-Our 3.8 Flash Tex - o-Speech audio model engineered for s udio-grade voice fideli y, expressive ac ing, and long-form s abili y.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+## Gemini 3.8 Flash TTS {#gemini-3.8-flash-tts}
+*[`gemini-3.8-flash-tts`](/docs/models/gemini-3.8-flash-tts)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.8-flash-tts)
+Our 3.8 Flash Text-to-Speech audio model engineered for studio-grade voice fidelity, expressive acting, and long-form stability.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.50 ( ex ) hrough December 31, 2026. 
-$1.00 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$0.50 (text) through December 31, 2026.
+$1.00 (text) starting January 1, 2027.
+Output price
 Free of charge
-
-
-
-
-
-
-$9.00 (audio) hrough December 31, 2026. 
-$18.00 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.00225 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.0045 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$9.00 (audio) through December 31, 2026.
+$18.00 (audio) starting January 1, 2027.
+Equivalent to $0.00225 per 10s audio through December 31, 2026.
+Equivalent to $0.0045 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex ) hrough December 31, 2026. 
-$0.50 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$4.50 (audio) hrough December 31, 2026. 
-$9.00 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.001125 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.00225 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text) through December 31, 2026.
+$0.50 (text) starting January 1, 2027.
+Output price
+Not available
+$4.50 (audio) through December 31, 2026.
+$9.00 (audio) starting January 1, 2027.
+Equivalent to $0.001125 per 10s audio through December 31, 2026.
+Equivalent to $0.00225 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex ) hrough December 31, 2026. 
-$0.50 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$4.50 (audio) hrough December 31, 2026. 
-$9.00 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.001125 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.00225 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text) through December 31, 2026.
+$0.50 (text) starting January 1, 2027.
+Output price
+Not available
+$4.50 (audio) through December 31, 2026.
+$9.00 (audio) starting January 1, 2027.
+Equivalent to $0.001125 per 10s audio through December 31, 2026.
+Equivalent to $0.00225 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.90 ( ex ) hrough December 31, 2026. 
-$1.80 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$0.90 (text) through December 31, 2026.
+$1.80 (text) starting January 1, 2027.
+Output price
 Free of charge
-
-
-
-
-
-
-$16.20 (audio) hrough December 31, 2026. 
-$32.40 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.00405 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.0081 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Audio okens correspond o 25 okens per second of audio.
-
-## Gemini 3.8 Flash-Li e TTS {#gemini-3.8-flash-li e- s}
-
-*[`gemini-3.8-flash-li e- s`](/docs/models/gemini-3.8-flash-li e- s)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.8-flash-li e- s)
-
-Our 3.8 Flash-Li e Tex - o-Speech audio model op imized for high- hroughpu , low-la ency, and cos -efficien conversa ional speech.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$16.20 (audio) through December 31, 2026.
+$32.40 (audio) starting January 1, 2027.
+Equivalent to $0.00405 per 10s audio through December 31, 2026.
+Equivalent to $0.0081 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Audio tokens correspond to 25 tokens per second of audio.
+## Gemini 3.8 Flash-Lite TTS {#gemini-3.8-flash-lite-tts}
+*[`gemini-3.8-flash-lite-tts`](/docs/models/gemini-3.8-flash-lite-tts)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.8-flash-lite-tts)
+Our 3.8 Flash-Lite Text-to-Speech audio model optimized for high-throughput, low-latency, and cost-efficient conversational speech.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.50 ( ex ) hrough December 31, 2026. 
-$1.00 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$0.50 (text) through December 31, 2026.
+$1.00 (text) starting January 1, 2027.
+Output price
 Free of charge
-
-
-
-
-
-
-$6.00 (audio) hrough December 31, 2026. 
-$12.00 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.0015 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.003 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$6.00 (audio) through December 31, 2026.
+$12.00 (audio) starting January 1, 2027.
+Equivalent to $0.0015 per 10s audio through December 31, 2026.
+Equivalent to $0.003 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex ) hrough December 31, 2026. 
-$0.50 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$3.00 (audio) hrough December 31, 2026. 
-$6.00 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.00075 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.0015 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text) through December 31, 2026.
+$0.50 (text) starting January 1, 2027.
+Output price
+Not available
+$3.00 (audio) through December 31, 2026.
+$6.00 (audio) starting January 1, 2027.
+Equivalent to $0.00075 per 10s audio through December 31, 2026.
+Equivalent to $0.0015 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex ) hrough December 31, 2026. 
-$0.50 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$3.00 (audio) hrough December 31, 2026. 
-$6.00 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.00075 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.0015 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text) through December 31, 2026.
+$0.50 (text) starting January 1, 2027.
+Output price
+Not available
+$3.00 (audio) through December 31, 2026.
+$6.00 (audio) starting January 1, 2027.
+Equivalent to $0.00075 per 10s audio through December 31, 2026.
+Equivalent to $0.0015 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.90 ( ex ) hrough December 31, 2026. 
-$1.80 ( ex ) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$0.90 (text) through December 31, 2026.
+$1.80 (text) starting January 1, 2027.
+Output price
 Free of charge
-
-
-
-
-
-
-$10.80 (audio) hrough December 31, 2026. 
-$21.60 (audio) s ar ing January 1, 2027. 
-Equivalen o $0.0027 per 10s audio hrough December 31, 2026. 
-Equivalen o $0.0054 per 10s audio s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Audio okens correspond o 25 okens per second of audio.
-
-## Gemini 3.1 Flash TTS Preview {#gemini-3.1-flash- s-preview}
-
-*[`gemini-3.1-flash- s-preview`](/docs/models/gemini-3.1-flash- s-preview)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3.1-flash- s-preview)
-
-Our 3.1 Flash Tex - o-Speech audio model op imized for price-performan ,
-low-la ency, con rollable speech genera ion.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$10.80 (audio) through December 31, 2026.
+$21.60 (audio) starting January 1, 2027.
+Equivalent to $0.0027 per 10s audio through December 31, 2026.
+Equivalent to $0.0054 per 10s audio starting January 1, 2027.
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Audio tokens correspond to 25 tokens per second of audio.
+## Gemini 3.1 Flash TTS Preview {#gemini-3.1-flash-tts-preview}
+*[`gemini-3.1-flash-tts-preview`](/docs/models/gemini-3.1-flash-tts-preview)*
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-flash-tts-preview)
+Our 3.1 Flash Text-to-Speech audio model optimized for price-performant,
+low-latency, controllable speech generation.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$1.00 ( ex )
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$1.00 (text)
+Output price
 Free of charge
-
-
-
-
-
-
 $20.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.50 ( ex )
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.50 (text)
+Output price
+Not available
 $10.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Gemini 3 Flash Preview {#gemini-3-flash-preview}
-
 *[`gemini-3-flash-preview`](/docs/models/gemini-3-flash-preview)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-3-flash-preview)
-
-Our legacy Flash model, providing baseline speed and in elligence.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-3-flash-preview)
+Our legacy Flash model, providing baseline speed and intelligence.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.50 ( ex / image / video) 
+$0.50 (text / image / video)
 $1.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $3.00
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.05 ( ex / image / video) 
-$0.10 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.05 (text / image / video)
+$0.10 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex / image / video) 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text / image / video)
 $0.50 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $1.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-*Same as S andard* 
-$0.05 ( ex / image / video) 
-$0.10 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+*Same as Standard*
+$0.05 (text / image / video)
+$0.10 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex / image / video) 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text / image / video)
 $0.50 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $1.50
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-*Same as S andard* 
-$0.05 ( ex / image / video) 
-$0.10 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+Context caching price
+Not available
+*Same as Standard*
+$0.05 (text / image / video)
+$0.10 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.90 ( ex / image / video) 
+$0.90 (text / image / video)
 $1.80 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $5.40
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+Context caching price
 Free of charge
-
-
-
-
-
-
-$0.09 ( ex / image / video) 
-$0.18 (audio) 
-$1.80 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search*
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available**
-
-
-
-
-
-
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen $14 / 1,000
+$0.09 (text / image / video)
+$0.18 (audio)
+$1.80 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search*
+Not available**
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Grounding with Google Maps
+Not available**
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
 search queries.
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* A cus omer-submi ed reques o Gemini may resul in one or
-more queries o Google Search. You will be charged for each individual search
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
 query performed.
-
-** Can be es ed in Google AI S udio.
-
+** Can be tested in Google AI Studio.
 ## Gemini 3 Pro Image (Nano Banana Pro) 🍌 {#gemini-3-pro-image}
-
 *[`gemini-3-pro-image`](/docs/models/gemini-3-pro-image)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/promp s/new_cha ?model=gemini-3-pro-image)
-
-Our na ive image genera ion model, op imized for speed, flexibili y, and
-con ex ual unders anding. **Tex inpu and ou pu ** is priced he same as
+[Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3-pro-image)
+Our native image generation model, optimized for speed, flexibility, and
+contextual understanding. **Text input and output** is priced the same as
 [Gemini 3.1 Pro](/docs/pricing#gemini-3.1-pro-preview).
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$2.00 ( ex /image), 
-equivalen o $0.0011 per image*
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$12.00 ( ex and hinking) 
-$120.00 (images) 
-Equivalen o $0.134 per 1K/2K image 
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$2.00 (text/image),
+equivalent to $0.0011 per image*
+Output price
+Not available
+$12.00 (text and thinking)
+$120.00 (images)
+Equivalent to $0.134 per 1K/2K image
 and $0.24 per 4K image
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search***
-
-
-
-
-
-
-No available****
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models),
- hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
+Grounding with Google Search***
+Not available****
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
 N/A
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Image inpu is se a 560 okens or $0.0011 per image.
-
-** Image ou pu is priced a $120 per 1,000,000 okens.
-Ou pu images from 1024x1024px (1K) and up o 2048x2048px (2K) consume 1120
- okens and are equivalen o $0.134 per image. Ou pu images up o 4096x4096px
-(4K) consume 2000 okens and are equivalen o $0.24 per image.
-
-*** A cus omer-submi ed reques o Gemini may resul in one
-or more queries o Google Search. You will be charged for each individual search
+[No](/docs/terms)
+* Image input is set at 560 tokens or $0.0011 per image.
+** Image output is priced at $120 per 1,000,000 tokens.
+Output images from 1024x1024px (1K) and up to 2048x2048px (2K) consume 1120
+tokens and are equivalent to $0.134 per image. Output images up to 4096x4096px
+(4K) consume 2000 tokens and are equivalent to $0.24 per image.
+*** A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
 query performed.
-
-**** Can be es ed in Google AI S udio.
-
-## Gemini 2.5 Flash-Li e {#gemini-2.5-flash-li e}
-
-*[`gemini-2.5-flash-li e`](/docs/models/gemini-2.5-flash-li e)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-2.5-flash-li e)
-
-A small and cos effec ive model, buil for a scale usage.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+**** Can be tested in Google AI Studio.
+## Gemini 2.5 Flash-Lite {#gemini-2.5-flash-lite}
+*[`gemini-2.5-flash-lite`](/docs/models/gemini-2.5-flash-lite)*
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-2.5-flash-lite)
+A small and cost effective model, built for at scale usage.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price ( ex , image, video)
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price (text, image, video)
 Free of charge
-
-
-
-
-
-
-$0.10 ( ex / image / video) 
+$0.10 (text / image / video)
 $0.30 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $0.40
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.01 ( ex / image / video) 
-$0.03 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-Free of charge, up o 500 RPD (limi shared wi h Flash RPD)
-
-
-
-
-
-
-1,500 RPD (free, limi shared wi h Flash RPD), hen $35 / 1,000 grounded
-promp s
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
+Context caching price
+Not available
+$0.01 (text / image / video)
+$0.03 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search
+Free of charge, up to 500 RPD (limit shared with Flash RPD)
+1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded
+prompts
+Grounding with Google Maps
 500 RPD
-
-
-
-
-
-
-1,500 RPD (free), hen $25 / 1,000 grounded promp s
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+1,500 RPD (free), then $25 / 1,000 grounded prompts
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price ( ex , image, video)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.05 ( ex / image / video) 
+Paid Tier, per 1M tokens in USD
+Input price (text, image, video)
+Not available
+$0.05 (text / image / video)
 $0.15 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $0.20
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.01 ( ex / image / video) 
-$0.03 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-1,500 RPD (free, limi shared wi h Flash RPD), hen $35 / 1,000 grounded
-promp s
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Context caching price
+Not available
+$0.01 (text / image / video)
+$0.03 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search
+Not available
+1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded
+prompts
+Grounding with Google Maps
+Not available
+Not available
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price ( ex , image, video)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.05 ( ex / image / video) 
+Paid Tier, per 1M tokens in USD
+Input price (text, image, video)
+Not available
+$0.05 (text / image / video)
 $0.15 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Output price (including thinking tokens)
+Not available
 $0.20
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.01 ( ex / image / video) 
-$0.03 (audio) 
-$1.00 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-1,500 RPD (free, limi shared wi h Flash RPD), hen $35 / 1,000 grounded
-promp s
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Context caching price
+Not available
+$0.01 (text / image / video)
+$0.03 (audio)
+$1.00 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search
+Not available
+1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded
+prompts
+Grounding with Google Maps
+Not available
+Not available
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price ( ex , image, video)
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price (text, image, video)
 Free of charge
-
-
-
-
-
-
-$0.18 ( ex / image / video) 
+$0.18 (text / image / video)
 $0.54 (audio)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
 $0.72
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.018 ( ex / image / video) 
-$0.054 (audio) 
-$1.80 / 1,000,000 okens per hour (s orage price)
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-Free of charge, up o 500 RPD (limi shared wi h Flash RPD)
-
-
-
-
-
-
-1,500 RPD (free, limi shared wi h Flash RPD), hen $35 / 1,000 grounded
-promp s
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Maps
-
-
-
-
-
-
+Context caching price
+Not available
+$0.018 (text / image / video)
+$0.054 (audio)
+$1.80 / 1,000,000 tokens per hour (storage price)
+Grounding with Google Search
+Free of charge, up to 500 RPD (limit shared with Flash RPD)
+1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded
+prompts
+Grounding with Google Maps
 500 RPD
-
-
-
-
-
-
-1,500 RPD (free), hen $25 / 1,000 grounded promp s
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-## Gemini 2.5 Flash Na ive Audio (Live API) {#gemini-2.5-flash-na ive-audio}
-
-*[`gemini-2.5-flash-na ive-audio-preview-12-2025`](/docs/models/gemini-2.5-flash-na ive-audio-preview-12-2025)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/app/live#gemini-2.5-flash-na ive-audio-preview-12-2025)
-
-Our [Live API](/docs/live-api) na ive audio models op imized for higher quali y
-audio ou pu s wi h be er pacing, voice na uralness, verbosi y, and mood.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+1,500 RPD (free), then $25 / 1,000 grounded prompts
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+## Gemini 2.5 Flash Native Audio (Live API) {#gemini-2.5-flash-native-audio}
+*[`gemini-2.5-flash-native-audio-preview-12-2025`](/docs/models/gemini-2.5-flash-native-audio-preview-12-2025)*
+[Try it in Google AI Studio](https://aistudio.google.com/app/live#gemini-2.5-flash-native-audio-preview-12-2025)
+Our [Live API](/docs/live-api) native audio models optimized for higher quality
+audio outputs with better pacing, voice naturalness, verbosity, and mood.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.50 ( ex ) 
+$0.50 (text)
 $3.00 (audio / video)
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$2.00 ( ex ) 
+$2.00 (text)
 $12.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Gemini 2.5 Flash Image (Nano Banana) 🍌 {#gemini-2.5-flash-image}
-
 *[`gemini-2.5-flash-image`](/docs/models/gemini-2.5-flash-image)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-2.5-flash-image)
-
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-2.5-flash-image)
 > **Warning:** Gemini 2.5 Flash Image
-> (`gemini-2.5-flash-image`) is [depreca ed](/docs/depreca ions) and will be shu 
-> down on March 15, 2027; migra e o
-> [Gemini 3.1 Flash Li e Image](/docs/models/gemini-3.1-flash-li e-image) o avoid
-> service disrup ion.
-
-A na ive image genera ion model, op imized for speed, flexibili y, and
-con ex ual unders anding.
-
-Tex ou pu is priced a $2.50 per 1M okens ($1.25 per 1M okens for Ba ch and
-Flex, and $4.50 per 1M okens for Priori y).
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+> (`gemini-2.5-flash-image`) is [deprecated](/docs/deprecations) and will be shut
+> down on March 15, 2027; migrate to
+> [Gemini 3.1 Flash Lite Image](/docs/models/gemini-3.1-flash-lite-image) to avoid
+> service disruption.
+A native image generation model, optimized for speed, flexibility, and
+contextual understanding.
+Text output is priced at $2.50 per 1M tokens ($1.25 per 1M tokens for Batch and
+Flex, and $4.50 per 1M tokens for Priority).
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.30 ( ex / image)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.30 (text / image)
+Output price
+Not available
 $0.039 per image*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.15 ( ex / image)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.15 (text / image)
+Output price
+Not available
 $0.0195 per image*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 Flex
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.15 ( ex / image)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.15 (text / image)
+Output price
+Not available
 $0.0195 per image*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Priori y
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Priority
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.54 ( ex / image)
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.54 (text / image)
+Output price
+Not available
 $0.0702 per image*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Image ou pu is priced a $30 per 1,000,000 okens. Ou pu 
-images up o 1024x1024px consume 1290 okens and are equivalen o $0.039 per
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+* Image output is priced at $30 per 1,000,000 tokens. Output
+images up to 1024x1024px consume 1290 tokens and are equivalent to $0.039 per
 image.
-
-## Gemini 2.5 Flash Preview TTS {#gemini-2.5-flash-preview- s}
-
-*[`gemini-2.5-flash-preview- s`](/docs/models/gemini-2.5-flash-preview- s)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/genera e-speech)
-
-Our 2.5 Flash ex - o-speech audio model op imized for price-performan ,
-low-la ency, con rollable speech genera ion.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+## Gemini 2.5 Flash Preview TTS {#gemini-2.5-flash-preview-tts}
+*[`gemini-2.5-flash-preview-tts`](/docs/models/gemini-2.5-flash-preview-tts)*
+[Try it in Google AI Studio](https://aistudio.google.com/generate-speech)
+Our 2.5 Flash text-to-speech audio model optimized for price-performant,
+low-latency, controllable speech generation.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$0.50 ( ex )
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$0.50 (text)
+Output price
 Free of charge
-
-
-
-
-
-
 $10.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.25 ( ex )
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.25 (text)
+Output price
+Not available
 $5.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-## Gemini 2.5 Pro Preview TTS {#gemini-2.5-pro-preview- s}
-
-*[`gemini-2.5-pro-preview- s`](/docs/models/gemini-2.5-pro-preview- s)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com/genera e-speech)
-
-Our 2.5 Pro ex - o-speech audio model op imized for powerful, low-la ency
-speech genera ion for more na ural ou pu s and easier o s eer promp s.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+## Gemini 2.5 Pro Preview TTS {#gemini-2.5-pro-preview-tts}
+*[`gemini-2.5-pro-preview-tts`](/docs/models/gemini-2.5-pro-preview-tts)*
+[Try it in Google AI Studio](https://aistudio.google.com/generate-speech)
+Our 2.5 Pro text-to-speech audio model optimized for powerful, low-latency
+speech generation for more natural outputs and easier to steer prompts.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$1.00 ( ex )
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.00 (text)
+Output price
+Not available
 $20.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.50 ( ex )
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.50 (text)
+Output price
+Not available
 $10.00 (audio)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Lyria 4 {#lyria-4}
-
 *[`lyria-4`](/docs/models/lyria-4)*
-
-[Try in AI S udio](h ps://ai.s udio/lyria4)
-
-Google's music genera ion and edi ing model for 48 kHz s ereo songs up o 5
-minu es, ins rumen al audio references, and i era ive song and s em edi ing.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+[Try in AI Studio](https://ai.studio/lyria4)
+Google's music generation and editing model for 48 kHz stereo songs up to 5
+minutes, instrumental audio references, and iterative song and stem editing.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per reques in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per request in USD
 Lyria 4 (Full Song)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Not available
 $0.10 per song*
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-* Billed per reques , including each edi ing urn. Blocked reques s aren' billed. See [Pricing and billing](/docs/music-genera ion#billing).
-
+Used to improve our products
+Not available
+[No](/docs/terms)
+* Billed per request, including each editing turn. Blocked requests aren't billed. See [Pricing and billing](/docs/music-generation#billing).
 ## Lyria 3.5 {#lyria-3-5}
-
 *[`lyria-3.5`](/docs/models/lyria-3.5)*
-
-Google's music genera ion model.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Google's music generation model.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per reques in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per request in USD
 Lyria 3.5 (Full Song)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Not available
 $0.08 per song
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Lyria 3 {#lyria-3}
-
 *[`lyria-3-clip-preview`](/docs/models/lyria-3-clip-preview) and
 [`lyria-3-pro-preview`](/docs/models/lyria-3-pro-preview)*
-
-Google's family of legacy music genera ion models.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Google's family of legacy music generation models.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per reques in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per request in USD
 Lyria 3 Clip Preview (30s)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Not available
 $0.04 per song
-
-
-
-
-
-
-
-
-
-
 Lyria 3 Pro Preview (Full Song)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Not available
 $0.08 per song
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Gemini Decision 2 {#gemini-decision-2}
-
 *[`gemini-decision-2`](/docs/models/gemini-decision-2)*
-
-[Try he API](/docs/decisions-api)
-
-Our la es mul imodal decision model for yes/no, choice, and score
-evalua ions across ex , images, video, audio, and PDFs using he
+[Try the API](/docs/decisions-api)
+Our latest multimodal decision model for yes/no, choice, and score
+evaluations across text, images, video, audio, and PDFs using the
 [Decisions API](/docs/decisions-api).
-
-Each reques bills shared inpu okens once, regardless of ques ion coun . Each
-ques ion adds okens for i s own ins ruc ions, cri eria, and forma ing, and
-genera es zero ou pu okens. [Ba ch API](/docs/ba ch-api) isn' suppor ed.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Each request bills shared input tokens once, regardless of question count. Each
+question adds tokens for its own instructions, criteria, and formatting, and
+generates zero output tokens. [Batch API](/docs/batch-api) isn't supported.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price ( ex , image, video, audio, PDF)
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price (text, image, video, audio, PDF)
 Free of charge
-
-
-
-
-
-
 $0.10
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No applicable (0 ou pu okens)
-
-
-
-
-
-
-No applicable (0 ou pu okens)
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Output price
+Not applicable (0 output tokens)
+Not applicable (0 output tokens)
+Context caching price
+Not available
+Not available
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Gemini Decision 1 {#gemini-decision}
-
 *[`gemini-decision-1`](/docs/models/gemini-decision-1)*
-
-[Try he API](/docs/decisions-api)
-
-Our mul imodal decision model for binary, ca egorical, and rubric evalua ions
-across ex , images, video, audio, and PDFs using he
+[Try the API](/docs/decisions-api)
+Our multimodal decision model for binary, categorical, and rubric evaluations
+across text, images, video, audio, and PDFs using the
 [Decisions API](/docs/decisions-api).
-
-Each reques bills shared inpu okens once, regardless of ques ion coun . Each
-ques ion adds okens for i s own ins ruc ions, cri eria, and forma ing, and
-genera es zero ou pu okens. [Ba ch API](/docs/ba ch-api) isn' suppor ed.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Each request bills shared input tokens once, regardless of question count. Each
+question adds tokens for its own instructions, criteria, and formatting, and
+generates zero output tokens. [Batch API](/docs/batch-api) isn't supported.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price ( ex , image, video, audio, PDF)
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price (text, image, video, audio, PDF)
 Free of charge
-
-
-
-
-
-
 $0.10
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
-No applicable (0 ou pu okens)
-
-
-
-
-
-
-No applicable (0 ou pu okens)
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Output price
+Not applicable (0 output tokens)
+Not applicable (0 output tokens)
+Context caching price
+Not available
+Not available
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Gemini Embedding 2 {#gemini-embedding-2}
-
 *[`gemini-embedding-2`](/docs/models/gemini-embedding-2)*
-
-[Try he
+[Try the
 API](/docs/embeddings)
-
-Our firs mul imodal embedding model, mapping ex , images, video, audio, and
-PDFs in o a unified embedding space.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Our first multimodal embedding model, mapping text, images, video, audio, and
+PDFs into a unified embedding space.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tex inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Text input price
 Free of charge
-
-
-
-
-
-
 $0.20
-
-
-
-
-
-
-
-
-
-
-Image inpu price
-
-
-
-
-
-
+Image input price
 Free of charge
-
-
-
-
-
-
 $0.45 ($0.00012 per image)
-
-
-
-
-
-
-
-
-
-
-Audio inpu price
-
-
-
-
-
-
+Audio input price
 Free of charge
-
-
-
-
-
-
 $6.50 ($0.00016 per second)
-
-
-
-
-
-
-
-
-
-
-Video inpu price
-
-
-
-
-
-
+Video input price
 Free of charge
-
-
-
-
-
-
 $12.00 ($0.00079 per frame)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tex inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Text input price
+Not available
 $0.10
-
-
-
-
-
-
-
-
-
-
-Image inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Image input price
+Not available
 $0.225 ($0.00006 per image)
-
-
-
-
-
-
-
-
-
-
-Audio inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Audio input price
+Not available
 $3.25 ($0.00008 per second)
-
-
-
-
-
-
-
-
-
-
-Video inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Video input price
+Not available
 $6.00 ($0.000395 per frame)
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
 ## Gemini Embedding {#gemini-embedding}
-
 *[`gemini-embedding-001`](/docs/models/gemini-embedding-001)*
-
-[Try he
+[Try the
 API](/docs/embeddings)
-
-Our firs Gemini Embeddings model for ex -only use cases.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Our first Gemini Embeddings model for text-only use cases.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
 $0.15
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
 $0.075
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-## Gemini Robo ics ER 2 Preview {#gemini-robo ics-er-2}
-
-*[`gemini-robo ics-er-2-preview`](/docs/models/gemini-robo ics-er-2-preview)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-robo ics-er-2-preview)
-
-Gemini Robo ics ER 2, shor for Gemini Robo ics Embodied Reasoning 2, is a
-vision-language model endpoin ha enables robo s o unders and heir environmen s
-precisely, suppor ing agen ic orches ra ion of robo s, video progress
-unders anding, mul i-robo collabora ion, and advanced spa ial reasoning.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+## Gemini Robotics ER 2 Preview {#gemini-robotics-er-2}
+*[`gemini-robotics-er-2-preview`](/docs/models/gemini-robotics-er-2-preview)*
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-robotics-er-2-preview)
+Gemini Robotics ER 2, short for Gemini Robotics Embodied Reasoning 2, is a
+vision-language model endpoint that enables robots to understand their environments
+precisely, supporting agentic orchestration of robots, video progress
+understanding, multi-robot collaboration, and advanced spatial reasoning.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$1.00 ( ex / image / video / audio) hrough December 31, 2026. 
-$2.00 ( ex / image / video / audio) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
+$1.00 (text / image / video / audio) through December 31, 2026. \\
+$2.00 (text / image / video / audio) starting January 1, 2027.
+Output price (including thinking tokens)
 Free of charge
-
-
-
-
-
-
-$5.00 hrough December 31, 2026. 
-$10.00 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.10 hrough December 31, 2026. 
-$0.20 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models), hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-Ba ch
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$5.00 through December 31, 2026. \\
+$10.00 starting January 1, 2027.
+Context caching price
+Not available
+$0.10 through December 31, 2026. \\
+$0.20 starting January 1, 2027. \\
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. \\
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+Batch
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.50 ( ex / image / video / audio) hrough December 31, 2026. 
-$1.00 ( ex / image / video / audio) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price (including hinking okens)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$2.50 hrough December 31, 2026. 
-$5.00 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-$0.05 hrough December 31, 2026. 
-$0.10 s ar ing January 1, 2027. 
-$0.50 / 1,000,000 okens per hour (s orage price) hrough December 31, 2026. 
-$1.00 / 1,000,000 okens per hour (s orage price) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models), hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-## Gemini Robo ics ER 2 S reaming Preview {#gemini-robo ics-er-2-s reaming}
-
-*[`gemini-robo ics-er-2-s reaming-preview`](/docs/models/gemini-robo ics-er-2-s reaming-preview)*
-
-[Try i in Google AI S udio](h ps://ais udio.google.com?model=gemini-robo ics-er-2-s reaming-preview)
-
-Gemini Robo ics ER 2 S reaming is a vision-language model endpoin for robo ics
-op imized for real- ime ex s reaming using he Live API. I accep s ex ,
-image, video, and audio inpu and suppor s bidirec ional s reaming wi h
-func ion calling.
-
-S andard
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$0.50 (text / image / video / audio) through December 31, 2026. \\
+$1.00 (text / image / video / audio) starting January 1, 2027.
+Output price (including thinking tokens)
+Not available
+$2.50 through December 31, 2026. \\
+$5.00 starting January 1, 2027.
+Context caching price
+Not available
+$0.05 through December 31, 2026. \\
+$0.10 starting January 1, 2027. \\
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. \\
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Grounding with Google Search
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+## Gemini Robotics ER 2 Streaming Preview {#gemini-robotics-er-2-streaming}
+*[`gemini-robotics-er-2-streaming-preview`](/docs/models/gemini-robotics-er-2-streaming-preview)*
+[Try it in Google AI Studio](https://aistudio.google.com?model=gemini-robotics-er-2-streaming-preview)
+Gemini Robotics ER 2 Streaming is a vision-language model endpoint for robotics
+optimized for real-time text streaming using the Live API. It accepts text,
+image, video, and audio input and supports bidirectional streaming with
+function calling.
+Standard
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-$1.00 ( ex / image / video / audio) hrough December 31, 2026. 
-$2.00 ( ex / image / video / audio) s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+$1.00 (text / image / video / audio) through December 31, 2026. \\
+$2.00 (text / image / video / audio) starting January 1, 2027.
+Output price
 Free of charge
-
-
-
-
-
-
-$5.00 hrough December 31, 2026. 
-$10.00 s ar ing January 1, 2027.
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer models), hen $14 per 1,000 reques s (subjec o a [daily cap](/docs/pricing#pricing-for- ools) of 1,500 reques s per day).
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-## [Gemma 4](h ps://gemma.ai/models/gemma-4/model-card/) {#gemma-4}
-
-Our ligh weigh , s a e-of he ar , open model buil from he same echnology
- ha powers our Gemini models.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+$5.00 through December 31, 2026. \\
+$10.00 starting January 1, 2027.
+Grounding with Google Search
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+## [Gemma 4](https://gemma.ai/models/gemma-4/model-card/) {#gemma-4}
+Our lightweight, state-of the art, open model built from the same technology
+that powers our Gemini models.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Inpu price
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
+Input price
 Free of charge
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Ou pu price
-
-
-
-
-
-
+Not available
+Output price
 Free of charge
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Con ex caching price
-
-
-
-
-
-
+Not available
+Context caching price
 Free of charge
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Con ex caching (s orage)
-
-
-
-
-
-
+Not available
+Context caching (storage)
 Free of charge
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
+Not available
 Tuning price
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Grounding wi h Google Search
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-
-
-
-
-Used o improve our produc s
-
-
-
-
-
-
-[Yes](/docs/ erms)
-
-
-
-
-
-
-[No](/docs/ erms)
-
-
-
-
-
-
-
-
-
-
-## Pricing for ools {#pricing-for- ools}
-
-Tools are priced a heir own ra es, applied o he model using hem. Check he
-[Models](/docs/models) page for which ools are available o each model.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+Not available
+Not available
+Grounding with Google Search
+Not available
+Not available
+Used to improve our products
+[Yes](/docs/terms)
+[No](/docs/terms)
+## Pricing for tools {#pricing-for-tools}
+Tools are priced at their own rates, applied to the model using them. Check the
+[Models](/docs/models) page for which tools are available to each model.
+Feature
 Free Tier
-
-
-
-
-
-
-Paid Tier, per 1M okens in USD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Paid Tier, per 1M tokens in USD
 [Google Search](/docs/google-search#pricing)
-
-
-
-
-
-
-500 RPD free (limi shared for Flash and Flash-Li e). 
-No available for Pro.
-
-
-
-
-
-
-Gemini 2.5 models: 
-1,500 RPD free (limi shared for Flash and Flash-Li e). 
-Then $35 / 1,000 grounded promp s 
-Gemini 3 and newer models: 
-5,000 free search reques s per mon h (shared across all Gemini 3 and newer
-models), hen $14 per 1,000 reques s. (Subjec o a defaul daily cap of
-1,500 reques s per day (RPD) per projec on he Gemini Developer API.)
-
-
-
-
-
-
-
-
-
-
-[Google Maps](/docs/maps-grounding#pricing-and-ra e-limi s)
-
-
-
-
-
-
-500 RPD 
-No available for Pro.
-
-
-
-
-
-
-Gemini 2.5 models: 
-1,500 RPD free (limi shared for Flash and Flash-Li e) 
-10,000 RPD free for Pro. 
-Then $25 / 1,000 grounded promp s 
-Gemini 3 and newer models: 
-5,000 reques s per mon h (free, shared across all Gemini 3 and newer models), hen
+500 RPD free (limit shared for Flash and Flash-Lite).
+Not available for Pro.
+Gemini 2.5 models:
+1,500 RPD free (limit shared for Flash and Flash-Lite).
+Then $35 / 1,000 grounded prompts
+Gemini 3 and newer models:
+5,000 free search requests per month (shared across all Gemini 3 and newer
+models), then $14 per 1,000 requests. (Subject to a default daily cap of
+1,500 requests per day (RPD) per project on the Gemini Developer API.)
+[Google Maps](/docs/maps-grounding#pricing-and-rate-limits)
+500 RPD
+Not available for Pro.
+Gemini 2.5 models:
+1,500 RPD free (limit shared for Flash and Flash-Lite)
+10,000 RPD free for Pro.
+Then $25 / 1,000 grounded prompts
+Gemini 3 and newer models:
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then
 $14 / 1,000 search queries.
-
-
-
-
-
-
-
-
-
-
-[Code execu ion](/docs/code-execu ion#billing)
-
-
-
-
-
-
+[Code execution](/docs/code-execution#billing)
 Free of charge
-
-
-
-
-
-
-Code execu ion is billed a he s andard oken ra es for he selec ed model.
- 
-Cos s are de ermined solely by ool usage; no charges accrue for session 
-run ime. Genera ed code and execu ion resul s are billed as **Ou pu 
- okens** when crea ed, and as **Inpu okens** when used by he model in 
-i s i era ive reasoning process.
-
-
-
-
-
-
-
-
-
-
-[URL con ex ](/docs/url-con ex #limi a ions)
-
-
-
-
-
-
+Code execution is billed at the standard token rates for the selected model.
+Costs are determined solely by tool usage; no charges accrue for session
+runtime. Generated code and execution results are billed as **Output
+tokens** when created, and as **Input tokens** when used by the model in
+its iterative reasoning process.
+[URL context](/docs/url-context#limitations)
 Free of charge
-
-
-
-
-
-
-Charged as inpu okens per model pricing.
-
-
-
-
-
-
-
-
-
-
-[Compu er use](/docs/compu er-use)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
-Charged as regular okens per model pricing (e.g., s andard [Gemini 3.8
+Charged as input tokens per model pricing.
+[Computer use](/docs/computer-use)
+Not available
+Charged as regular tokens per model pricing (e.g., standard [Gemini 3.8
 Flash](/docs/pricing#gemini-3.8-flash) pricing).
-
-
-
-
-
-
-
-
-
-
 [File search](/docs/file-search#pricing)
-
-
-
-
-
-
 Free of charge
-
-
-
-
-
-
-Charged for embeddings a [Gemini Embedding](/docs/pricing#gemini-embedding)
-($0.15 / 1M okens) or
-[Gemini Embedding 2](/docs/pricing#gemini-embedding-2) ra es. 
-Re rieved documen okens charged as regular okens per model pricing.
-
-
-
-
-
-
-
-
-
-
-[Tool re rieval](/docs/ ool-re rieval#pricing)
-
-
-
-
-
-
+Charged for embeddings at [Gemini Embedding](/docs/pricing#gemini-embedding)
+($0.15 / 1M tokens) or
+[Gemini Embedding 2](/docs/pricing#gemini-embedding-2) rates.
+Retrieved document tokens charged as regular tokens per model pricing.
+[Tool retrieval](/docs/tool-retrieval#pricing)
 Free of charge
-
-
-
-
-
-
-No separa e charge. The deferred ool lis , he ool search ins ruc ions, and loaded ool schemas are charged as inpu okens per model pricing. Each server-side ool search runs an ex ra model call whose promp is repor ed as ool-use okens and charged a he inpu oken ra e.
-
-
-
-
-
-
-
-
-
-
-[Cus om Tools endpoin (Gemini 3.1 Pro Preview)](/docs/models/gemini-3.1-pro-preview)
-
-
-
-
-
-
-No available
-
-
-
-
-
-
+No separate charge. The deferred tool list, the tool search instructions, and loaded tool schemas are charged as input tokens per model pricing. Each server-side tool search runs an extra model call whose prompt is reported as tool-use tokens and charged at the input token rate.
+[Custom Tools endpoint (Gemini 3.1 Pro Preview)](/docs/models/gemini-3.1-pro-preview)
+Not available
 Same as [Gemini 3.1 Pro Preview](/docs/pricing#gemini-3.1-pro-preview)
 pricing
-
-
-
-
-
-
-
-
-
-
-## Pricing for agen s {#pricing-for-agen s}
-
-Agen usage cos s are calcula ed based on he underlying oken consump ion and
-usage of he ools.
-
-
-
-
-
-
-
-
-
-
-Fea ure
-
-
-
-
-
-
+## Pricing for agents {#pricing-for-agents}
+Agent usage costs are calculated based on the underlying token consumption and
+usage of the tools.
+Feature
 Model
-
-
-
-
-
-
 Tools
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[Gemini Deep Research agen ](/docs/deep-research)
-
-
-
-
-
-
-All model inference is charged a s andard Gemini lis ra es, including
-inpu , 
-ou pu , and in ermedia e inpu / reasoning okens genera ed during agen ic 
+[Gemini Deep Research agent](/docs/deep-research)
+All model inference is charged at standard Gemini list rates, including
+input,
+output, and intermediate input / reasoning tokens generated during agentic
 loops.
-
-
-
-
-
-
-Tool usage fees apply per exis ing pricing s ruc ure, main aining s andard 
-dis inc ions for Search Grounding (re rieved okens excluded) versus 
-Url_con ex / File Search (re rieved okens included in all o her ools).
-
-
-
-
-
-
-
-
-
-
-[Managed agen s in Gemini API](/docs/agen s)
-
-
-
-
-
-
-All model inference is charged a s andard Gemini lis ra es, including
-inpu , 
-ou pu , and in ermedia e inpu / reasoning okens genera ed during agen ic 
+Tool usage fees apply per existing pricing structure, maintaining standard
+distinctions for Search Grounding (retrieved tokens excluded) versus
+Url_context / File Search (retrieved tokens included in all other tools).
+[Managed agents in Gemini API](/docs/agents)
+All model inference is charged at standard Gemini list rates, including
+input,
+output, and intermediate input / reasoning tokens generated during agentic
 loops.
-
-
-
-
-
-
-Environmen compu e (CPU, memory, sandbox execu ion) is no billed during
- he preview period.
-
-
-
-
-
-
-
-
-
-
-[An igravi y Agen ](/docs/an igravi y-agen )
-
-
-
-
-
-
-All model inference is charged a s andard Gemini lis ra es, including
-inpu , 
-ou pu , and in ermedia e inpu / reasoning okens genera ed during agen ic 
+Environment compute (CPU, memory, sandbox execution) is not billed during
+the preview period.
+[Antigravity Agent](/docs/antigravity-agent)
+All model inference is charged at standard Gemini list rates, including
+input,
+output, and intermediate input / reasoning tokens generated during agentic
 loops.
-
-
-
-
-
-
-Environmen compu e (CPU, memory, sandbox execu ion) is no billed during
- he 
+Environment compute (CPU, memory, sandbox execution) is not billed during
+the
 preview period.
-
-
-
-
-
-
-
-
-
-
-## No es {#no es}
-
-* **Agen ic video unders anding:** When using agen ic video unders anding,
- oken usage is variable based on he con en loaded by he model ra her han
- full video leng h. This ypically resul s in up o 88% fewer inpu okens
- for long-form video, hough oken coun s depend on query complexi y and
- dynamic sampling dep h (which may exceed 1 FPS for de ailed visual
- segmen s). See [Agen ic video
- unders anding](/docs/video-unders anding#agen ic-video-unders anding).
-
-* **Documen oken billing:** Tokens for he `DOCUMENT` modali y (for example,
- PDFs) are billed a he image oken ra e. In API responses, hese okens
- appear under he `DOCUMENT` modali y wi hin `promp TokensDe ails`.
-
-* Google AI S udio usage is free of charge in all [available
- regions](/docs/available-regions). See [Billing FAQs](/docs/billing) for
- de ails.
-
-* Prices may differ from he prices lis ed here and he prices offered on
- Gemini En erprise Agen Pla form. For Gemini En erprise Agen Pla form
- prices, see he [Gemini En erprise Agen Pla form pricing
- page](h ps://cloud.google.com/produc s/gemini-en erprise-agen -pla form).
-
-* If you are using [dynamic re rieval](/docs/google-search) o op imize cos s,
- only reques s ha con ain a leas one grounding suppor URL from he web
- in heir response are charged for Grounding wi h Google Search. Cos s for
- Gemini always apply. Ra e limi s are subjec o change.
-
-* **Search Grounding ra e limi s:** On he Gemini Developer API, Grounding
- wi h Google Search on Gemini 3 and newer models is subjec o a defaul 
- daily ra e limi of 1,500 reques s per day (RPD) per projec across all paid
- iers, rese ing daily a midnigh Pacific Time. For high-volume produc ion
- workloads requiring higher daily limi s, consider using
- [Ver ex AI](h ps://cloud.google.com/ver ex-ai/genera ive-ai/docs/grounding/grounding-wi h-google-search#considera ions),
- which provides a defaul quo a of 1,000,000 search queries per day.
+## Notes {#notes}
+* **Agentic video understanding:** When using agentic video understanding,
+token usage is variable based on the content loaded by the model rather than
+full video length. This typically results in up to 88% fewer input tokens
+for long-form video, though token counts depend on query complexity and
+dynamic sampling depth (which may exceed 1 FPS for detailed visual
+segments). See [Agentic video
+understanding](/docs/video-understanding#agentic-video-understanding).
+* **Document token billing:** Tokens for the `DOCUMENT` modality (for example,
+PDFs) are billed at the image token rate. In API responses, these tokens
+appear under the `DOCUMENT` modality within `promptTokensDetails`.
+* Google AI Studio usage is free of charge in all [available
+regions](/docs/available-regions). See [Billing FAQs](/docs/billing) for
+details.
+* Prices may differ from the prices listed here and the prices offered on
+Gemini Enterprise Agent Platform. For Gemini Enterprise Agent Platform
+prices, see the [Gemini Enterprise Agent Platform pricing
+page](https://cloud.google.com/products/gemini-enterprise-agent-platform).
+* If you are using [dynamic retrieval](/docs/google-search) to optimize costs,
+only requests that contain at least one grounding support URL from the web
+in their response are charged for Grounding with Google Search. Costs for
+Gemini always apply. Rate limits are subject to change.
+* **Search Grounding rate limits:** On the Gemini Developer API, Grounding
+with Google Search on Gemini 3 and newer models is subject to a default
+daily rate limit of 1,500 requests per day (RPD) per project across all paid
+tiers, resetting daily at midnight Pacific Time. For high-volume production
+workloads requiring higher daily limits, consider using
+[Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/grounding-with-google-search#considerations),
+which provides a default quota of 1,000,000 search queries per day.

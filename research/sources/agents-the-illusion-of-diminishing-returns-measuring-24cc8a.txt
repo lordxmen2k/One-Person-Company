@@ -1,1426 +1,159 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2509.09677] The Illusion of Diminishing Re urns: Measuring Long Horizon Execu ion in LLMs
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+[2509.09677] The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs
+Skip to main content
 Search
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
-
+Submit
+Donate
 Log in
- 
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Ar ificial In elligence
-
- 
-
-
- 
-
- 
+Computer Science > Artificial Intelligence
 arXiv:2509.09677
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 11 Sep 2025 (
+(cs)
+[Submitted on 11 Sep 2025 (
 v1
-), las revised 13 Mar 2026 ( his version, v3)]
-
- 
-
-Ti le:
-The Illusion of Diminishing Re urns: Measuring Long Horizon Execu ion in LLMs
-
- 
-
-Au hors:
-
-Akshi Sinha
-, 
+), last revised 13 Mar 2026 (this version, v3)]
+Title:
+The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs
+Authors:
+Akshit Sinha
 Arvindh Arun
-, 
-Shashwa Goel
-, 
-S effen S aab
-, 
+Shashwat Goel
+Steffen Staab
 Jonas Geiping
-
- 
-View a PDF of he paper i led The Illusion of Diminishing Re urns: Measuring Long Horizon Execu ion in LLMs, by Akshi Sinha and 4 o her au hors
-
- 
+View a PDF of the paper titled The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs, by Akshit Sinha and 4 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-Does con inued scaling of large language models (LLMs) yield diminishing re urns? In his work, we show ha shor - ask benchmarks may give an illusion of slowing progress, as even marginal gains in single-s ep accuracy can compound in o exponen ial improvemen s in he leng h of asks a model can successfully comple e. Then, we argue ha failures of LLMs when simple asks are made longer arise from mis akes in execu ion, ra her han an inabili y o reason. So, we propose isola ing execu ion capabili y, by explici ly providing he knowledge and plan needed o solve a long-horizon ask. Firs , we find ha larger models can correc ly execu e significan ly more urns even when small models have near-perfec single- urn accuracy. We hen observe ha he per-s ep accuracy of models degrades as he number of s eps increases. This is no jus due o long-con ex limi a ions -- curiously, we observe a self-condi ioning effec -- models become more likely o make mis akes when he con ex con ains heir errors from prior urns. Self-condi ioning does no reduce by jus scaling he model size. Bu , we find ha hinking mi iga es self-condi ioning, and also enables execu ion of much longer asks in a single urn. We conclude by benchmarking fron ier hinking models on he leng h of asks hey can execu e in a single urn. Overall, by focusing on he abili y o execu e, we hope o reconcile deba es on how LLMs can solve complex reasoning problems ye fail a simple asks when made longer, and highligh he massive benefi s of scaling model size and sequen ial es - ime compu e for long-horizon asks.
- 
-
-
- 
-
- 
-
- 
- 
-
- 
-Commen s:
-
- 
-Published a ICLR 2026
-
- 
-
-
-
- 
-Subjec s:
-
- 
-
- 
-Ar ificial In elligence (cs.AI)
-
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+HTML (experimental)
+Abstract:
+Does continued scaling of large language models (LLMs) yield diminishing returns? In this work, we show that short-task benchmarks may give an illusion of slowing progress, as even marginal gains in single-step accuracy can compound into exponential improvements in the length of tasks a model can successfully complete. Then, we argue that failures of LLMs when simple tasks are made longer arise from mistakes in execution, rather than an inability to reason. So, we propose isolating execution capability, by explicitly providing the knowledge and plan needed to solve a long-horizon task. First, we find that larger models can correctly execute significantly more turns even when small models have near-perfect single-turn accuracy. We then observe that the per-step accuracy of models degrades as the number of steps increases. This is not just due to long-context limitations -- curiously, we observe a self-conditioning effect -- models become more likely to make mistakes when the context contains their errors from prior turns. Self-conditioning does not reduce by just scaling the model size. But, we find that thinking mitigates self-conditioning, and also enables execution of much longer tasks in a single turn. We conclude by benchmarking frontier thinking models on the length of tasks they can execute in a single turn. Overall, by focusing on the ability to execute, we hope to reconcile debates on how LLMs can solve complex reasoning problems yet fail at simple tasks when made longer, and highlight the massive benefits of scaling model size and sequential test-time compute for long-horizon tasks.
+Comments:
+Published at ICLR 2026
+Subjects:
+Artificial Intelligence (cs.AI)
+Cite as:
 arXiv:2509.09677
- [cs.AI]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.AI]
+(or
 arXiv:2509.09677v3
- [cs.AI]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2509.09677
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Akshi Sinha [
+[cs.AI]
+for this version)
+https://doi.org/10.48550/arXiv.2509.09677
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Akshit Sinha [
 view email
-] 
- 
-
 [v1]
-
-
- Thu, 11 Sep 2025 17:59:34 UTC (5,081 KB)
-
- 
-
+Thu, 11 Sep 2025 17:59:34 UTC (5,081 KB)
 [v2]
-
-
- Sun, 28 Sep 2025 13:00:13 UTC (5,663 KB)
-
- 
+Sun, 28 Sep 2025 13:00:13 UTC (5,663 KB)
 [v3]
-
- Fri, 13 Mar 2026 13:39:02 UTC (6,127 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Fri, 13 Mar 2026 13:39:02 UTC (6,127 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led The Illusion of Diminishing Re urns: Measuring Long Horizon Execu ion in LLMs, by Akshi Sinha and 4 o her au hors
-
-
+View a PDF of the paper titled The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs, by Akshit Sinha and 4 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Addi ional Fea ures
-
- 
-
- 
-
+Additional Features
 Audio Summary
-
-
- 
-
- 
-
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.AI
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2025-09
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 SciX
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from our 
-
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from our
 major funders
-
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
- 
-·
-
- 
-Con ac 
- 
-·
-
- 
+Contact
 Subscribe
- 
-·
-
- 
-Copyrigh 
- 
-·
-
- 
+Copyright
 Privacy
- 
-·
-
- 
-Accessibili y
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
+Accessibility
+Operational Status
+(opens in new tab)

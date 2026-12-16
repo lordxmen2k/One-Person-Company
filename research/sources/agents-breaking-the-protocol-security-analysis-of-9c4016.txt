@@ -1,1394 +1,150 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2601.17549] Breaking he Pro ocol: Securi y Analysis of he Model Con ex Pro ocol Specifica ion and Promp Injec ion Vulnerabili ies in Tool-In egra ed LLM Agen s
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
- 
- 
- 
-
-
- 
-
-
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- Search
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
- 
+[2601.17549] Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents
+Skip to main content
+Search
+Submit
+Donate
 Log in
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Cryp ography and Securi y
-
- 
-
-
- 
-
- 
+Computer Science > Cryptography and Security
 arXiv:2601.17549
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 24 Jan 2026]
-
- 
-
-Ti le:
-Breaking he Pro ocol: Securi y Analysis of he Model Con ex Pro ocol Specifica ion and Promp Injec ion Vulnerabili ies in Tool-In egra ed LLM Agen s
-
- 
-
-Au hors:
-
+(cs)
+[Submitted on 24 Jan 2026]
+Title:
+Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents
+Authors:
 Narek Maloyan
-, 
-Dmi ry Namio 
-
- 
-View a PDF of he paper i led Breaking he Pro ocol: Securi y Analysis of he Model Con ex Pro ocol Specifica ion and Promp Injec ion Vulnerabili ies in Tool-In egra ed LLM Agen s, by Narek Maloyan and Dmi ry Namio 
-
- 
+Dmitry Namiot
+View a PDF of the paper titled Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents, by Narek Maloyan and Dmitry Namiot
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-The Model Con ex Pro ocol (MCP) has emerged as a de fac o s andard for in egra ing Large Language Models wi h ex ernal ools, ye no formal securi y analysis of he pro ocol specifica ion exis s. We presen he firs rigorous securi y analysis of MCP's archi ec ural design, iden ifying hree fundamen al pro ocol-level vulnerabili ies: (1) absence of capabili y a es a ion allowing servers o claim arbi rary permissions, (2) bidirec ional sampling wi hou origin au hen ica ion enabling server-side promp injec ion, and (3) implici rus propaga ion in mul i-server configura ions. We implemen ex sc{MCPBench}, a novel framework bridging exis ing agen securi y benchmarks o MCP-complian infras ruc ure, enabling direc measuremen of pro ocol-specific a ack surfaces. Through con rolled experimen s on 847 a ack scenarios across five MCP server implemen a ions, we demons ra e ha MCP's archi ec ural choices amplify a ack success ra es by 23--41 % compared o equivalen non-MCP in egra ions. We propose ex sc{MCPSec}, a backward-compa ible pro ocol ex ension adding capabili y a es a ion and message au hen ica ion, reducing a ack success ra es from 52.8 % o 12.4 % wi h median la ency overhead of 8.3ms per message. Our findings es ablish ha MCP's securi y weaknesses are archi ec ural ra her han implemen a ion-specific, requiring pro ocol-level remedia ion.
- 
-
-
- 
-
- 
-
- 
-
-
- 
-Subjec s:
-
- 
-
- 
-Cryp ography and Securi y (cs.CR)
-; Ar ificial In elligence (cs.AI)
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+HTML (experimental)
+Abstract:
+The Model Context Protocol (MCP) has emerged as a de facto standard for integrating Large Language Models with external tools, yet no formal security analysis of the protocol specification exists. We present the first rigorous security analysis of MCP's architectural design, identifying three fundamental protocol-level vulnerabilities: (1) absence of capability attestation allowing servers to claim arbitrary permissions, (2) bidirectional sampling without origin authentication enabling server-side prompt injection, and (3) implicit trust propagation in multi-server configurations. We implement \textsc{MCPBench}, a novel framework bridging existing agent security benchmarks to MCP-compliant infrastructure, enabling direct measurement of protocol-specific attack surfaces. Through controlled experiments on 847 attack scenarios across five MCP server implementations, we demonstrate that MCP's architectural choices amplify attack success rates by 23--41\% compared to equivalent non-MCP integrations. We propose \textsc{MCPSec}, a backward-compatible protocol extension adding capability attestation and message authentication, reducing attack success rates from 52.8\% to 12.4\% with median latency overhead of 8.3ms per message. Our findings establish that MCP's security weaknesses are architectural rather than implementation-specific, requiring protocol-level remediation.
+Subjects:
+Cryptography and Security (cs.CR)
+; Artificial Intelligence (cs.AI)
+Cite as:
 arXiv:2601.17549
- [cs.CR]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.CR]
+(or
 arXiv:2601.17549v1
- [cs.CR]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2601.17549
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Narek Maloyan [
+[cs.CR]
+for this version)
+https://doi.org/10.48550/arXiv.2601.17549
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Narek Maloyan [
 view email
-] 
- 
 [v1]
-
- Sa , 24 Jan 2026 18:40:17 UTC (13 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Sat, 24 Jan 2026 18:40:17 UTC (13 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led Breaking he Pro ocol: Securi y Analysis of he Model Con ex Pro ocol Specifica ion and Promp Injec ion Vulnerabili ies in Tool-In egra ed LLM Agen s, by Narek Maloyan and Dmi ry Namio 
-
-
+View a PDF of the paper titled Breaking the Protocol: Security Analysis of the Model Context Protocol Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents, by Narek Maloyan and Dmitry Namiot
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.CR
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2026-01
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
 cs.AI
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 NASA ADS
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from
- our 
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from
+our
 major funders
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
-
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
-
- 
-·
-
- 
-Con ac 
-
- 
-·
-
- 
+Contact
 Subscribe
-
- 
-·
-
- 
-Copyrigh 
-
- 
-·
-
- 
+Copyright
 Privacy
-
- 
-·
-
- 
-Accessibili y
-
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
-
-
- 
-
- 
-
-
- 
-
- 
-Major funding suppor from
+Accessibility
+Operational Status
+(opens in new tab)
+Major funding support from

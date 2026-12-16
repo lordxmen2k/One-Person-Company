@@ -1,1476 +1,176 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2412.14161] TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+[2412.14161] TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+Skip to main content
 Search
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
-
+Submit
+Donate
 Log in
- 
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Compu a ion and Language
-
- 
-
-
- 
-
- 
+Computer Science > Computation and Language
 arXiv:2412.14161
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 18 Dec 2024 (
+(cs)
+[Submitted on 18 Dec 2024 (
 v1
-), las revised 10 Sep 2025 ( his version, v3)]
-
- 
-
-Ti le:
-TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks
-
- 
-
-Au hors:
-
+), last revised 10 Sep 2025 (this version, v3)]
+Title:
+TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks
+Authors:
 Frank F. Xu
-, 
 Yufan Song
-, 
 Boxuan Li
-, 
 Yuxuan Tang
-, 
-Kri anjali Jain
-, 
+Kritanjali Jain
 Mengxue Bao
-, 
 Zora Z. Wang
-, 
 Xuhui Zhou
-, 
-Zhi ong Guo
-, 
+Zhitong Guo
 Murong Cao
-, 
 Mingyang Yang
-, 
 Hao Yang Lu
-, 
-Amaad Mar in
-, 
+Amaad Martin
 Zhe Su
-, 
 Leander Maben
-, 
-Raj Meh a
-, 
+Raj Mehta
 Wayne Chi
-, 
 Lawrence Jang
-, 
 Yiqing Xie
-, 
 Shuyan Zhou
-, 
 Graham Neubig
-
- 
-View a PDF of he paper i led TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks, by Frank F. Xu and 20 o her au hors
-
- 
+View a PDF of the paper titled TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks, by Frank F. Xu and 20 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-We in erac wi h compu ers on an everyday basis, be i in everyday life or work, and many aspec s of work can be done en irely wi h access o a compu er and he In erne . A he same ime, hanks o improvemen s in large language models (LLMs), here has also been a rapid developmen in AI agen s ha in erac wi h and affec change in heir surrounding environmen s. Bu how performan are AI agen s a accelera ing or even au onomously performing work-rela ed asks? The answer o his ques ion has impor an implica ions bo h for indus ry looking o adop AI in o heir workflows and for economic policy o unders and he effec s ha adop ion of AI may have on he labor marke . To measure he progress of hese LLM agen s' performance on performing real-world professional asks, in his paper we in roduce TheAgen Company, an ex ensible benchmark for evalua ing AI agen s ha in erac wi h he world in similar ways o hose of a digi al worker: by browsing he Web, wri ing code, running programs, and communica ing wi h o her coworkers. We build a self-con ained environmen wi h in ernal web si es and da a ha mimics a small sof ware company environmen , and crea e a varie y of asks ha may be performed by workers in such a company. We es baseline agen s powered by bo h closed API-based and open-weigh s language models (LMs), and find ha he mos compe i ive agen can comple e 30% of asks au onomously. This pain s a nuanced pic ure on ask au oma ion wi h LM agen s--in a se ing simula ing a real workplace, a good por ion of simpler asks could be solved au onomously, bu more difficul long-horizon asks are s ill beyond he reach of curren sys ems. We release code, da a, environmen , and experimen s on 
- his h ps URL
-.
- 
-
-
- 
-
- 
-
- 
- 
-
- 
-Commen s:
-
- 
-Preprin 
-
- 
-
-
-
- 
-Subjec s:
-
- 
-
- 
-Compu a ion and Language (cs.CL)
-
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+HTML (experimental)
+Abstract:
+We interact with computers on an everyday basis, be it in everyday life or work, and many aspects of work can be done entirely with access to a computer and the Internet. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. But how performant are AI agents at accelerating or even autonomously performing work-related tasks? The answer to this question has important implications both for industry looking to adopt AI into their workflows and for economic policy to understand the effects that adoption of AI may have on the labor market. To measure the progress of these LLM agents' performance on performing real-world professional tasks, in this paper we introduce TheAgentCompany, an extensible benchmark for evaluating AI agents that interact with the world in similar ways to those of a digital worker: by browsing the Web, writing code, running programs, and communicating with other coworkers. We build a self-contained environment with internal web sites and data that mimics a small software company environment, and create a variety of tasks that may be performed by workers in such a company. We test baseline agents powered by both closed API-based and open-weights language models (LMs), and find that the most competitive agent can complete 30% of tasks autonomously. This paints a nuanced picture on task automation with LM agents--in a setting simulating a real workplace, a good portion of simpler tasks could be solved autonomously, but more difficult long-horizon tasks are still beyond the reach of current systems. We release code, data, environment, and experiments on
+this https URL
+Comments:
+Preprint
+Subjects:
+Computation and Language (cs.CL)
+Cite as:
 arXiv:2412.14161
- [cs.CL]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.CL]
+(or
 arXiv:2412.14161v3
- [cs.CL]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2412.14161
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Frank F. Xu [
+[cs.CL]
+for this version)
+https://doi.org/10.48550/arXiv.2412.14161
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Frank F. Xu [
 view email
-] 
- 
-
 [v1]
-
-
- Wed, 18 Dec 2024 18:55:40 UTC (2,260 KB)
-
- 
-
+Wed, 18 Dec 2024 18:55:40 UTC (2,260 KB)
 [v2]
-
-
- Mon, 19 May 2025 21:21:49 UTC (2,745 KB)
-
- 
+Mon, 19 May 2025 21:21:49 UTC (2,745 KB)
 [v3]
-
- Wed, 10 Sep 2025 08:35:19 UTC (1,586 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Wed, 10 Sep 2025 08:35:19 UTC (1,586 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led TheAgen Company: Benchmarking LLM Agen s on Consequen ial Real World Tasks, by Frank F. Xu and 20 o her au hors
-
-
+View a PDF of the paper titled TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks, by Frank F. Xu and 20 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Addi ional Fea ures
-
- 
-
- 
-
+Additional Features
 Audio Summary
-
-
- 
-
- 
-
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.CL
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2024-12
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 SciX
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from our 
-
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from our
 major funders
-
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
- 
-·
-
- 
-Con ac 
- 
-·
-
- 
+Contact
 Subscribe
- 
-·
-
- 
-Copyrigh 
- 
-·
-
- 
+Copyright
 Privacy
- 
-·
-
- 
-Accessibili y
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
+Accessibility
+Operational Status
+(opens in new tab)

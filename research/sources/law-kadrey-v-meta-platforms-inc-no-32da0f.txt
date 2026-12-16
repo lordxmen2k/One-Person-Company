@@ -37,7 +37,9 @@ copyright infringement, typically doesn’t apply to copying that will significa
 ability of copyright holders to make money from their works (thus significantly diminishing the 
 incentive to create in the future). Generative AI has the potential to flood the market with endless 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 1 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 2 
 amounts of images, songs, articles, books, and more. People can prompt generative AI models to 
 produce these outputs using a tiny fraction of the time and creativity that would otherwise be 
@@ -67,7 +69,9 @@ romance or spy novels in the first place.
 Some students of copyright law respond that none of this matters because when 
 companies use copyrighted works to train generative AI models, they are using the works in a 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 2 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 3 
 way that’s highly creative in its own right. In the language of copyright law, the companies’ use 
 of the works is “transformative.” As a factual matter, there’s no disputing that. And as a legal 
@@ -97,7 +101,9 @@ Another argument offered in support of the companies is more rhetorical than leg
 Don’t rule against them, or you’ll stop the development of this groundbreaking technology. The 
 technology is certainly groundbreaking. But the suggestion that adverse copyright rulings would 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 3 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 4 
 stop this technology in its tracks is ridiculous. These products are expected to generate billions, 
 even trillions, of dollars for the companies that are developing them. If using copyrighted works 
@@ -127,7 +133,9 @@ for licensing their works as AI training data. As for the potentially winning ar
 has copied their works to create a product that will likely flood the market with similar works, 
 causing market dilution—the plaintiffs barely give this issue lip service, and they present no 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 4 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 5 
 evidence about how the current or expected outputs from Meta’s models would dilute the market 
 for their own works.   
@@ -157,7 +165,9 @@ Fair use “permits courts to avoid rigid application of the copyright statute w
 would stifle the very creativity which that law is designed to foster.” Google LLC v. Oracle 
 America, Inc., 593 U.S. 1, 18 (2021) (quoting Stewart v. Abend, 495 U.S. 207, 236 (1990)). 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 5 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 6 
 The Copyright Act lists four factors to be considered in determining whether a given use 
 is fair:  
@@ -192,7 +202,9 @@ diminish your incentive to create more in the future. Thus, the key question in 
 where a defendant has copied someone’s original work without permission is whether allowing 
 people to engage in that sort of conduct would substantially diminish the market for the original 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 6 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 7 
 work. See Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569, 590 (1994).  
  Because fair use is an affirmative defense, the burden of proof is on the party invoking it. 
@@ -222,7 +234,9 @@ that the defendant’s conduct will otherwise harm the market for the original w
 will only be forced to stop what they’re doing if they’re unwilling or unable to pay for the right 
 to do it. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 7 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 8 
 II. FACTS AND PROCEDURAL HISTORY 
 A 
@@ -253,7 +267,9 @@ outputs, such as to prevent generation of offensive statements. Therefore, as wi
  
 1 Except as noted, the parties do not dispute the facts described in this section. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 8 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 9 
 generative AI models, LLMs’ outputs are limited by their training data. To be able to generate a 
 wide range of text—in different languages or styles, or regarding different subject matter—an 
@@ -283,7 +299,9 @@ certain restrictions, members of the public can download all of the Llama models
 noncommercial use; Llama 2 and 3 are also free to download for commercial use. While the 
 Llama models are free to download, Meta estimates that its total revenue from generative AI will 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 9 of 40      PageID #:
-<pageID>\n\n 
+<pageID>
+
+ 
 10 
 range from $2 to $3 billion in 2025, and from $460 billion to $1.4 trillion over the next ten years. 
 See Pls. MSJ Ex. 8 at 12. 
@@ -315,7 +333,9 @@ code, frequently on an open-source basis.” ArXiv is “a free online archive o
 economics papers.” Stack Exchange is “a network of question-and-answer websites for sharing 
 technical knowledge, geared toward the programming community.” 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 10 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 11 
 ignored Meta’s outreach, and only one gave Meta a pricing proposal. Id. at 23:11–14, 24:2–10. 
 Eventually, Meta began investigating the possibility of procuring the books (and other 
@@ -346,7 +366,9 @@ Certain torrenting protocols—including the one used by Meta, called BitTorrent
 https://www.zdnet.com/article/what-is-torrenting-and-how-does-it-work [https://perma.cc/8PG5-
 H7UW]. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 11 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 12 
 default, configured so that files downloaded via torrenting may also be reuploaded to other 
 computer systems. This reuploading can occur both while files are still being downloaded (which 
@@ -376,7 +398,9 @@ plaintiffs’ expert could only get the Llama model best at regurgitation to gen
 punctuation marks from the plaintiffs’ books in 60% of tests. She also testified that Llama was 
 not able to reproduce “any significant percentage” of them. Meta MSJ Ex. 24 at 237:16–19; see 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 12 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 13 
 also Pls. Ex. 79 ¶¶ 70–72, 79, 82–83, 92; Meta MSJ Ex. 23 at 179:22–25, 180:17–181:16. In 
 short, Llama cannot currently be used to read or otherwise meaningfully access the plaintiffs’ 
@@ -406,7 +430,9 @@ they seek to enjoin. They did not, for instance, seek a preliminary injunction p
 from using their works as training data or requiring Meta to retrain the existing Llama models on 
 data excluding their books. Cf. Concord Music Group, Inc. v. Anthropic PBC, No. 24-cv-3811, 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 13 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 14 
 2025 WL 904333, at *3–4 (N.D. Cal. Mar. 25, 2025) (discussing music publishers’ motion for a 
 preliminary injunction seeking relief based on future training of AI models).  
@@ -436,7 +462,9 @@ Meta also moved for summary judgment as to the plaintiffs’ DMCA claim; that mo
 will be granted in a separate order. With respect to the plaintiffs’ claim that Meta infringed their 
 copyrights by distributing their works (via leeching or seeding), neither side moved for summary 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 14 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 15 
 judgment, so this will remain a live issue in the case.4  
  Six friend-of-the-court briefs (that is, amicus briefs) were also filed. An assortment of 
@@ -476,7 +504,9 @@ Order Granting as Modified Meta’s Request for Leave to File a Rebuttal Expert 
 Meta’s deadline to oppose the plaintiffs’ motion for summary judgment).  
  
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 15 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 16 
 objects of the original creation (supplanting the original), or instead adds something new, with a 
 further purpose or different character.” Warhol, 598 U.S. at 528 (cleaned up). Allowing a use 
@@ -506,7 +536,9 @@ The plaintiffs’ law professor amici argue that Meta’s use has the same purpo
 character as the books because an LLM training on a book is akin to a human reading one. One 
 might also analogize Meta’s copying of the books to train Llama to a situation in which a 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 16 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 17 
 professor copies a book and gives it to a student so that the student can use the knowledge from 
 the book (along with knowledge they get from other books) to go do great things. But there are a 
@@ -536,7 +568,9 @@ allowing public access to the copy.” Id.
 In addition, the plaintiffs argue that Meta’s use is not transformative because Llama will 
 output material that “mimics” the plaintiffs’ work or writing styles if prompted to do so. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 17 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 18 
 Therefore, the plaintiffs say, Meta’s use “merely amounts to a ‘repackaging’” of their books. The 
 plaintiffs point to evidence that they say shows that Meta trained Llama to be able to emulate 
@@ -570,7 +604,9 @@ purpose and character of enabling an LLM to develop substitute works. That said,
 training the LLM would still likely be at least somewhat transformative; transformativeness isn’t 
 an on-off switch.  
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 18 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 19 
 “tends to weigh against a finding of fair use” because, all else equal, commercial copying is less 
 justified than noncommercial copying. Warhol, 598 U.S. at 537 & n.13 (quoting Harper & Row, 
@@ -600,7 +636,9 @@ First, Meta’s use of shadow libraries is relevant to the issue of bad faith, w
 taken up under the first factor.” Oracle, 593 U.S. at 32. The law is in flux about whether bad 
 faith is relevant to fair use. Compare, e.g., id. at 32 (noting that “skepticism about whether bad 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 19 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 20 
 faith has any role in a fair use analysis” is “justifiable”), with Perfect 10, Inc. v. Amazon.com, 
 Inc., 508 F.3d 1146, 1164 n.8 (9th Cir. 2007) (“[A] party claiming fair use must act in a manner 
@@ -636,7 +674,9 @@ the public than are for-profit uses. Cf. 17 U.S.C. § 107(1) (juxtaposing “com
 benefits the public and thus should be protected by copyright law. Leval, 103 Harv. L. Rev. at 
 1126. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 20 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 21 
 Z-Library). So if Meta’s act of downloading propped up these libraries or perpetuated their 
 unlawful activities—for instance, if they got ad revenue from Meta’s visits to their websites—
@@ -670,7 +710,9 @@ infringement, Meta could potentially be liable as a contributory infringer. See 
 F.3d at 1170–72. But the plaintiffs did not bring a contributory infringement claim or develop 
 any evidence in support of one.  
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 21 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 22 
 downloads the plaintiffs identify had the ultimate purpose of LLM training. The plaintiffs say 
 that Meta only used its initial October 2022 download of LibGen to see whether the books in the 
@@ -702,7 +744,9 @@ reply brief declarations that are a “reasonable response to the opposition,”
 were not inconsistent with the declarants’ deposition testimony. Hodges v. Hertz Corp., 351 F. 
 Supp. 3d 1227, 1249 (N.D. Cal. 2018); see also Civil L.R. 7-3(c).  
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 22 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 23 
 IV. FACTOR TWO: THE NATURE OF THE COPYRIGHTED WORK 
 The second factor recognizes that “some works are closer to the core of intended 
@@ -732,7 +776,9 @@ books’ creative expression. As Meta itself notes, LLMs are trained through lea
 word order, frequencies [what words are used and how often], grammar, and syntax.” Word 
 order, word choice, grammar, and syntax are how people express their ideas. See Harper & Row, 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 23 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 24 
 471 U.S. at 548 (discussing how “ordering and choice of words” are expression under even a 
 narrow interpretation of what counts as expression). So even though LLMs may only learn about 
@@ -762,7 +808,9 @@ USED IN RELATION TO THE COPYRIGHTED WORK AS A WHOLE
  This factor “asks whether ‘the amount and substantiality of the portion used ’” are 
 “reasonable in relation to the purpose of the copying.” Campbell, 510 U.S. at 586  (quoting 17 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 24 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 25 
 U.S.C. § 107(3)). This factor is therefore related to the first, because “the extent of permissible 
 copying varies with the purpose and character of the use.” Id. at 586–87.  
@@ -794,7 +842,9 @@ Copyright § 13.05 (1993)). The “only harm” relevant to this factor “is th
 LLM trained on copyrighted books is more likely to be capable of generating books that can 
 compete with the ones on which it was trained. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 25 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 26 
 substitution.” Id. at 593. When, by contrast, the secondary work kills demand for the first 
 through criticism or parody, the harm is not cognizable under the Copyright Act. Id. at 591–92. 
@@ -824,7 +874,9 @@ even raise a dispute of fact sufficient to defeat summary judgment.
 A 
 If Llama could be used to generate significant portions of the plaintiffs’ books—or text so 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 26 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 27 
 similar to their books as to be infringing in its own right—that would threaten the market for the 
 books because people would read those outputs instead. But that theory of harm is not viable in 
@@ -858,7 +910,9 @@ significant if it is “the heart of” the work or otherwise qualitatively impo
 Row, 471 U.S. at 565 (quoting Harper & Row, Publishers, Inc. v. Nation Enterprises, 557 F. 
 Supp. 1067, 1072 (S.D.N.Y. 1983)). 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 27 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 28 
 “plaintiff suffers a loss of a potential market if that potential [market] is defined as the theoretical 
 market for licensing” the use at issue in the case. Tresóna Multimedia, LLC v. Burbank High 
@@ -888,7 +942,9 @@ Of course, not all copyrighted works would have their markets diluted equally by
 generated competitors. It seems unlikely, for instance, that AI-generated books would 
 meaningfully siphon sales away from well-known authors who sell books to people looking for 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 28 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 29 
 books by those particular authors. But it’s easy to imagine that AI-generated books could 
 successfully crowd out lesser-known works or works by up-and-coming authors. While AI-
@@ -922,7 +978,9 @@ district court’s implicit rationale that the market for Warhol’s works is th
 ‘Warhols,’ . . . [but] we see no reason to disturb the district court’s overall conclusion that the 
 two works occupy distinct markets[.]”), aff’d, Warhol 598 U.S. 508. 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 29 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 30 
 structure and diction), there are many more creative choices in the average novel than the 
 average news article, and those creative choices are more important to the average novel’s 
@@ -954,7 +1012,9 @@ appropriate to use those works to train an LLM. To the contrary, as noted with r
 second factor, nonfiction works are still protected by copyright because the law protects their 
 authors’ choices as to how to express facts. See Google Books, 804 F.3d at 220.  
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 30 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 31 
 similar outputs, such as books on the same topics or in the same genres, can still compete for 
 sales with the books in the training data. And by taking sales from those books, or by flooding 
@@ -984,7 +1044,9 @@ the potential market for the original.” Campbell, 510 U.S. at 590 (emphasis ad
 Nimmer § 13.05). The existence of some harm from indirect substitution isn’t dispositive of the 
 fourth factor or the fair use inquiry. Where, for instance, the first factor cuts in favor of the 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 31 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 32 
 secondary user, the law might tolerate a little bit of competition. See Google Books, 804 F.3d at 
 224. In cases involving a single secondary work that’s similar-but-not-too-similar, it’s unlikely 
@@ -1014,7 +1076,9 @@ But courts can’t decide cases based on what they think will or should happen i
 cases. They must decide cases based on the arguments presented and the evidence submitted by 
 the parties. The question, then, is whether these particular thirteen plaintiffs in this particular 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 32 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 33 
 case have presented enough evidence to win on this factor. Or, to put it more precisely given the 
 procedural posture of this case, whether these plaintiffs have presented enough evidence to raise 
@@ -1044,7 +1108,9 @@ doing so in the near future? Presumably the answer is yes, but that’s not a fo
 An LLM could, for instance, be configured to be unable to produce book-length or book-style 
 outputs. So the fact that books are being created by some LLM does not automatically mean that 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 33 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 34 
 Llama can create them or will be able to do so soon.  
 Second, what are these AI-generated books? Do they compete with Sarah Silverman’s 
@@ -1074,7 +1140,9 @@ a lack of market harm, “and the plaintiff fails to introduce empirical evidenc
 showing, the fourth factor should be weighed in the defendant’s favor.” Patry on Fair Use 
 § 6:13; see also Seltzer v. Green Day, Inc., 725 F.3d 1170, 1179 (9th Cir. 2013); cf. Perfect 10, 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 34 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 35 
 508 F.3d at 1168. That is exactly what happened here. Meta introduced evidence that its copying 
 hasn’t caused market harm. The plaintiffs presented no empirical evidence to the contrary—no 
@@ -1104,7 +1172,9 @@ such books, that it will be used to create such books, that consumers will purch
 instead of books written by human authors, that consumers will buy those books instead of the 
 plaintiffs’ books in particular, and that Llama is meaningfully better at creating those books 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 35 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 36 
 because it was trained on copyrighted material. In Hachette, on the other hand, the only 
 necessary inference was that readers might choose to download the plaintiffs’ books for free 
@@ -1140,7 +1210,9 @@ LLM training is so transformative, the plaintiffs needed to win decisively on th
 The loss of isolated sales to AI developers is not the kind of market harm that could tip the scales 
 for the plaintiffs.   
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 36 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 37 
 libraries and encourage more people to use them. May 1 Hr’g Tr. at 92–93. It’s not clear whether 
 this would matter in the overall analysis. But in any event, counsel conceded that the record 
@@ -1177,7 +1249,9 @@ Ars Technica (Jan. 29, 2010), https://arstechnica.com/information-
 technology/2010/01/bittorrent-census-about-99-of-files-copyright-infringing 
 [https://perma.cc/KZ7N-R9BN].  
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 37 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 38 
 Meta, confirming that it wins on factor four. 
 E 
@@ -1207,7 +1281,9 @@ to use only public domain works as training data (instead of licensing copyright
 would indicate that they don’t actually need the copyrighted works as badly as they say they do. 
  So if it isn’t fair use for Meta and other LLM developers to use copyrighted books as 
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 38 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 39 
 training data without permission, they won’t have to stop working on their LLMs altogether. 
 They’ll just have to pay for licenses or use books that aren’t copyrighted. Either way, it may be 
@@ -1237,7 +1313,9 @@ finding that copying was not commercial in nature tips the scales in favor of fa
 plaintiffs whose works are unlikely to face meaningful competition from AI-generated ones may 
 be unable to defeat a fair use defense.   
 Case 3:23-cv-03417-VC     Document 598     Filed 06/25/25     Page 39 of 40      PageID
-#: <pageID>\n\n 
+#: <pageID>
+
+ 
 40 
 In this case, because Meta’s use of the works of these thirteen authors is highly 
 transformative, the plaintiffs needed to win decisively on the fourth factor to win on fair use. See, 

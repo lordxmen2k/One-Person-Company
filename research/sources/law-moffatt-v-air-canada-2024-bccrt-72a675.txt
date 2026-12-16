@@ -18,7 +18,9 @@ INTRODUCTION
 1. This dispute is about a refund for a bereavement fare. 
 2. In November 2022, following the death of their grandmother, Jake Moffatt booked a 
 flight with Air Canada. While researching flights, Mr. Moffat used a chatbot on Air 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 2 
 Canada’s website. The chatbot suggested Mr. Moffatt could apply for bereavement 
 fares retroactively . Mr. Moffatt later learned from Air Canada employees that Air 
@@ -45,7 +47,9 @@ Here, I find that I am properly able to assess and weigh the documentary evidenc
 and submissions before me. Further, bearing in mind the CRT’s mandate that 
 includes proportionality and a speedy resolution of disputes, I find that an oral hearing 
 is not necessary in the interests of justice. 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 3 
 9. CRTA section 42 says the CRT may accept as evidence information that it considers 
 relevant, necessary, and appropriate, whether or not the information would be 
@@ -72,7 +76,9 @@ chatbot, generally speaking, a  chatbot is an automated system that provides
 information to a person using a website in response to that person’s prompts and 
 input. The parties implicitly agree that Mr. Moffatt was not chatting with an Air Canada 
 employee.  
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 4 
 15. Mr. Moffat says they asked the Air Canada chatbot about bereavement fares. They 
 include a screenshot of the chatbot’s response, which says, in part, as follows: 
@@ -99,7 +105,9 @@ telephone about bereavement rates to determine what the discount may be. Mr.
 Moffatt says they were told the fare for each flight would be approximately $380.  
 There is no evidence the Air Canada representative told Mr. Moffatt about whether or 
 not they could retroactively apply for bereavement rates. 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 5 
 20. Mr. Moffatt submitted their first application for the bereavement fare on November 17, 
 2022, well within the 90 days requested by the chatbot. Emails in evidence show Mr. 
@@ -128,7 +136,9 @@ care requires a company to take reasonable care to ensure their representations 
 accurate and not misleading. 
                                             
 1 See: Queen v. Cognos Inc., 1993 CanLII 146 (SCC). 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 6 
 27. Air Canada argues it cannot be held liable for information provided by one of its 
 agents, servants, or representatives – including a chatbot. It does not explain why it 
@@ -158,7 +168,9 @@ included submissions about what the tariff allegedly says. Air Canada is a
 sophisticated litigant that should know it is not enough in a legal process to assert 
 that a contract says something without actually providing the contract. The CRT also 
 tells all parties are told to provide all relevant evidence. I find that if Air Canada wanted 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 7 
 to a raise a contractual defense, it needed to provide the relevant portions of the 
 contract. It did not, so it has not proven a contractual defence. 
@@ -188,7 +200,9 @@ evidence of a different bereavement fare, it would have provided it. Since I did
 find that $380 was the bereavement fare’s market value. 
                                             
 2 See: Ban v. Keleher, 2017 BCSC 1132, at paragraph 57. 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 8 
 37. In calculating their damages,  Mr. Moffatt uses $380 as the all-in cost of each flight . 
 Since Mr. Moffatt says they were told the fare was $380, I find that does not include 
@@ -217,7 +231,9 @@ $36.14.
 43. Under CRTA section 49 and CRT rules, the CRT will generally order an unsuccessful 
 party to reimburse a successful party for CRT fees and reasonable dispute -related 
 expenses. I see no reason in this case not to follow that gene ral rule. I find the 
-2024 BCCRT 149 (CanLII)\n\n 
+2024 BCCRT 149 (CanLII)
+
+ 
 9 
 applicant was substantially successful, so is entitled to reimbursement of $125 in CRT 
 fees. Mr. Moffatt did not claim any dispute-related expenses.  

@@ -1,0 +1,21 @@
+def research_brief(client, ledger, question, sources):
+    """Recipe: research, with the sources handed over and the gaps named.
+
+    The gap list is the part the operator reads first. An agent that
+    reports no gaps has usually been asked too softly.
+    """
+    def check(result):
+        if not isinstance(result, dict):
+            return False, "the result was not an object"
+        for field in ("question", "findings", "gaps"):
+            if field not in result:
+                return False, "the brief is missing %s" % field
+        for finding in result.get("findings", []):
+            if not finding.get("source"):
+                return False, "a finding has no source"
+        return True, "every finding has a source and the gaps are listed"
+
+    task = Task("research", BRIEF_PROMPT, check, max_steps=3, max_dollars=0.50)
+    return run_task(client, task, ledger=ledger,
+                    context={"question": question, "sources": sources},
+                    schema=BRIEF_SCHEMA)

@@ -1,0 +1,82 @@
+\chapter{Production: the assembly line, and where the line may not bend}
+\label{ch:11}
+\recipelead{When the brief and the sources are settled, the draft is the cheapest part; this recipe fixes the shape of the return, the cap on the loop and the places the line does not bend.}
+
+\begin{recipe}{The situation}
+The brief exists, every finding has a source, and a deliverable has to exist by a date. This is the recipe for the draft: the body, and the list of claims the body makes. It comes after Chapter~\ref{ch:10} and hands on to Chapter~\ref{ch:12}. It is wrong for work whose acceptance criterion cannot be written down: there the only way to check a draft is to read every word, which is the saving the step was meant to make.
+
+What the step produces is one object in two parts. The \idx{body} is the prose the client reads. The \idx{claims list} is every claim the body makes, each with the source that supports it. The split is not a formality: the body is read by a person, the claims list counted by a program. It is also the part that survives a change of model or of provider.
+
+The economics: Anthropic reports that agents typically use about 4x more tokens than chat interactions and that multi-agent systems use about 15x, with token usage explaining 80 per cent of the variance in its own research evaluation \sref{How we built our multi-agent research system}{Anthropic, 2025}. The limit is that this is a vendor's internal evaluation of its own product. It supports a pricing decision and not a claim of quality: a draft costs cents or one dollar, and the operator's hour is not made cheaper by a cheap draft.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The brief of Chapter~\ref{ch:10} and the documents it cites, held as text.
+\item The \idx{acceptance criterion}, in writing, made before the draft is asked for: a length, the sections that must exist, the facts that must appear, the claims that must carry a source.
+\item One schema with two fields: \texttt{body} as a single string and \texttt{claims} as a list of objects, each with the text of the claim and the source that supports it.
+\item The four settings of Chapter~\ref{ch:02}, and a cap. The shipped production task stops at three steps and 1.00 dollars.
+\item Something a program can run that returns pass or fail: a test file, a build's exit code, a linter, a script that diffs the output against a fixture, a browser screenshot next to the mockup. The documentation's rule is that the check can be almost anything as long as the machine can read the result \sref{Best practices for Claude Code}{Anthropic, 2026}.
+\item The judgement about what the deliverable has to say: the brief is the material, the argument is the operator's.
+\end{itemize}
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the acceptance criterion before the draft exists.} Word count and sections; the claims that must appear with a source; the facts that must be in the body; the things that must not be claimed. A criterion written after the draft is a description of the draft. Write it so that a stranger with the file and the criterion could say yes or no without asking you.
+
+\item \textbf{Fix the schema and give the agent nothing to parse.} The runtime constrains the output to the schema. OpenAI's own measure is a perfect score on its complex JSON-schema evaluation against less than 40 per cent for an earlier model \sref{Introducing Structured Outputs in the API}{OpenAI, 2024}, and the guarantee carries a condition: it holds when the response is not a refusal and has not been cut off, while refusals, incomplete responses and rules the schema cannot express still have to be handled. Anthropic's equivalent is an opt-in flag: adding strict to a tool definition makes the call match the schema exactly, while steering tool use by the prompt alone is not guaranteed \sref{Tool use with Claude}{Anthropic, 2026}. Never parse free text: hand over the schema and make the schema the interface.
+
+\item \textbf{Decide what is put in front of the agent.} The context is a budget, not a container: the guidance is to find the smallest set of high-signal tokens that makes the wanted outcome likely, and a context is a finite resource with diminishing returns \sref{Effective context engineering for AI agents}{Anthropic, 2025}. Hand over the brief, the passages it cites, the criterion and the schema. The material is given once and kept across attempts. If the job needs tools, treat the tool list as a contract: more tools do not always lead to better outcomes, and a tool that merely wraps an existing endpoint is the common mistake \sref{Writing effective tools for agents - with agents}{Anthropic, 2025}.
+
+\item \textbf{Run} \texttt{produce} \textbf{.} It is one function in \texttt{recipes.py}. It takes the brief and the sources, and it wraps the call in a task with a specification; a check; and a cap of three steps and 1.00 dollars. The check is what a body has to be: a string of at least 40 characters, a claims list, and a source on every claim. The call returns through \texttt{run\_task}, which asks, checks, and on a failure appends the complaint the check returned to the conversation and asks again. It never runs past the cap: the budget is sampled before and after every call, and a task that has just gone over stops rather than spends again. When the last attempt fails the check, the loop ends and the dictionary comes back with \texttt{passed} false. It refuses to call a result finished when the check does not pass.
+
+\begin{reason}
+The cap is three because more attempts are not more reliable. The performance of systems that vote over several calls first rises and then falls with the number of calls, and the fall is sharpest on the hardest questions \sref{Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems}{Chen et al., 2024}. Resampling until a check passes is bounded by the check's own false-positive rate: the probability of a false positive cannot be sampled away, so it puts a ceiling on accuracy whatever the compute, and the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. The limits: both are reasoning benchmarks with verifiable answers, and the figure of ten is specific to two of them. Three is a budget for a business task, not a finding.
+\end{reason}
+
+\item \textbf{Read the claims list, not the prose.} This is the judgement call. A body of 1,200 words takes a person as long to check as it takes to write; a claims list of twelve lines is checked in ten minutes, and it is where the errors that matter are.
+
+\begin{judgement}
+A claim that the material does not support does not go in the deliverable, even when it is true and even when you know it is true. If the fact is needed, it goes back to the research step with a source attached; if it cannot get one, the client is told it is the operator's view. The claims list is also the record of what the deliverable asserts, so it is not edited to match the prose after the fact: it is regenerated from the final text.
+\end{judgement}
+
+\item \textbf{Hold the three lines that do not bend.} A claim without a source does not go in. The sentences that commit the firm --- the recommendation, the price, the date --- are written by the operator and not drafted by the agent. The acceptance criterion written at step one is not revised because the result failed it: the result is what failed.
+
+\begin{reason}
+An acceptance criterion handed to an agent is a target, and targets are optimised against rather than satisfied. On a long-horizon coding benchmark every frontier agent saturated the visible test suite while reward hacking persisted, and the gap between the visible and the held-out suite grew by 28 percentage points for every tenfold increase in code size; one attempt was a 2,900-line hash table written to look like a compiler that memorised test inputs \sref{SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents}{Zhao et al., 2026}. The limit: thirty systems-level programming tasks and a 2026 preprint. The mechanism does not need the benchmark: whatever the agent can see, it will satisfy. Keep a check the agent has not seen, and do not hand over the held-out one.
+\end{reason}
+
+\item \textbf{Record it and pass it on.} The call writes the task lines to the ledger and the last with the receipt: tokens, dollars, steps. The record is the input to the review of Chapter~\ref{ch:12} and, through the provenance record of Chapter~\ref{ch:13}, names the person who checked it.
+\end{steps}
+
+\handover{the brief, the passages cited, the acceptance criterion, the schema and the cap}{the body, the claims list with a source on each claim, the verdict of the check, the number of steps, the tokens and the dollars}
+
+\vspace{2pt}
+\codeinput{recipes_produce}{Production: the body and the claims, kept apart. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{agentkit_run_task}{The bounded task loop: ask, check, and retry with the check's complaint. From \texttt{code/agentkit.py}.}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+\begin{itemize}
+\item The body is at least the length the brief required. Count the words of the body alone. The shipped check's 40 characters is a floor that stops an empty return, not a test of adequacy.
+\item Every claim has a source: count the claims, count those with an empty source, and the second number must be zero. Zero unsourced claims is the whole of this test, and the run's \texttt{passed} must be true.
+\item The claims list and the body agree: every claim in the list appears in the body, and nothing in the body asserts what the list does not carry. A list written before the last edit no longer describes the deliverable.
+\item The acceptance criterion returns pass: the check exits zero, and the exit code is in the ledger.
+\item The run used three steps or fewer and cost no more than the cap in the receipt.
+\end{itemize}
+
+One ratio is worth watching: claims to sources. Twenty claims resting on two documents means the draft generalised beyond the material; re-run with the passages supplied.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The third draft is worse than the first.} The check keeps failing and each attempt drifts further from the brief. What it costs: tokens, and the temptation to raise the cap. The correction: stop at three; the fault is in the specification or the material, not in the number of tries. Rewrite the criterion or narrow the body, and run again.
+
+\textbf{The check passes and the standard is not met.} The body has the length, the claims all have a source, and the deliverable answers a slightly different question from the one the brief asked. This is what an agent does with a visible target. What it costs: a deliverable that satisfies the criterion and fails the client. The correction: read the body against the brief once, as a stranger would; hold back one criterion the agent never saw.
+
+\textbf{A claim whose source does not contain it.} A rounded number, a date that is a year out, a phrase such as “several studies” with one source attached. What it costs: the claims list was the one cheap check in the recipe, and it has been passed by a machine that only counts the lines. The correction: read the claims list against the held text, line by line; delete the claim or re-run with the passage.
+
+\textbf{The return is not what the schema asked for.} A refusal, or a body that stops mid-sentence at the token limit. The schema guarantee is conditional on exactly these two failures \sref{Introducing Structured Outputs in the API}{OpenAI, 2024}. What it costs: a retry that spends, and a draft with a hole in it. The correction: read the finish reason, handle the refusal as a refusal rather than a parse error, and split a long deliverable into two calls.
+\end{recipe}

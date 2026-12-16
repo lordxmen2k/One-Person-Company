@@ -1,0 +1,28 @@
+def provenance(client, ledger, task_name, inputs, model, tool_calls,
+               checked_by):
+    """Recipe: the provenance record, written by the agent that did the work.
+
+    This is the record a client, an insurer or a regulator will ask for
+    one day. It is cheap to keep and impossible to reconstruct.
+    """
+    def check(result):
+        if not isinstance(result, dict):
+            return False, "the result was not an object"
+        for field in ("task", "inputs", "model", "tool_calls", "checked_by"):
+            if field not in result:
+                return False, "the record is missing %s" % field
+        if not result.get("checked_by"):
+            return False, "nobody is recorded as having checked the work"
+        return True, "the record names the work, the inputs, the model and the checker"
+
+    task = Task("provenance", PROVENANCE_PROMPT, check, max_steps=2,
+                max_dollars=0.10)
+    return run_task(client, task, ledger=ledger,
+                    context={
+                        "task": task_name,
+                        "inputs": "\n".join(inputs),
+                        "model": model,
+                        "tool_calls": tool_calls,
+                        "checked_by": checked_by,
+                    },
+                    schema=PROVENANCE_SCHEMA)

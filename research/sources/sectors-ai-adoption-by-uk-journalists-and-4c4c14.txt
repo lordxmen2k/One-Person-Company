@@ -7,7 +7,11 @@ ______________
 Neil Thurman, Sina Thäsler-Kordonouri, and  
 Richard Fletcher
 AI AND THE FUTURE OF NEWS
-NOVEMBER 2025\n\n\n\n1
+NOVEMBER 2025
+
+
+
+1
 Contents
  
 About the Authors 2
@@ -33,7 +37,9 @@ George’s, University of London. The AI and the
 Future of News project is made possible by core 
 funding from the Thomson Reuters Foundation.
  
-DOI: 10.60625/risj-ea11-q402\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+DOI: 10.60625/risj-ea11-q402
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 2
 About the Authors 
 Dr Neil Thurman is a Professor of Communication in the Department of Media and 
@@ -58,7 +64,9 @@ and Lydia Unterstraßer for their assistance in developing and pre-testing the q
 and processing the survey data. We also thank Alex Reid at the Reuters Institute for her 
 efforts in ensuring the timely publication of the report. Proposals for collaboration on further 
 publications based on this survey data should be directed to Dr Neil Thurman <neil.thurman@
-ifkw.lmu.de> or Sina Thäsler-Kordonouri <sina.thaesler-kordonouri@ifkw.lmu.de>.\n\n3
+ifkw.lmu.de> or Sina Thäsler-Kordonouri <sina.thaesler-kordonouri@ifkw.lmu.de>.
+
+3
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Executive Summary and Key Findings
 This report is based on a survey conducted between August and November 2024 with a 
@@ -93,7 +101,9 @@ more frequently.
 frequently.
 • Professional AI use is linked to a journalist’s reporting beat. For example, 43% of 
 business journalists use AI professionally at least weekly compared with 21% of 
-lifestyle journalists.\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+lifestyle journalists.
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 4
 • After controlling for age and gender, we found no statistically significant associations 
 between journalists’ contract type (e.g. permanent, fixed term, freelance) and the 
@@ -127,7 +137,9 @@ and considerably lower among those that use AI for journalistic tasks on a daily
 On levels of AI integration in newsrooms:
 • Most UK journalists (60%) say that there has been some AI integration in their newsroom, 
 but integration is overwhelmingly described as ‘limited’, with very few reporting 
-extensive or full integration.\n\n5
+extensive or full integration.
+
+5
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 • Differences between news outlet types are small, but AI integration is more extensive in 
 newspapers, commercial media (as opposed to publicly owned media), and conglomerates 
@@ -150,7 +162,9 @@ of both (34%).
 • UK journalists whose main outlet is publicly owned or part of a conglomerate –
 disproportionately broadcasters or newspapers – are more likely to say their outlet has 
 established AI protocols and guidelines, provides AI training, and uses AI tools developed 
-in-house.\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+in-house.
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 6
 1. Whether and How UK Journalists and Their Newsrooms  
  Use AI
@@ -184,7 +198,9 @@ news, using techniques like machine learning, natural language generation, and r
 automation (Thurman and Thäsler-Kordonouri 2025).
 With this definition fresh in their minds, we asked journalists about the specific ways in which 
 they use AI professionally, showing them a list of 31 tasks and asking them how often they 
-work with AI when performing each task.\n\n7
+work with AI when performing each task.
+
+7
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 The results show that 27% of UK journalists make use of AI for at least one journalistic task on 
 a daily basis, 29% do so 1–4 times a week, 16% 1–3 times a month, and 11% less than once a 
@@ -222,7 +238,9 @@ Never
 29%
 16%
 11%
-16%\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+16%
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 8
 Figure 2. UK journalists’ use of AI for specific journalistic tasks
 Journalists use AI much more frequently for language processing than for audio or image generation.
@@ -303,7 +321,9 @@ Other
 97%
 99%
 Generating first drafts of text articles
-Fact-checking/verification/source assessment\n\n9
+Fact-checking/verification/source assessment
+
+9
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 at least monthly (see Figure 2). Some news organisations have specifically ruled out using AI 
 in this way, such as the New York Times, which promised to ‘not use artificial intelligence to 
@@ -341,7 +361,9 @@ articles created with the help of AI/automation, and grammar checking/copy-editi
 editing comprised audio generation, audio editing, still image editing, still image generation, video editing, video generation, 
 and data visualisation; backend production or management comprised transcription/captioning, audience/content/
 engagement analytics, bias detection, comment moderation, content management (e.g. creating meta data, search engine 
-optimisation), copyright infringement detection, page layout, and software coding.\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+optimisation), copyright infringement detection, page layout, and software coding.
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 10
 Figure 3. Frequency with which UK journalists use AI for five task categories
 More journalists use AI for ‘initial newsgathering’ than for other categories of tasks.
@@ -418,7 +440,9 @@ Video generation
 94%
 95%
 97%
-\n\n11
+
+
+11
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 1.3 Specific uses of AI at UK journalists’ main news outlet
 Our survey not only asked journalists about their own professional use of AI, but also about 
@@ -439,7 +463,9 @@ Interestingly, although story research was the fourth most commonly AI-assisted 
 asked journalists about their own professional practice (see Figure 2), the task was eighth in the 
 list of tasks journalists had seen AI being used for at their main news outlet. One explanation 
 could be that some journalists do not feel comfortable sharing their AI use on this substantive 
-task with their colleagues.\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+task with their colleagues.
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 12
 Figure 4. Proportion of UK journalists who have perceived AI being used (other than by themselves) 
 for each task in the main news outlet they work for
@@ -525,7 +551,9 @@ Video generation
 2%
 2%
 1%
-1%\n\n13
+1%
+
+13
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 1.4 Which UK journalists use AI?
 1.4.1 Age  And  gender
@@ -571,7 +599,9 @@ Under 30
 11% 23% 23% 17% 26%
 9% 28% 14% 15% 33%
 10% 19% 14% 13% 44%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 14
 1.4.2 LeveL  of  mAnA geriAL  Authority
 Our findings show that more senior journalists use AI more frequently for professional 
@@ -607,7 +637,9 @@ Strategic authority to make long-term decisions about the media organisation
 6% 22% 15% 18% 39%
 12% 23% 16% 14% 35%
 18% 27% 19% 12% 24%
-\n\n15
+
+
+15
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 8. Frequency of professional AI use by UK journalists reporting on different beats
 Business journalists use AI professionally more frequently than those on the lifestyle beat.
@@ -642,7 +674,9 @@ Business (e.g. Economy, Finance, Markets, Companies)
 Lifestyle (e.g. Food & Drink, Fashion, Beauty, Travel, Home & Garden, Health)
 9% 34% 19% 11% 27%
 8% 13% 16% 17% 46%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 16
 Figure 9. Frequency of professional AI use by UK journalists according to the number of media 
 formats they produce in
@@ -685,7 +719,9 @@ At least 5 formats
 gen_per_use. How frequently do you personally work with AI in your journalistic tasks? format. In which of these formats do you produce,
 edit or supervise the production of journalistic content? Base: 1 format = 337, 2 formats = 251, 3 formats = 193, 4 formats = 140, At least 5
 formats = 83.
-\n\n17
+
+
+17
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 10. Predicted frequency of UK journalists’ professional AI use by their production of 
 journalism in six media formats
@@ -751,7 +787,9 @@ Don't produce Produce
 DailyDailyDaily
 NeverNeverNever
 NeverNeverNever
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 18
 Figure 11. UK journalists’ satisfaction with the time they spend working on low-level tasks – by 
 frequency of professional AI use
@@ -794,7 +832,9 @@ AI use 1–4 times a week 29% 56% 15%
 AI use 1–3 times a month 36% 54% 9%
 AI use less than once a month 33% 55% 11%
 No AI use 29% 66% 6%
-Work on complex and creative\n\n19
+Work on complex and creative
+
+19
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 2. What Are Journalists’ Attitudes Towards AI?
 In this section we explore UK journalists’ attitudes towards AI, specifically whether they see it 
@@ -845,7 +885,9 @@ To a very large extent
 large opportunity
 62% see AI as a large or
 very large threat
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 20
 then, clearly points to a more pessimistic view of the impact of AI among UK journalists.
 This more pessimistic view is held by most demographic groups in our data. Despite younger 
@@ -904,7 +946,9 @@ Broadcaster
 Internet native
  20%
  60%
-\n\n21
+
+
+21
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 It is only when we consider UK journalists’ employment in a bit more detail that larger 
 differences start to emerge. While the number of years someone has worked as a journalist 
@@ -965,7 +1009,9 @@ Strategic authority to make long-term decisions
 about the media organisation
  34%
  53%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 22
 The largest differences can be found when we split the data by how frequently the respondents 
 use AI for journalistic tasks.7 Journalists that use AI less than once a week (including those that 
@@ -1019,7 +1065,9 @@ Weekly
 Daily
  45%
  48%
-\n\n23
+
+
+23
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Overall levels of concern about these potential negative consequences among UK journalists 
 are very high (see Figure 18). More than half say that they are extremely concerned about the 
@@ -1062,7 +1110,9 @@ Inadvertent exposure of personal data
 44% 27% 16% 7% 4%
 35% 32% 19% 10%
 25% 26% 23% 13% 5% 8%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 24
 ethical concerns and if we average across all seven concerns. There are some exceptions, 
 however, such as the 12 percentage point gap between the proportion of 18- to 34-year-olds 
@@ -1119,7 +1169,9 @@ trust in journalism
 69% 74%
 18-3418–34 35-5435–54 55+55+
 85% 81% 83%
-\n\n25
+
+
+25
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 20. UK journalists’ concern about each potential ethical consequence of the use of AI in 
 journalism – by AI knowledge
@@ -1173,7 +1225,9 @@ LowLow MediumMedium HighHigh
 LowLow MediumMedium HighHigh
 77%
 86% 82%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 26
 Figure 21. UK journalists’ concern about each potential ethical consequence of the use of AI in 
 journalism – by use of AI for journalistic tasks
@@ -1259,7 +1313,9 @@ Less than weeklyLess than weekly
 WeeklyWeekly
 DailyDaily
 86% 83% 80% 74%
-\n\n27
+
+
+27
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 3. Which News Organisations Use AI?
 AI can be applied to a wide range of individual journalistic tasks, and it is clear from Section 1 
@@ -1291,7 +1347,9 @@ AI integration was moderate, with very few describing it as extensive (3%). Only
 technology is fully integrated into all aspects of newsroom processes at my main news outlet’.
 9 Because the unit of analysis is the journalist and not the newsroom, and some specific newsrooms may be under- or over-
 represented in the data, we cannot be certain that 60% of newsrooms have integrated AI, but the figure is likely to be   
-over 50%.\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+over 50%.
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 28
 Figure 22. Level of AI integration at UK journalists’ main news outlet
 Around 60% of journalists say that AI has been integrated into their newsroom to some extent, but only around 4% 
@@ -1319,7 +1377,9 @@ AI technology is fully integrated into all aspects of newsroom processes at my m
 11%
 3%
 1%
-\n\n29
+
+
+29
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 23. Level of AI integration at UK journalists’ main news outlet – by outlet’s media cultural 
 background
@@ -1362,7 +1422,9 @@ Publicly owned media
 53% with some AI integration
 12% 47% 36%
 11% 39% 47%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 30
 Figure 25. Level of AI integration at UK journalists’ main news outlet – by corporate structure
 Journalists working for conglomerates are more likely to report moderate levels of AI integration than those working 
@@ -1387,7 +1449,9 @@ Independent
 57% with some integration
 15% 43% 37%
 8% 46% 43%
-\n\n31
+
+
+31
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 26. Percentage point difference between UK journalists who say their main news outlet 
 plans to increase vs decrease their AI integration
@@ -1446,7 +1510,9 @@ Magazine
 10% 28% 37% 22%
 28% 54% 11% 6%
 5% 27% 49% 12% 7%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 32
 Although there are some small differences in support between different outlet types, in each 
 case the proportion of UK journalists that describe their main employer as supportive is always 
@@ -1456,7 +1522,9 @@ for newspapers (38%), magazines (32%), or broadcasters (28%).
 Overall, then, the data suggests that while AI integration in newsrooms is currently limited, UK 
 journalists see their employers as being relatively positive about AI, and they strongly expect 
 AI integration to increase in the future.
- \n\n33
+ 
+
+33
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 4. What Are News Organisations’ Approaches Towards AI?
 The integration of AI into newsrooms raises a number of related practical and organisational 
@@ -1481,7 +1549,9 @@ of how they are trained, and there may be less that news organisations can do to
 Overall, 60% of UK journalists say that their main news outlet has a protocol or guideline for at 
 least one of these issues.
 10 As in previous sections focused on news outlets, we exclude ‘don’t know’ responses because uncertainty is less meaningful 
-around questions of what news outlets have or have not done.\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+around questions of what news outlets have or have not done.
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 34
 Figure 28. Proportions of UK journalists who say their main news outlet has established protocols 
 or guidelines for various AI issues
@@ -1524,7 +1594,9 @@ Bias and fairness
 main outlet has protocols or 
 guidelines for at least one 
 of these issues
-\n\n35
+
+
+35
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 29. Proportions of UK journalists who say their main news outlet has established protocols 
 or guidelines for various AI issues – by private or public ownership
@@ -1589,7 +1661,9 @@ Never
 3%
 18% update and review their ethical guidelines 
 on a regular basis, as opposed to when needed 
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 36
 UK journalists whose main outlet is publicly owned are more likely to say their news 
 organisation provides AI training (57%) than those working for private/commercial media 
@@ -1638,7 +1712,9 @@ Internet native
 48%
 24%
 20%
-\n\n37
+
+
+37
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Figure 32. Proportions of UK journalists who say their main news outlet uses third-party/in-house 
 AI tools
@@ -1666,7 +1742,9 @@ Conglomerate 39% 47% 14%
 Ownership Only third-party tools Combination of both Only in-house developed tools
 Private/commercial media 61% 31% 8%
 Publicly owned media 24% 59% 17%
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 38
 5. Surveying a Representative Sample of UK Journalists:  
  Methodology
@@ -1702,7 +1780,9 @@ newsroom tasks; use of in-house and/or third-party AI tools; stance on AI; futur
 for AI integration; provision of training on AI; provision of AI protocols; size (number of 
 employees, number of news rooms); ownership (e.g. public, private); and membership of a 
 larger media conglomerate (if at all).
-11 As described later in this section, our sample skewed somewhat older and more male than the UK population of journalists.\n\n39
+11 As described later in this section, our sample skewed somewhat older and more male than the UK population of journalists.
+
+39
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 The full questionnaire is available on Figshare (Thurman and Thäsler-Kordonouri 2025).
 The questions in italics were adapted from the UK Worlds of Journalism Study Wave 3 
@@ -1740,7 +1820,9 @@ The 2021 Census estimates 30,060 people worked as newspaper, periodical and broa
 editors in England and Wales in March–May 2021 (ONS 2023). Another 24,630 people were 
 estimated to be working as newspaper, periodical and broadcast journalists and reporters, 
 giving a total of 54,690. The 2021 Census also estimated that there were 674 newspaper and 
-12 https://roxhillmedia.com/\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+12 https://roxhillmedia.com/
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 40
 periodical journalists and reporters and 324 newspaper, periodical and broadcast editors in 
 Northern Ireland (NISRA 2023). That makes a total of 55,688 for England, Wales and  
@@ -1778,7 +1860,9 @@ Department of Media and Communication at LMU Munich on 24 July 2024.
 5.3 Exclusions
 We conducted extensive research – including via LinkedIn, Twitter/X, the Roxhill Media 
 database, Cision One, and news outlets featuring the journalists’ work – to be sure each 
-respondent met our definition of a journalist. Respondents were excluded if:\n\n41
+respondent met our definition of a journalist. Respondents were excluded if:
+
+41
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 • they did not work for a media outlet with an identifiable focus on providing news
 • they did not work for a news outlet that had a UK base and was aimed, at least in part, at a 
@@ -1817,7 +1901,9 @@ having an ‘other’ background.
 inaccurate data being collected.
 14  For example, the question on how frequently AI guidelines or protocols were updated at the journalist’s main news outlet was 
 answered by 315 respondents. The smaller number of responses was because, in order to be shown this question, journalists 
-needed to have one main employer (not all did) and that employer needed to have AI guidelines or protocols (not all did).\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+needed to have one main employer (not all did) and that employer needed to have AI guidelines or protocols (not all did).
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 42
 Of the journalists who worked for one main news outlet and knew its ownership, 80.3% worked 
 for a commercially owned outlet, 14.7% for a publicly owned one, and 5% for an outlet that 
@@ -1856,7 +1942,9 @@ or did not have a UK base and were aimed, at least in part, at a UK audience. Th
 classified individuals as journalists solely on the basis of their self-identification as such.
 Keeping these limitations in mind, and the differences in the timing of the respective fieldwork, 
 as shown in Table 1, our sample does have a higher proportion (by about 7 percentage points) 
-15 Excludes the 29% of respondents who did not know, preferred not to say, or were not shown the question.\n\n43
+15 Excludes the 29% of respondents who did not know, preferred not to say, or were not shown the question.
+
+43
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 of men than the journalists recorded as male at birth in the 2021 England and Wales Census 
 data. This male skew may be the result of a response bias due to men’s apparent higher 
@@ -1894,7 +1982,9 @@ and editors (March to
 May 2021)
 Note: Our survey includes journalists working in Scotland and Northern Ireland, the 2021 Census data we used does not. The Census data
 presented here corresponds to biological sex at birth, whereas we asked respondents about their ‘gender’.
-\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 44
 References
 Albizu-Rivas, I., Parratt-Fernández, S., Mera-Fernández, M. 2024. ‘ Artificial Intelligence in Slow 
@@ -1927,7 +2017,9 @@ Lauerer, C., Grünewald, M., Hanitzsch, T., Godole, J., Zguri, R., Godole, B. �
 Worlds of Journalism Study Wave 3 2021–2024 Consolidated Dataset [Data set]. Zenodo. 
 https://doi.org/10.5281/zenodo.15280739
 Lindén, T. C. G. 2017. ‘ Algorithms for Journalism: The Future of News Work’, The Journal of 
-Media Innovations 4(1), 60–76. https://doi.org/10.5617/jmi.v4i1.2420\n\n45
+Media Innovations 4(1), 60–76. https://doi.org/10.5617/jmi.v4i1.2420
+
+45
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDES
 Møller, L. A., van Dalen, A., Skovsgaard, M. 2024. ‘ A Little of that Human Touch: How Regular 
 Journalists Redefine Their Expertise in the Face of Artificial Intelligence’, Journalism Studies, 
@@ -1964,7 +2056,9 @@ https://doi.org/10.1037/pspp0000096
 Soto-Sanfiel, M. T., Ibiti, A., Machado, M., Marín Ochoa, B. E., Mendoza Michilot, M., Rosell 
 Arce, C. G., Angulo-Brunet, A. 2022. ‘In Search of the Global South: Assessing Attitudes of 
 Latin American Journalists to Artificial Intelligence in Journalism’, Journalism Studies 23(10), 
-1197–1224. https://doi.org/10.1080/1461670X.2022.2075786\n\n THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
+1197–1224. https://doi.org/10.1080/1461670X.2022.2075786
+
+ THURMAN, THÄSLER-KORDONOURI, AND FLETCHER    |    THE REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM
 46
 Soto-Sanfiel, M. T., Angulo-Brunet, A., Lutz, C. 2024. ‘The Scale of Artificial Intelligence 
 Literacy for All (SAIL4ALL): A Tool for Assessing Knowledge on Artificial Intelligence in All 
@@ -1984,6 +2078,8 @@ Thurman, N., Kunert, J., Cornia, A. 2016. Journalists in the UK. Oxford: Reuters
 Study of Journalism. https://doi.org/ 10.60625/risj-x53v-0w57
 Vander Elst, T., De Witte, H., De Cuyper, N. 2013. ‘The Job Insecurity Scale: A Psychometric 
 Evaluation Across Five European Countries’, European Journal of Work and Organizational 
-Psychology 23(3), 364–80. https://doi.org/10.1080/1359432X.2012.745989\n\n47
+Psychology 23(3), 364–80. https://doi.org/10.1080/1359432X.2012.745989
+
+47
 AI ADOPTION BY UK JOURNALISTS AND THEIR NEWSROOMS: SURVEYING APPLICATIONS, APPROACHES, AND ATTITUDEShttps:/ /reutersinstitute.politics.ox.ac.ukhttps:/ /reutersinstitute.politics.ox.ac.uk
 With support from

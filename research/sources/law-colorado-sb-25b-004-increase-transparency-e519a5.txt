@@ -28,7 +28,9 @@ SENATE SPONSORSHIP
 (None),
 Shading denotes HOUSE amendment.  Double underlining denotes SENATE amendment.
 Capital letters or bold & italic numbers indicate new material to be added to existing law.
-Dashes through the words or numbers indicate deletions from existing law.\n\ndecisions related to employment or public safety.
+Dashes through the words or numbers indicate deletions from existing law.
+
+decisions related to employment or public safety.
 The bill also:
 ! Changes the effective date of the provisions from February
 1, 2026, to August 1, 2027;
@@ -58,7 +60,9 @@ residents from the provisions.
 18 (8)  "Health-care services" has the same meaning as provided in 42
 19 U.S.C. sec. 234 (d)(2).
 20 (10.5)  "LOCAL GOVERNMENT" MEANS A HOME RULE OR
--2-\n\n1 STATUTORY MUNICIPALITY, COUNTY, OR SPECIAL DISTRICT.
+-2-
+
+1 STATUTORY MUNICIPALITY, COUNTY, OR SPECIAL DISTRICT.
 2 SECTION 2.  In Colorado Revised Statutes, 6-1-1702, amend (1),
 3 (2) introductory portion, (3)(a), (4)(a) introductory portion, (5)
 4 introductory portion, and (7) as follows:
@@ -85,7 +89,9 @@ residents from the provisions.
 25 make available to the deployer or other developer, to the extent feasible,
 26 the documentation and information, through artifacts such as model cards,
 27 dataset cards, or other impact assessments, necessary for a deployer, or
--3-\n\n1 for a third party contracted by a deployer, to complete an impact
+-3-
+
+1 for a third party contracted by a deployer, to complete an impact
 2 assessment pursuant to section 6-1-1703 (3).
 3 (4) (a)  On and after February 1, 2026 AUGUST 1, 2027, a
 4 developer shall make available, in a manner that is clear and readily
@@ -112,7 +118,9 @@ residents from the provisions.
 25 a trade secret. To the extent that any information contained in the
 26 statement or documentation includes information subject to
 27 attorney-client privilege or work-product protection, the disclosure does
--4-\n\n1 not constitute a waiver of the privilege or protection.
+-4-
+
+1 not constitute a waiver of the privilege or protection.
 2 SECTION 3.  In Colorado Revised Statutes, 6-1-1703, amend (1),
 3 (2)(a) introductory portion, (3)(a), (3)(c), (3)(g), (4)(a) introductory
 4 portion, (4)(b) introductory portion, (5)(a) introductory portion, (7), and
@@ -139,7 +147,9 @@ residents from the provisions.
 25 reasonably foreseeable risks of algorithmic discrimination. The risk
 26 management policy and program must be an iterative process planned,
 27 implemented, and regularly and systematically reviewed and updated over
--5-\n\n1 the life cycle of a high-risk artificial intelligence system, requiring
+-5-
+
+1 the life cycle of a high-risk artificial intelligence system, requiring
 2 regular, systematic review and updates. A risk management policy and
 3 program implemented and maintained pursuant to this subsection (2) must
 4 be reasonable considering:
@@ -166,7 +176,9 @@ residents from the provisions.
 25 (g)  On or before February 1, 2026 AUGUST 1, 2027, and at least
 26 annually thereafter, a deployer, or a third party contracted by the deployer,
 27 must review the deployment of each high-risk artificial intelligence
--6-\n\n1 system deployed by the deployer to ensure that the high-risk artificial
+-6-
+
+1 system deployed by the deployer to ensure that the high-risk artificial
 2 intelligence system is not causing algorithmic discrimination.
 3 (4) (a)  On and after February 1, 2026 AUGUST 1, 2027, and no
 4 later than the time that a deployer deploys a high-risk artificial
@@ -193,7 +205,9 @@ residents from the provisions.
 25 deployer, disclose to the attorney general, no later than ninety days after
 26 the request and in a form and manner prescribed by the attorney general,
 27 the risk management policy implemented pursuant to subsection (2) of
--7-\n\n1 this section, the impact assessment completed pursuant to subsection (3)
+-7-
+
+1 this section, the impact assessment completed pursuant to subsection (3)
 2 of this section, or the records maintained pursuant to subsection (3)(f) of
 3 this section. The attorney general may evaluate the risk management
 4 policy, impact assessment, or records to ensure compliance with this part
@@ -220,7 +234,9 @@ residents from the provisions.
 25 as follows:
 26 6-1-1705.  Compliance with other legal obligations -
 27 exemptions - definitions - rules. (10)  NOTWITHSTANDING ANY
--8-\n\n1 PROVISION OF THIS PART 17 TO THE CONTRARY, THIS PART 17 DOES NOT
+-8-
+
+1 PROVISION OF THIS PART 17 TO THE CONTRARY, THIS PART 17 DOES NOT
 2 APPLY TO A PERSON THAT IS:
 3 (a)  A LOCAL GOVERNMENT WITH A TOTAL POPULATION OF FEWER
 4 THAN ONE HUNDRED THOUSAND RESIDENTS; OR

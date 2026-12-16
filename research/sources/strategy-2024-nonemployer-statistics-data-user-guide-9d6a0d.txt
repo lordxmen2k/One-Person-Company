@@ -13,7 +13,9 @@ Accessing and Customizing Data using Data.Census.Gov    5-13
 Downloading Data in Data.Census.Gov       14  
 Downloading Data in CSV          15-16
 Accessing API            17-18
-Additional Links           19\n\n2
+Additional Links           19
+
+2
 Definitions 
 • Nonemployer - A nonemployer business is one that has no paid employees, 
 has annual business receipts of $1,000 or more ($1 or more in the 
@@ -33,7 +35,9 @@ page.
  N - Not available or not comparable 
 Last updated: 9/29/2026
 https://www.census.gov/programs-
-surveys/nonemployer-statistics/about/glossary.html\n\n3
+surveys/nonemployer-statistics/about/glossary.html
+
+3
 Using the Homepage
 Last updated: 9/29/2026
 https://www.census.gov/programs-
@@ -41,7 +45,9 @@ surveys/nonemployer-statistics.html
 NES Information, Data, 
 Documentation, and News 
 can be found on the home 
-page.\n\n4
+page.
+
+4
 Using the Data Page
 Last updated: 9/29/2026
 https://www.census.gov/programs-surveys/nonemployer-
@@ -52,7 +58,9 @@ Data is available:
 data.census.gov
 •  Downloadable datasets 
 (in CSV)
-• Open access APIs\n\n5
+• Open access APIs
+
+5
 Accessing and Customizing Data using Data.Census.Gov
 To access data using 
 data.census.gov, 
@@ -67,7 +75,9 @@ data.census.gov.
 Last updated: 9/29/2026
 https://www.census.gov/programs-surveys/nonemployer-
 statistics/data/tables.html
-\n\n6
+
+
+6
 Accessing and Customizing Data using Data.Census.Gov
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.NS00NO
@@ -84,7 +94,9 @@ the top left of the screen. You can use the Filters
 menu to customize your table. 
 The only applicable options to filter on for 
 Nonemployer Statistics are ‘Codes’ , ‘Geographies’, 
-and ‘Years’.\n\n7
+and ‘Years’.
+
+7
 Accessing and Customizing Data using Data.Census.Gov: Selecting a different Geography
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
@@ -99,7 +111,9 @@ Click the ‘Filters’ button at the top-left
 of screen. Select the ‘Geography’ 
 option, and then select the desired 
 geography (this example starts at the 
-County level). \n\n8
+County level). 
+
+8
 Accessing and Customizing Data using Data.Census.Gov: Selecting a different Geography
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
@@ -113,7 +127,9 @@ select the top box to get
 States and Puerto Rico. 
 (NOTE: Nonemployer 
 Statistics does not have 
-data on Puerto Rico.)\n\n9
+data on Puerto Rico.)
+
+9
 Accessing and Customizing Data using Data.Census.Gov: Selecting a different Geography
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
@@ -127,7 +143,9 @@ When you are finished selecting
 counties, select the double arrow at 
 the top right of the Filters Menu to 
 leave the Filters Menu and return the 
-table viewer with your updated table. \n\n10
+table viewer with your updated table. 
+
+10
 Accessing and Customizing Data using Data.Census.Gov: Selecting a different NAICS Code
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
@@ -139,7 +157,9 @@ Select ‘Codes’, then select
 Select a check box to see all 
 NAICS codes of that level.
 Or navigate through a folder to see 
-Sector-specific codes.\n\n11
+Sector-specific codes.
+
+11
 Accessing and Customizing Data using Data.Census.Gov: Selecting a different NAICS Code
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
@@ -154,14 +174,18 @@ further folders can be navigated
 through. Once you’re finished 
 selecting NAICS codes, click the 
 double arrows at the top-right to 
-return to your table.\n\n12
+return to your table.
+
+12
 Accessing and Customizing Data using Data.Census.Gov: Selecting a different Year
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
 S00NONEMP?q=NS00NONEMP
 Click the ‘Filters’ button at the top-left 
 of screen. Select the ‘Years’ option, 
-and then select the desired year.\n\n13
+and then select the desired year.
+
+13
 Accessing and Customizing Data using Data.Census.Gov: Hide and Filter Features
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
@@ -172,7 +196,9 @@ such as noise flags.
 Click ‘Filter’ to filter 
 a column for a 
 specific value or 
-meaning.\n\n14
+meaning.
+
+14
 Downloading Data in Data.Census.Gov
 To download the table, 
 select your preferred 
@@ -180,7 +206,9 @@ option to initiate the
 download.
 Last updated: 9/29/2026
 https://data.census.gov/table/NONEMP2024.N
-S00NONEMP?q=NS00NONEMP\n\n15
+S00NONEMP?q=NS00NONEMP
+
+15
 Last updated: 9/29/2026
 https://www.census.gov/programs-surveys/nonemployer-
 statistics/data/datasets.html
@@ -195,7 +223,9 @@ desired year.
 Data files are 
 available from 
 1997 to 2024.
-\n\n16
+
+
+16
 Last updated: 9/29/2026
 https://www.census.gov/data/datasets/2024/econ/nonemployer-
 statistics/2024-ns.html
@@ -217,7 +247,9 @@ that year.
 Record 
 layouts are 
 also available 
-for reference.\n\n17
+for reference.
+
+17
 Last updated: 9/29/2026
 https://www.census.gov/programs-surveys/nonemployer-
 statistics/data.html
@@ -227,7 +259,9 @@ Data users can
 access the API  
 through the 
 Nonemployer 
-Data page.\n\n18
+Data page.
+
+18
 Last updated: 9/29/2026
 https://www.census.gov/data/developers/data-sets/nonemp-
 api.html
@@ -241,7 +275,9 @@ of the page,
 additional 
 information is 
 provided in the 
-linked video.\n\n19
+linked video.
+
+19
 Help with Nonemployer Statistics Data
  FAQ: https://www.census.gov/programs-surveys/nonemployer-statistics/about/faq.html
  Phone: (301)763-2580

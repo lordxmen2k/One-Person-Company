@@ -2,7 +2,9 @@ LMA Survey on AI Risk
 Management
 Facilitating a better future
 In partnership with Barnett Waddingham
-16 April 2026\n\nIntroduction
+16 April 2026
+
+Introduction
 This report presents the findings and key insights from our latest survey on Artificial intelligence (AI) Risk Management, which was distributed to LMA members. We 
 received responses from a wide range of professionals such as Chief Operating Officers (COOs), Chief Risk Officers (CROs), Head of Operations and Risk Analysts 
 from various managing agents and syndicates.
@@ -23,7 +25,9 @@ The slides below include the following:
 The LMA, with support from Barnett Waddingham LLP (BW), has published another report titled “AI Adoption Toolkit” which builds on the findings from the two 
 surveys. The report provides guidance on best practices for LMA members to consider when designing or enhancing their AI framework, which is an essential part in the 
 journey towards integrating AI in their business operations.
-\n\nCurrent state of AI framework and risk management
+
+
+Current state of AI framework and risk management
 In our previous survey, only 25% of the participants reported the use of the AI in their workplace. One year later, this picture has changed 
 significantly, with the majority of participants now adopting AI. Despite signs of progress, AI use cases remain limited and mainly focus on 
 Generative AI tools, such as Generative Pre-trained Transformers (GPT) for summarising reports and creating meeting notes.
@@ -60,7 +64,9 @@ mitigate external AI risk, rather
 than having specific provisions. 
 Over 60% of respondents have 
 contractual clauses as safeguard.
-* Base: n=39 completed responses. Multi-select questions: % of respondents selecting item. Rounding to nearest whole %.\n\nAI use cases – Slow but steady progress
+* Base: n=39 completed responses. Multi-select questions: % of respondents selecting item. Rounding to nearest whole %.
+
+AI use cases – Slow but steady progress
 AI and ML development is still primarily driven at the organisational level, with strategic oversight and initiatives managed across the entire business with expert support 
 sought for specific use cases.
 AI use cases have evolved since our survey from last year. There are broader AI use cases that are being experimented with indifferent business areas, such as:
@@ -90,7 +96,9 @@ stronger focus on governance.
 Pricing
 Previously, AI supported coding automation and Python packages for actuarial work. 
 Now, pricing makes enhanced use of code completion and programming AI -assistants. Upcoming 
-pricing transformation projects show a shift toward embedding AI in core pricing workflows.\n\nCTO/IT specialists lead AI Governance Oversight
+pricing transformation projects show a shift toward embedding AI in core pricing workflows.
+
+CTO/IT specialists lead AI Governance Oversight
 The survey results show that AI governance is most often overseen by the Chief 
 Technology Officer (CTO).
 33% of participants reported having a Dedicated AI Governance Committee, 
@@ -118,7 +126,9 @@ Chief Risk Officer (CRO)/Risk Management
 Legal
 Compliance
 Function responsible for establishing and overseeing the AI 
-governance framework\n\nHuman oversight of AI outputs remains critical
+governance framework
+
+Human oversight of AI outputs remains critical
 Mandatory human oversight of AI decisions remains the most common 
 accountability measure, with 62% of respondents using this approach, highlighting 
 the strong preference for human review and intervention. Following our discussions 
@@ -166,7 +176,9 @@ Certification
 Regime (SMCR)
 where applicable
 How is your firm ensuring accountability for AI systems, 
-particularly in relation to their outputs and decisions?\n\nData Privacy & Cybersecurity remain high on the agenda
+particularly in relation to their outputs and decisions?
+
+Data Privacy & Cybersecurity remain high on the agenda
 The results highlight that most respondents rated Data Privacy & Security as the 
 highest area of concern relating to AI, with very few expressing low concern. This 
 underscores the need for robust data protection and secure systems when adopting 
@@ -189,7 +201,9 @@ concern, plausibly reflecting limited deployment in core decision-making process
 It suggests that participants are taking time to assess business needs before 
 implementing AI tools. However, if in the future common vendor models and 
 workflows start to dominate, systemic correlation could occur.
-\n\nExternal AI risks should also be managed
+
+
+External AI risks should also be managed
 Given the significant concerns around data security and cybersecurity, contractual clauses and due diligence procedures remain popular 
 options to manage AI risks arising from third-party providers. Other measures currently being used are shown in the chart below.
 0%

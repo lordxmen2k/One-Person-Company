@@ -44,7 +44,9 @@ and make other decisions about job applicants and employees. Software or applica
 decision-making tools are used at various stages of employment, including hiring, performance evaluation, promotion,
 and termination.
 ¥ Artificial Intelligence (ÒAIÓ): Some employers and software vendors use AI when developing algorithms that help
-employers evaluate, rate, and make other decisions about job applicants and employees. While the public usage of this\n\nterm is evolving, Congress defined ÒAIÓ to mean a Òmachine-based system that can, for a given set of human-defined
+employers evaluate, rate, and make other decisions about job applicants and employees. While the public usage of this
+
+term is evolving, Congress defined ÒAIÓ to mean a Òmachine-based system that can, for a given set of human-defined
 objectives, make predictions, recommendations or decisions influencing real or virtual environments.Ó National
 Artificial Intelligence Initiative Act of 2020 at section 5002(3). In the employment context, using AI has typically meant
 that the developer relies partly on the computerÕs own analysis of data to determine which criteria to use when making
@@ -96,7 +98,9 @@ Under the Guidelines, a Òselection procedureÓ is any Òmeasure, combination of
 for an employment decision.[8] As a result, the Guidelines would apply to algorithmic decision-making tools when they are
 used to make or inform decisions about whether to hire, promote, terminate, or take similar actions toward applicants or
 current employees.
-2.     Can employers assess their use of an algorithmic decision-making tool for adverse impact in the same\n\nway that they assess more traditional selection procedures for adverse impact? 
+2.     Can employers assess their use of an algorithmic decision-making tool for adverse impact in the same
+
+way that they assess more traditional selection procedures for adverse impact? 
 As the Guidelines explain, employers can assess whether a selection procedure has an adverse impact on a particular
 protected group by checking whether use of the procedure causes a selection rate for individuals in the group that is
 ÒsubstantiallyÓ less than the selection rate for individuals in another group.[9]   
@@ -145,7 +149,9 @@ individuals from applying disproportionately on grounds of a Title VII-protected
 may be substantially different, and to prompt employers to acquire additional information about the procedure in question.
 [18]
 Courts have agreed that use of the four-fifths rule is not always appropriate, especially where it is not a reasonable substitute
-for a test of statistical significance.[19] As a result, the EEOC might not consider compliance with the rule sufficient to show\n\nthat a particular selection procedure is lawful under Title VII when the procedure is challenged in a charge of discrimination.
+for a test of statistical significance.[19] As a result, the EEOC might not consider compliance with the rule sufficient to show
+
+that a particular selection procedure is lawful under Title VII when the procedure is challenged in a charge of discrimination.
 [20] (A Òcharge of discriminationÓ is a signed statement asserting that an employer, union, or labor organization is engaged in
 employment discrimination. It requests EEOC to take remedial action. For more information about filing charges of
 discrimination with the EEOC, visit the EEOCÕs website (https://www.eeoc.gov/.)
@@ -193,7 +199,9 @@ discrimination on the basis of race, color, national origin, sex or religion by 
 labor organizations), (d) (same, with respect to training programs).  
 [4] Id. at ¤ 2000e-2(a)(2), (k).
 [5] See 42 U.S.C. ¤ 2000e-2(k). This method of analysis is consistent with the seminal Supreme Court decision about
-disparate impact discrimination, Griggs v. Duke Power Co., 401 U.S. 424 (1971).\n\n[6] See 29 C.F.R. part 1607. The Guidelines were adopted simultaneously by other federal agencies under their authorities.
+disparate impact discrimination, Griggs v. Duke Power Co., 401 U.S. 424 (1971).
+
+[6] See 29 C.F.R. part 1607. The Guidelines were adopted simultaneously by other federal agencies under their authorities.
 See Uniform Guidelines on Employee Selection Procedures, 43 Fed. Reg. 38,290 (Aug. 25, 1978) (adopted by the Office of
 Federal Contract Compliance Programs at 41 C.F.R. part 60-3, by the Civil Service Commission at 5 C.F.R. ¤ 300.103(c), and
 by the Department of Justice at 28 C.F.R. ¤ 50.14).   

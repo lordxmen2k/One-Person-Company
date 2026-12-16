@@ -1,0 +1,23 @@
+class Task:
+    """A piece of work to hand to an agent.
+
+    The three fields are the whole contract. The specification says what
+    the result must be. The check decides whether it is. The budget caps
+    what the attempt may cost.
+    """
+
+    def __init__(self, name, spec, check, max_steps=3, max_dollars=0.50,
+                 max_output_chars=20000):
+        self.name = name
+        self.spec = spec
+        self.check = check
+        self.max_steps = max_steps
+        self.max_dollars = max_dollars
+        self.max_output_chars = max_output_chars
+
+    def before_step(self, spend):
+        if spend > self.max_dollars:
+            raise BudgetExceeded(
+                "%s: %s spent, %s allowed" % (self.name,
+                                               round(spend, 4),
+                                               self.max_dollars))

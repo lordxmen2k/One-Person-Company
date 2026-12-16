@@ -1,2135 +1,295 @@
-Pricing | E2B — The AI Agen Cloud
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-(self.__nex _s=self.__nex _s||[]).push(["h ps://consen .cookiebo .com/uc.js",{"da a-cbid":"06b6e4f1-d683-4ae9-851e-d8642475cda6","da a-blockingmode":"au o","id":"Cookiebo "}])
-
-
-
- ry{var d=documen .documen Elemen ,c; ry{c=localS orage.ge I em("e2b: heme")}ca ch{}if(c!=="ligh "&&c!=="dark"&&c!=="sys em")c="dark";var =c==="sys em"?ma chMedia("(prefers-color-scheme: ligh )").ma ches?"ligh ":"dark":c;d.da ase . hemeChoice=c;if( ==="ligh ")d.da ase . heme="ligh ";(window.da aLayer=window.da aLayer||[]).push({ heme: , heme_choice:c});var m=documen .crea eElemen ("me a");m.name=" heme-color";m.con en ={"dark":"#000000","ligh ":"#ffffff"}[ ];documen .head.appendChild(m)}ca ch{}
-
- ry{if(documen .cookie.spli (";").some(func ion(c){re urn c. rim()==="e2b_logged_in=1"})){documen .documen Elemen .classLis .add("has-console-session")}}ca ch{}
-
-(func ion(){var d=window.da aLayer=window.da aLayer||[];func ion g(){d.push(argumen s)}var n=window.naviga or;if(n&&n.globalPrivacyCon rol=== rue){g("consen ","defaul ",{"ad_personaliza ion":"denied","ad_s orage":"denied","ad_user_da a":"denied","analy ics_s orage":"denied","func ionali y_s orage":"denied","personaliza ion_s orage":"denied","securi y_s orage":"gran ed","wai _for_upda e":500});}else{g("consen ","defaul ",{"ad_personaliza ion":"denied","ad_s orage":"denied","ad_user_da a":"denied","analy ics_s orage":"denied","func ionali y_s orage":"denied","personaliza ion_s orage":"denied","securi y_s orage":"gran ed","region":["AT","BE","BG","BR","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GG","GR","HR","HU","IE","IM","IS","IT","JE","LI","LT","LU","LV","MT","NL","NO","PL","PT","RO","SE","SI","SK"],"wai _for_upda e":500});g("consen ","defaul ",{"ad_personaliza ion":"denied","ad_s orage":"denied","ad_user_da a":"denied","analy ics_s orage":"gran ed","func ionali y_s orage":"gran ed","personaliza ion_s orage":"gran ed","securi y_s orage":"gran ed","region":["CA"],"wai _for_upda e":500});g("consen ","defaul ",{"ad_personaliza ion":"gran ed","ad_s orage":"gran ed","ad_user_da a":"gran ed","analy ics_s orage":"gran ed","func ionali y_s orage":"gran ed","personaliza ion_s orage":"gran ed","securi y_s orage":"gran ed","wai _for_upda e":500});}g("se ","ads_da a_redac ion", rue);g("se ","url_pass hrough",false)})()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{"@con ex ":"h ps://schema.org","@ ype":"Organiza ion","name":"E2B","legalName":"FoundryLabs, Inc.","url":"h ps://e2b.dev/","logo":"h ps://e2b.dev/brand/e2b-logo ype-black-l.svg","descrip ion":"Open-source sandbox pla form ha gives AI agen s isola ed machines.","foundingDa e":"2023","sameAs":["h ps://www.linkedin.com/company/e2b-dev/","h ps://gi hub.com/e2b-dev","h ps://x.com/e2b","h ps://www.you ube.com/@e2b-dev","h ps://hub.docker.com/u/e2bdev","h ps://www.crunchbase.com/organiza ion/e2b-1c91","h ps://www.wikida a.org/wiki/Q141131953"],"con ac Poin ":[{"@ ype":"Con ac Poin ","con ac Type":"cus omer service","email":"hello@e2b.dev","availableLanguage":["English"],"areaServed":"Worldwide"},{"@ ype":"Con ac Poin ","con ac Type":"sales","email":"en erprise@e2b.dev","availableLanguage":["English"],"areaServed":"Worldwide"}],"address":{"@ ype":"Pos alAddress","s ree Address":"625 2nd S ","addressLocali y":"San Francisco","addressRegion":"CA","pos alCode":"94107","addressCoun ry":"US"}}
-
-Skip o main con en 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-En erprise
-
-
-
+Pricing | E2B — The AI Agent Cloud
+Skip to main content
+Enterprise
 Resources
-
-
-
-
-
-
-
 Company
-
-
-
-
-
-
-
 Pricing
-
-
-
 Docs
-
-
-
-
-
-
-
-
-Gi Hub
-
-
-
-
-
-
+GitHub
 15.3K
-
-
-
-
-
-
-
-
 Sign up
-
-
-
-
-
-
-
-
-
 Sign in
-
-
-
-
-
-
-
-
-
 Console
-
-
-
-
-
-
-
-
-
 Book a Demo
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{"@con ex ":"h ps://schema.org","@ ype":"WebPage","name":"Pricing","url":"h ps://e2b.dev/pricing"}
-
-{"@con ex ":"h ps://schema.org","@ ype":"BreadcrumbLis ","i emLis Elemen ":[{"@ ype":"Lis I em","posi ion":1,"name":"Home","i em":"h ps://e2b.dev/"},{"@ ype":"Lis I em","posi ion":2,"name":"Pricing","i em":"h ps://e2b.dev/pricing"}]}
-
-{"@con ex ":"h ps://schema.org","@ ype":"Sof wareApplica ion","name":"E2B","descrip ion":"Open-source sandbox pla form ha gives AI agen s isola ed machines.","url":"h ps://e2b.dev/pricing","applica ionCa egory":"DeveloperApplica ion","opera ingSys em":"Cloud, Linux","offers":[{"@ ype":"Offer","name":"Hobby","descrip ion":"Free ier wi h a one- ime $100 of usage credi s.","url":"h ps://console.e2b.dev","price":"0","priceCurrency":"USD","availabili y":"h ps://schema.org/InS ock"},{"@ ype":"Offer","name":"Pro","descrip ion":"For produc ion workloads: 100 concurren sandboxes, expandable o 1,100 wi h add-ons, sessions up o 24 hours, and suppor .","url":"h ps://console.e2b.dev","price":"150","priceCurrency":"USD","availabili y":"h ps://schema.org/InS ock","priceSpecifica ion":{"@ ype":"Uni PriceSpecifica ion","price":150,"priceCurrency":"USD","uni Code":"MON","uni Tex ":"MONTH","referenceQuan i y":{"@ ype":"Quan i a iveValue","value":1,"uni Code":"MON"}}},{"@ ype":"Offer","name":"En erprise","descrip ion":"Cus om pricing and billing op ions for en erprise needs.","url":"h ps://e2b.dev/con ac "}]}
-
-{"@con ex ":"h ps://schema.org","@ ype":"OfferCa alog","name":"E2B Plans","i emLis Elemen ":[{"@ ype":"Offer","name":"Hobby","descrip ion":"Free ier wi h a one- ime $100 of usage credi s.","url":"h ps://console.e2b.dev","price":"0","priceCurrency":"USD","availabili y":"h ps://schema.org/InS ock"},{"@ ype":"Offer","name":"Pro","descrip ion":"For produc ion workloads: 100 concurren sandboxes, expandable o 1,100 wi h add-ons, sessions up o 24 hours, and suppor .","url":"h ps://console.e2b.dev","price":"150","priceCurrency":"USD","availabili y":"h ps://schema.org/InS ock","priceSpecifica ion":{"@ ype":"Uni PriceSpecifica ion","price":150,"priceCurrency":"USD","uni Code":"MON","uni Tex ":"MONTH","referenceQuan i y":{"@ ype":"Quan i a iveValue","value":1,"uni Code":"MON"}}},{"@ ype":"Offer","name":"En erprise","descrip ion":"Cus om pricing and billing op ions for en erprise needs.","url":"h ps://e2b.dev/con ac "}]}
-
-{"@con ex ":"h ps://schema.org","@ ype":"Service","name":"E2B — Agen Cloud","descrip ion":"Open-source sandbox pla form ha gives AI agen s isola ed machines.","serviceType":"AI agen infras ruc ure","url":"h ps://e2b.dev/pricing","provider":{"@ ype":"Organiza ion","name":"E2B","url":"h ps://e2b.dev/"},"audience":{"@ ype":"Audience","audienceType":["Developers","En erprises"]}}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 pricing
-
-
-
-
 Pay
-
- 
-
 for
-
- 
-
-Wha 
-
- 
-
+What
 You
-
- 
-
 Run.
-
- 
-
-
-
-No hing
-
-
- 
-
-
+Nothing
 More.
-
-
-
-
-
-
-
-
-
 Free
-
- 
-
 Hobby
-
- 
-
- ier,
-
- 
-
+tier,
 and paid
-
- 
-
 upgrades
-
- 
-
- o cover
-
- 
-
+to cover
 all
-
- 
-
 needs.
-
- 
-
-Separa e
-
- 
-
+Separate
 usage
-
- 
-
-cos s.
-
-
-
-
-
-
-
-
-
-↓ calcula e your cos s ↓
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+costs.
+↓ calculate your costs ↓
 Hobby
-
-
-
-
 FREE
-
-wi h $100 in credi s (+usage cos s)
-
-
-See our cos calcula or
-
-
-
-
-
-
-$100 one- ime usage credi 
-
-
-
-Sessions up o 1 hour
-
-
-
-
-10 concurren sandboxes
-
-
-
-
-
-
-10 concurren sandboxes
-
-The maximum number of sandboxes ha can run a   he same ime.
-
-
-
-Up o 8 vCPUs and 8 GiB RAM
+with $100 in credits (+usage costs)
+See our cost calculator
+$100 one-time usage credit
+Sessions up to 1 hour
+10 concurrent sandboxes
+10 concurrent sandboxes
+The maximum number of sandboxes that can run at the same time.
+Up to 8 vCPUs and 8 GiB RAM
 per sandbox
-
-
-
-
-
-
-
-
-S ar for Free
-
-
-
-(✓) No credi card required*
-
-
-
-
-
-
-
-
-
-
-
-
-
+Start for Free
+(✓) No credit card required*
 pro
-
-
-
-
 $150
-
-/mon h (+usage cos s)
-
-
-See our cos calcula or
-
-
-
-
-
-
-Every hing in Hobby, usage billed by  he second
-
-
-
-Sessions up o 24 hours
-
-
-
-100 concurren sandboxes, expandable o 1,100
-
-
-
-Up o 32 vCPUs and 32 GiB RAM
-on reques 
-
-
-
+/month (+usage costs)
+See our cost calculator
+Everything in Hobby, usage billed by the second
+Sessions up to 24 hours
+100 concurrent sandboxes, expandable to 1,100
+Up to 32 vCPUs and 32 GiB RAM
+on request
 SSO add-on
-
-
-
-
-
-
-
-
 Choose Pro
-
-
-
-(S) Billed hrough S ripe
-
-
-
-
-
-
-
-
-
-En erprise
-
-
-
-
+(S) Billed through Stripe
+Enterprise
 CUSTOM
-
-(+usage cos s)
-
-
-See our cos calcula or
-
-
-
-
-
-
-Commi ed usage, cus om billing
-
-
-
-Mul i-day and persis en sessions
-
-
-
-Tens of  housands of concurren sandboxes
-
-
-
-Up o 32 vCPUs and 32 GiB RAM
-
-
-
-Op ional BYOC deploymen 
-
-
-
+(+usage costs)
+See our cost calculator
+Committed usage, custom billing
+Multi-day and persistent sessions
+Tens of thousands of concurrent sandboxes
+Up to 32 vCPUs and 32 GiB RAM
+Optional BYOC deployment
 SSO and SCIM included
-
-
-
-
-
-
-
-
-Talk o an engineer
-
-
-
-($) Cus om deploymen and billing
-
-
-
-
-
-
-
-
-
-
+Talk to an engineer
+($) Custom deployment and billing
 Add-ons
-
-
-
-
-
-
 Single sign-on (SSO)
-
-One price per workspace, no per‑sea fee.
-
-
-
-
+One price per workspace, no per‑seat fee.
 Hobby
-
-
-—
-
 Unavailable
-
-
-
-
 Pro
-
-$300/mon h
-
-
-
-En erprise
-
-
-
-
-
+$300/month
+Enterprise
 Included
-
-
-
-
-
-
 Single sign-on (SSO)
-
-One price per workspace, no per‑sea fee.
-
-
-
+One price per workspace, no per‑seat fee.
 Hobby
-
 Unavailable
-
-
-
 Pro
-
-$300/mon h
-
-
-
-En erprise
-
-
-
-
-
+$300/month
+Enterprise
 Included
-
-
-
-
-
-
-
-Ex ra concurrency
-
-+500 sandboxes per pack, up o 1,100.
-
-
-
-
+Extra concurrency
++500 sandboxes per pack, up to 1,100.
 Hobby
-
-
-—
-
 Unavailable
-
-
-
-
 Pro
-
-$500/mon h
-
-
-
-En erprise
-
-
-
-
-
+$500/month
+Enterprise
 Included
-
-
-
-
-
-
-Ex ra concurrency
-
-+500 sandboxes per pack, up o 1,100.
-
-
-
+Extra concurrency
++500 sandboxes per pack, up to 1,100.
 Hobby
-
 Unavailable
-
-
-
 Pro
-
-$500/mon h
-
-
-
-En erprise
-
-
-
-
-
+$500/month
+Enterprise
 Included
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Usage cos s
-
-
-
-
+Usage costs
 Workload
-
- 
-
-
-
 pricing
-
-
- 
-
-
-es ima or
-
-
-
-
-
-
-We charge per second of a running sandbox. See a de ailed breakdown below.
-
-
-
-
-
-
-Compu e Configura ion
-
-
-
+estimator
+We charge per second of a running sandbox. See a detailed breakdown below.
+Compute Configuration
 vCPUs
-
-
-
-
-
-
 RAM (GiB)
-
-
-
-
-
-
-Run Hours / Mon h
-
-
-
-
-
-
-Run Hours = o al sandbox run ime.
-Example: 
+Run Hours / Month
+Run Hours = total sandbox runtime.
+Example:
 100 sandboxes × 10 hrs = 1,000 hrs
-
-
-
-
 Concurrency
-
-
-
-
-
-
 Hobby
- · 
 10
- 
-concurren 
-
+concurrent
 Included
-
-
-
-
-
-
-
-
 Pro
- · 
 100
- 
-concurren 
-
+concurrent
 Included
-
-
-
-
-
-
-
-
 Pro+
- · 
 600
- 
-concurren 
-
+concurrent
 +$500/mo
-
-
-
-
-
-
-
-
 Pro++
- · 
 1,100
- 
-concurren 
-
+concurrent
 +$1,000/mo
-
-
-
-
-
-
-
 Add-ons
-
-
-
-
-
-
 Single sign-on (SSO)
-
-+
 $300
 /mo
-
-
-
-
-
-
-
-
-Pro Plan Mon hly Cos 
-
-
-
-Usage Cos 
-
+Pro Plan Monthly Cost
+Usage Cost
 $109
-
-
-
 Pro Plan Base
-
 $150
-
-
-
 Concurrency Addon
-
 $0
-
-
-
-
-
-
-To al Mon hly
-
+Total Monthly
 $259
-
 /mo
-
-
-
-Max Concurren Sandboxes
-
+Max Concurrent Sandboxes
 100
-
-
-
-
-
-En erprise s ar s a  a $2,000/mo commi , 500 concurren included.
-
-
-
-
-
-
-Ge a quo e
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Con ac 
-
-S ep 2 of 2
-
-
-
-Need more compu e?
-
-Pick a ime
-
-
-
-
-Bigger sandboxes, more concurrency, or E2B in your own cloud. Book hir y minu es and we'll size i wi h you.
-
-Thir y minu es, on video.
-The invi e goes o
- 
-
-.
- 
+Enterprise starts at a $2,000/mo commit, 500 concurrent included.
+Get a quote
+Contact
+Step 2 of 2
+Need more compute?
+Pick a time
+Bigger sandboxes, more concurrency, or E2B in your own cloud. Book thirty minutes and we'll size it with you.
+Thirty minutes, on video.
+The invite goes to
 Change
-
-
-
-
-
-
-
-
-
 Work email
-
-
-
-
-
-
-
-
-
-
-
-
 Book a call
-
-
-
-
-
-
-
-
 Book a call
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-No ime ha works? Email 
-en erprise@e2b.dev
- wi h a few op ions.
-
-
-
-
-
-
-
-
-
-
-
-
-
-Es ima e your mon hly cos s
-
-
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-Es ima e your mon hly cos s
-
-
-
-
-
-
-
-
-
-
-Ra es
-
-
-
-
+No time that works? Email
+enterprise@e2b.dev
+with a few options.
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Estimate your monthly costs
+Rates
 Pricing
-
- 
-
-
-
 guide
-
-
-
-
-
-
-
-
 We
-
- 
-
 charge
-
- 
-
 per
-
- 
-
 second
-
- 
-
 of a running
-
- 
-
 sandbox.
-
- 
-
 See
-
- 
-
-a de ailed
-
- 
-
+a detailed
 breakdown
-
- 
-
 below.
-
-
-
-
-
-
-
-
-
-
 vCPUs
-
-
-
-
-
 RAM
-
-
-
-
-
 Disk
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 vCPUs
-
-
-
 Plan
-
-Cos s
-
-
-
-
-
-1
-
+Costs
 Hobby / Pro
-
 $0.000014/s
-
-
-
-2
-
 Hobby / Pro
-
 $0.000028/s
-
-
-
-4
-
 Hobby / Pro
-
 $0.000056/s
-
-
-
-6
-
 Hobby / Pro
-
 $0.000084/s
-
-
-
-8
-
 Hobby / Pro
-
 $0.000112/s
-
-
-
 16
-
-Pro (on reques ) / En erprise
-
+Pro (on request) / Enterprise
 $0.000224/s
-
-
-
 32
-
-Pro (on reques ) / En erprise
-
+Pro (on request) / Enterprise
 $0.000448/s
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Memory (GiB)
-
-
-
 Plan
-
-Cos s
-
-
-
-
-
+Costs
 0.5
-
 Hobby / Pro
-
 $0.00000225/s
-
-
-
-1
-
 Hobby / Pro
-
 $0.0000045/s
-
-
-
-2
-
 Hobby / Pro
-
 $0.0000090/s
-
-
-
-4
-
 Hobby / Pro
-
 $0.0000180/s
-
-
-
-8
-
 Hobby / Pro
-
 $0.0000360/s
-
-
-
 16
-
-Pro (on reques ) / En erprise
-
+Pro (on request) / Enterprise
 $0.0000720/s
-
-
-
 32
-
-Pro (on reques ) / En erprise
-
+Pro (on request) / Enterprise
 $0.0001440/s
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Disk (GiB)
-
-
-
 Plan
-
-Cos s
-
-
-
-
-
+Costs
 10
-
 Hobby
-
 Free
-
-
-
 20
-
 Pro
-
 Free
-
-
-
-
-
-
-
-
-
-Up o 32 vCPUs and 32 GiB RAM per sandbox on Pro (
-on reques 
-) and En erprise.
-Defaul s by  empla e: base 2 vCPU / 512 MiB, code in erpre er 2 vCPU / 2 GiB, desk op 8 vCPU / 8 GiB.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3B+ 
-sandboxes s ar ed
-
-
-
-
-
-Give 
-
-every 
-
-agen 
- 
-
-
-a 
-
+Up to 32 vCPUs and 32 GiB RAM per sandbox on Pro (
+on request
+) and Enterprise.
+Defaults by template: base 2 vCPU / 512 MiB, code interpreter 2 vCPU / 2 GiB, desktop 8 vCPU / 8 GiB.
+3B+
+sandboxes started
+Give
+every
+agent
 machine
-
-
-
-
-
-
-
-
-
-S ar Building
-
-
-
-
-
-
-
-Talk o an engineer
-
-
-
-
-
-
-
-
-
-
-$
-
-pip ins all e2b
-
-
-
-
-
-
-
-
-
- // 
-
-
-
-
-
-$
-
+Start Building
+Talk to an engineer
+pip install e2b
+//
 npm i e2b
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*Some accoun s are asked o verify wi h a one- ime $5 card paymen o help preven abuse. The $5 is added o your projec as usage credi s and is non-refundable.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+*Some accounts are asked to verify with a one-time $5 card payment to help prevent abuse. The $5 is added to your project as usage credits and is non-refundable.
 Follow us on:
-
-
-
-
-Gi Hub
-
-
-
-
-
-
-
-
-
-X
-
-
-
-
-
-
-
+GitHub
 LinkedIn
-
-
-
-
-
-
-
 Discord
-
-
-
-
-
-
-
-
-
-
 SOC 2
-
-
-
-
 SOC 2
-
-
-·
-
-
-
 HIPAA
-
-
-
-
 HIPAA
-
-
-Trus cen er
-
-
-
-
-
+Trust center
 Company
-
-
-
-Abou 
-
-
-
+About
 Careers
-
-
-
-Con ac 
-
-
-
-Securi y
-
-
-
-Brand asse s
-
-
-
+Contact
+Security
+Brand assets
 E2B for Research
-
-
-
-E2B for S ar ups
-
-
-
-
-
+E2B for Startups
 Resources
-
-
-
 All Resources
-
-
-
 Blog
-
-
-
-Case s udies
-
-
-
+Case studies
 Cookbook
-
-
-
 Docs
-
-
-
 Open source
-
-
-
-Produc upda es
-
-
-
+Product updates
 Talks
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Sys em
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+System
 Dark
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Ligh 
-
-
-
-
-
-
-
-
-
+Light
 English
-
-
-
-
-
 简体中文
-
-
-
-
-
-
-
-
-© 
 2026
- 
 FoundryLabs, inc. dba E2B.
- 
-All righ s reserved.
-
-
-
-
-
-
-
-All Sys ems Opera ional
-
-
-
-
-
+All rights reserved.
+All Systems Operational
 Privacy
-
-
-
 Terms
-
-
-
-Securi y
-
-
-
-
-
-
-
-
-
-
-
-
-(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push({"o herChunks":["s a ic/immu able/chunks/0wx48_l475bo-.js","s a ic/immu able/chunks/1-9epudqj2 rk.js","s a ic/immu able/chunks/34eh_c _aoadl.js","s a ic/immu able/chunks/1qjkyxarshk6i.js"],"run imeModuleIds":[94553]});
-
-
-
-(self.__nex _f=self.__nex _f||[]).push([0])
-
-self.__nex _f.push([1,"1: "$Sreac .fragmen "\n2: "/_nex /s a ic/immu able/chunks/3ko_gf_60 13o.js "\n3:I[39756,[ "$2 "], "defaul "]\n4:I[37457,[ "$2 "], "defaul "]\ne: "Viewpor Boundary "\nf:I[97367,[ "$2 "], "$e "]\n11: "Me ada aBoundary "\n12:I[97367,[ "$2 "], "$11 "]\n13: "$Sreac .suspense "\n15:I[68027,[], "defaul ",1]\n:HL[ "/_nex /s a ic/immu able/chunks/2sluljm93jfyo.css ", "s yle "]\n:HL[ "/_nex /s a ic/immu able/chunks/1xj_xn9l_em6y.css ", "s yle "]\n:HL[ "/_nex /s a ic/immu able/chunks/29ismjkl1s9jw.css ", "s yle "]\n:HL[ "/_nex /s a ic/immu able/media/Commi Mono_400_Regular.p.0povok87bf7is.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/immu able/media/Commi Mono_700_Bold.p.2h5-oqxcqu5mu.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/immu able/media/In erVariable.p.2v4uvb3i5caxn.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/immu able/media/PPSupplySans_Ligh .p.34m_zkghv-15u.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/immu able/media/PPSupplySans_Semibold.p.29i1f6kp215sp.woff2 ", "fon ",{ "crossOrigin ": " ", " ype ": "fon /woff2 "}]\n:HL[ "/_nex /s a ic/immu able/chunks/00dlr5q7bb133.css ", "s yle "]\n5:X\na:[[ "children ",{ "s ": "__PAGE__ ", "h ":160, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[ "$Lb ",[[ "$ ", "link ", "0 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/immu able/chunks/00dlr5q7bb133.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -0 ",{ "src ": "/_nex /s a ic/immu able/chunks/0 f6uhm6oqfbd.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -1 ",{ "src ": "/_nex /s a ic/immu able/chunks/21qpifz31joub.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -2 ",{ "src ": "/_nex /s a ic/immu able/chunks/1g65kmkcn43hz.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -3 ",{ "src ": "/_nex /s a ic/immu able/chunks/2py3b xcp0m8m.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -4 ",{ "src ": "/_nex /s a ic/immu able/chunks/385xj5dea-moc.js ", "async ": rue, "nonce ": "$undefined "}], "$Lc "], "$Ld "]}], "p ":false, "v ":null}}]]\n9:[[ "children ",{ "s ": "pricing ", "h ":96, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[null,[ "$ ", "$L3 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L4 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ": "$undefined ", "forbidden ": "$undefined ", "unau horized ": "$undefined "}]]}], "p ":false, "v ": "$5 "}, "c ": "$Qa "}]]\n8:[[ "children ",{ "s ": "(pages) ", "h ":64, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[null,[ "$ ", "$L3 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L4 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ": "$undefined ", "forbidden ": "$undefined ", "unau horized ": "$undefined "}]]}], "p ":false, "v ": "$5 "}, "c ": "$Q9 "}]]\n6:[[ "children ",{ "s ":{ "n ": "locale ", " ": "d ", "k ": "en ", "s ":[ "SKILL.md ", "api ", "llms-full. x ", "llms. x ", "openapi.json ", "raw ", "rss.xml ", "si emap-cus omers.xml ", "si emap-in egra ions.xml ", "si emap-legal.xml ", "si emap-resources.xml ", "si emap-s a ic.xml ", "si emap.md ", "si emap.xml ", "si emap_index.xml "]}, "h ":48, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[[[ "$ ", "link ", "0 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/immu able/chunks/2sluljm93jfyo.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "1 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/immu able/chunks/1xj_xn9l_em6y.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "link ", "2 ",{ "rel ": "s yleshee ", "href ": "/_nex /s a ic/immu able/chunks/29ismjkl1s9jw.css ", "precedence ": "nex ", "crossOrigin ": "$undefined ", "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -0 ",{ "src ": "/_nex /s a ic/immu able/chunks/1v395r0w6pd0j.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -1 ",{ "src ": "/_nex /s a ic/immu able/chunks/1xjkn3yzawz1p.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -2 ",{ "src ": "/_nex /s a ic/immu able/chunks/2s2507v25r83u.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -3 ",{ "src ": "/_nex /s a ic/immu able/chunks/0-mlnba_ban2r.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -4 ",{ "src ": "/_nex /s a ic/immu able/chunks/29zmf1797z b8.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -5 ",{ "src ": "/_nex /s a ic/immu able/chunks/00bg2qsh9eng .js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -6 ",{ "src ": "/_nex /s a ic/immu able/chunks/3n 6gphzf-cwf.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -7 ",{ "src ": "/_nex /s a ic/immu able/chunks/1jyn03- snuaw.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -8 ",{ "src ": "/_nex /s a ic/immu able/chunks/1b7ybeaee93 l.js ", "async ": rue, "nonce ": "$undefined "}],[ "$ ", "scrip ", "scrip -9 ",{ "src ": "/_nex /s a ic/immu able/chunks/0d68vjc cmhjx.js ", "async ": rue, "nonce ": "$undefined "}]], "$L7 "]}], "p ":false, "v ":null}, "c ": "$Q8 "}]]\n0:{ "P ":null, "c ":[ " ", "en ", "pricing "], "q ": " ", "i ":false, " ":{ " ":{ "s ": " ", "h ":80, "d ":{ "r ":[ "$ ", "$1 ", "c ",{ "children ":[null,[ "$ ", "$L3 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L4 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ":[[[ "$ ", " i le ",null,{ "children ": "404: This page could no be found. "}],[ "$ ", "div ",null,{ "s yle ":{ "fon Family ": "sys em-ui, "Segoe UI ",Robo o,Helve ica,Arial,sans-serif, "Apple Color Emoji ", "Segoe UI Emoji " ", "heigh ": "100vh ", " ex Align ": "cen er ", "display ": "flex ", "flexDirec ion ": "column ", "alignI ems ": "cen er ", "jus ifyCon en ": "cen er "}, "children ":[ "$ ", "div ",null,{ "children ":[[ "$ ", "s yle ",null,{ "dangerouslySe InnerHTML ":{ "__h ml ": "body{color:#000;background:#fff;margin:0}.nex -error-h1{border-righ :1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.nex -error-h1{border-righ :1px solid rgba(255,255,255,.3)}} "}}],[ "$ ", "h1 ",null,{ "className ": "nex -error-h1 ", "s yle ":{ "display ": "inline-block ", "margin ": "0 20px 0 0 ", "padding ": "0 23px 0 0 ", "fon Size ":24, "fon Weigh ":500, "ver icalAlign ": " op ", "lineHeigh ": "49px "}, "children ":404}],[ "$ ", "div ",null,{ "s yle ":{ "display ": "inline-block "}, "children ":[ "$ ", "h2 ",null,{ "s yle ":{ "fon Size ":14, "fon Weigh ":400, "lineHeigh ": "49px ", "margin ":0}, "children ": "This page could no be found. "}]}]]}]}]],[]], "forbidden ": "$undefined ", "unau horized ": "$undefined "}]]}], "p ":false, "v ": "$5 "}, "c ": "$Q6 "}, "h ":{ "r ":[ "$ ", "$1 ", "h ",{ "children ":[null,[ "$ ", "$Lf ",null,{ "children ": "$L10 "}],[ "$ ", "$L12 ",null,{ "children ":[[ "$ ", "div ",null,{ "hidden ": rue, "children ":[ "$ ", "$13 ",null,{ "name ": "Nex .Me ada a ", "children ": "$L14 "}]}],null]}],null]}], "p ":false, "v ":null}}, "m ": "$undefined ", "G ":[ "$15 ",[]], "S ": rue, "r ": "$undefined ", "s ": "$undefined ", "a ": "$undefined ", "l ": "$undefined ", "p ": "$undefined ", "d ": "$undefined "}\n16:I[97367,[ "$2 "], "Ou le Boundary "]\n5:C\nc:[ "$ ", "scrip ", "scrip -5 ",{ "src ": "/_nex /s a ic/immu able/chunks/2n-k8z_bmjvj1.js ", "async ": rue, "nonce ": "$undefined "}]\nd:[ "$ ", "$L16 ",null,{ "children ":[ "$ ", "$13 ",null,{ "name ": "Nex .Me ada aOu le ", "children ": "$@17 "}]}]\n18: "/_nex /s a ic/immu able/chunks/1v395r0w6pd0j.js "\n19: "/_nex /s a ic/immu able/chunks/1xjkn3yzawz1p.js "\n1a: "/_nex /s a ic/immu able/chunks/2s2507v25r83u.js "\n1b: "/_nex /s a ic/immu able/chunks/0-mlnba_ban2r.js "\n1c: "/_nex /s a ic/immu able/chunks/29zmf1797z b8.js "\n1d: "/_nex /s a ic/immu able/chunks/00bg2qsh9eng .js "\n1e: "/_nex /s a ic/immu able/chunks/3n 6gphzf-cwf.js "\n1f: "/_nex /s a ic/immu able/chunks/1jyn03- snuaw.js "\n20: "/_nex /s a ic/immu able/chunks/1b7ybeaee93 l.js "\n21: "/_nex /s a ic/immu able/chunks/0d68vjc cmhjx.js "\n22:I[5959,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "HeadBoo s rap "]\n24:I[79520,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], " "]\n25:I[63690,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "ThemeSync "]\n26:I[57813,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "Hydra ionFlag "]\n27:I[39434,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "PlainClipboard "]\n23:T59d,(func ion(){var d=window.da aLayer=window.da aLayer||[];func ion g(){d.push(argumen s)}var n=window.naviga or;if(n u0026 u0026n.globalPrivacyCon rol=== rue){g( "consen ", "defaul ",{ "ad_personaliza ion ": "denied ", "ad_s orage ": "denied ", "ad_user_da a ": "denied ", "analy ics_s orage ": "denied ", "func ionali y_s orage ": "denied ", "personaliza ion_s orage ": "denied ", "securi y_s orage ": "gran ed ", "wai _for_upda e ":500});}else{g( "consen ", "defaul ",{ "ad_personaliza ion ": "denied ", "ad_s orage ": "denied ", "ad_user_da a ": "denied ", "analy ics_s orage ": "denied ", "func ionali y_s orage ": "denied ", "personaliza ion_s orage ": "denied ", "securi y_s orage ": "gran ed ", "region ":[ "AT ", "BE ", "BG ", "BR ", "CH ", "CY ", "CZ ", "DE ", "DK ", "EE ", "ES ", "FI ", "FR ", "GB ", "GG ", "GR ", "HR ", "HU ", "IE ", "IM ", "IS ", "IT ", "JE ", "LI ", "LT ", "LU ", "LV ", "MT ", "NL ", "NO ", "PL ", "PT ", "RO ", "SE ", "SI ", "SK "], "wai _for_upda e ":500});g( "consen ", "defaul ",{ "ad_personaliza ion ": "denied ", "ad_s orage ": "denied ", "ad_user_da a ": "denied ", "analy ics_s orage ": "gran ed ", "func ionali y_s orage ": "gran ed ", "personaliza ion_s orage ": "gran ed ", "securi y_s orage ": "gran ed ", "region ":[ "CA "], "wai _for_upda e ":500});g( "consen ", "defaul ",{ "ad_personaliza ion ": "gran ed ", "ad_s orage ": "gran ed ", "ad_user_da a ": "gran ed ", "analy ics_s orage ": "gran ed ", "func ionali y_s orage ": "gran ed ", "personaliza ion_s orage ": "gran ed ", "securi y_s orage ": "gran ed ", "wai _for_upda e ":500});}g( "se ", "ads_da a_redac ion ", rue);g( "se ", "url_pass hrough ",false)})()7:[ "$ ", "h ml ",null,{ "className ": "SqNRyq_variable i87yuq_variable HcyDNW_variable WVdjva_variable LQ28xG_variable ", "lang ": "en ", "dir ": "l r ", "da a-announcemen -visible ": "$undefined ", "suppressHydra ionWarning ": rue, "children ":[[ "$ ", "head ",null,{ "children ":[[ "$ ", "$L22 ",null,{ "id ": " heme-s a e ", "scrip ": " ry{var d=documen .documen Elemen ,c; ry{c=localS orage.ge I em( "e2b: heme ")}ca ch{}if(c!== "ligh " u0026 u0026c!== "dark " u0026 u0026c!== "sys em ")c= "dark ";var =c=== "sys em "?ma chMedia( "(prefers-color-scheme: ligh ) ").ma ches? "ligh ": "dark ":c;d.da ase . hemeChoice=c;if( === "ligh ")d.da ase . heme= "ligh ";(window.da aLayer=window.da aLayer||[]).push({ heme: , heme_choice:c});var m=documen .crea eElemen ( "me a ");m.name= " heme-color ";m.con en ={ "dark ": "#000000 ", "ligh ": "#ffffff "}[ ];documen .head.appendChild(m)}ca ch{} "}],[ "$ ", "$L22 ",null,{ "id ": "header-au h-s a e ", "scrip ": " ry{if(documen .cookie.spli ( "; ").some(func ion(c){re urn c. rim()=== "e2b_logged_in=1 "})){documen .documen Elemen .classLis .add( "has-console-session ")}}ca ch{} "}],null,[ "$ ", "$L22 ",null,{ "id ": "google-consen -mode ", "scrip ": "$23 ", "ignoreConsen Blocking ": rue}],[ "$ ", "$L24 ",null,{ "id ": "Cookiebo ", "src ": "h ps://consen .cookiebo .com/uc.js ", "da a-cbid ": "06b6e4f1-d683-4ae9-851e-d8642475cda6 ", "da a-blockingmode ": "au o ", "s ra egy ": "beforeIn erac ive "}]]}],[ "$ ", "body ",null,{ "children ":[[ "$ ", "$L25 ",null,{}],[ "$ ", "$L26 ",null,{}],[ "$ ", "$L27 ",null,{}],[ "$ ", "svg ",null,{ "aria-hidden ": " rue ", "focusable ": "false ", "className ": "poin er-even s-none absolu e size-0 overflow-hidden ", "children ":[ "$ ", "fil er ",null,{ "id ": "e2b-ligh -ras er ", "colorIn erpola ionFil ers ": "sRGB ", "children ":[[ "$ ", "feColorMa rix ",null,{ "in ": "SourceGraphic ", " ype ": "ma rix ", "values ": "-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0 ", "resul ": "inver ed "}],[ "$ ", "feColorMa rix ",null,{ "in ": "SourceGraphic ", " ype ": "ma rix ", "values ": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 0 -4 0 0 ", "resul ": "orangeMask "}],[ "$ ", "feComposi e ",null,{ "in ": "SourceGraphic ", "in2 ": "orangeMask ", "opera or ": "in ", "resul ": "orange "}],[ "$ ", "feMerge ",null,{ "children ":[[ "$ ", "feMergeNode ",null,{ "in ": "inver ed "}],[ "$ ", "feMergeNode ",null,{ "in ": "orange "}]]}]]}]}],[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "dangerouslySe InnerHTML ":{ "__h ml ": "{ "@con ex ": "h ps://schema.org ", "@ ype ": "Organiza ion ", "name ": "E2B ", "legalName ": "FoundryLabs, Inc. ", "url ": "h ps://e2b.dev/ ", "logo ": "h ps://e2b.dev/brand/e2b-logo ype-black-l.svg ", "descrip ion ": "Open-source sandbox pla form ha gives AI agen s isola ed machines. ", "foundingDa e ": "2023 ", "sameAs ":[ "h ps://www.linkedin.com/company/e2b-dev/ ", "h ps://gi hub.com/e2b-dev ", "h ps://x.com/e2b ", "h ps://www.you ube.com/@e2b-dev ", "h ps://hub.docker.com/u/e2bdev ", "h ps://www.crunchbase.com/organiza ion/e2b-1c91 ", "h ps://www.wikida a.org/wiki/Q141131953 "], "con ac Poin ":[{ "@ ype ": "Con ac Poin ", "con ac Type ": "cus omer service ", "email ": "hello@e2b.dev ", "availableLanguage ":[ "English "], "areaServed ": "Worldwide "},{ "@ ype ": "Con ac Poin ", "con ac Type ": "sales ", "email ": "en erprise@e2b.dev ", "availableLanguage ":[ "English "], "areaServed ": "Worldwide "}], "address ":{ "@ ype ": "Pos alAddress ", "s ree Address ": "625 2nd S ", "addressLocali y ": "San Francisco ", "addressRegion ": "CA ", "pos alCode ": "94107 ", "addressCoun ry ": "US "}} "}}], "$L28 ",false]}]]}]\n:HL[ "/images/pricing-hero-di her.png ", "image ",{ "fe chPriori y ": "high ", "media ": "(min-wid h: 1024px) "}]\n29:T45f,{ "@con ex ": "h ps://schema.org ", "@ ype ": "Sof wareApplica ion ", "name ": "E2B ", "descrip ion ": "Open-source sandbox pla form ha gives AI agen s isola ed machines. ", "url ": "h ps://e2b.dev/pricing ", "applica ionCa egory ": "DeveloperApplica ion ", "opera ingSys em ": "Cloud, Linux ", "offers ":[{ "@ ype ": "Offer ", "name ": "Hobby ", "descrip ion ": "Free ier wi h a one- ime $100 of usage credi s. ", "url ": "h ps://console.e2b.dev ", "price ": "0 ", "priceCurrency ": "USD ", "availabili y ": "h ps://schema.org/InS ock "},{ "@ ype ": "Offer ", "name ": "Pro ", "descrip ion ": "For produc ion workloads: 100 concurren sandboxes, expandable o 1,100 wi h add-ons, sessions up o 24 hours, and suppor . ", "url ": "h ps://console.e2b.dev ", "price ": "150 ", "priceCurrency ": "USD ", "availabili y ": "h ps://schema.org/InS ock ", "priceSpecifica ion ":{ "@ ype ": "Uni PriceSpecifica ion ", "price ":150, "priceCurrency ": "USD ", "uni Code ": "MON ", "uni Tex ": "MONTH ", "referenceQuan i y ":{ "@ ype ": "Quan i a iveValue ", "value ":1, "uni Code ": "MON "}}},{ "@ ype ": "Offer ", "name ": "En erprise ", "descrip ion ": "Cus om pricing and billing op ions for en erprise needs. ", "url ": "h ps://e2b.dev/con ac "}]}b:[[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "dangerouslySe InnerHTML ":{ "__h ml ": "{ "@con ex ": "h ps://schema.org ", "@ ype ": "WebPage ", "name ": "Pricing ", "url ": "h ps://e2b.dev/pricing "} "}}],[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "dangerouslySe InnerHTML ":{ "__h ml ": "{ "@con ex ": "h ps://schema.org ", "@ ype ": "BreadcrumbLis ", "i emLis Elemen ":[{ "@ ype ": "Lis I em ", "posi ion ":1, "name ": "Home ", "i em ": "h ps://e2b.dev/ "},{ "@ ype ": "Lis I em ", "posi ion ":2, "name ": "Pricing ", "i em ": "h ps://e2b.dev/pricing "}]} "}}],[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "dangerouslySe InnerHTML ":{ "__h ml ": "$29 "}}],[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "dangerouslySe InnerHTML ":{ "__h ml ": "{ "@con ex ": "h ps://schema.org ", "@ ype ": "OfferCa alog ", "name ": "E2B Plans ", "i emLis Elemen ":[{ "@ ype ": "Offer ", "name ": "Hobby ", "descrip ion ": "Free ier wi h a one- ime $100 of usage credi s. ", "url ": "h ps://console.e2b.dev ", "price ": "0 ", "priceCurrency ": "USD ", "availabili y ": "h ps://schema.org/InS ock "},{ "@ ype ": "Offer ", "name ": "Pro ", "descrip ion ": "For produc ion workloads: 100 concurren sandboxes, expandable o 1,100 wi h add-ons, sessions up o 24 hours, and suppor . ", "url ": "h ps://console.e2b.dev ", "price ": "150 ", "priceCurrency ": "USD ", "availabili y ": "h ps://schema.org/InS ock ", "priceSpecifica ion ":{ "@ ype ": "Uni PriceSpecifica ion ", "price ":150, "priceCurrency ": "USD ", "uni Code ": "MON ", "uni Tex ": "MONTH ", "referenceQuan i y ":{ "@ ype ": "Quan i a iveValue ", "value ":1, "uni Code ": "MON "}}},{ "@ ype ": "Offer ", "name ": "En erprise ", "descrip ion ": "Cus om pricing and billing op ions for en erprise needs. ", "url ": "h ps://e2b.dev/con ac "}]} "}}],[ "$ ", "scrip ",null,{ " ype ": "applica ion/ld+json ", "dangerouslySe InnerHTML ":{ "__h ml ": "{ "@con ex ": "h ps://schema.org ", "@ ype ": "Service ", "name ": "E2B — Agen Cloud ", "descrip ion ": "Open-source sandbox pla form ha gives AI agen s isola ed machines. ", "serviceType ": "AI agen infras ruc ure ", "url ": "h ps://e2b.dev/pricing ", "provider ":{ "@ ype ": "Organiza ion ", "name ": "E2B ", "url ": "h ps://e2b.dev/ "}, "audience ":{ "@ ype ": "Audience ", "audienceType ":[ "Developers ", "En erprises "]}} "}}],null,[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg rela ive overflow-hidden p -sec ion able :p -l pb-sec ion able :pb-s lg:p -sec ion lg:pb-m ", "children ":[ "$L2a ", "$L2b "]}], "$L2c ", "$L2d ", "$L2e ", "$L2f ", "$L30 ", "$L31 ", "$L32 "]\n33: "/_nex /s a ic/immu able/chunks/0 f6uhm6oqfbd.js "\n34: "/_nex /s a ic/immu able/chunks/21qpifz31joub.js "\n35: "/_nex /s a ic/immu able/chunks/1g65kmkcn43hz.js "\n36: "/_nex /s a ic/immu able/chunks/2py3b xcp0m8m.js "\n37: "/_nex /s a ic/immu able/chunks/385xj5dea-moc.js "\n38: "/_nex /s a ic/immu able/chunks/2n-k8z_bmjvj1.js "\n39:I[69588,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "GlBackground "]\n3a:I[18903,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "Spli Hero "]\n3b:I[35299,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "PricingCards "]\n3c: "LogoShowcaseCycle "\n3d:I[38945,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "$3c "]\n3f: "PricingEs ima or "\n40:I[95964,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "$3f "]\n41:I[24061,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "Marquee "]\n42:I[91878,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "TableSwi cher "]\n43:I[85437,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "Image "]\n44:I[75978,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "Link "]\n45:I[92662,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "Di herSpo ligh "]\n2a:[ "$ ", "div ",null,{ "aria-hidden ": rue, "className ": "poin er-even s-none absolu e inse -0 able -lg:inse -au o able -lg: op-0 able -lg:righ -0 able -lg:aspec -[1729/568] able -lg:w-[1064px] able -lg:min-w-[100%] ", "children ":[[ "$ ", "div ",null,{ "className ": "absolu e inse -0 webgl-off:block hidden bg-bg "}],[ "$ ", "$L39 ",null,{ "varian ": "fluid-di her ", "layer ": "sec ion ", "asse ": "/images/pricing-hero-di her.webp ", "overrides ":{ "di her ":{ "shadowColor ": "#2c2c2c ", "highligh Color ": "#000000 "}}, "ligh Overrides ":{ "di her ":{ "shadowColor ": "#d3d3d3 ", "highligh Color ": "#ffffff "}}}],[ "$ ", "div ",null,{ "aria-hidden ": rue, "da a-s a ic-di her ": rue, "className ": "max- able -lg:bg-(image:--di her) poin er-even s-none absolu e able -lg:hidden bg-[leng h:100%_100%] bg-no-repea [image-rendering:pixela ed] [h ml:no ([da a-hydra ed])_ u0026]:opaci y-0 mo ion-safe:[h ml[da a-hydra ed]_ u0026]:anima e-[di her-in_600ms_ease-ou _800ms_backwards] ligh :[fil er:url(#e2b-ligh -ras er)] op-0 righ -0 mobile:hidden ", "s yle ":{ "--di her ": "url(/images/s a ic-di her/pricing-hero-phone.png) ", "wid h ":176, "heigh ":96}}],[ "$ ", "div ",null,{ "aria-hidden ": rue, "da a-s a ic-di her ": rue, "className ": "max- able -lg:bg-(image:--di her) poin er-even s-none absolu e able -lg:hidden bg-[leng h:100%_100%] bg-no-repea [image-rendering:pixela ed] [h ml:no ([da a-hydra ed])_ u0026]:opaci y-0 mo ion-safe:[h ml[da a-hydra ed]_ u0026]:anima e-[di her-in_600ms_ease-ou _800ms_backwards] ligh :[fil er:url(#e2b-ligh -ras er)] op-0 righ -0 max-mobile:hidden ", "s yle ":{ "--di her ": "url(/images/s a ic-di her/pricing-hero- able .png) ", "wid h ":480, "heigh ":96}}]]}]\n2b:[ "$ ", "div ",null,{ "className ": "rela ive ", "children ":[ "$ ", "$L3a ",null,{ "label ": "pricing ", " i le ": "Pay for Wha You Run.\n**No hing More.** ", "descrip ion ": "Free Hobby ier, and paid upgrades o cover all needs. Separa e usage cos s. ", "c as ":[{ "id ": "pricing_hero_calcula or ", "label ": "↓ calcula e your cos s ↓ ", "varian ": "line-solid ", "showIcon ":false, "link ":{ "href ": "#usage-cos -calcula or "}}]}]}]\n2c:[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg bg-bg ", "children ":[ "$ ", "$L3b ",null,{ "plans ":[{ "badgeLabel ": "Hobby ", "price ": "FREE ", "priceSuffix ": "wi h $100 in credi s ", "priceMe aLabel ": "(+usage cos s) ", "isHighligh ed ":false, "calcula orLink ":{ "id ": "pricing_calcula or ", "label ": "See our cos calcula or ", "varian ": "line ", "showIcon ":false, "link ":{ "href ": "#usage-cos -calcula or "}}, "c a ":{ "id ": "pricing_hobby ", "label ": "S ar for Free ", "varian ": "line ", "showIcon ":false, "link ":{ "href ": "h ps://console.e2b.dev/sign-up?signup_source=pricing_hobby ", "newTab ":false}}, "c aFoo no e ": "(✓) No credi card required* ", "fea ures ":[{ " ex ": "$$100 one- ime usage credi "},{ " ex ": "Sessions up o 1 hour "},{ " ex ": "10 concurren sandboxes ", " ool ip ": "The maximum number of sandboxes ha can run a   he same ime. "},{ " ex ": "Up o 8 vCPUs and 8 GiB RAM\nper sandbox "}]},{ "badgeLabel ": "pro ", "price ": "$$150 ", "priceSuffix ": "/mon h ", "priceMe aLabel ": "(+usage cos s) ", "isHighligh ed ": rue, "calcula orLink ":{ "id ": "pricing_calcula or ", "label ": "See our cos calcula or ", "varian ": "line ", "showIcon ":false, "link ":{ "href ": "#usage-cos -calcula or "}}, "c a ":{ "id ": "pricing_pro ", "label ": "Choose Pro ", "varian ": "secondary ", "showIcon ":false, "link ":{ "href ": "h ps://console.e2b.dev/sign-up?signup_source=pricing_pro ", "newTab ":false}}, "c aFoo no e ": "(S) Billed hrough S ripe ", "fea ures ":[{ " ex ": "Every hing in Hobby, usage billed by  he second "},{ " ex ": "Sessions up o 24 hours "},{ " ex ": "100 concurren sandboxes, expandable o 1,100 "},{ " ex ": "Up o 32 vCPUs and 32 GiB RAM\non reques "},{ " ex ": "SSO add-on "}]},{ "badgeLabel ": "En erprise ", "price ": "CUSTOM ", "priceMe aLabel ": "(+usage cos s) ", "isHighligh ed ":false, "fea ures ":[{ " ex ": "Commi ed usage, cus om billing "},{ " ex ": "Mul i-day and persis en sessions "},{ " ex ": "Tens of  housands of concurren sandboxes "},{ " ex ": "Up o 32 vCPUs and 32 GiB RAM "},{ " ex ": "Op ional BYOC deploymen "},{ " ex ": "SSO and SCIM included "}], "calcula orLink ":{ "id ": "pricing_calcula or ", "label ": "See our cos calcula or ", "varian ": "line ", "showIcon ":false, "link ":{ "href ": "#usage-cos -calcula or "}}, "c a ":{ "id ": "pricing_en erprise ", "label ": "Talk o an engineer ", "varian ": "line ", "showIcon ":false, "link ":{ "href ": "/con ac "}}, "c aFoo no e ": "($) Cus om deploymen and billing "}], "addons ":{ "label ": "Add-ons ", "planLabels ":[ "Hobby ", "Pro ", "En erprise "], "unavailableLabel ": "Unavailable ", "includedLabel ": "Included ", "i ems ":[{ "id ": "sso ", "name ": "Single sign-on (SSO) ", "descrip ion ": "One price per workspace, no per‑sea fee. ", "plans ":[ "Unavailable ", "$$300/mon h ", "Included "]},{ "id ": "concurrency ", "name ": "Ex ra concurrency ", "descrip ion ": "+500 sandboxes per pack, up o 1,100. ", "plans ":[ "Unavailable ", "$$500/mon h ", "Included "]}]}, "s ar Delay ":0.5}]}]\n2d:[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg bg-bg p -sec ion able :p -l lg:p -sec ion ", "children ":[[ "$ ", "$L3d ",null,{ "label ": "$undefined ", "logos ":[{ "name ": "Hugging Face ", "logo ":{ "src ": "/images/logos/hugging-face.svg ", "wid h ":154, "heigh ":34, "al ": "Hugging Face "}, "caseS udyLink ":{ "href ": "/cus omers/how-hugging-face-is-using-e2b- o-replica e-deepseek-r1 "}, "caseS udyTi le ": "How Hugging Face Is Using E2B o Replica e DeepSeek-R1 "},{ "name ": "Me a ", "logo ":{ "src ": "/images/careers/logos/me a.svg ", "wid h ":134, "heigh ":27, "al ": "Me a "}},{ "name ": "Amp ", "logo ":{ "src ": "/images/careers/logos/amp.svg ", "wid h ":66, "heigh ":29, "al ": "Amp "}},{ "name ": "Gumloop ", "logo ":{ "src ": "/images/logos/gumloop.svg ", "wid h ":112, "heigh ":27, "al ": "Gumloop "}, "caseS udyLink ":{ "href ": "/cus omers/gumloop-case-s udy "}, "caseS udyTi le ": "Gumloop Has Run on E2B for Over Two Years, Serving En erprises Like Shopify and Ins acar "},{ "name ": "Manus ", "logo ":{ "src ": "/images/logos/manus.svg ", "wid h ":129, "heigh ":34, "al ": "Manus "}, "caseS udyLink ":{ "href ": "/cus omers/how-manus-uses-e2b- o-provide-agen s-wi h-vir ual-compu ers "}, "caseS udyTi le ": "How Manus Uses E2B o Provide Agen s Wi h Vir ual Compu ers "},{ "name ": "Lindy ", "logo ":{ "src ": "/images/logos/lindy.svg ", "wid h ":97, "heigh ":27, "al ": "Lindy "}, "caseS udyLink ":{ "href ": "/cus omers/lindy-powers-ai-workflows-wi h-e2b-code-ac ion "}, "caseS udyTi le ": "Lindy Powers AI Workflows Wi h E2B Code Ac ion "},{ "name ": "Groq ", "logo ":{ "src ": "/images/careers/logos/groq.svg ", "wid h ":78, "heigh ":27, "al ": "Groq "}, "caseS udyLink ":{ "href ": "/cus omers/groqs-compound-ai-models-are-powered-by-e2b "}, "caseS udyTi le ": "Groq's Compound AI Sys ems Are Powered by E2B "},{ "name ": "ClickUp ", "logo ":{ "src ": "/images/careers/logos/clickup.svg ", "wid h ":106, "heigh ":27, "al ": "ClickUp "}, "caseS udyLink ":{ "href ": "/cus omers/clickup "}, "caseS udyTi le ": "How ClickUp Runs AI Code on Sensi ive Da a a En erprise Scale "},{ "name ": "Genspark ", "logo ":{ "src ": "/images/logos/genspark.svg ", "wid h ":126, "heigh ":29, "al ": "Genspark "}, "caseS udyLink ":{ "href ": "/cus omers/genspark "}, "caseS udyTi le ": "How Genspark Uses E2B o Run a General-Purpose AI Agen for Millions of Users "},{ "name ": "LMArena ", "logo ":{ "src ": "/images/careers/logos/arena.svg ", "wid h ":96, "heigh ":22, "al ": "LMArena "}, "caseS udyLink ":{ "href ": "/cus omers/how-lmarena-collabora ed-wi h-e2b- o-build-llm-web-developmen -evals "}, "caseS udyTi le ": "How Arena Collabora ed wi h E2B o Build LLM Web Developmen Evals "},{ "name ": "Rogo ", "logo ":{ "src ": "/images/careers/logos/rogo.svg ", "wid h ":73, "heigh ":27, "al ": "Rogo "}, "caseS udyLink ":{ "href ": "/cus omers/rogo "}, "caseS udyTi le ": "Rogo Delivers AI for Financial Ins i u ions wi h Claude Managed Agen s and E2B "},{ "name ": "Van a ", "logo ":{ "src ": "/images/careers/logos/van a.svg ", "wid h ":95, "heigh ":24, "al ": "Van a "}},{ "name ": "The Access Group ", "logo ":{ "src ": "/images/careers/logos/access-group.svg ", "wid h ":116, "heigh ":27, "al ": "The Access Group "}},{ "name ": "Dus ", "logo ":{ "src ": "/images/careers/logos/dus .svg ", "wid h ":97, "heigh ":19, "al ": "Dus "}},{ "name ": "Rork ", "logo ":{ "src ": "/images/careers/logos/rork.svg ", "wid h ":109, "heigh ":27, "al ": "Rork "}},{ "name ": "Duvo ", "logo ":{ "src ": "/images/careers/logos/duvo.svg ", "wid h ":152, "heigh ":30, "al ": "Duvo "}},{ "name ": "Cha Cu ", "logo ":{ "src ": "/images/careers/logos/cha cu .svg ", "wid h ":126, "heigh ":18, "al ": "Cha Cu "}},{ "name ": "Ups age ", "logo ":{ "src ": "/images/careers/logos/ups age.svg ", "wid h ":142, "heigh ":44, "al ": "Ups age "}},{ "name ": "Xiaomi ", "logo ":{ "src ": "/images/careers/logos/xiaomi.svg ", "wid h ":101, "heigh ":27, "al ": "Xiaomi "}},{ "name ": "S ackAI ", "logo ":{ "src ": "/images/careers/logos/s ackai.svg ", "wid h ":129, "heigh ":26, "al ": "S ackAI "}, "caseS udyLink ":{ "href ": "/cus omers/s ackai "}, "caseS udyTi le ": "How S ackAI Runs En erprise AI Agen s for Regula ed Indus ries "},{ "name ": "Black Fores Labs ", "logo ":{ "src ": "/images/logos/black-fores -labs.svg ", "wid h ":146, "heigh ":30, "al ": "Black Fores Labs "}},{ "name ": "Terrabase ", "logo ":{ "src ": "/images/logos/ errabase.svg ", "wid h ":146, "heigh ":31, "al ": "Terrabase "}},{ "name ": "Ni eshif ", "logo ":{ "src ": "/images/logos/ni eshif .svg ", "wid h ":168, "heigh ":17, "al ": "Ni eshif "}, "caseS udyLink ":{ "href ": "/cus omers/ni eshif "}, "caseS udyTi le ": "How Ni eshif Runs Full-S ack Coding Agen s on E2B "}], "slo Coun ": "$undefined ", "singleRow ":false, "debug ": "$undefined ", "revealAf erHero ": "$undefined ", "c aId ": "$undefined ", "className ": "max- able :hidden "}], "$L3e "]}]\n2e:[ "$ ", "div ",null,{ "id ": "usage-cos -calcula or ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg p -sec ion able :p -l lg:p -sec ion ", "children ":[ "$ ", "$L40 ",null,{ "sec ionLabel ": "Usage cos s ", " i le ": "Workload\n**pricing es ima or** ", "descrip ion ": "We charge per second of a running sandbox. See a de ailed breakdown below. ", "defaul Vcpus ":2, "defaul Ram ":0.5, "defaul RunHours ":1000, "concurrencyTiers ":[{ "name ": "Hobby ", "concurrency ":10, "addonPriceMon hly ":0, "planBaseMon hly ":0, "isDefaul ":false, "allowsAddons ":false},{ "name ": "Pro ", "concurrency ":100, "addonPriceMon hly ":0, "isDefaul ": rue},{ "name ": "Pro+ ", "concurrency ":600, "addonPriceMon hly ":500, "isDefaul ":false},{ "name ": "Pro++ ", "concurrency ":1100, "addonPriceMon hly ":1000, "isDefaul ":false, "en erpriseMinimumMon hly ":3000}], "addons ":[{ "id ": "sso ", "name ": "Single sign-on (SSO) ", "summaryLabel ": "SSO Addon ", "includedLabel ": "SSO included ", "priceMon hly ":300}], "labels ":{ "compu e ":{ "sec ionTi le ": "Compu e Configura ion ", "vcpus ": "vCPUs ", "ram ": "RAM (GiB) ", "runHours ": "Run Hours / Mon h ", "runHoursHelp ": "Run Hours = o al sandbox run ime.\nExample: **100 sandboxes × 10 hrs = 1,000 hrs** "}, "concurrency ":{ "sec ionTi le ": "Concurrency ", "includedLabel ": "Included "}, "addons ":{ "sec ionTi le ": "Add-ons ", "requiresPaidPlan ": "Requires Pro "}, "summary ":{ "sec ionTi le ": "Pro Plan Mon hly Cos ", "planBase ": "Pro Plan Base ", "addon ": "Concurrency Addon ", "maxConcurren ": "Max Concurren Sandboxes ", "usageCos ": "Usage Cos ", " o al ": "To al Mon hly "}, "en erprise ":{ " i le ": "En erprise ", "s ar sA ": "En erprise s ar s a  a {minimum}/mo commi , {concurrency} concurren included. ", "save ": "Save ", " imes ": "{mul iple}× he concurrency ", " imesOn ": "{mul iple}× he concurrency on En erprise ", "included ": "concurren included ", "savings ": "ins an savings ", "saves ": "En erprise saves "}}, "pricePerVcpuSecond ":0.000014, "pricePerGbSecond ":0.0000045, "planBaseMon hly ":150, "en erpriseMinimumMon hly ":2000, "en erpriseConcurrencyS eps ":[{ "commi Mon hly ":2000, "concurrency ":500},{ "commi Mon hly ":3000, "concurrency ":1000}], "en erpriseMinimumSavingPercen ":5, "quo eC a ":{ "id ": "pricing_es ima or_quo e ", "label ": "Ge a quo e ", "varian ": "primary ", "showIcon ":false, "link ":{ "href ": "#book-a-call "}}, "con ac Booking ":{ "scheduleLabel ": "S ep 2 of 2 ", "scheduleHeading ": "Pick a ime ", "scheduleDescrip ion ": "Thir y minu es, on video. ", "scheduleInvi e ": "The invi e goes o ", "emailLabel ": "Work email ", "changeLabel ": "Change ", "help ": "No ime ha works? Email [en erprise@e2b.dev](mail o:en erprise@e2b.dev) wi h a few op ions. ", "bookACall ":{ "inpu Placeholder ": "name@company.com ", "submi Label ": "Book a call ", "freeEmailErrorMessage ": "Please use a work email address. ", "invalidEmailErrorMessage ": "Please en er a valid email address. ", "successRedirec ":{ "href ": "/ hankyou "}}, "label ": "Con ac ", "heading ": "Need more compu e? ", "descrip ion ": "Bigger sandboxes, more concurrency, or E2B in your own cloud. Book hir y minu es and we'll size i wi h you. "}}]}]\n2f:[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg bg-bg max- able :pb-sec ion able :max- able -lg:pb-l ", "children ":[ "$ ", "$L41 ",null,{ "headline ": "Es ima e your mon hly cos s "}]}]\n30:[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg bg-bg ", "children ":[ "$ ", "$L42 ",null,{ "sec ionLabel ": "Ra es ", " i le ": "Pricing\n**guide** ", "descrip ion ": "We charge per second of a running sandbox. See a de ailed breakdown below. ", " abs ":[{ "label ": "vCPUs ", "icon ": " ime ", " able ":{ "rows ":[{ "cells ":[ "vCPUs ", "Plan ", "Cos s "]},{ "cells ":[ "1 ", "Hobby / Pro ", "$$0.000014/s "]},{ "cells ":[ "2 ", "Hobby / Pro ", "$$0.000028/s "]},{ "cells ":[ "4 ", "Hobby / Pro ", "$$0.000056/s "]},{ "cells ":[ "6 ", "Hobby / Pro ", "$$0.000084/s "]},{ "cells ":[ "8 ", "Hobby / Pro ", "$$0.000112/s "]},{ "cells ":[ "16 ", "Pro (on reques ) / En erprise ", "$$0.000224/s "]},{ "cells ":[ "32 ", "Pro (on reques ) / En erprise ", "$$0.000448/s "]}]}},{ "label ": "RAM ", "icon ": "sandboxes ", " able ":{ "rows ":[{ "cells ":[ "Memory (GiB) ", "Plan ", "Cos s "]},{ "cells ":[ "0.5 ", "Hobby / Pro ", "$$0.00000225/s "]},{ "cells ":[ "1 ", "Hobby / Pro ", "$$0.0000045/s "]},{ "cells ":[ "2 ", "Hobby / Pro ", "$$0.0000090/s "]},{ "cells ":[ "4 ", "Hobby / Pro ", "$$0.0000180/s "]},{ "cells ":[ "8 ", "Hobby / Pro ", "$$0.0000360/s "]},{ "cells ":[ "16 ", "Pro (on reques ) / En erprise ", "$$0.0000720/s "]},{ "cells ":[ "32 ", "Pro (on reques ) / En erprise ", "$$0.0001440/s "]}]}},{ "label ": "Disk ", "icon ": "s orage ", " able ":{ "rows ":[{ "cells ":[ "Disk (GiB) ", "Plan ", "Cos s "]},{ "cells ":[ "10 ", "Hobby ", "Free "]},{ "cells ":[ "20 ", "Pro ", "Free "]}]}}], "foo no e ": "Up o 32 vCPUs and 32 GiB RAM per sandbox on Pro ([on reques ](mail o:hello@e2b.dev)) and En erprise.\nDefaul s by  empla e: base 2 vCPU / 512 MiB, code in erpre er 2 vCPU / 2 GiB, desk op 8 vCPU / 8 GiB. "}]}]\n31:[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg ", "children ":[ "$ ", "sec ion ",null,{ "className ": "rela ive m -au o overflow-hidden py-45 ex -fg ", "children ":[[ "$ ", "div ",null,{ "aria-hidden ": rue, "className ": "poin er-even s-none absolu e inse -0 -z-[2] bg-bg ", "children ":[[ "$ ", "$L43 ",null,{ "src ": "/images/prefoo er-bg-fallback.webp ", "al ": " ", "fill ": rue, "sizes ": "100vw ", "className ": "objec -cover max- able -lg:hidden ligh :[fil er:url(#e2b-ligh -ras er)] "}],[ "$ ", "div ",null,{ "aria-hidden ": rue, "da a-s a ic-di her ": rue, "className ": "max- able -lg:bg-(image:--di her) poin er-even s-none absolu e able -lg:hidden bg-no-repea [image-rendering:pixela ed] [h ml:no ([da a-hydra ed])_ u0026]:opaci y-0 mo ion-safe:[h ml[da a-hydra ed]_ u0026]:anima e-[di her-in_600ms_ease-ou _800ms_backwards] ligh :[fil er:url(#e2b-ligh -ras er)] inse -0 bg-[leng h:au o_100%] bg-cen er ", "s yle ":{ "--di her ": "url(/images/s a ic-di her/spiral.png) "}}]]}],[ "$ ", "$L39 ",null,{ "varian ": "spiral-di her ", "layer ": "sec ion ", "ligh Overrides ":{ "di her ":{ "shadowColor ": "#ffffff ", "highligh Color ": "#dbdbdb "}}}],[ "$ ", "div ",null,{ "className ": "b-layou -block rela ive flex flex-col i ems-cen er gap-8 ex -cen er ", "children ":[[ "$ ", "div ",null,{ "className ": "flex flex-col i ems-cen er ", "children ":[[ "$ ", "div ",null,{ "className ": "pb-eyebrow ", "children ":[ "$ ", "div ",null,{ "className ": "flex i ems-cen er jus ify-cen er gap-2.5 rounded bg-raised px-4 py-2 ", "children ":[[ "$ ", "div ",null,{ "className ": "rela ive size-2 - ransla e-y-px ", "children ":[[ "$ ", "div ",null,{ "className ": "absolu e inse -0 anima e-signal-ping rounded-[50%] bg-in erface-orange "}],[ "$ ", "div ",null,{ "className ": "absolu e inse -0 anima e-signal-flicker rounded-[50%] bg-in erface-orange "}]]}],[ "$ ", "p ",null,{ "className ": " ex -fg ex -mono- ags-small ", "children ":[[ "$ ", "$1 ", "0 ",{ "children ":[null,[ "3B+ ",[ "$ ", "span ", "1 ",{ "className ": " ex -fg ", "children ": "sandboxes s ar ed "}]]]}]]}]]}]}],[ "$ ", "h2 ",null,{ "className ": "isola e fon -ligh ex -heading ex -secondary- i le-1 ", "children ":[[ "$ ", "$1 ", "0 ",{ "children ":[null,[[ "$ ", "$1 ", "0 ",{ "children ":[[ "$ ", "span ", "5 ",{ "className ": "rela ive ", "s yle ":{ "zIndex ":5}, "children ": "Give "}],[ "$ ", "span ", "4 ",{ "className ": "rela ive ", "s yle ":{ "zIndex ":4}, "children ": "every "}],[ "$ ", "span ", "3 ",{ "className ": "rela ive ", "s yle ":{ "zIndex ":3}, "children ": "agen "}]]}]]]}],[ "$ ", "$1 ", "1 ",{ "children ":[[ " ",[ "$ ", "br ",null,{ "className ": "hidden able :inline "}]],[[ "$ ", "span ", "0 ",{ "className ": "fon -semibold ex -in erface-orange ", "children ":[[ "$ ", "span ", "2 ",{ "className ": "rela ive ", "s yle ":{ "zIndex ":2}, "children ": "a "}],[ "$ ", "span ", "1 ",{ "className ": "rela ive ", "s yle ":{ "zIndex ":1}, "children ": "machine "}]]}]]]}]]}],null]}],[ "$ ", "div ",null,{ "className ": "bu on-s ack flex flex-wrap i ems-cen er jus ify-cen er gap-2 ", "children ":[[ "$ ", "$L44 ", "S ar Building ",{ "href ": "h ps://console.e2b.dev/sign-up?signup_source=prefoo er ", " arge ": "_self ", "rel ": "$undefined ", "children ":[[ "$ ", "$L45 ",null,{}],[ "$ ", "span ",null,{ "className ": "JSgrga_label ", "children ":[null,[ "$ ", "span ",null,{ "children ": "S ar Building "}],null]}]], "className ": "group rela ive inline-flex selec -none i ems-cen er jus ify-cen er gap-2.5 overflow-hidden whi espace-nowrap rounded-none ransi ion dura ion-[250ms] ease-gleasing focus-visible:ou line-2 focus-visible:ou line-fg focus-visible:ou line-offse -2 ac ive:scale-[0.97] disabled:poin er-even s-none disabled:opaci y-50 bg-in erface-orange ex -whi e px-[18px] ex -mono- ags-big JSgrga_bu on max- able :w-full h-11 able :h-12 able :px-7 ", "da a-di her-bu on ": "primary ", "da a-di her-mobile ": "$undefined ", "da a-c a-id ": "prefoo er ", "ref ":null}],[ "$ ", "$L44 ", "Talk o an engineer ",{ "href ": "/con ac ", " arge ": "_self ", "rel ": "$undefined ", "children ":[[ "$ ", "$L45 ",null,{}],[ "$ ", "span ",null,{ "className ": "JSgrga_label ", "children ":[null,[ "$ ", "span ",null,{ "children ": "Talk o an engineer "}],null]}]], "className ": "group rela ive inline-flex selec -none i ems-cen er jus ify-cen er gap-2.5 overflow-hidden whi espace-nowrap rounded-none ransi ion dura ion-[250ms] ease-gleasing focus-visible:ou line-2 focus-visible:ou line-fg focus-visible:ou line-offse -2 ac ive:scale-[0.97] disabled:poin er-even s-none disabled:opaci y-50 border border-fg-dim bg- ransparen ex -fg px-[18px] ex -mono- ags-big JSgrga_bu on max- able :w-full h-11 able :h-12 able :px-7 ", "da a-di her-bu on ": "line ", "da a-di her-mobile ": "$undefined ", "da a-c a-id ": "prefoo er_con ac ", "ref ":null}]]}], "$L46 "]}]]}]}]\n32:[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg bg-bg border-raised-line border- py-s ", "children ":[ "$ ", "p ",null,{ "className ": "b-layou -block ex -copy-very-small ex -fg-sub le ", "children ": "*Some accoun s are asked o verify wi h a one- ime $5 card paymen o help preven abuse. The $5 is added o your projec as usage credi s and is non-refundable. "}]}]\n47:I[83453,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "LogoTiles "]\n48:I[7125,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$33 ", "$34 ", "$35 ", "$36 ", "$37 ", "$38 "], "CopyToken "]\n3e:[ "$ ", "div ",null,{ "className ": "b-layou -block flex able :hidden flex-col gap-8 ", "children ":[null,[ "$ ", "$L47 ",null,{ " iles ":[ "$2d:props:children:0:props:logos:0 ", "$2d:props:children:0:props:logos:1 ", "$2d:props:children:0:props:logos:2 ", "$2d:props:children:0:props:logos:3 ", "$2d:props:children:0:props:logos:4 ", "$2d:props:children:0:props:logos:5 "], "c aId ": "$undefined ", "ro a e ":{ "pool ":[ "$2d:props:children:0:props:logos:0 ", "$2d:props:children:0:props:logos:1 ", "$2d:props:children:0:props:logos:2 ", "$2d:props:children:0:props:logos:3 ", "$2d:props:children:0:props:logos:4 ", "$2d:props:children:0:props:logos:5 ", "$2d:props:children:0:props:logos:6 ", "$2d:props:children:0:props:logos:7 ", "$2d:props:children:0:props:logos:8 ", "$2d:props:children:0:props:logos:9 ", "$2d:props:children:0:props:logos:10 ", "$2d:props:children:0:props:logos:11 ", "$2d:props:children:0:props:logos:12 ", "$2d:props:children:0:props:logos:13 ", "$2d:props:children:0:props:logos:14 ", "$2d:props:children:0:props:logos:15 ", "$2d:props:children:0:props:logos:16 ", "$2d:props:children:0:props:logos:17 ", "$2d:props:children:0:props:logos:18 ", "$2d:props:children:0:props:logos:19 ", "$2d:props:children:0:props:logos:20 ", "$2d:props:children:0:props:logos:21 ", "$2d:props:children:0:props:logos:22 "]}, "className ": "$undefined "}]]}]\n46:[ "$ ", "p ",null,{ "className ": " able :block flex able :w-au o w-full flex-col i ems-cen er gap-3 ex -fg/80 ex -mono- ags-small max- able :m -4 ", "children ":[[ "$ ", "span ",null,{ "className ": " able :inline flex w-full flex-col divide-line max- able :divide-y ", "children ":[[ "$ ", "$L48 ", "0 ",{ "value ": "pip ins all e2b "}],[ "$ ", "span ", "1 ",{ "className ": " able :inline hidden ", "children ": " // "}],[ "$ ", "$L48 ", "2 ",{ "value ": "npm i e2b "}]]}],null]}]\n49:I[75696,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "defaul "]\n28:[ "$ ", "$L49 ",null,{ "forma s ": "$undefined ", "locale ": "en ", "messages ":{ "Chrome ":{ "skipToCon en ": "Skip o main con en ", "home ": "Home ", "e2bHome ": "E2B home ", "mainNaviga ion ": "Main naviga ion ", "openMenu ": "Open menu ", "closeMenu ": "Close menu ", "gi hubS ars ": "{coun } Gi Hub s ars on e2b-dev/E2B ", " rus Cen er ": "Trus cen er ", "dismissAnnouncemen ": "Dismiss announcemen ", "dismiss ": "Dismiss ", "cookieSe ings ": "Cookie se ings ", "doNo Sell ": "Do No Sell or Share My Personal Informa ion ", "naviga ionMenu ": "Naviga ion menu ", "gi hubS arsLabel ": "Gi Hub s ars "}, "ThemeSwi ch ":{ "label ": "Color heme ", "sys em ": "Sys em ", "dark ": "Dark ", "ligh ": "Ligh "}, "LanguageSwi ch ":{ "label ": "Language "}, "LogoMenu ":{ "copyAs ": "Copy { arge , selec , symbol {symbol} o her {logo}} as SVG ", "copiedTarge ": "{ arge , selec , symbol {Symbol} o her {Logo}} SVG copied ", "failedTarge ": "Copy { arge , selec , symbol {symbol} o her {logo}} failed. Try again ", "copied ": "Copied ", "re ry ": "Re ry ", "copyFailed ": "Copy failed ", "copying ": "Copying SVG ", "downloadAsse s ": "Download brand asse s ", "openGuidelines ": "Open brand guidelines "}, "CookieBanner ":{ "label ": "Cookie consen ", "message ": "We use cookies o analyze raffic and improve your experience. Read our u003clink u003ePrivacy Policy u003c/link u003e. ", "accep All ": "Accep all ", "rejec All ": "Rejec all ", "saveFailed ": "Your choice couldn' be saved. Please ry again. "}, "No Found ":{ " i le ": "404 — Page no found ", "message ": "Bummer, his page is no found. u003cbr u003e u003c/br u003eIns ead, find ou wha E2B ac ually means. ", "playAgain ": "↻ Play again ", "backHome ": "Back o homepage ", "wrongPicks ": "wrong picks {coun } ", "correc ": "Correc — E2B s ands for {answer}. ", "wrong ": "Wrong pick. The meanings reshuffled — ry again. ", "newRound ": "New round. Find he real meaning of E2B. "}, "CaseS udy ":{ "label ": "Case s udy ", "see ": "See case s udy ", "seeFor ": "{name} — See case s udy ", "read ": "Read he case s udy "}, "Carousel ":{ "previousQuo e ": "Previous quo e ", "nex Quo e ": "Nex quo e ", "previousLayer ": "Previous layer ", "nex Layer ": "Nex layer ", "previousUseCase ": "Previous {ca egory, selec , all {use case} o her {{ca egory} use case}} ", "nex UseCase ": "Nex {ca egory, selec , all {use case} o her {{ca egory} use case}} ", "useCases ": "{ca egory, selec , all {Use cases} o her {{ca egory} use cases}} "}, "Homepage ":{ "labsUnderNda ": "Labs under NDA ", "moreCus omersNda ": "More cus omers, labs under NDA ", "narra iveScenes ": "Narra ive scenes ", "pauseDemo ": "Pause he demo ", "resumeDemo ": "Resume he demo ", "forkSandbox ": "Fork he sandbox ", "viewSession ": "View {session} ", "narra iveSession ": " he narra ive session ", "packageOn ": "{name} on {regis ry} (opens in a new ab) "}, "En erprise ":{ "chooseArchi ec ure ": "Choose he archi ec ure o preview ", "archi ec ureOf ": "{name} deploymen archi ec ure ", "run ime ": "Run ime ", "con rolPlane ": "Con rol plane ", "yourCloud ": "Your cloud ", "oneNode ": "One node ", "sandboxes ": "Sandboxes ", "complianceAndDeploymen ": "Compliance and deploymen ", "inProduc ion ": "E2B in produc ion "}, "In egra ions ":{ "label ": "E2B in egra ions "}, "Templa es ":{ "grid ": "E2B agen empla es ", "copyCommand ": "Copy command for {name} ", " ryOpenCode ": "Try OpenCode in a live E2B sandbox "}, "Booking ":{ "s epEmail ": "S ep 1 of 2: en er your email address. ", "s epSchedule ": "S ep 2 of 2: choose a da e and ime. ", "s epSuccess ": "Your call is booked. Confirma ion de ails are shown below. ", "previousS ep ": "Previous s ep ", "loadFailed ": "Unable o load scheduling. Please ry again. ", "sessionEnded ": "This scheduling session has ended. Go back o s ar again. ", "calendarSlow ": "The calendar is aking longer han expec ed. ", "re ryCalendar ": "Re ry calendar ", "openInNewTab ": "Open in new ab ", "loadingAvailabili y ": "Loading availabili y… ", "schedulerTi le ": "Schedule a mee ing "}, "Pricing ":{ "perMon h ": "/mo ", "perYear ": "/yr ", "concurren ": "concurren "}, "Prefoo er ":{ "copied ": "Copied ", "copiedValue ": "Copied {value} ", "clickToCopy ": "Click o copy ", "copyValue ": "Copy {value} o clipboard "}, "Cookbook ":{ "searchPlaceholder ": "Type here o search ", "searchLabel ": "Search cookbook ", "all ": "All ", "noResul s ": "No resul s. ", "fil erBy ": "Fil er: {name} "}, "JobBoard ":{ "all ": "All ", "allDepar men s ": "All depar men s ", "allLoca ions ": "All loca ions ", "fil erByDepar men ": "Fil er by depar men ", "fil erByLoca ion ": "Fil er by loca ion "}, "Brand ":{ "copySvg ": "Copy {name} {size} SVG ", "svgCopied ": "{name} {size} SVG copied ", "copySvgAgain ": "Copy {name} {size} SVG again ", "svgCopyFailed ": "{name} {size} SVG copy failed ", "ar work ": "{al }, {size} ar work ", "download ": "Download {name} {size} {forma } ", "copyColor ": "Copy {name} {value} ", "colorCopied ": "{name} {value} copied ", "copyColorAgain ": "Copy failed. Copy {value} again ", "copyValue ": "Copy {value} ", "copied ": "Copied ", "copyFailed ": "Copy failed ", "valueCopied ": "{value} copied ", "couldNo Copy ": "Could no copy {value} "}, "Momen um ":{ "weekly ": "Weekly ", "npmMon hly ": "npm 30-day downloads ", "pypiMon hly ": "PyPI 30-day downloads ", "npmSource ": "Source: npm regis ry ", "pypiSource ": "Source: ClickPy / PyPI ", "commi s ": "{ o al} weekday public commi s across {repos} E2B reposi ories, {range} "}, "Abou ":{ "video ": "E2B video ", "playVideo ": "Play video "}, "Applica ionForm ":{ "email ": "Please en er a valid email address. ", "required ": "Please fill in his field. ", "url ": "Please en er a valid URL. ", "linkedin ": "Please en er a LinkedIn URL. ", "year ": "En er a 4-digi year be ween 1900 and {year}. ", "projec Id ": "En er he Projec ID from he Console, e.g. 19aaaa52-3b34-5cc4-0464-8474d85ee26. ", "funding ": "En er he full USD amoun as a number, e.g. 12000000. ", "radio ": "Please selec an op ion. ", "checkbox ": "Please agree wi h he program Terms and Condi ions. ", "checkboxO her ": "Please selec a leas one op ion. ", "freeEmail ": "Please use a work email address. ", "o herTex ": "Please fill in he O her op ion. ", "checkField ": "Please check his field. ", " ooLong ": "Use {max} charac ers or fewer. ", "o her ": "O her ", "some hingWen Wrong ": "Some hing wen wrong. ", "sec ions ": "Applica ion sec ions "}, "Collec ion ":{ "allCa egories ": "All ca egories ", "allTags ": "All ags ", "caseS udies ": "Case s udies ", "allIndus ries ": "All indus ries ", "allUseCases ": "All use cases ", "fil er ": "Fil er ", "fil erByCa egory ": "Fil er by ca egory ", "fil erByTag ": "Fil er by ag ", "all ": "All ", "fea ured ": "Fea ured ", "loadMore ": "Load more + ", "caseS udyOf ": "{company} case s udy ", "published ": "{coun } published ", "video ": "Video ", "draf ": "Draf "}, "Ar icle ":{ "allResources ": "All resources ", "allCus omers ": "All cus omers ", "allPos s ": "All pos s ", "upda ed ": "Upda ed {da e} ", "readTime ": "{minu es} min read ", "share ": "Share ", "askAi ": "Ask AI ", "askAbou ": "Ask {assis an } abou his pos ", "shareOn ": "Share on {ne work} ", "summaryPromp ": "Summarize his ar icle for me {url} E2B - { i le} ", "c aHeading ": "Give every agen a machine ", "sandboxesS ar ed ": "Sandboxes s ar ed ", " eams ": "Teams on E2B ", "soc2 ": "Type II complian ", "bookDemo ": "Book a Demo "}, "Newsle er ":{ "eyebrow ": "Newsle er ", "email ": "Email address ", "subscribed ": "Subscribed ", "error ": "Some hing wen wrong. Please ry again. "}, "Talks ":{ "allTalks ": "All alks ", "recordingSoon ": "Recording soon ", "par OfLongerRecording ": "Par of a longer recording ", "wha YoullLearn ": "Wha you'll learn ", "links ": "Links ", "abou ": "Abou he {forma } ", "ge S ar ed ": "Ge s ar ed ", "moreTalks ": "More alks ", "viewTalk ": "View alk ", "s ar Building ": "S ar building ", "layou ": "Layou ", "grid ": "Grid ", "lis ": "Lis ", "chap ers ": "Chap ers ", "allChap ers ": "All {coun } chap ers ", "play ": "Play { i le} ", "playFrom ": "Play from {label} ", "hours ": "h ", "minu es ": "min ", "forma ":{ " alk ": "Talk ", "keyno e ": "Keyno e ", "workshop ": "Workshop ", "ligh ning ": "Ligh ning alk ", "panel ": "Panel ", "podcas ": "Podcas ", "in erview ": "In erview "}, "leng h ": "Leng h "}, "Legal ":{ "las Modified ": "Las modified: {da e} ", " ableOfCon en s ": "Table of con en s ", "onThisPage ": "On his page ", "backToTop ": "Back o op "}}, "now ": "$undefined ", " imeZone ": "UTC ", "children ": "$L4a "}]\n4b:I[8293,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "Consen Provider "]\n4c:I[84837,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "Mo ionProvider "]\n4d:I[61349,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "LenisProvider "]\n4e:I[87733,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "WebGLCanvasLazy "]\n51: "/_nex /s a ic/immu able/chunks/3zbn-317 ax c.js "\n52:I[94485,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 ", "$51 "], "FourOhFourGame "]\n54:I[26284,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "MinigamePor al "]\n55:I[38204,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "WebGLDebugRoo "]\n56:I[43829,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "CookieBanner "]\n57:I[26937,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "Trackers "]\n58:I[18172,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "Cus omerIO "]\n59:I[14026,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "Defaul Pixel "]\n4a:[ "$ ", "$L4b ",null,{ "children ":[ "$ ", "$L4c ",null,{ "children ":[[ "$ ", "$L4d ",null,{ "children ":[[ "$ ", "$L4e ",null,{}],[ "$L4f ", "$L50 ",[ "$ ", "main ",null,{ "id ": "main-con en ", "className ": "rela ive flex grow flex-col ", "children ":[ "$ ", "$L3 ",null,{ "parallelRou erKey ": "children ", "error ": "$undefined ", "errorS yles ": "$undefined ", "errorScrip s ": "$undefined ", " empla e ":[ "$ ", "$L4 ",null,{}], " empla eS yles ": "$undefined ", " empla eScrip s ": "$undefined ", "no Found ":[[ "$ ", "div ",null,{ "id ": "$undefined ", "da a-sec ion ": rue, "da a-surface ": "base ", "className ": " ex -fg rela ive flex h-[calc(100svh-var(--header-heigh )-var(--announcemen -banner-heigh ))] overflow-hidden ", "children ":[ "$ ", "$L52 ",null,{}]}],[]], "forbidden ": "$undefined ", "unau horized ": "$undefined "}]}], "$L53 ",[ "$ ", "$L54 ",null,{}]]]}],[ "$ ", "$L55 ",null,{}],[ "$ ", "$L56 ",null,{}],[ "$ ", "$L57 ",null,{}],[ "$ ", "$L58 ",null,{}],[ "$ ", "$L59 ",null,{}]]}]}]\n5a:I[22016,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], " "]\n4f:[ "$ ", "$L5a ",null,{ "href ": "#main-con en ", "className ": "sr-only focus:no -sr-only focus:fixed focus: op-4 focus:lef -4 focus:z-9999 focus:bg-bg focus:p-2 focus: ex -fg focus:ou line-none focus:ring-2 focus:ring-fg ", "children ": "Skip o main con en "}]\n10:[[ "$ ", "me a ", "0 ",{ "charSe ": "u f-8 "}],[ "$ ", "me a ", "1 ",{ "name ": "viewpor ", "con en ": "wid h=device-wid h, ini ial-scale=1 "}],[ "$ ", "me a ", "2 ",{ "name ": "color-scheme ", "con en ": "dark ligh "}]]\n5b:I[27201,[ "$2 "], "IconMark "]\n14:[[ "$ ", " i le ", "0 ",{ "children ": "Pricing | E2B — The AI Agen Cloud "}],[ "$ ", "me a ", "1 ",{ "name ": "descrip ion ", "con en ": "S ar Free wi h $100 in Usage Credi s, Then Choose One of Our Usage-Based Plans o Scale wi h You. Con ac Us for Cus om En erprise Pricing and Deploymen . "}],[ "$ ", "me a ", "2 ",{ "name ": "applica ion-name ", "con en ": "E2B "}],[ "$ ", "link ", "3 ",{ "rel ": "au hor ", "href ": "h ps://basemen .s udio "}],[ "$ ", "me a ", "4 ",{ "name ": "au hor ", "con en ": "basemen .s udio "}],[ "$ ", "link ", "5 ",{ "rel ": "canonical ", "href ": "h ps://e2b.dev/pricing "}],[ "$ ", "link ", "6 ",{ "rel ": "al erna e ", "hrefLang ": "en ", "href ": "h ps://e2b.dev/pricing "}],[ "$ ", "link ", "7 ",{ "rel ": "al erna e ", "hrefLang ": "zh ", "href ": "h ps://e2b.dev/cn/pricing "}],[ "$ ", "link ", "8 ",{ "rel ": "al erna e ", "hrefLang ": "x-defaul ", "href ": "h ps://e2b.dev/pricing "}],[ "$ ", "link ", "9 ",{ "rel ": "al erna e ", " ype ": "applica ion/rss+xml ", "href ": "h ps://e2b.dev/rss.xml ", " i le ": "E2B Blog u0026 Cus omer S ories "}],[ "$ ", "link ", "10 ",{ "rel ": "al erna e ", " ype ": " ex /markdown ", "href ": "h ps://e2b.dev/pricing.md ", " i le ": "Pricing — Markdown "}],[ "$ ", "me a ", "11 ",{ "name ": "forma -de ec ion ", "con en ": " elephone=no "}],[ "$ ", "me a ", "12 ",{ "name ": "mobile-web-app-capable ", "con en ": "yes "}],[ "$ ", "me a ", "13 ",{ "name ": "apple-mobile-web-app- i le ", "con en ": "E2B | The En erprise AI Agen Cloud "}],[ "$ ", "me a ", "14 ",{ "name ": "apple-mobile-web-app-s a us-bar-s yle ", "con en ": "black "}],[ "$ ", "me a ", "15 ",{ "proper y ": "og: i le ", "con en ": "Pricing | E2B — The AI Agen Cloud "}],[ "$ ", "me a ", "16 ",{ "proper y ": "og:descrip ion ", "con en ": "S ar Free wi h $100 in Usage Credi s, Then Choose One of Our Usage-Based Plans o Scale wi h You. Con ac Us for Cus om En erprise Pricing and Deploymen . "}],[ "$ ", "me a ", "17 ",{ "proper y ": "og:url ", "con en ": "h ps://e2b.dev/pricing "}],[ "$ ", "me a ", "18 ",{ "proper y ": "og:si e_name ", "con en ": "E2B "}],[ "$ ", "me a ", "19 ",{ "proper y ": "og:locale ", "con en ": "en_US "}],[ "$ ", "me a ", "20 ",{ "proper y ": "og:image ", "con en ": "h ps://e2b.dev/og/pricing.png "}],[ "$ ", "me a ", "21 ",{ "proper y ": "og:image:wid h ", "con en ": "1200 "}],[ "$ ", "me a ", "22 ",{ "proper y ": "og:image:heigh ", "con en ": "630 "}],[ "$ ", "me a ", "23 ",{ "proper y ": "og:image:al ", "con en ": "Pricing "}],[ "$ ", "me a ", "24 ",{ "proper y ": "og: ype ", "con en ": "websi e "}],[ "$ ", "me a ", "25 ",{ "name ": " wi er:card ", "con en ": "summary_large_image "}],[ "$ ", "me a ", "26 ",{ "name ": " wi er: i le ", "con en ": "Pricing | E2B — The AI Agen Cloud "}],[ "$ ", "me a ", "27 ",{ "name ": " wi er:descrip ion ", "con en ": "S ar Free wi h $100 in Usage Credi s, Then Choose One of Our Usage-Based Plans o Scale wi h You. Con ac Us for Cus om En erprise Pricing and Deploymen . "}],[ "$ ", "me a ", "28 ",{ "name ": " wi er:image ", "con en ": "h ps://e2b.dev/og/pricing.png "}],[ "$ ", "me a ", "29 ",{ "name ": " wi er:image:al ", "con en ": "Pricing "}],[ "$ ", "me a ", "30 ",{ "name ": " wi er:image:wid h ", "con en ": "1200 "}],[ "$ ", "me a ", "31 ",{ "name ": " wi er:image:heigh ", "con en ": "630 "}],[ "$ ", "link ", "32 ",{ "rel ": "icon ", "href ": "/favicon.ico?favicon.2 v3ar_xs3r82.ico ", "sizes ": "48x48 ", " ype ": "image/x-icon "}],[ "$ ", "link ", "33 ",{ "rel ": "icon ", "href ": "/icon0.png?icon0.2o6fyi0opwmip.png ", "sizes ": "32x32 ", " ype ": "image/png "}],[ "$ ", "link ", "34 ",{ "rel ": "icon ", "href ": "/icon1.png?icon1.1ni6zqs1sl j9.png ", "sizes ": "48x48 ", " ype ": "image/png "}],[ "$ ", "link ", "35 ",{ "rel ": "icon ", "href ": "/icon2.png?icon2.2h_70q4cu8mj-.png ", "sizes ": "512x512 ", " ype ": "image/png "}],[ "$ ", "link ", "36 ",{ "rel ": "apple- ouch-icon ", "href ": "/apple-icon.png?apple-icon.2h_70q4cu8mj-.png ", "sizes ": "512x512 ", " ype ": "image/png "}],[ "$ ", "$L5b ", "37 ",{}]]\n17:null\n"])
-
-self.__nex _f.push([1,"5c:I[79015,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "HeaderClien "]\n50:[ "$ ", "$L5c ",null,{ "da a ":{ "announcemen Banner ":{ "enabled ":false, "orangeVarian ": rue, " ex ": "3 billion sandboxes run on E2B. ", " ex Highligh ": "3 billion ", " ex Suffix ": "And coun ing. ", " ex Shor ": "3 billion+ sandboxes run on E2B ", " ex Shor Highligh ": "3 billion+ ", "label ": "S ar building → ", "labelShor ": "S ar now ", "link ":{ "href ": "h ps://console.e2b.dev/sign-up?signup_source=banner ", "newTab ":false}}, "naviga ionI ems ":[{ " i le ": "En erprise ", "i emType ": "link ", "link ":{ "href ": "/en erprise ", "newTab ":false}},{ " i le ": "Resources ", "i emType ": "dropdown-menu ", "link ":{ "href ": "/resources "}, "dropdownMenu ":{ "columns ":[{ " i le ": "Resources ", "i ems ":[{ " i le ": "Case s udies ", "icon ": "case-s udies ", "link ":{ "href ": "/cus omers "}, "fea uredPos ":{ " i le ": "How Genspark Uses E2B o Run a General-Purpose AI Agen for Millions of Users ", "href ": "/cus omers/genspark ", " humbnail ":{ "src ": "/s a ic/ humbnail-c51e291c.png ", "wid h ":1800, "heigh ":1200}}, "fea uredPos Icon ":{ "name ": "Genspark ", "logo ":{ "src ": "/images/logos/genspark.svg ", "wid h ":126, "heigh ":29, "al ": "Genspark "}}},{ " i le ": "Produc upda es ", "icon ": "produc -upda es ", "link ":{ "href ": "/produc -upda es "}, "fea uredPos Label ": "La es launch ", "fea uredPos ":{ " i le ": "In roducing SSO for E2B Workspaces ", "href ": "/resources/in roducing-sso-for-e2b-workspaces ", "da e ": "2026-11-30T00:00:00.000Z ", " humbnail ":{ "src ": "/s a ic/ humbnail-9312f4a5.png ", "wid h ":1800, "heigh ":1200, "al ": "E2B logo above he headline In roducing SSO for E2B Workspaces, wi h SSO in orange, over a grey di hered pa ern on black "}}},{ " i le ": "E2B for S ar ups ", "icon ": "s ar ups ", "link ":{ "href ": "/s ar ups "}, "fea uredPos ":{ " i le ": "AI for Financial Ins i u ions wi h Claude Managed Agen s u0026 E2B ", "href ": "/cus omers/rogo ", " humbnail ":{ "src ": "/s a ic/ humbnail-a350f03e.png ", "wid h ":1800, "heigh ":1200}}, "fea uredPos Icon ":{ "name ": "Rogo ", "logo ":{ "src ": "/images/use-cases/logos/rogo.svg ", "wid h ":58, "heigh ":22, "al ": "Rogo "}}},{ " i le ": "E2B for Research ", "icon ": "research ", "link ":{ "href ": "/research "}, "fea uredPos ":{ " i le ": "How Hugging Face Is Using E2B o Replica e DeepSeek-R1 ", "href ": "/cus omers/how-hugging-face-is-using-e2b- o-replica e-deepseek-r1 ", " humbnail ":{ "src ": "/s a ic/ humbnail-09729ff1.png ", "wid h ":1800, "heigh ":1200}}, "fea uredPos Icon ":{ "name ": "Hugging Face ", "logo ":{ "src ": "/images/logos/hugging-face-nav.svg ", "wid h ":166, "heigh ":37, "al ": "Hugging Face "}}},{ " i le ": "Cookbook ", "icon ": "cookbook ", "link ":{ "href ": "/cookbook "}, "fea uredPos ":{ " i le ": "Run Claude Code in an isola ed sandbox ", "href ": "h ps://docs.e2b.dev/agen s/claude-code ", " humbnail ":{ "src ": "/images/navbar/fea ured-3.png ", "wid h ":732, "heigh ":760, "al ": "Run Claude Code in an isola ed sandbox "}}, "fea uredPos Icon ":{ "name ": "Claude ", "logo ":{ "src ": "/images/cookbook/an hropic.svg ", "wid h ":20, "heigh ":20}}},{ " i le ": "In egra ions ", "icon ": "ne work ", "link ":{ "href ": "/in egra ions "}, "fea uredPos ":{ " i le ": "Coding agen s, agen frameworks, evals and ools ha already run on E2B ", "href ": "/in egra ions ", " humbnail ":{ "src ": "/images/in egra ions/menu- humbnail.png ", "wid h ":1200, "heigh ":800, "al ": "Logos of popular in egra ions in a di hered grid of sandboxes "}}},{ " i le ": "Talks ", "icon ": " alks ", "link ":{ "href ": "/ alks "}, "fea uredPos Label ": "La es alk ", "fea uredPos ":{ " i le ": "How E2B Uses I s Own Sandboxes o Develop E2B wi h AI ", "href ": "/resources/how-e2b-uses-i s-own-sandboxes- o-develop-e2b-wi h-ai ", "da e ": "2026-11-02T05:00:22.000Z ", " humbnail ":{ "src ": "/s a ic/ humbnail-eaa7dbe8.png ", "wid h ":1800, "heigh ":1200, "al ": "Tomas Srnka on s age a #nobullshi .camp 2026 in Bra islava, nex o he words Agen s build E2B "}}},{ " i le ": "Blog ", "icon ": "blog ", "link ":{ "href ": "/resources "}, "fea uredPos Label ": "La es pos ", "fea uredPos ":{ " i le ": "Which sandbox can pause and resume a coding agen wi h i s s a e preserved? ", "href ": "/resources/which-sandbox-can-pause-and-resume-a-coding-agen ", "da e ": "2026-12-07T00:00:00.000Z ", " humbnail ":{ "src ": "/s a ic/ humbnail-ac496a9e.png ", "wid h ":1800, "heigh ":1200, "al ": "E2B logo above he headline Which sandbox can pause and resume a coding agen ?, wi h can pause and resume in orange, over a grey di hered pa ern on black "}}},{ " i le ": "Open source ", "icon ": "code ", "link ":{ "href ": "/open-source "}, "fea uredRepo ":{ "name ": "e2b-dev/E2B ", "href ": "h ps://gi hub.com/e2b-dev/E2B ", " i le ": "Run ime, SDKs, and con rol plane under Apache-2.0 ", "s ars ": "15K+ ", " humbnail ":{ "src ": "/images/navbar/fea ured-6.png ", "wid h ":732, "heigh ":760}}}]}], "fea uredPos Icon ":{ "name ": "Genspark ", "logo ":{ "src ": "/images/logos/genspark.svg ", "wid h ":126, "heigh ":29, "al ": "Genspark "}}, "fea uredPos ":{ " i le ": "How Genspark Uses E2B o Run a General-Purpose AI Agen for Millions of Users ", "href ": "/cus omers/genspark ", " humbnail ":{ "src ": "/s a ic/ humbnail-c51e291c.png ", "wid h ":1800, "heigh ":1200}}}},{ " i le ": "Company ", "i emType ": "dropdown-menu ", "dropdownMenu ":{ "columns ":[{ " i le ": "Company ", "i ems ":[{ " i le ": "Abou ", "icon ": "world ", "link ":{ "href ": "/abou "}},{ " i le ": "Careers ", "icon ": " eam ", "link ":{ "href ": "/careers "}},{ " i le ": "Con ac ", "icon ": "mail ", "link ":{ "href ": "/con ac "}}]}]}},{ " i le ": "Pricing ", "i emType ": "link ", "link ":{ "href ": "/pricing "}},{ " i le ": "Docs ", "i emType ": "link ", "link ":{ "href ": "h ps://docs.e2b.dev ", "newTab ":false}}], "c aBu ons ":[{ "id ": "nav ", "label ": "Sign up ", "au hS a e ": "signed-ou ", "varian ": "ghos ", "overrideMobileVarian ": rue, "mobileVarian ": "line ", "showIcon ":false, "iconName ": "chevronRigh ", "iconPosi ion ": "lef ", "link ":{ "href ": "h ps://console.e2b.dev/sign-up?signup_source=nav ", "newTab ":false}},{ "id ": "nav_signin ", "label ": "Sign in ", "au hS a e ": "signed-ou ", "varian ": "secondary ", "overrideMobileVarian ": rue, "mobileVarian ": "secondary ", "showIcon ":false, "link ":{ "href ": "h ps://console.e2b.dev/sign-in?signup_source=nav_signin ", "newTab ":false}},{ "id ": "nav_console ", "label ": "Console ", "au hS a e ": "signed-in ", "varian ": "secondary ", "overrideMobileVarian ": rue, "mobileVarian ": "secondary ", "showIcon ":false, "link ":{ "href ": "h ps://console.e2b.dev ", "newTab ":false}},{ "id ": "nav_book_demo ", "label ": "Book a Demo ", "au hS a e ": "signed-ou ", "varian ": "line ", "overrideMobileVarian ": rue, "mobileVarian ": "primary ", "showIcon ":false, "link ":{ "href ": "/con ac ", "newTab ":false}}]}, "gi hubS ars ": "15.3K "}]\n53:[ "$ ", "foo er ",null,{ "da a-sec ion ": rue, "da a-surface ": "base ", "className ": "m -au o border-raised-line border- bg-bg ex -fg ", "children ":[ "$ ", "div ",null,{ "className ": "mx-au o ", "children ":[[ "$ ", "div ",null,{ "className ": "p -16 able -lg:p -18 able :p -4 pb-5 ", "children ":[ "$ ", "div ",null,{ "className ": "b-layou -grid gap-y-14 able -lg:gap-y-0 ", "children ":[[ "$ ", "div ",null,{ "className ": "col-span-full able -lg:col-span-4 flex flex-col i ems-s ar gap-8 ", "children ":[[ "$ ", "$L44 ",null,{ "href ": "/ ", "aria-label ": "E2B home ", "className ": " ex -fg ", "children ":[ "$ ", "svg ",null,{ "xmlns ": "h p://www.w3.org/2000/svg ", "wid h ": "104 ", "heigh ": "30 ", "viewBox ": "15 15 104 30 ", "fill ": "none ", "aria-hidden ": " rue ", "className ": "h-8 w-au o ", "children ":[[ "$ ", "g ", "whi e ",{ "className ": "ligh :hidden ", "children ":[[ "$ ", "pa h ", "M48.3584 15.2402V23.6455H24.5352C24.0977 23.6455 23.7422 24.001 23.7422 24.4385V24.9951C23.7422 25.4326 24.0977 25.7871 24.5352 25.7871H48.3584V34.1934H24.5352C24.0977 34.1934 23.7422 34.5479 23.7422 34.9854V35.542C23.7422 35.9795 24.0977 36.335 24.5352 36.335H48.3584V44.7402H20.7881C17.7776 44.74 15.3372 42.2995 15.3369 39.2891V20.6914C15.3372 17.6809 17.7776 15.2405 20.7881 15.2402H48.3584Z ",{ "d ": "M48.3584 15.2402V23.6455H24.5352C24.0977 23.6455 23.7422 24.001 23.7422 24.4385V24.9951C23.7422 25.4326 24.0977 25.7871 24.5352 25.7871H48.3584V34.1934H24.5352C24.0977 34.1934 23.7422 34.5479 23.7422 34.9854V35.542C23.7422 35.9795 24.0977 36.335 24.5352 36.335H48.3584V44.7402H20.7881C17.7776 44.74 15.3372 42.2995 15.3369 39.2891V20.6914C15.3372 17.6809 17.7776 15.2405 20.7881 15.2402H48.3584Z ", "fill ": "curren Color "}],[ "$ ", "pa h ", "M78.0186 15.2402C81.0291 15.2406 83.4697 17.6818 83.4697 20.6924V28.9883C83.4696 31.8661 81.1366 34.1988 78.2588 34.1992H74.3555C74.328 34.1963 74.3003 34.1934 74.2725 34.1934H59.5967C59.1594 34.1936 58.8047 34.548 58.8047 34.9854V35.542C58.8047 35.9793 59.1594 36.3347 59.5967 36.335H83.4551V44.7402H50.3994V30.9922C50.3996 28.1144 52.7326 25.7815 55.6104 25.7812H59.5146C59.5418 25.7841 59.5691 25.7871 59.5967 25.7871H74.2725C74.7096 25.7867 75.0645 25.4324 75.0645 24.9951V24.4385C75.0644 24.0012 74.7096 23.6469 74.2725 23.6465H50.4482V15.2402H78.0186Z ",{ "d ": "M78.0186 15.2402C81.0291 15.2406 83.4697 17.6818 83.4697 20.6924V28.9883C83.4696 31.8661 81.1366 34.1988 78.2588 34.1992H74.3555C74.328 34.1963 74.3003 34.1934 74.2725 34.1934H59.5967C59.1594 34.1936 58.8047 34.548 58.8047 34.9854V35.542C58.8047 35.9793 59.1594 36.3347 59.5967 36.335H83.4551V44.7402H50.3994V30.9922C50.3996 28.1144 52.7326 25.7815 55.6104 25.7812H59.5146C59.5418 25.7841 59.5691 25.7871 59.5967 25.7871H74.2725C74.7096 25.7867 75.0645 25.4324 75.0645 24.9951V24.4385C75.0644 24.0012 74.7096 23.6469 74.2725 23.6465H50.4482V15.2402H78.0186Z ", "fill ": "curren Color "}],[ "$ ", "pa h ", "M113.115 15.2402C116.126 15.2406 118.566 17.681 118.566 20.6914V39.2891C118.566 42.2994 116.126 44.7399 113.115 44.7402H85.54V15.2402H113.115ZM94.7383 34.1934C94.3008 34.1934 93.9453 34.5479 93.9453 34.9854V35.542C93.9453 35.9795 94.3008 36.335 94.7383 36.335H109.368C109.806 36.3348 110.161 35.9794 110.161 35.542V34.9854C110.161 34.5479 109.806 34.1935 109.368 34.1934H94.7383ZM94.7383 23.6455C94.3008 23.6455 93.9453 24.001 93.9453 24.4385V24.9951C93.9453 25.4326 94.3008 25.7871 94.7383 25.7871H109.368C109.806 25.787 110.161 25.4326 110.161 24.9951V24.4385C110.161 24.001 109.806 23.6456 109.368 23.6455H94.7383Z ",{ "d ": "M113.115 15.2402C116.126 15.2406 118.566 17.681 118.566 20.6914V39.2891C118.566 42.2994 116.126 44.7399 113.115 44.7402H85.54V15.2402H113.115ZM94.7383 34.1934C94.3008 34.1934 93.9453 34.5479 93.9453 34.9854V35.542C93.9453 35.9795 94.3008 36.335 94.7383 36.335H109.368C109.806 36.3348 110.161 35.9794 110.161 35.542V34.9854C110.161 34.5479 109.806 34.1935 109.368 34.1934H94.7383ZM94.7383 23.6455C94.3008 23.6455 93.9453 24.001 93.9453 24.4385V24.9951C93.9453 25.4326 94.3008 25.7871 94.7383 25.7871H109.368C109.806 25.787 110.161 25.4326 110.161 24.9951V24.4385C110.161 24.001 109.806 23.6456 109.368 23.6455H94.7383Z ", "fill ": "curren Color "}]]}], "$L5d "]}]}], "$L5e ", "$L5f "]}], "$L60 ", "$L61 "]}]}], "$L62 "]}]}]\n"])
-
-self.__nex _f.push([1,"6c:I[74786,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "ThemeSwi ch "]\n6d:I[8464,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "LanguageSwi ch "]\n6e: "CookieSe ingsBu on "\n6f:I[49451,[ "$18 ", "$19 ", "$1a ", "$1b ", "$1c ", "$1d ", "$1e ", "$1f ", "$20 ", "$21 "], "$6e "]\n5d:[ "$ ", "g ", "black ",{ "className ": "dark:hidden ", "children ":[[ "$ ", "pa h ", "M48.4834 15.1152V23.7705H24.5352C24.1667 23.7705 23.8672 24.07 23.8672 24.4385V24.9951C23.8672 25.3636 24.1667 25.6621 24.5352 25.6621H48.4834V34.3184H24.5352C24.1667 34.3184 23.8672 34.6169 23.8672 34.9854V35.542C23.8672 35.9105 24.1667 36.21 24.5352 36.21H48.4834V44.8652H20.7881C17.7086 44.865 15.2122 42.3686 15.2119 39.2891V20.6914C15.2122 17.6119 17.7086 15.1155 20.7881 15.1152H48.4834Z ",{ "d ": "M48.4834 15.1152V23.7705H24.5352C24.1667 23.7705 23.8672 24.07 23.8672 24.4385V24.9951C23.8672 25.3636 24.1667 25.6621 24.5352 25.6621H48.4834V34.3184H24.5352C24.1667 34.3184 23.8672 34.6169 23.8672 34.9854V35.542C23.8672 35.9105 24.1667 36.21 24.5352 36.21H48.4834V44.8652H20.7881C17.7086 44.865 15.2122 42.3686 15.2119 39.2891V20.6914C15.2122 17.6119 17.7086 15.1155 20.7881 15.1152H48.4834Z ", "fill ": "curren Color "}],[ "$ ", "pa h ", "M78.0186 15.1152C81.0981 15.1156 83.5947 17.6127 83.5947 20.6924V28.9883C83.5946 31.9352 81.2056 34.3239 78.2588 34.3242H74.3555C74.3282 34.3208 74.3004 34.3184 74.2725 34.3184H59.5967C59.2285 34.3186 58.9297 34.6171 58.9297 34.9854V35.542C58.9297 35.9103 59.2285 36.2097 59.5967 36.21H83.5801V44.8652H50.2744V30.9922C50.2746 28.0453 52.6635 25.6565 55.6104 25.6562H59.5146C59.5417 25.6596 59.569 25.6621 59.5967 25.6621H74.2725C74.6406 25.6617 74.9395 25.3634 74.9395 24.9951V24.4385C74.9394 24.0703 74.6406 23.7719 74.2725 23.7715H50.3232V15.1152H78.0186Z ",{ "d ": "M78.0186 15.1152C81.0981 15.1156 83.5947 17.6127 83.5947 20.6924V28.9883C83.5946 31.9352 81.2056 34.3239 78.2588 34.3242H74.3555C74.3282 34.3208 74.3004 34.3184 74.2725 34.3184H59.5967C59.2285 34.3186 58.9297 34.6171 58.9297 34.9854V35.542C58.9297 35.9103 59.2285 36.2097 59.5967 36.21H83.5801V44.8652H50.2744V30.9922C50.2746 28.0453 52.6635 25.6565 55.6104 25.6562H59.5146C59.5417 25.6596 59.569 25.6621 59.5967 25.6621H74.2725C74.6406 25.6617 74.9395 25.3634 74.9395 24.9951V24.4385C74.9394 24.0703 74.6406 23.7719 74.2725 23.7715H50.3232V15.1152H78.0186Z ", "fill ": "curren Color "}],[ "$ ", "pa h ", "M113.115 15.1152C116.195 15.1156 118.691 17.612 118.691 20.6914V39.2891C118.691 42.3685 116.195 44.8649 113.115 44.8652H85.415V15.1152H113.115ZM94.7383 34.3184C94.3698 34.3184 94.0703 34.6169 94.0703 34.9854V35.542C94.0703 35.9105 94.3698 36.21 94.7383 36.21H109.368C109.737 36.2098 110.036 35.9104 110.036 35.542V34.9854C110.036 34.6169 109.737 34.3185 109.368 34.3184H94.7383ZM94.7383 23.7705C94.3698 23.7705 94.0703 24.07 94.0703 24.4385V24.9951C94.0703 25.3636 94.3698 25.6621 94.7383 25.6621H109.368C109.737 25.662 110.036 25.3635 110.036 24.9951V24.4385C110.036 24.0701 109.737 23.7706 109.368 23.7705H94.7383Z ",{ "d ": "M113.115 15.1152C116.195 15.1156 118.691 17.612 118.691 20.6914V39.2891C118.691 42.3685 116.195 44.8649 113.115 44.8652H85.415V15.1152H113.115ZM94.7383 34.3184C94.3698 34.3184 94.0703 34.6169 94.0703 34.9854V35.542C94.0703 35.9105 94.3698 36.21 94.7383 36.21H109.368C109.737 36.2098 110.036 35.9104 110.036 35.542V34.9854C110.036 34.6169 109.737 34.3185 109.368 34.3184H94.7383ZM94.7383 23.7705C94.3698 23.7705 94.0703 24.07 94.0703 24.4385V24.9951C94.0703 25.3636 94.3698 25.6621 94.7383 25.6621H109.368C109.737 25.662 110.036 25.3635 110.036 24.9951V24.4385C110.036 24.0701 109.737 23.7706 109.368 23.7705H94.7383Z ", "fill ": "curren Color "}]]}]\n63:T489,M7.30423 0C3.27062 0 0 3.21327 0 7.17721C0 10.3482 2.093 13.0385 4.99496 13.9875C5.36014 14.0541 5.49426 13.8319 5.49426 13.6424C5.49426 13.4712 5.48749 12.9058 5.4842 12.306C3.45215 12.7402 3.02349 11.4593 3.02349 11.4593C2.6911 10.6298 2.21241 10.4091 2.21241 10.4091C1.54958 9.96367 2.26234 9.9727 2.26234 9.9727C2.99581 10.0235 3.3819 10.7124 3.3819 10.7124C4.03351 11.8097 5.09075 11.4925 5.50761 11.3091C5.57322 10.8453 5.76239 10.5284 5.97131 10.3493C4.34896 10.1681 2.64359 9.55253 2.64359 6.8024C2.64359 6.01893 2.92885 5.37856 3.39603 4.87605C3.32026 4.69521 3.07022 3.96518 3.46696 2.97662C3.46696 2.97662 4.08025 2.7836 5.47578 3.71226C6.05859 3.55328 6.68339 3.47361 7.30413 3.47075C7.92487 3.47361 8.55026 3.55328 9.13394 3.71226C10.5281 2.7837 11.1406 2.97652 11.1406 2.97652C11.5381 3.96499 11.2882 4.69502 11.2122 4.87577C11.6806 5.37837 11.9639 6.01865 11.9639 6.80212C11.9639 9.559 10.2552 10.1658 8.62883 10.3435C8.89077 10.5664 9.12426 11.0031 9.12426 11.6728C9.12426 12.6331 9.11594 13.4061 9.11594 13.6424C9.11594 13.8335 9.24725 14.0571 9.61747 13.9867C12.5185 13.0367 14.6086 10.3473 14.6086 7.17731C14.6085 3.21327 11.3382 0 7.30423 0Z64:T599,M2.766 10.3042C2.74984 10.34 2.69275 10.3508 2.64079 10.3261C2.58757 10.3027 2.55805 10.254 2.57518 10.2183C2.59095 10.1817 2.64805 10.1715 2.70098 10.1959C2.754 10.2194 2.7842 10.2685 2.766 10.3042ZM3.06104 10.6287C3.0262 10.6604 2.95799 10.6458 2.91202 10.5956C2.86403 10.5455 2.85522 10.4784 2.89054 10.4463C2.92634 10.4146 2.99253 10.4295 3.04024 10.4796C3.08813 10.5302 3.09752 10.5965 3.06104 10.6287ZM3.34901 11.0423C3.30421 11.073 3.23096 11.0444 3.18567 10.9805C3.14087 10.9166 3.14087 10.84 3.18664 10.8093C3.23212 10.7787 3.30421 10.8065 3.35017 10.8696C3.39469 10.9345 3.39469 11.011 3.34901 11.0423ZM3.74449 11.4417C3.70443 11.4851 3.61918 11.4734 3.55677 11.4141C3.4929 11.3563 3.4751 11.2742 3.51516 11.2308C3.5558 11.1874 3.64154 11.1994 3.70443 11.2584C3.76781 11.316 3.78707 11.3987 3.74449 11.4417ZM4.2888 11.6734C4.27099 11.7295 4.18913 11.7552 4.1063 11.7311C4.02356 11.7066 3.96947 11.6408 3.98631 11.5841C4.00334 11.5275 4.08598 11.5009 4.1692 11.5264C4.25174 11.5509 4.30602 11.6163 4.2888 11.6734ZM4.88632 11.7162C4.88826 11.7755 4.8182 11.8246 4.7315 11.8256C4.64402 11.8275 4.57329 11.7795 4.57232 11.7214C4.57232 11.6614 4.64102 11.613 4.72811 11.6115C4.8152 11.6096 4.88632 11.6575 4.88632 11.7161M5.44272 11.6235C5.45308 11.6811 5.39279 11.7405 5.30648 11.7562C5.22171 11.7716 5.14323 11.7359 5.13249 11.6788C5.12185 11.6195 5.1833 11.5603 5.26796 11.545C5.35438 11.5301 5.43169 11.5648 5.44272 11.6235Z5e:[ "$ ", "div ",null,{ "className ": "flex flex-wrap i ems-cen er gap-x-4 gap-y-3 ", "children ":[[ "$ ", "p ",null,{ "className ": " ex -foo er-eyebrow ex -mono- ags-small ", "children ": "Follow us on: "}],[ "$ ", "div ",null,{ "className ": "flex i ems-cen er gap-1 ex -fg ", "children ":[[ "$ ", "$L44 ", "gi hub ",{ "href ": "h ps://gi hub.com/e2b-dev ", "aria-label ": "Gi Hub ", "className ": "inline-flex size-11 i ems-cen er jus ify-cen er ex -fg ransi ion-colors dura ion-150 hover: ex -in erface-orange ", "children ":[ "$ ", "svg ",null,{ "viewBox ": "0 0 15 14 ", "xmlns ": "h p://www.w3.org/2000/svg ", "fill ": "curren Color ", "className ": "size-[21px] fill-curren ", "children ":[[ "$ ", " i le ",null,{ "children ": "Gi Hub "}],[ "$ ", "pa h ",null,{ "fillRule ": "evenodd ", "clipRule ": "evenodd ", "d ": "$63 "}],[ "$ ", "pa h ",null,{ "d ": "$64 "}]]}]}],[ "$ ", "$L44 ", "x ",{ "href ": "h ps://x.com/e2b ", "aria-label ": "X ", "className ": "inline-flex size-11 i ems-cen er jus ify-cen er ex -fg ransi ion-colors dura ion-150 hover: ex -in erface-orange ", "children ": "$L65 "}], "$L66 ", "$L67 "]}]]}]\n5f:[ "$ ", "$L44 ",null,{ "href ": "h ps:// rus .e2b.dev/ ", " arge ": "_blank ", "rel ": "noopener noreferrer ", "className ": "group flex flex-wrap i ems-cen er gap-x-2 gap-y-2 rounded bg-raised-line px-3.5 py-2 ", "children ":[[[ "$ ", "$1 ", "soc2 ",{ "children ":[null,[ "$ ", "span ",null,{ "className ": "flex i ems-cen er gap-1.5 ", "children ":[[ "$ ", "svg ",null,{ "aria-hidden ": rue, "focusable ": "false ", "viewBox ": "0 0 14 17 ", "className ": "h-[18px] w-au o fill-curren ex -fg-mu ed ransi ion-colors dura ion-150 group-hover: ex -fg ", "xmlns ": "h p://www.w3.org/2000/svg ", "children ":[[ "$ ", " i le ",null,{ "children ": "SOC 2 "}],[ "$ ", "pa h ",null,{ "d ": "M6.75 1.6425L12 3.975V7.5C12 10.89 9.765 14.0175 6.75 14.9475C3.735 14.0175 1.5 10.89 1.5 7.5V3.975L6.75 1.6425ZM6.75 0L0 3V7.5C0 11.6625 2.88 15.555 6.75 16.5C10.62 15.555 13.5 11.6625 13.5 7.5V3L6.75 0Z "}]]}],[ "$ ", "span ",null,{ "className ": " ransla e-y-px ex -mono- ags-small ex -fg-mu ed ransi ion-colors dura ion-150 group-hover: ex -fg ", "children ": "SOC 2 "}]]}]]}],[ "$ ", "$1 ", "hipaa ",{ "children ":[[ "$ ", "span ",null,{ "aria-hidden ": rue, "className ": " ransla e-y-px ex -mono- ags-small ex -fg-mu ed ransi ion-colors dura ion-150 group-hover: ex -fg ", "children ": "· "}],[ "$ ", "span ",null,{ "className ": "flex i ems-cen er gap-1.5 ", "children ":[[ "$ ", "svg ",null,{ "aria-hidden ": rue, "focusable ": "false ", "viewBox ": "0 0 12 16 ", "className ": "h-[18px] w-au o fill-curren ex -fg-mu ed ransi ion-colors dura ion-150 group-hover: ex -fg ", "xmlns ": "h p://www.w3.org/2000/svg ", "children ":[[ "$ ", " i le ",null,{ "children ": "HIPAA "}],[ "$ ", "pa h ",null,{ "d ": "M10.5 5.25H9.75V3.75C9.75 1.68 8.07 0 6 0C3.93 0 2.25 1.68 2.25 3.75V5.25H1.5C0.675 5.25 0 5.925 0 6.75V14.25C0 15.075 0.675 15.75 1.5 15.75H10.5C11.325 15.75 12 15.075 12 14.25V6.75C12 5.925 11.325 5.25 10.5 5.25ZM3.75 3.75C3.75 2.505 4.755 1.5 6 1.5C7.245 1.5 8.25 2.505 8.25 3.75V5.25H3.75V3.75ZM10.5 14.25H1.5V6.75H10.5V14.25ZM6 12C6.825 12 7.5 11.325 7.5 10.5C7.5 9.675 6.825 9 6 9C5.175 9 4.5 9.675 4.5 10.5C4.5 11.325 5.175 12 6 12Z "}]]}],[ "$ ", "span ",null,{ "className ": " ransla e-y-px ex -mono- ags-small ex -fg-mu ed ransi ion-colors dura ion-150 group-hover: ex -fg ", "children ": "HIPAA "}]]}]]}]],[ "$ ", "span ",null,{ "className ": "sr-only ", "children ": "Trus cen er "}]]}]\n60:[ "$ ", "div ",null,{ "className ": "col-span-full able -lg:col-span-6 able -lg:col-s ar -7 grid grid-cols-2 able -lg:grid-cols-3 gap-x-4 able -lg:gap-x-6 gap-y-10 able -lg:gap-y-0 ", "children ":[[ "$ ", "sec ion ", "Company ",{ "className ": "min-w-0 able -lg:col-s ar -2 ", "children ":[[ "$ ", "h2 ",null,{ "className ": "mb-4 ex -foo er-eyebrow ex -mono- ags-small ", "children ": "Company "}],[ "$ ", "ul ",null,{ "className ": "flex flex-col able -lg:gap-2.5 ", "children ":[[ "$ ", "li ", "Abou ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/abou ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Abou "}]}],[ "$ ", "li ", "Careers ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/careers ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Careers "}]}],[ "$ ", "li ", "Con ac ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/con ac ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Con ac "}]}],[ "$ ", "li ", "Securi y ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/securi y ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Securi y "}]}],[ "$ ", "li ", "Brand asse s ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/brand ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Brand asse s "}]}],[ "$ ", "li ", "E2B for Research ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/research ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "E2B for Research "}]}],[ "$ ", "li ", "E2B for S ar ups ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/s ar ups ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "E2B for S ar ups "}]}]]}]]}],[ "$ ", "sec ion ", "Resources ",{ "className ": "min-w-0 ", "children ":[[ "$ ", "h2 ",null,{ "className ": "mb-4 ex -foo er-eyebrow ex -mono- ags-small ", "children ": "Resources "}],[ "$ ", "ul ",null,{ "className ": "flex flex-col able -lg:gap-2.5 ", "children ":[[ "$ ", "li ", "All Resources ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/resources ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "All Resources "}]}],[ "$ ", "li ", "Blog ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/resources ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Blog "}]}],[ "$ ", "li ", "Case s udies ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/cus omers ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Case s udies "}]}],[ "$ ", "li ", "Cookbook ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/cookbook ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Cookbook "}]}], "$L68 ", "$L69 ", "$L6a ", "$L6b "]}]]}]]}]\n61:[ "$ ", "div ",null,{ "className ": "col-span-full flex flex-wrap i ems-cen er jus ify-be ween gap-2 able -lg:p -19 ", "children ":[[ "$ ", "$L6c ",null,{}],[ "$ ", "$L6d ",null,{}]]}]\n62:[ "$ ", "div ",null,{ "className ": "border-raised-line border- py-5 ", "children ":[ "$ ", "div ",null,{ "className ": "b-layou -block flex able -lg:flex-row flex-col able -lg:i ems-cen er able -lg:jus ify-be ween gap-4 able : ex -copy-small ex -copy-very-small ", "children ":[[ "$ ", "p ",null,{ "className ": " ex -foo er-link ", "children ":[ "© ",2026,[[ "$ ", "$1 ", "FoundryLabs, inc. dba E2B. ",{ "children ":[ " ",[ "$ ", "span ",null,{ "className ": "whi espace-nowrap ", "children ": "FoundryLabs, inc. dba E2B. "}]]}],[ "$ ", "$1 ", "All righ s reserved. ",{ "children ":[ " ",[ "$ ", "span ",null,{ "className ": "whi espace-nowrap ", "children ": "All righ s reserved. "}]]}]]]}],[ "$ ", "div ",null,{ "className ": "flex flex-wrap i ems-s ar gap-x-16 gap-y-2 ", "children ":[[ "$ ", "div ",null,{ "children ":[ "$ ", "$L44 ",null,{ "href ": "h ps://s a us.e2b.dev/ ", " arge ": "_blank ", "rel ": "noopener noreferrer ", "className ": "flex min-h-11 able -lg:min-h-0 i ems-cen er gap-2 ex -foo er-link ransi ion-colors dura ion-150 hover: ex -in erface-orange ", "children ":[[ "$ ", "span ",null,{ "aria-hidden ": rue, "className ": "size-2 rounded-full bg-success-solid "}],[ "$ ", "span ",null,{ "children ": "All Sys ems Opera ional "}]]}]}],[ "$ ", "ul ",null,{ "className ": "flex flex-wrap i ems-cen er gap-x-5 gap-y-2 ", "children ":[[[ "$ ", "li ", "Privacy ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/privacy ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -fg-mu ed hover: ex -fg max- able : ex -copy-very-small ", " ex Link ": rue, "children ": "Privacy "}]}],[ "$ ", "li ", "Terms ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/ erms ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -fg-mu ed hover: ex -fg max- able : ex -copy-very-small ", " ex Link ": rue, "children ": "Terms "}]}],[ "$ ", "li ", "Securi y ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/securi y ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -fg-mu ed hover: ex -fg max- able : ex -copy-very-small ", " ex Link ": rue, "children ": "Securi y "}]}]],[ "$ ", "li ",null,{ "children ":[ "$ ", "$L6f ",null,{ "className ": "min-h-11 able -lg:min-h-0 ex -fg-mu ed ransi ion-colors dura ion-150 hover: ex -fg "}]}],[ "$ ", "li ",null,{ "children ":[ "$ ", "$L6f ",null,{ "label ": "Do No Sell or Share My Personal Informa ion ", "className ": "min-h-11 able -lg:min-h-0 ex -lef ex -fg-mu ed ransi ion-colors dura ion-150 hover: ex -fg "}]}]]}]]}]]}]}]\n"])
-
-self.__nex _f.push([1,"65:[ "$ ", "svg ",null,{ "viewBox ": "0 0 14 13 ", "xmlns ": "h p://www.w3.org/2000/svg ", "fill ": "curren Color ", "className ": "size-[21px] fill-curren ", "children ":[[ "$ ", " i le ",null,{ "children ": "X "}],[ "$ ", "pa h ",null,{ "d ": "M11.0256 0H13.1722L8.48225 5.36083L14 12.6543H9.67983L6.2965 8.23025L2.42433 12.6543H0.2765L5.29317 6.92008L0 0.000583361H4.42983L7.48825 4.04425L11.0256 0ZM10.2725 11.3698H11.4619L3.7835 1.21742H2.50717L10.2725 11.3698Z "}]]}]\n66:[ "$ ", "$L44 ", "linkedin ",{ "href ": "h ps://www.linkedin.com/company/e2b-dev/ ", "aria-label ": "LinkedIn ", "className ": "inline-flex size-11 i ems-cen er jus ify-cen er ex -fg ransi ion-colors dura ion-150 hover: ex -in erface-orange ", "children ":[ "$ ", "svg ",null,{ "viewBox ": "0 0 14 14 ", "xmlns ": "h p://www.w3.org/2000/svg ", "fill ": "curren Color ", "className ": "size-[21px] fill-curren ", "children ":[[ "$ ", " i le ",null,{ "children ": "LinkedIn "}],[ "$ ", "pa h ",null,{ "d ": "M11.9274 11.9303H9.85425V8.68175C9.85425 7.90708 9.8385 6.91017 8.77392 6.91017C7.693 6.91017 7.52792 7.75308 7.52792 8.62458V11.9303H5.45475V5.25H7.44625V6.16058H7.47308C7.75133 5.63558 8.428 5.08142 9.43892 5.08142C11.5395 5.08142 11.928 6.46392 11.928 8.2635L11.9274 11.9303ZM3.11325 4.33592C2.44592 4.33592 1.90983 3.79575 1.90983 3.13133C1.90983 2.4675 2.4465 1.92792 3.11325 1.92792C3.77825 1.92792 4.31725 2.4675 4.31725 3.13133C4.31725 3.79575 3.77767 4.33592 3.11325 4.33592ZM4.15275 11.9303H2.07375V5.25H4.15275V11.9303ZM12.9646 0H1.03308C0.462 0 0 0.4515 0 1.00858V12.9914C0 13.5491 0.462 14 1.03308 14H12.9628C13.5333 14 14 13.5491 14 12.9914V1.00858C14 0.4515 13.5333 0 12.9628 0H12.9646Z "}]]}]}]\n70:T4a0,M13.5535 1.005C12.5178 0.5355 11.4104 0.194289 10.2526 0C10.1104 0.249071 9.94429 0.584077 9.82976 0.850574C8.599 0.671245 7.37956 0.671245 6.17144 0.850574C6.05693 0.584077 5.88704 0.249071 5.74357 0C4.58454 0.194289 3.47584 0.536754 2.44013 1.00748C0.351095 4.06602 -0.215207 7.04858 0.0679444 9.98879C1.4535 10.9913 2.79627 11.6003 4.11638 11.9988C4.44233 11.5641 4.73302 11.1021 4.98345 10.6152C4.5065 10.4396 4.04969 10.2229 3.61805 9.97137C3.73256 9.88917 3.84457 9.80324 3.95279 9.71482C6.58546 10.9079 9.44593 10.9079 12.0472 9.71482C12.1566 9.80324 12.2686 9.88917 12.3819 9.97137C11.949 10.2242 11.4909 10.4408 11.014 10.6165C11.2644 11.1021 11.5538 11.5654 11.881 12C13.2024 11.6015 14.5464 10.9925 15.932 9.98879C16.2642 6.58034 15.3644 3.62516 13.5535 1.005ZM5.34212 8.18059C4.55181 8.18059 3.9037 7.46576 3.9037 6.59528C3.9037 5.72479 4.53797 5.00873 5.34212 5.00873C6.14628 5.00873 6.79437 5.72354 6.78053 6.59528C6.78178 7.46576 6.14628 8.18059 5.34212 8.18059ZM10.6578 8.18059C9.86752 8.18059 9.21941 7.46576 9.21941 6.59528C9.21941 5.72479 9.85366 5.00873 10.6578 5.00873C11.462 5.00873 12.1101 5.72354 12.0962 6.59528C12.0962 7.46576 11.462 8.18059 10.6578 8.18059Z67:[ "$ ", "$L44 ", "discord ",{ "href ": "h ps://discord.gg/e2b ", "aria-label ": "Discord ", "className ": "inline-flex size-11 i ems-cen er jus ify-cen er ex -fg ransi ion-colors dura ion-150 hover: ex -in erface-orange ", "children ":[ "$ ", "svg ",null,{ "viewBox ": "0 0 16 12 ", "xmlns ": "h p://www.w3.org/2000/svg ", "fill ": "curren Color ", "className ": "size-[21px] fill-curren ", "children ":[[ "$ ", " i le ",null,{ "children ": "Discord "}],[ "$ ", "pa h ",null,{ "d ": "$70 "}]]}]}]\n68:[ "$ ", "li ", "Docs ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "h ps://docs.e2b.dev ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Docs "}]}]\n69:[ "$ ", "li ", "Open source ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/open-source ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Open source "}]}]\n6a:[ "$ ", "li ", "Produc upda es ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/produc -upda es ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Produc upda es "}]}]\n6b:[ "$ ", "li ", "Talks ",{ "children ":[ "$ ", "$L44 ",null,{ "href ": "/ alks ", " arge ": "_self ", "rel ": "$undefined ", "className ": "inline-flex min-h-11 able -lg:min-h-0 min-w-11 able -lg:min-w-0 i ems-cen er ex -copy-small ex -foo er-link ransi ion-colors dura ion-150 hover: ex -fg ", " ex Link ": rue, "children ": "Talks "}]}]\n"])
+Security

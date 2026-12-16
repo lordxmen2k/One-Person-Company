@@ -1,0 +1,6 @@
+def cost_of(rows):
+    """What the work cost, summed over the ledger."""
+    total = 0.0
+    for row in rows:
+        total += float(row.get("cost_usd", 0.0) or 0.0)
+    return round(total, 6)

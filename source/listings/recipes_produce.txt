@@ -1,0 +1,24 @@
+def produce(client, ledger, brief, sources):
+    """Recipe: production, with the claims separated from the prose.
+
+    The split matters. The prose is the work; the claims list is what the
+    operator checks, and it is the part that survives a change of model.
+    """
+    def check(result):
+        if not isinstance(result, dict):
+            return False, "the result was not an object"
+        body = result.get("body")
+        if not isinstance(body, str) or len(body) < 40:
+            return False, "there is no body, or it is too short to be work"
+        claims = result.get("claims")
+        if not isinstance(claims, list):
+            return False, "the claims were not listed"
+        for claim in claims:
+            if not claim.get("source"):
+                return False, "a claim has no source"
+        return True, "there is a body and every claim has a source"
+
+    task = Task("produce", PRODUCE_PROMPT, check, max_steps=3, max_dollars=1.00)
+    return run_task(client, task, ledger=ledger,
+                    context={"brief": brief, "sources": sources},
+                    schema=PRODUCE_SCHEMA)

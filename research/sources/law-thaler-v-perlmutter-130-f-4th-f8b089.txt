@@ -34,7 +34,9 @@ appellant.
  
 Nicholas S. Crown, Attorney, U.S. Department of Justice, 
 argued the cause for appellees.  With him on the brief w ere 
-Brian M. Boynton, Principal Deputy Assistant Attorney \n\n2 
+Brian M. Boynton, Principal Deputy Assistant Attorney 
+
+2 
  
 General at the time the brief was filed, Daniel Tenny, Attorney, 
 and Emily L. Chapuis , Deputy General Counsel, U.S. 
@@ -69,7 +71,9 @@ work’s owner.
  The Copyright Office denied Dr. Thaler’s application 
 based on its  established human-authorship requirement.  This 
 policy requires work to be authored in the first instance by a 
-human being to be eligible for copyright registration .  Dr. \n\n3 
+human being to be eligible for copyright registration .  Dr. 
+
+3 
  
 Thaler sought review of the Office’s decision in federal district 
 court and that court affirmed.   
@@ -106,7 +110,9 @@ over their original work.  See Act of May 31, 1790, ch. 15, 1st
 Cong., 1 Stat. 124.  This protection is not extended as “a special 
 reward” to the author, but rather “to encourage the production 
 of works that others might reproduce more cheaply.”  Google 
-LLC v. Oracle Am., Inc., 593 U.S. 1, 16 (2021).  By ensuring \n\n4 
+LLC v. Oracle Am., Inc., 593 U.S. 1, 16 (2021).  By ensuring 
+
+4 
  
 that easily reproducible work is protected, individuals are 
 incentivized to undertake the effort of creating original  works 
@@ -142,7 +148,9 @@ years from the year of its first publication, or a term of 120
 years from the year of its creation, whichever expires first.”  Id. 
 § 302(c).    
  
- \n\n5 
+ 
+
+5 
  
 B 
  
@@ -178,7 +186,9 @@ Administrative Procedure Act,  5 U.S.C. § 704;  17 U.S.C.
 Copyright Office regulations have long required that any 
 registered work be authored by a human.  See Copyright Office, 
 Compendium of Copyright Office Practices  § 2.8.3(I), 
-(I)(a)(1)(b) (1st ed. 1973), https://perma.cc/J7ML -BZK6 \n\n6 
+(I)(a)(1)(b) (1st ed. 1973), https://perma.cc/J7ML -BZK6 
+
+6 
  
 (Compendium First Edition) (“[N]othing can be considered the 
 ‘writing of an author’” unless it owes its “origin to a human 
@@ -214,7 +224,9 @@ machine.”  J.A. 43.
 because “a human being did not create the work.”  J.A. 45.  The 
 letter cited the Supreme Court’s decision in Burrow -Giles 
 Lithographic Co. v. Sarony, 111 U.S. 53 (1884), in support of 
-its decision.  J.A. 45.   \n\n7 
+its decision.  J.A. 45.   
+
+7 
  
  
 In seeking reconsideration by the Registration Program , 
@@ -250,7 +262,9 @@ requirement.  J.A. 73.  The Board relied upon Dr. Thaler’s
 “representation that the Work was autonomously created by 
 artificial intelligence without any creative contribution from a 
 human actor[.]”  J.A. 72.  The Board also rejected Dr. Thaler’s 
-argument that the work was made for hire on the ground that \n\n8 
+argument that the work was made for hire on the ground that 
+
+8 
  
 there was no contract between Dr. Thaler and the Creativity 
 Machine.  J.A. 76-77. 
@@ -286,7 +300,9 @@ the record designed by plaintiff from the outset of his
 application for copyright registration,” the case had presented 
 “only the question of whether a work generated autonomously 
 by a computer system is eligible for copyright.”  Id. at 149-150.            
-  \n\n9 
+  
+
+9 
  
 II 
  
@@ -322,7 +338,9 @@ copyright “vests initially in the author or authors of the work.”
  
 The Copyright Act does not define the word “author.”  But 
 traditional tools of statutory interpretation show that, within the 
-meaning of the Copyright Act , “author” refers only to human \n\n10 
+meaning of the Copyright Act , “author” refers only to human 
+
+10 
  
 beings.  To start , the text of m ultiple provisions of the statute 
 indicates that authors must be humans, not machines.  In 
@@ -358,7 +376,9 @@ Second, the Copyright Act limits  the duration of a
 copyright to the author’s lifespan or to a period that 
 approximates how long a human might  live.  A copyright 
 generally “endures for a term consisting of the life of the author 
-and 70 years after the author’s death.”  17 U.S.C. § 302(a).  The \n\n11 
+and 70 years after the author’s death.”  17 U.S.C. § 302(a).  The 
+
+11 
  
 Copyright Office maintains “current records of information 
 relating to the death of authors of copyrighted works” so that it 
@@ -394,7 +414,9 @@ national identity.
  
 Sixth, authors have intentions.  A joint work is one 
 “prepared by two or more authors with the intention that their 
-contributions be merged into inseparable or interdependent \n\n12 
+contributions be merged into inseparable or interdependent 
+
+12 
  
 parts of a unitary whole.”  17 U.S.C. § 101.  Machines lack 
 minds and do not intend anything. 
@@ -429,7 +451,9 @@ common words  in the Copyright Act .  See Food & Drug
 Admin. v. Brown & Williamson Tobacco Corp., 529 U.S. 120, 
 133 (2000) (“I t is a ‘ fundamental canon of statutory 
 construction that the words of a statute must be read in their 
-context and with a view to their place in the overall statutory \n\n13 
+context and with a view to their place in the overall statutory 
+
+13 
  
 scheme.’”) (quoting Davis v. Michigan Dept. of Treasury, 489 
 U.S. 803, 809 (1989)).   
@@ -465,7 +489,9 @@ terms.
  
  The Copyright Office first addressed w hether machines 
 could be authors in 1966—ten years before the Copyright Act 
-of 1976 was passed.  That year, the Register of C opyrights \n\n14 
+of 1976 was passed.  That year, the Register of C opyrights 
+
+14 
  
 wrote in the Copyright Office’s annual report to Congress that, 
 as “computer technology develops and becomes more 
@@ -500,7 +526,9 @@ https://perma.cc/857K-VRSB; CONTU, Meeting No. 3 at 1-11
 (Dec. 18-19, 1975), https://perma.cc/EB3T-KNR4; CONTU, 
 Meeting No. 4 at 1-8 ( Feb. 11-13, 1976), 
 https://perma.cc/NPG6-J8E3; CONTU, Meeting No. 6 (May 6-
-7, 1976), https://perma.cc/HCX5-6ZYX; CONTU, Meeting \n\n15 
+7, 1976), https://perma.cc/HCX5-6ZYX; CONTU, Meeting 
+
+15 
  
 No. 7 at 46-148 (June 9- 10, 1976) , https://perma.cc/Q795-
 YVQ4.   
@@ -536,7 +564,9 @@ a machine[.]”).
      
 In short, at the time the Copyright Act was passed and for 
 at least a decade before, computers were not considered to be 
-capable of acting as  authors, but instead served as “inert \n\n16 
+capable of acting as  authors, but instead served as “inert 
+
+16 
  
 instrument[s]” controlled “directly or indirectly by a human”  
 who could be an author.  CONTU, Final Report at 44 (1978), 
@@ -572,7 +602,9 @@ instead, is to discern how Congress used a word in the law.
  
  That process includes “a natural presumption that identical 
 words used in different parts of the same act are intended to 
-have the same meaning.”  Atlantic Cleaners & Dryers, Inc. v. \n\n17 
+have the same meaning.”  Atlantic Cleaners & Dryers, Inc. v. 
+
+17 
  
 United States, 286 U.S. 427, 433 (1932).  Here, the Copyright 
 Act makes no sense if an “author” is not a human being.  If 
@@ -608,7 +640,9 @@ creators “are the author for purposes of this title,” not that they
 are “considered the author for purposes of this title.”  
  
  
- \n\n18 
+ 
+
+18 
  
  b 
  
@@ -644,7 +678,9 @@ of works made with artificial intelligence.  Thaler Opening Br.
  
  First, the human authorship requirement does not prohibit 
 copyrighting work that was made by or with the assistance of 
-artificial intelligence.  The rule requires only that the author of \n\n19 
+artificial intelligence.  The rule requires only that the author of 
+
+19 
  
 that work be a human being—the person who created, 
 operated, or used artificial intelligence—and not the machine 
@@ -681,7 +717,9 @@ artificial intelligence contributed to a particular human author’s
 work are neither here nor there in this case.  That is because Dr. 
 Thaler listed the Creativity Machine as the sole  author of the 
 work before us, and it is undeniably a machine, not a human 
-being.  Dr. Thaler , in other words, argues only for the \n\n20 
+being.  Dr. Thaler , in other words, argues only for the 
+
+20 
  
 copyrightability of a work authored exclusively by a rtificial 
 intelligence.  C ontrast Rearden LLC v. Walt Disney Co., 293 
@@ -717,7 +755,9 @@ those issues when they arise.
  
  Third, Congress’s choice not to amend the law since 1976 
 to allow artificial-intelligence authorship “might well be taken 
-to be an acquiescence in the judicial construction given to the \n\n21 
+to be an acquiescence in the judicial construction given to the 
+
+21 
  
 copyright laws.”  White -Smith Music Pub. Co. v. Apollo Co., 
 209 U.S. 1, 14 (1908).  The human-authorship requirement is 
@@ -754,7 +794,9 @@ Congress.”  Fortnightly Corp. v. United Artists Television, Inc.,
  
  In that regard, it bears noting that the Political Branches  
 have been grappling with how copyright law should adapt  to 
-new technology.  The Copyright Office is studying how \n\n22 
+new technology.  The Copyright Office is studying how 
+
+22 
  
 copyright law should respond to artificial intelligence , 
 Artificial Intelligence and Copyright, 88 Fed. Reg. 59,942, 
@@ -790,7 +832,9 @@ Enforcement Agency, 362 F.3d 786, 799 (D.C. Cir. 2004)
 judgment). 
  
  
- \n\n23 
+ 
+
+23 
  
 IV 
  
@@ -826,7 +870,9 @@ conclusory assertion” is insufficient to preserv e an argument
 for resolution on the merits.  Abdullah v. Obama, 753 F.3d 193, 
 199 (D.C. Cir. 2014). 
         
- \n\n24 
+ 
+
+24 
  
 V 
  

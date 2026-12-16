@@ -1,1433 +1,162 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2406.12952] SWT-Bench: Tes ing and Valida ing Real-World Bug-Fixes wi h Code Agen s
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+[2406.12952] SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents
+Skip to main content
 Search
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
-
+Submit
+Donate
 Log in
- 
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Sof ware Engineering
-
- 
-
-
- 
-
- 
+Computer Science > Software Engineering
 arXiv:2406.12952
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 18 Jun 2024 (
+(cs)
+[Submitted on 18 Jun 2024 (
 v1
-), las revised 7 Feb 2025 ( his version, v3)]
-
- 
-
-Ti le:
-SWT-Bench: Tes ing and Valida ing Real-World Bug-Fixes wi h Code Agen s
-
- 
-
-Au hors:
-
+), last revised 7 Feb 2025 (this version, v3)]
+Title:
+SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents
+Authors:
 Niels Mündler
-, 
 Mark Niklas Müller
-, 
 Jingxuan He
-, 
-Mar in Vechev
-
- 
-View a PDF of he paper i led SWT-Bench: Tes ing and Valida ing Real-World Bug-Fixes wi h Code Agen s, by Niels M "undler and 3 o her au hors
-
- 
+Martin Vechev
+View a PDF of the paper titled SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents, by Niels M\"undler and 3 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-Rigorous sof ware es ing is crucial for developing and main aining high-quali y code, making au oma ed es genera ion a promising avenue for bo h improving sof ware quali y and boos ing he effec iveness of code genera ion me hods. However, while code genera ion wi h Large Language Models (LLMs) is an ex raordinarily ac ive research area, es genera ion remains rela ively unexplored. We address his gap and inves iga e he capabili y of LLM-based Code Agen s o formalize user issues in o es cases. To his end, we propose a novel benchmark based on popular Gi Hub reposi ories, con aining real-world issues, ground- ru h bug-fixes, and golden es s. We find ha LLMs generally perform surprisingly well a genera ing relevan es cases, wi h Code Agen s designed for code repair exceeding he performance of sys ems designed specifically for es genera ion. Fur her, as es genera ion is a similar bu more s ruc ured ask han code genera ion, i allows for a more fine-grained analysis using issue reproduc ion ra e and coverage changes, providing a dual me ric for analyzing sys ems designed for code repair. Finally, we find ha genera ed es s are an effec ive fil er for proposed code fixes, doubling he precision of SWE-Agen . We release all da a and code a 
- his h ps URL
-
- 
-
-
- 
-
- 
-
- 
- 
-
- 
-Commen s:
-
- 
-20 pages, 14 figures, 7 ables
-
- 
-
-
-
- 
-Subjec s:
-
- 
-
- 
-Sof ware Engineering (cs.SE)
-; Ar ificial In elligence (cs.AI); Machine Learning (cs.LG)
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+HTML (experimental)
+Abstract:
+Rigorous software testing is crucial for developing and maintaining high-quality code, making automated test generation a promising avenue for both improving software quality and boosting the effectiveness of code generation methods. However, while code generation with Large Language Models (LLMs) is an extraordinarily active research area, test generation remains relatively unexplored. We address this gap and investigate the capability of LLM-based Code Agents to formalize user issues into test cases. To this end, we propose a novel benchmark based on popular GitHub repositories, containing real-world issues, ground-truth bug-fixes, and golden tests. We find that LLMs generally perform surprisingly well at generating relevant test cases, with Code Agents designed for code repair exceeding the performance of systems designed specifically for test generation. Further, as test generation is a similar but more structured task than code generation, it allows for a more fine-grained analysis using issue reproduction rate and coverage changes, providing a dual metric for analyzing systems designed for code repair. Finally, we find that generated tests are an effective filter for proposed code fixes, doubling the precision of SWE-Agent. We release all data and code at
+this https URL
+Comments:
+20 pages, 14 figures, 7 tables
+Subjects:
+Software Engineering (cs.SE)
+; Artificial Intelligence (cs.AI); Machine Learning (cs.LG)
+Cite as:
 arXiv:2406.12952
- [cs.SE]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.SE]
+(or
 arXiv:2406.12952v3
- [cs.SE]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2406.12952
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Niels Mündler [
+[cs.SE]
+for this version)
+https://doi.org/10.48550/arXiv.2406.12952
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Niels Mündler [
 view email
-] 
- 
-
 [v1]
-
-
- Tue, 18 Jun 2024 14:54:37 UTC (308 KB)
-
- 
-
+Tue, 18 Jun 2024 14:54:37 UTC (308 KB)
 [v2]
-
-
- Sun, 17 Nov 2024 09:40:36 UTC (3,136 KB)
-
- 
+Sun, 17 Nov 2024 09:40:36 UTC (3,136 KB)
 [v3]
-
- Fri, 7 Feb 2025 12:33:06 UTC (3,207 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Fri, 7 Feb 2025 12:33:06 UTC (3,207 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led SWT-Bench: Tes ing and Valida ing Real-World Bug-Fixes wi h Code Agen s, by Niels M "undler and 3 o her au hors
-
-
+View a PDF of the paper titled SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents, by Niels M\"undler and 3 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Addi ional Fea ures
-
- 
-
- 
-
+Additional Features
 Audio Summary
-
-
- 
-
- 
-
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.SE
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2024-06
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
 cs.AI
-
-
- 
 cs.LG
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 SciX
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from our 
-
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from our
 major funders
-
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
- 
-·
-
- 
-Con ac 
- 
-·
-
- 
+Contact
 Subscribe
- 
-·
-
- 
-Copyrigh 
- 
-·
-
- 
+Copyright
 Privacy
- 
-·
-
- 
-Accessibili y
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
+Accessibility
+Operational Status
+(opens in new tab)

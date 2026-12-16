@@ -1,4064 +1,536 @@
 Companies House fees - GOV.UK
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- {
- "@con ex ": "h p://schema.org",
- "@ ype": "FAQPage",
- "mainEn i yOfPage": {
- "@ ype": "WebPage",
- "@id": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees"
- },
- "name": "Companies House fees",
- "da ePublished": "2019-06-17T16:43:05+01:00",
- "da eModified": "2026-09-25T09:38:56+01:00",
- " ex ": null,
- "publisher": {
- "@ ype": "Organiza ion",
- "name": "GOV.UK",
- "url": "h ps://www.gov.uk",
- "logo": {
- "@ ype": "ImageObjec ",
- "url": "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-logo-b8553f688131fad665e52a8c2df7633f9cd1c0fffb9f69703cc68c728e7b3b74.png"
- }
- },
- "image": [
- "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
- "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-4x3-194fde4197f00e669f6f52c182df2ed707bfb2024c9ef39f7a2ed20da62b90eb.png",
- "h ps://www.gov.uk/asse s/fron end/govuk_publishing_componen s/govuk-schema-placeholder-16x9-30e6c0e035636ee6b9dc72ae254bcd4a925182805afe7c5b7170cf2394894b28.png"
- ],
- "au hor": {
- "@ ype": "Organiza ion",
- "name": "Companies House",
- "url": "h ps://www.gov.uk/governmen /organisa ions/companies-house"
- },
- "mainEn i y": [
- {
- "@ ype": "Ques ion",
- "name": "1. Company incorpora ion and regis ra ion fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#co-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#co-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCompany incorpora ion and regis ra ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOnline u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eSof ware u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eIncorpora ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day incorpora ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£156 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eChange of name u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£30 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day change of name u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£85 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£85 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eRe-regis ra ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eConfirma ion s a emen fee (wi h your firs s a emen in he 12 mon h u003ca href= "h ps://www.gov.uk/guidance/confirma ion-s a emen -guidance#annual-fee " u003epaymen period u003c/a u003e) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£50 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£50 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£110 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eVolun ary s rike off u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£13 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£18 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a charge u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£14 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£14 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£24 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eReduc ion of capi al by solvency s a emen u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day reduc ion of capi al by solvency s a emen ( u003ca rel= "ex ernal " href= "h ps://find-and-upda e.company-informa ion.service.gov.uk/efs-submission/s ar " u003eupload service u003c/a u003e only) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£89 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eReduc ion of capi al by cour order u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAdminis ra ive res ora ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£341 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eApplica ion o remove personal de ails from he public regis er u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy an individual u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBy he company: for any lis of members in hard copy form (no a long lis ) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBy he company: for any lis of members filed digi ally (no a long lis ) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBy he company: for a long lis of members delivered on CD or DVD u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBy he company: for a long lis of members in hard copy form u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBy a person who regis ers a charge u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cdiv role= "no e " aria-label= "Informa ion " class= "applica ion-no ice info-no ice " u003e\nu003cp u003eFee charged for each documen suppressed. u003c/p u003e\nu003c/div u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "2. Limi ed liabili y par nership (LLP) incorpora ion and regis ra ion fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#llp-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#llp-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eLimi ed liabili y par nership ( u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e) u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOnline u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eSof ware u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eIncorpora ion of an u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e\nu003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day incorpora ion of an u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e\nu003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£156 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003e\nu003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e confirma ion s a emen fee (wi h your firs s a emen in he 12 mon h paymen period) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£50 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£50 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£110 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003e\nu003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e change of name u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£30 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e change of name u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£85 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003e\nu003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e volun ary s rike off u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£13 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£18 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a charge by an u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e\nu003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£14 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£14 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£24 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAdminis ra ive res ora ion of an u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e\nu003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£341 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eApplica ion o remove personal de ails from he public regis er u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy an individual u003cabbr i le= "Limi ed liabili y par nership " u003eLLP u003c/abbr u003e member u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eBy a person who regis ers a charge u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cdiv role= "no e " aria-label= "Informa ion " class= "applica ion-no ice info-no ice " u003e\nu003cp u003eFee charged for each documen suppressed. u003c/p u003e\nu003c/div u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "3. Overseas company incorpora ion and regis ra ion fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#os-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#os-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eOverseas company u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOnline u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a UK es ablishmen of an overseas company u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eChange of corpora e name or al erna ive name of an overseas company u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£30 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAnnual documen processing fee payable wi h he overseas company accoun s u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£50 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£110 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "4. Regis er of Overseas En i ies (ROE)",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#regis er-of-overseas-en i ies-roe",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#regis er-of-overseas-en i ies-roe",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eROE service u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOnline u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of an overseas en i y u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£250 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£528 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAnnual upda e fee u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£134 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£268 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eApplica ion for removal u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£301 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£602 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eApplica ion for rus informa ion for a single overseas en i y u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£55 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eApplica ion o remove personal de ails from he Regis er of Overseas En i ies u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy an individual u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£34 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cdiv role= "no e " aria-label= "Informa ion " class= "applica ion-no ice info-no ice " u003e\nu003cp u003eFee charged for each documen suppressed. u003c/p u003e\nu003c/div u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "5. EEIG es ablishmen s and UK Economic In eres Groupings (UKEIGs) fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#eeig-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#eeig-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eEEIG es ablishmen s and UKEIGs u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of UK es ablishmen of an EEIG whose official address is ou side he UK under regula ion 12 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eChange of name of an UKEIG u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£30 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eRegis ra ion of charge u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£24 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "6. UK Socie as fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#se-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#se-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eUK Socie as u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eConversion of a UK Socie as o a u003cabbr i le= "Public limi ed company " u003ePLC u003c/abbr u003e\nu003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "7. Communi y in eres company (CIC) and o her incorpora ion ypes",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#cic-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#cic-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCommuni y in eres company ( u003cabbr i le= "Communi y in eres company " u003eCIC u003c/abbr u003e) u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOnline u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eSof ware u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a u003cabbr i le= "Communi y in eres company " u003eCIC u003c/abbr u003e in accordance wi h sec ion 36 of he Companies (Audi , Inves iga ions and Communi y En erprise) Ac 2004 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£115 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£115 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£139 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eConversion of a limi ed company o a u003cabbr i le= "Communi y in eres company " u003eCIC u003c/abbr u003e\nu003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e  u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£45 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eO her incorpora ion ypes u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a company au horised o regis er in accordance wi h sec ion 1040 of he Companies Ac 2006 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eRegis ra ion of an unlimi ed company in accordance wi h sec ion 14 of he Companies Ac 2006 u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "8. Applica ion for pro ec ion",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#ap-pro",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#ap-pro",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eApplica ion for pro ec ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eSec ion 243 applica ion o make pro ec ed usual residen ial address informa ion unavailable o credi reference agencies u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSec ion 790ZF applica ion o make pro ec ed usual residen ial address informa ion of a Person wi h Significan Con rol ( u003cabbr i le= "People wi h significan con rol " u003ePSC u003c/abbr u003e) unavailable o credi reference agencies u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSec ion 790ZG applica ion requiring he regis rar o refrain from disclosing secured u003cabbr i le= "People wi h significan con rol " u003ePSC u003c/abbr u003e informa ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eCombined Sec ion 790ZF and Sec ion 790ZG applica ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSec ion 790ZF applica ion by a Sec ion 243 beneficiary u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£15 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSec ion 243 applica ion by a Sec ion 790ZF beneficiary u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£15 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eApplica ion for higher pro ec ion in respec of an overseas company u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eApplica ion o make informa ion rela ing o a relevan individual of an overseas en i y unavailable for public inspec ion u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "9. Limi ed par nership (LP) incorpora ion fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#lp-inc",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#lp-inc",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eLimi ed par nership (LP) u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a limi ed par nership u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "10. Priva e fund limi ed par nership (LP) incorpora ion fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#priva e-fund-limi ed-par nership-lp-incorpora ion-fees",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#priva e-fund-limi ed-par nership-lp-incorpora ion-fees",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003ePriva e fund LP u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eDesigna ion as a priva e fund LP (af er he LP has been regis ered) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£30 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "11. Sco ish qualifying par nership fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#sco ish-qualifying-par nership-fees",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#sco ish-qualifying-par nership-fees",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eSco ish qualifying par nerships u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a Sco ish qualifying par nership u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAnnual fee for documen s delivered during a confirma ion s a emen period u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£110 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "12. Sco ish limi ed par nership fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#sco ish-limi ed-par nership-fees",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#sco ish-limi ed-par nership-fees",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eSco ish limi ed par nerships u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a Sco ish limi ed par nership u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£124 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAnnual fee for documen s delivered during a confirma ion s a emen period u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£110 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "13. Sco ish par nership pro ec ion fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#sco ish-par nership-pro ec ion-fees",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#sco ish-par nership-pro ec ion-fees",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eApplica ion for pro ec ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003ePaper u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eMaking an applica ion under Regula ions 48,49 or 50 of he Sco ish Par nership u003cabbr i le= "People wi h significan con rol " u003ePSC u003c/abbr u003e Regula ions requiring he regis rar o refrain from disclosing secure informa ion in rela ion o he applican o an individual o whom he applica ion applies u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£100 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "14. Ex rac ives filing service fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#ex-reg",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#ex-reg",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eEx rac ives filing service u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eOnline u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eRegis ra ion of a repor on paymen s o governmen s u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£250 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "15. Con ac cen re search fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#cc-fee",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#cc-fee",
- " ex ": " u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCopy of a documen u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eCopy of company documen (no a long lis of members) by email u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£3 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eHard copy of documen no on microfiche by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£9 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCer ified copies u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eCer ified copy of documen by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ified copy of documen by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCer ifica es of incorpora ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ifica e of Incorpora ion by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAddi ional cer ifica e (for same company) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£16 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003ePriva e fund limi ed par nerships only cer ifica es of designa ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ifica e of designa ion by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAddi ional cer ifica e (for same company) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£16 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003ePriva e fund limi ed par nerships only combined cer ifica e of regis ra ion and designa ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ifica e of designa ion by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAddi ional cer ifica e (for same company) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£16 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eSco ish qualifying par nership u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eCopy or ex rac of documen in hard copy in respec of he Sco ish Par nerships u003cabbr i le= "People wi h significan con rol " u003ePSC u003c/abbr u003e Regula ions delivered by pos (no same day delivery) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eCopy or ex rac of documen in hard copy in respec of he Sco ish Par nerships u003cabbr i le= "People wi h significan con rol " u003ePSC u003c/abbr u003e Regula ions delivered by same day delivery u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eMicrofiche u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eDVD copy of archive microfiche (up o 31 December 2002) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eShareholder lis s u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eDVD con aining bulk shareholders lis by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eArchive search u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos or elephone u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£20 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "16. Companies House regis er fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#chs-fee",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#chs-fee",
- " ex ": " u003cp u003eYou can u003ca href= "h ps://www.gov.uk/ge -informa ion-abou -a-company " u003esearch he Companies House regis er u003c/a u003e for free. u003c/p u003e u003cp u003eWe charge a fee for he following produc s. u003c/p u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCompanies House regis er u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eFor a missing image o be made available on he filing his ory of a company u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£3 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCer ified copies u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eCer ified copy of documen (up o 10 pages) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ified copy of documen by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eCer ifica es of incorpora ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ifica e of Incorpora ion by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAddi ional cer ifica e (for same company) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£16 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003ePriva e fund limi ed par nerships only cer ifica es of designa ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ifica e of designa ion by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAddi ional cer ifica e (for same company) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£16 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003ePriva e fund limi ed par nerships only combined cer ifica e of regis ra ion and designa ion u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eBy pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£22 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eSame day cer ifica e of designa ion by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£65 u003c/ d u003e\nu003c/ r u003e\nu003c r u003e\nu003c d u003eAddi ional cer ifica e (for same company) by pos u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£16 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- },
- {
- "@ ype": "Ques ion",
- "name": "17. Ex ensible markup language (XML) ga eway search fees",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#xml-fee",
- "accep edAnswer": {
- "@ ype": "Answer",
- "url": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees#xml-fee",
- " ex ": " u003cp u003eThis subscrip ion service allows hird-par y sof ware o reques and receive company informa ion as da a and image downloads. u003c/p u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eSign on u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eMon hly subscrip ion (for each accoun ) u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£4.70 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003cp u003eYou can check he availabili y of a company name and ge basic company informa ion for free. We charge a fee for he following produc s. u003c/p u003e u003cp u003eFull search fees apply, bu 15% is aken off he o al mon hly invoice value. u003c/p u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eDa a charges u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003ePersonal appoin men s u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£1 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e u003c able u003e\nu003c head u003e\nu003c r u003e\nu003c h scope= "col " u003eDocumen images u003c/ h u003e\nu003c h scope= "col " class= "cell- ex -righ " u003eFee u003c/ h u003e\nu003c/ r u003e\nu003c/ head u003e\nu003c body u003e\nu003c r u003e\nu003c d u003eDownload per documen u003c/ d u003e\nu003c d class= "cell- ex -righ " u003e£1 u003c/ d u003e\nu003c/ r u003e\nu003c/ body u003e\nu003c/ able u003e"
- }
- }
- ]
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-//
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
 Cookies on GOV.UK
-
- 
-
- 
-
-We use some essen ial cookies o make his websi e work.
-
-We’d like o se addi ional cookies o unders and how you use GOV.UK, remember your se ings and improve governmen services.
-
-We also use cookies se by o her si es o help us deliver con en from heir services.
-
-
- 
-You have accep ed addi ional cookies. 
-You can 
-change your cookie se ings
- a any ime.
-
-
- 
-You have rejec ed addi ional cookies. 
-You can 
-change your cookie se ings
- a any ime.
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-Accep addi ional cookies
-
-
-
- 
-
- 
-Rejec addi ional cookies
-
-
-
- 
+We use some essential cookies to make this website work.
+We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.
+We also use cookies set by other sites to help us deliver content from their services.
+You have accepted additional cookies.
+You can
+change your cookie settings
+at any time.
+You have rejected additional cookies.
+You can
+change your cookie settings
+at any time.
+Accept additional cookies
+Reject additional cookies
 View cookies
-
- 
-
- 
-
- 
-
- Hide cookie message
- 
-
- 
-
- 
-
-
-
- 
-Skip o main con en 
-
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+Hide cookie message
+Skip to main content
 GOV.UK
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
-
- 
-
-
-
-
-
-
-
- 
-
- Naviga ion menu
- 
-
-
-
- 
-
- 
-
- Menu
-
-
-
- 
-
- 
+Navigation menu
 Menu
-
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- Services and informa ion
- 
-
- 
-
- 
-
- 
-Benefi s
-
- 
- 
-
- 
-
- 
-Bir hs, dea h, marriages and care
-
- 
- 
-
- 
-
- 
+Menu
+Services and information
+Benefits
+Births, death, marriages and care
 Business and self-employed
-
- 
- 
-
- 
-
- 
-Childcare and paren ing
-
- 
- 
-
- 
-
- 
-Ci izenship and living in he UK
-
- 
- 
-
- 
-
- 
-Crime, jus ice and he law
-
- 
- 
-
- 
-
- 
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
 Disabled people
-
- 
- 
-
- 
-
- 
-Driving and ranspor 
-
- 
- 
-
- 
-
- 
-Educa ion and learning
-
- 
- 
-
- 
-
- 
+Driving and transport
+Education and learning
 Employing people
-
- 
- 
-
- 
-
- 
-Environmen and coun ryside
-
- 
- 
-
- 
-
- 
+Environment and countryside
 Housing and local services
-
- 
- 
-
- 
-
- 
-Money and ax
-
- 
- 
-
- 
-
- 
-Passpor s, ravel and living abroad
-
- 
- 
-
- 
-
- 
-Visas and immigra ion
-
- 
- 
-
- 
-
- 
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
 Working, jobs and pensions
-
- 
- 
-
- 
-
- 
-
-
- 
-
- 
-
- Governmen ac ivi y
- 
-
- 
-
- 
-
- 
-Depar men s
-
- 
-Depar men s, agencies and public bodies
-
- 
-
- 
-
- 
+Government activity
+Departments
+Departments, agencies and public bodies
 News
-
- 
-News s ories, speeches, le ers and no ices
-
- 
-
- 
-
- 
-Guidance and regula ion
-
- 
-De ailed guidance, regula ions and rules
-
- 
-
- 
-
- 
-Research and s a is ics
-
- 
-Repor s, analysis and official s a is ics
-
- 
-
- 
-
- 
-Policy papers and consul a ions
-
- 
-Consul a ions and s ra egy
-
- 
-
- 
-
- 
+News stories, speeches, letters and notices
+Guidance and regulation
+Detailed guidance, regulations and rules
+Research and statistics
+Reports, analysis and official statistics
+Policy papers and consultations
+Consultations and strategy
 Transparency
-
- 
-Da a, Freedom of Informa ion releases and corpora e repor s
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- Search GOV.UK
- 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
- ×
- 
-
-
-
- 
-
- 
-
- Search GOV.UK
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
- 
-
- 
-
- 
-
- Search
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+Data, Freedom of Information releases and corporate reports
 Search GOV.UK
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Search
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
-
- 
-
-
-
- 
- 
-
- 
-
-
- 
-
-
- 
-
-
- {
- "@con ex ": "h p://schema.org",
- "@ ype": "BreadcrumbLis ",
- "i emLis Elemen ": [
- {
- "@ ype": "Lis I em",
- "posi ion": 1,
- "i em": {
- "name": "Home",
- "@id": "h ps://www.gov.uk/"
- }
- },
- {
- "@ ype": "Lis I em",
- "posi ion": 2,
- "i em": {
- "name": "Business and indus ry",
- "@id": "h ps://www.gov.uk/business-and-indus ry"
- }
- },
- {
- "@ ype": "Lis I em",
- "posi ion": 3,
- "i em": {
- "name": "Running a business",
- "@id": "h ps://www.gov.uk/business-and-indus ry/running-a-business"
- }
- },
- {
- "@ ype": "Lis I em",
- "posi ion": 4,
- "i em": {
- "name": "Limi ed companies and par nerships",
- "@id": "h ps://www.gov.uk/business-and-indus ry/limi ed-companies-and-par nerships"
- }
- },
- {
- "@ ype": "Lis I em",
- "posi ion": 5,
- "i em": {
- "name": "Companies House fees",
- "@id": "h ps://www.gov.uk/governmen /publica ions/companies-house-fees"
- }
- }
- ]
-}
-
-
-
-
-
- 
-
- 
-
- 
+Search GOV.UK
+Search
+Search GOV.UK
+Search
 Home
-
- 
-
- 
-
- 
-Business and indus ry
-
- 
-
- 
-
- 
+Business and industry
 Running a business
-
- 
-
- 
-
- 
-Limi ed companies and par nerships
-
- 
-
- 
-
- 
+Limited companies and partnerships
 Companies House fees
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
 Companies House
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
- 
- 
-
-
- 
-
- Guidance
- 
-
-
-
- 
-
- Companies House fees
-
-
-
-
- 
-Upda ed 25 Sep ember 2026
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
- 
-
- Con en s
-
-
- 
-
- 
-
- 
-
-
- 
-
-1. 
-
-Company incorpora ion and regis ra ion fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-2. 
-
-Limi ed liabili y par nership (LLP) incorpora ion and regis ra ion fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-3. 
-
-Overseas company incorpora ion and regis ra ion fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-4. 
-
-Regis er of Overseas En i ies (ROE)
-
-
- 
-
- 
-
- 
-
-
- 
-
-5. 
-
-EEIG es ablishmen s and UK Economic In eres Groupings (UKEIGs) fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-6. 
-
-UK Socie as fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-7. 
-
-Communi y in eres company (CIC) and o her incorpora ion ypes
-
-
- 
-
- 
-
- 
-
-
- 
-
-8. 
-
-Applica ion for pro ec ion
-
-
- 
-
- 
-
- 
-
-
- 
-
-9. 
-
-Limi ed par nership (LP) incorpora ion fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-10. 
-
-Priva e fund limi ed par nership (LP) incorpora ion fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-11. 
-
-Sco ish qualifying par nership fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-12. 
-
-Sco ish limi ed par nership fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-13. 
-
-Sco ish par nership pro ec ion fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-14. 
-
-Ex rac ives filing service fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-15. 
-
-Con ac cen re search fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-16. 
-
-Companies House regis er fees
-
-
- 
-
- 
-
- 
-
-
- 
-
-17. 
-
-Ex ensible markup language (XML) ga eway search fees
-
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-Prin his page
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
-
-
-
-
- © Crown copyrigh 2026
-
-
-
-
- This publica ion is licensed under he erms of he Open Governmen Licence v3.0 excep where o herwise s a ed. To view his licence, visi 
-na ionalarchives.gov.uk/doc/open-governmen -licence/version/3
- or wri e o he Informa ion Policy Team, The Na ional Archives, Kew, London TW9 4DU, or email: 
-psi@na ionalarchives.gov.uk
-.
-
-
-
-
- Where we have iden ified any hird par y copyrigh informa ion you will need o ob ain permission from he copyrigh holders concerned.
-
-
-
-
- This publica ion is available a h ps://www.gov.uk/governmen /publica ions/companies-house-fees/companies-house-fees
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
- 
- 
-
-We’ll publish any changes o our fees or any new fees in his guidance.
-
-
-
-These regis ra ion fees do no apply o documen s delivered under he Companies Ac 1985 or he Companies (Nor hern Ireland) Order 1986. Any documen delivered under hese ac s will be free of charge.
-
-
-
-We charge a s a u ory filing fee for:
-
-
-
-
- 
-
-company incorpora ion and regis ra ion
-
-
- 
-
-limi ed liabili y par nership (
+Guidance
+Companies House fees
+Updated 25 September 2026
+Contents
+1.
+Company incorporation and registration fees
+2.
+Limited liability partnership (LLP) incorporation and registration fees
+3.
+Overseas company incorporation and registration fees
+4.
+Register of Overseas Entities (ROE)
+5.
+EEIG establishments and UK Economic Interest Groupings (UKEIGs) fees
+6.
+UK Societas fees
+7.
+Community interest company (CIC) and other incorporation types
+8.
+Application for protection
+9.
+Limited partnership (LP) incorporation fees
+10.
+Private fund limited partnership (LP) incorporation fees
+11.
+Scottish qualifying partnership fees
+12.
+Scottish limited partnership fees
+13.
+Scottish partnership protection fees
+14.
+Extractives filing service fees
+15.
+Contact centre search fees
+16.
+Companies House register fees
+17.
+Extensible markup language (XML) gateway search fees
+Print this page
+© Crown copyright 2026
+This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit
+nationalarchives.gov.uk/doc/open-government-licence/version/3
+or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email:
+psi@nationalarchives.gov.uk
+Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
+This publication is available at https://www.gov.uk/government/publications/companies-house-fees/companies-house-fees
+We’ll publish any changes to our fees or any new fees in this guidance.
+These registration fees do not apply to documents delivered under the Companies Act 1985 or the Companies (Northern Ireland) Order 1986. Any document delivered under these acts will be free of charge.
+We charge a statutory filing fee for:
+company incorporation and registration
+limited liability partnership (
 LLP
-) incorpora ion and regis ra ion fees
-
-
- 
-
-overseas company incorpora ion and regis ra ion fees
-
-
- 
-
-communi y in eres company (
+) incorporation and registration fees
+overseas company incorporation and registration fees
+community interest company (
 CIC
-) and ‘o her’ incorpora ion ypes
-
-
- 
-
-limi ed par nership (LP) incorpora ion fees
-
-
- 
-
-our ex rac ives filing service
-
-
-
-
-
-
+) and ‘other’ incorporation types
+limited partnership (LP) incorporation fees
+our extractives filing service
 For our services, we also charge:
-
-
-
-
- 
-
-Find and upda e company informa ion fees
-
-
- 
-
-con ac cen re search fees
-
-
- 
-
-XML ga eway search fees
-
-
- 
-
-bulk produc fees
-
-
-
-
-
-
-Some of our fees are se by regula ions and confirmed by parliamen . Some fees are adminis ra ively se in our fees de ermina ion.
-
-
-
-1. Company incorpora ion and regis ra ion fees
-
-
-
-
- 
-
- 
-
- 
-Company incorpora ion and regis ra ion
-
- 
+Find and update company information fees
+contact centre search fees
+XML gateway search fees
+bulk product fees
+Some of our fees are set by regulations and confirmed by parliament. Some fees are administratively set in our fees determination.
+1. Company incorporation and registration fees
+Company incorporation and registration
 Online
-
- 
-Sof ware
-
- 
+Software
 Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Incorpora ion
-
- 
+Incorporation
 £100
-
- 
 £100
-
- 
 £124
-
- 
-
- 
-
- 
-Same day incorpora ion
-
- 
- 
-
- 
+Same day incorporation
 £156
-
- 
- 
-
- 
-
- 
-
- 
 Change of name
-
- 
 £20
-
- 
 £20
-
- 
 £30
-
- 
-
- 
-
- 
 Same day change of name
-
- 
 £85
-
- 
 £85
-
- 
- 
-
- 
-
- 
-
- 
-Re-regis ra ion
-
- 
- 
-
- 
- 
-
- 
+Re-registration
 £124
-
- 
-
- 
-
- 
-Confirma ion s a emen fee (wi h your firs s a emen in he 12 mon h 
-paymen period
-)
-
- 
+Confirmation statement fee (with your first statement in the 12 month
+payment period
 £50
-
- 
 £50
-
- 
 £110
-
- 
-
- 
-
- 
-Volun ary s rike off
-
- 
+Voluntary strike off
 £13
-
- 
- 
-
- 
 £18
-
- 
-
- 
-
- 
-Regis ra ion of a charge
-
- 
+Registration of a charge
 £14
-
- 
 £14
-
- 
 £24
-
- 
-
- 
-
- 
-Reduc ion of capi al by solvency s a emen 
-
- 
- 
-
- 
- 
-
- 
+Reduction of capital by solvency statement
 £20
-
- 
-
- 
-
- 
-Same day reduc ion of capi al by solvency s a emen (
+Same day reduction of capital by solvency statement (
 upload service
- only)
-
- 
- 
-
- 
- 
-
- 
+only)
 £89
-
- 
-
- 
-
- 
-Reduc ion of capi al by cour order
-
- 
- 
-
- 
- 
-
- 
+Reduction of capital by court order
 £20
-
- 
-
- 
-
- 
-Adminis ra ive res ora ion
-
- 
- 
-
- 
- 
-
- 
+Administrative restoration
 £341
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Applica ion o remove personal de ails from he public regis er
-
- 
+Application to remove personal details from the public register
 Paper
-
- 
-
- 
-
- 
-
- 
-
- 
 By an individual
-
- 
 £34
-
- 
-
- 
-
- 
-By he company: for any lis of members in hard copy form (no a long lis )
-
- 
+By the company: for any list of members in hard copy form (not a long list)
 £34
-
- 
-
- 
-
- 
-By he company: for any lis of members filed digi ally (no a long lis )
-
- 
+By the company: for any list of members filed digitally (not a long list)
 £34
-
- 
-
- 
-
- 
-By he company: for a long lis of members delivered on CD or DVD
-
- 
+By the company: for a long list of members delivered on CD or DVD
 £34
-
- 
-
- 
-
- 
-By he company: for a long lis of members in hard copy form
-
- 
+By the company: for a long list of members in hard copy form
 £34
-
- 
-
- 
-
- 
-By a person who regis ers a charge
-
- 
+By a person who registers a charge
 £34
-
- 
-
- 
-
-
-
-
-
-
- 
-Fee charged for each documen suppressed.
-
-
-
-
-
-2. Limi ed liabili y par nership (
+Fee charged for each document suppressed.
+2. Limited liability partnership (
 LLP
-) incorpora ion and regis ra ion fees
-
-
-
-
- 
-
- 
-
- 
-Limi ed liabili y par nership (
+) incorporation and registration fees
+Limited liability partnership (
 LLP
-)
-
- 
 Online
-
- 
-Sof ware
-
- 
+Software
 Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Incorpora ion of an 
+Incorporation of an
 LLP
-
-
-
- 
- 
-
- 
 £100
-
- 
 £124
-
- 
-
- 
-
- 
-Same day incorpora ion of an 
+Same day incorporation of an
 LLP
-
-
-
- 
- 
-
- 
 £156
-
- 
- 
-
- 
-
- 
-
- 
-
-
 LLP
- confirma ion s a emen fee (wi h your firs s a emen in he 12 mon h paymen period)
-
- 
+confirmation statement fee (with your first statement in the 12 month payment period)
 £50
-
- 
 £50
-
- 
 £110
-
- 
-
- 
-
- 
-
-
 LLP
- change of name
-
- 
- 
-
- 
+change of name
 £20
-
- 
 £30
-
- 
-
- 
-
- 
-Same day 
+Same day
 LLP
- change of name
-
- 
- 
-
- 
+change of name
 £85
-
- 
- 
-
- 
-
- 
-
- 
-
-
 LLP
- volun ary s rike off
-
- 
+voluntary strike off
 £13
-
- 
- 
-
- 
 £18
-
- 
-
- 
-
- 
-Regis ra ion of a charge by an 
+Registration of a charge by an
 LLP
-
-
-
- 
 £14
-
- 
 £14
-
- 
 £24
-
- 
-
- 
-
- 
-Adminis ra ive res ora ion of an 
+Administrative restoration of an
 LLP
-
-
-
- 
- 
-
- 
- 
-
- 
 £341
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Applica ion o remove personal de ails from he public regis er
-
- 
+Application to remove personal details from the public register
 Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-By an individual 
-LLP
- member
-
- 
-£34
-
- 
-
- 
-
- 
-By a person who regis ers a charge
-
- 
-£34
-
- 
-
- 
-
-
-
-
-
-
- 
-Fee charged for each documen suppressed.
-
-
-
-
-
-3. Overseas company incorpora ion and regis ra ion fees
-
-
-
-
- 
-
- 
-
- 
-Overseas company
-
- 
-Online
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a UK es ablishmen of an overseas company
-
- 
- 
-
- 
-£124
-
- 
-
- 
-
- 
-Change of corpora e name or al erna ive name of an overseas company
-
- 
- 
-
- 
-£30
-
- 
-
- 
-
- 
-Annual documen processing fee payable wi h he overseas company accoun s
-
- 
-£50
-
- 
-£110
-
- 
-
- 
-
-
-
-
-
-4. Regis er of Overseas En i ies (ROE)
-
-
-
-
- 
-
- 
-
- 
-ROE service
-
- 
-Online
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of an overseas en i y
-
- 
-£250
-
- 
-£528
-
- 
-
- 
-
- 
-Annual upda e fee
-
- 
-£134
-
- 
-£268
-
- 
-
- 
-
- 
-Applica ion for removal
-
- 
-£301
-
- 
-£602
-
- 
-
- 
-
- 
-Applica ion for rus informa ion for a single overseas en i y
-
- 
-£55
-
- 
- 
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Applica ion o remove personal de ails from he Regis er of Overseas En i ies
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
 By an individual
-
- 
+LLP
+member
 £34
-
- 
-
- 
-
-
-
-
-
-
- 
-Fee charged for each documen suppressed.
-
-
-
-
-
-5. EEIG es ablishmen s and UK Economic In eres Groupings (UKEIGs) fees
-
-
-
-
- 
-
- 
-
- 
-EEIG es ablishmen s and UKEIGs
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of UK es ablishmen of an EEIG whose official address is ou side he UK under regula ion 12
-
- 
-£124
-
- 
-
- 
-
- 
-Change of name of an UKEIG
-
- 
-£30
-
- 
-
- 
-
- 
-Regis ra ion of charge
-
- 
-£24
-
- 
-
- 
-
-
-
-
-
-6. UK Socie as fees
-
-
-
-
- 
-
- 
-
- 
-UK Socie as
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Conversion of a UK Socie as o a 
-PLC
-
-
-
- 
-£124
-
- 
-
- 
-
-
-
-
-
-7. Communi y in eres company (
-CIC
-) and o her incorpora ion ypes
-
-
-
-
- 
-
- 
-
- 
-Communi y in eres company (
-CIC
-)
-
- 
+By a person who registers a charge
+£34
+Fee charged for each document suppressed.
+3. Overseas company incorporation and registration fees
+Overseas company
 Online
-
- 
-Sof ware
-
- 
 Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a 
-CIC
- in accordance wi h sec ion 36 of he Companies (Audi , Inves iga ions and Communi y En erprise) Ac 2004
-
- 
-£115
-
- 
-£115
-
- 
-£139
-
- 
-
- 
-
- 
-Conversion of a limi ed company o a 
-CIC
-
-
-
- 
- 
-
- 
- 
-
- 
-£45
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-O her incorpora ion ypes
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a company au horised o regis er in accordance wi h sec ion 1040 of he Companies Ac 2006
-
- 
+Registration of a UK establishment of an overseas company
 £124
-
- 
-
- 
-
- 
-Regis ra ion of an unlimi ed company in accordance wi h sec ion 14 of he Companies Ac 2006
-
- 
-£124
-
- 
-
- 
-
-
-
-
-
-8. Applica ion for pro ec ion
-
-
-
-
- 
-
- 
-
- 
-Applica ion for pro ec ion
-
- 
-Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Sec ion 243 applica ion o make pro ec ed usual residen ial address informa ion unavailable o credi reference agencies
-
- 
-£100
-
- 
-
- 
-
- 
-Sec ion 790ZF applica ion o make pro ec ed usual residen ial address informa ion of a Person wi h Significan Con rol (
-PSC
-) unavailable o credi reference agencies
-
- 
-£100
-
- 
-
- 
-
- 
-Sec ion 790ZG applica ion requiring he regis rar o refrain from disclosing secured 
-PSC
- informa ion
-
- 
-£100
-
- 
-
- 
-
- 
-Combined Sec ion 790ZF and Sec ion 790ZG applica ion
-
- 
-£100
-
- 
-
- 
-
- 
-Sec ion 790ZF applica ion by a Sec ion 243 beneficiary
-
- 
-£15
-
- 
-
- 
-
- 
-Sec ion 243 applica ion by a Sec ion 790ZF beneficiary
-
- 
-£15
-
- 
-
- 
-
- 
-Applica ion for higher pro ec ion in respec of an overseas company
-
- 
-£100
-
- 
-
- 
-
- 
-Applica ion o make informa ion rela ing o a relevan individual of an overseas en i y unavailable for public inspec ion
-
- 
-£100
-
- 
-
- 
-
-
-
-
-
-9. Limi ed par nership (LP) incorpora ion fees
-
-
-
-
- 
-
- 
-
- 
-Limi ed par nership (LP)
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a limi ed par nership
-
- 
-£124
-
- 
-
- 
-
-
-
-
-
-10. Priva e fund limi ed par nership (LP) incorpora ion fees
-
-
-
-
- 
-
- 
-
- 
-Priva e fund LP
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Designa ion as a priva e fund LP (af er he LP has been regis ered)
-
- 
+Change of corporate name or alternative name of an overseas company
 £30
-
- 
-
- 
-
-
-
-
-
-11. Sco ish qualifying par nership fees
-
-
-
-
- 
-
- 
-
- 
-Sco ish qualifying par nerships
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a Sco ish qualifying par nership
-
- 
-£124
-
- 
-
- 
-
- 
-Annual fee for documen s delivered during a confirma ion s a emen period
-
- 
+Annual document processing fee payable with the overseas company accounts
+£50
 £110
-
- 
-
- 
-
-
-
-
-
-12. Sco ish limi ed par nership fees
-
-
-
-
- 
-
- 
-
- 
-Sco ish limi ed par nerships
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a Sco ish limi ed par nership
-
- 
-£124
-
- 
-
- 
-
- 
-Annual fee for documen s delivered during a confirma ion s a emen period
-
- 
-£110
-
- 
-
- 
-
-
-
-
-
-13. Sco ish par nership pro ec ion fees
-
-
-
-
- 
-
- 
-
- 
-Applica ion for pro ec ion
-
- 
-Paper
-
- 
-
- 
-
- 
-
- 
-
- 
-Making an applica ion under Regula ions 48,49 or 50 of he Sco ish Par nership 
-PSC
- Regula ions requiring he regis rar o refrain from disclosing secure informa ion in rela ion o he applican o an individual o whom he applica ion applies
-
- 
-£100
-
- 
-
- 
-
-
-
-
-
-14. Ex rac ives filing service fees
-
-
-
-
- 
-
- 
-
- 
-Ex rac ives filing service
-
- 
+4. Register of Overseas Entities (ROE)
+ROE service
 Online
-
- 
-
- 
-
- 
-
- 
-
- 
-Regis ra ion of a repor on paymen s o governmen s
-
- 
+Paper
+Registration of an overseas entity
 £250
-
- 
-
- 
-
-
-
-
-
-15. Con ac cen re search fees
-
-
-
-
- 
-
- 
-
- 
-Copy of a documen 
-
- 
+£528
+Annual update fee
+£134
+£268
+Application for removal
+£301
+£602
+Application for trust information for a single overseas entity
+£55
+Application to remove personal details from the Register of Overseas Entities
+Paper
+By an individual
+£34
+Fee charged for each document suppressed.
+5. EEIG establishments and UK Economic Interest Groupings (UKEIGs) fees
+EEIG establishments and UKEIGs
+Paper
+Registration of UK establishment of an EEIG whose official address is outside the UK under regulation 12
+£124
+Change of name of an UKEIG
+£30
+Registration of charge
+£24
+6. UK Societas fees
+UK Societas
+Paper
+Conversion of a UK Societas to a
+PLC
+£124
+7. Community interest company (
+CIC
+) and other incorporation types
+Community interest company (
+CIC
+Online
+Software
+Paper
+Registration of a
+CIC
+in accordance with section 36 of the Companies (Audit, Investigations and Community Enterprise) Act 2004
+£115
+£115
+£139
+Conversion of a limited company to a
+CIC
+£45
+Other incorporation types
+Paper
+Registration of a company authorised to register in accordance with section 1040 of the Companies Act 2006
+£124
+Registration of an unlimited company in accordance with section 14 of the Companies Act 2006
+£124
+8. Application for protection
+Application for protection
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Copy of company documen (no a long lis of members) by email
-
- 
+Section 243 application to make protected usual residential address information unavailable to credit reference agencies
+£100
+Section 790ZF application to make protected usual residential address information of a Person with Significant Control (
+PSC
+) unavailable to credit reference agencies
+£100
+Section 790ZG application requiring the registrar to refrain from disclosing secured
+PSC
+information
+£100
+Combined Section 790ZF and Section 790ZG application
+£100
+Section 790ZF application by a Section 243 beneficiary
+£15
+Section 243 application by a Section 790ZF beneficiary
+£15
+Application for higher protection in respect of an overseas company
+£100
+Application to make information relating to a relevant individual of an overseas entity unavailable for public inspection
+£100
+9. Limited partnership (LP) incorporation fees
+Limited partnership (LP)
+Paper
+Registration of a limited partnership
+£124
+10. Private fund limited partnership (LP) incorporation fees
+Private fund LP
+Paper
+Designation as a private fund LP (after the LP has been registered)
+£30
+11. Scottish qualifying partnership fees
+Scottish qualifying partnerships
+Paper
+Registration of a Scottish qualifying partnership
+£124
+Annual fee for documents delivered during a confirmation statement period
+£110
+12. Scottish limited partnership fees
+Scottish limited partnerships
+Paper
+Registration of a Scottish limited partnership
+£124
+Annual fee for documents delivered during a confirmation statement period
+£110
+13. Scottish partnership protection fees
+Application for protection
+Paper
+Making an application under Regulations 48,49 or 50 of the Scottish Partnership
+PSC
+Regulations requiring the registrar to refrain from disclosing secure information in relation to the applicant to an individual to whom the application applies
+£100
+14. Extractives filing service fees
+Extractives filing service
+Online
+Registration of a report on payments to governments
+£250
+15. Contact centre search fees
+Copy of a document
+Fee
+Copy of company document (not a long list of members) by email
 £3
-
- 
-
- 
-
- 
-Hard copy of documen no on microfiche by pos 
-
- 
+Hard copy of document not on microfiche by post
 £9
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Cer ified copies
-
- 
+Certified copies
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Cer ified copy of documen by pos 
-
- 
+Certified copy of document by post
 £22
-
- 
-
- 
-
- 
-Same day cer ified copy of documen by pos 
-
- 
+Same day certified copy of document by post
 £65
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Cer ifica es of incorpora ion
-
- 
+Certificates of incorporation
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos 
-
- 
+By post
 £22
-
- 
-
- 
-
- 
-Same day cer ifica e of Incorpora ion by pos 
-
- 
+Same day certificate of Incorporation by post
 £65
-
- 
-
- 
-
- 
-Addi ional cer ifica e (for same company) by pos 
-
- 
+Additional certificate (for same company) by post
 £16
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Priva e fund limi ed par nerships only cer ifica es of designa ion
-
- 
+Private fund limited partnerships only certificates of designation
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos 
-
- 
+By post
 £22
-
- 
-
- 
-
- 
-Same day cer ifica e of designa ion by pos 
-
- 
+Same day certificate of designation by post
 £65
-
- 
-
- 
-
- 
-Addi ional cer ifica e (for same company) by pos 
-
- 
+Additional certificate (for same company) by post
 £16
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Priva e fund limi ed par nerships only combined cer ifica e of regis ra ion and designa ion
-
- 
+Private fund limited partnerships only combined certificate of registration and designation
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos 
-
- 
+By post
 £22
-
- 
-
- 
-
- 
-Same day cer ifica e of designa ion by pos 
-
- 
+Same day certificate of designation by post
 £65
-
- 
-
- 
-
- 
-Addi ional cer ifica e (for same company) by pos 
-
- 
+Additional certificate (for same company) by post
 £16
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Sco ish qualifying par nership
-
- 
+Scottish qualifying partnership
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Copy or ex rac of documen in hard copy in respec of he Sco ish Par nerships 
+Copy or extract of document in hard copy in respect of the Scottish Partnerships
 PSC
- Regula ions delivered by pos (no same day delivery)
-
- 
+Regulations delivered by post (not same day delivery)
 £22
-
- 
-
- 
-
- 
-Copy or ex rac of documen in hard copy in respec of he Sco ish Par nerships 
+Copy or extract of document in hard copy in respect of the Scottish Partnerships
 PSC
- Regula ions delivered by same day delivery
-
- 
+Regulations delivered by same day delivery
 £65
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
 Microfiche
-
- 
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-DVD copy of archive microfiche (up o 31 December 2002) by pos 
-
- 
+DVD copy of archive microfiche (up to 31 December 2002) by post
 £20
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Shareholder lis s
-
- 
+Shareholder lists
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-DVD con aining bulk shareholders lis by pos 
-
- 
+DVD containing bulk shareholders list by post
 £20
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
 Archive search
-
- 
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos or elephone
-
- 
+By post or telephone
 £20
-
- 
-
- 
-
-
-
-
-
-16. Companies House regis er fees
-
-
-
-You can 
-search he Companies House regis er
- for free.
-
-
-
-We charge a fee for he following produc s.
-
-
-
-
- 
-
- 
-
- 
-Companies House regis er
-
- 
+16. Companies House register fees
+You can
+search the Companies House register
+for free.
+We charge a fee for the following products.
+Companies House register
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-For a missing image o be made available on he filing his ory of a company
-
- 
+For a missing image to be made available on the filing history of a company
 £3
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Cer ified copies
-
- 
+Certified copies
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Cer ified copy of documen (up o 10 pages) by pos 
-
- 
+Certified copy of document (up to 10 pages) by post
 £22
-
- 
-
- 
-
- 
-Same day cer ified copy of documen by pos 
-
- 
+Same day certified copy of document by post
 £65
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Cer ifica es of incorpora ion
-
- 
+Certificates of incorporation
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos 
-
- 
+By post
 £22
-
- 
-
- 
-
- 
-Same day cer ifica e of Incorpora ion by pos 
-
- 
+Same day certificate of Incorporation by post
 £65
-
- 
-
- 
-
- 
-Addi ional cer ifica e (for same company) by pos 
-
- 
+Additional certificate (for same company) by post
 £16
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Priva e fund limi ed par nerships only cer ifica es of designa ion
-
- 
+Private fund limited partnerships only certificates of designation
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos 
-
- 
+By post
 £22
-
- 
-
- 
-
- 
-Same day cer ifica e of designa ion by pos 
-
- 
+Same day certificate of designation by post
 £65
-
- 
-
- 
-
- 
-Addi ional cer ifica e (for same company) by pos 
-
- 
+Additional certificate (for same company) by post
 £16
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Priva e fund limi ed par nerships only combined cer ifica e of regis ra ion and designa ion
-
- 
+Private fund limited partnerships only combined certificate of registration and designation
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-By pos 
-
- 
+By post
 £22
-
- 
-
- 
-
- 
-Same day cer ifica e of designa ion by pos 
-
- 
+Same day certificate of designation by post
 £65
-
- 
-
- 
-
- 
-Addi ional cer ifica e (for same company) by pos 
-
- 
+Additional certificate (for same company) by post
 £16
-
- 
-
- 
-
-
-
-
-
-17. Ex ensible markup language (XML) ga eway search fees
-
-
-
-This subscrip ion service allows hird-par y sof ware o reques and receive company informa ion as da a and image downloads.
-
-
-
-
- 
-
- 
-
- 
+17. Extensible markup language (XML) gateway search fees
+This subscription service allows third-party software to request and receive company information as data and image downloads.
 Sign on
-
- 
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Mon hly subscrip ion (for each accoun )
-
- 
+Monthly subscription (for each account)
 £4.70
-
- 
-
- 
-
-
-
-
-
-You can check he availabili y of a company name and ge basic company informa ion for free. We charge a fee for he following produc s.
-
-
-
-Full search fees apply, bu 15% is aken off he o al mon hly invoice value.
-
-
-
-
- 
-
- 
-
- 
-Da a charges
-
- 
+You can check the availability of a company name and get basic company information for free. We charge a fee for the following products.
+Full search fees apply, but 15% is taken off the total monthly invoice value.
+Data charges
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Personal appoin men s
-
- 
+Personal appointments
 £1
-
- 
-
- 
-
-
-
-
-
-
- 
-
- 
-
- 
-Documen images
-
- 
+Document images
 Fee
-
- 
-
- 
-
- 
-
- 
-
- 
-Download per documen 
-
- 
+Download per document
 £1
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- Back o op
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-Is his page useful?
-
- 
-
- 
-
- 
-
- Maybe
-
- 
-
- 
-
- 
-
- Yes 
- his page is useful
-
-
- 
-
- 
-
-
- 
-
- No 
- his page is no useful
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- Thank you for your feedback
- 
-
-
- 
-
- 
-
- Repor a problem wi h his page
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
-
-
- 
-
-
- 
+Back to top
+Is this page useful?
+Maybe
+Yes
+this page is useful
+No
+this page is not useful
+Thank you for your feedback
+Report a problem with this page
 Help us improve GOV.UK
-
- 
-Do no include personal or financial informa ion like your Na ional Insurance number or credi card de ails.
-
-
- 
-
- 
-This field is for robo s only. Please leave blank
-
- 
-
- 
-
-
- 
-
- 
- 
-Wha were you doing?
-
-
-
-
-
-
- 
-
-
-
- 
-
-
-
- 
-
- 
- 
-Wha wen wrong?
-
-
-
-
-
-
- 
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
+Do not include personal or financial information like your National Insurance number or credit card details.
+This field is for robots only. Please leave blank
+What were you doing?
+What went wrong?
 Send
-
-
-
-
- 
-
- 
 Cancel
-
-
-
- 
-
- 
-
- 
-
-
-
-
-
- 
-
-//
-
-
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
 Help us improve GOV.UK
-
- 
-
- To help us improve GOV.UK, we’d like o know more abou your visi oday.
- 
-Please fill in his survey (opens in a new ab
- and requires JavaScrip 
-)
-.
- 
-
-
- 
-
- 
-
- 
+To help us improve GOV.UK, we’d like to know more about your visit today.
+Please fill in this survey (opens in a new tab
+and requires JavaScript
 Cancel
-
-
-
- 
-
- 
-
- 
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-Services and informa ion
-
- 
-
- 
-
- 
-Benefi s
-
- 
-
- 
-
- 
-Bir hs, dea h, marriages and care
-
- 
-
- 
-
- 
+Services and information
+Benefits
+Births, death, marriages and care
 Business and self-employed
-
- 
-
- 
-
- 
-Childcare and paren ing
-
- 
-
- 
-
- 
-Ci izenship and living in he UK
-
- 
-
- 
-
- 
-Crime, jus ice and he law
-
- 
-
- 
-
- 
+Childcare and parenting
+Citizenship and living in the UK
+Crime, justice and the law
 Disabled people
-
- 
-
- 
-
- 
-Driving and ranspor 
-
- 
-
- 
-
- 
-Educa ion and learning
-
- 
-
- 
-
- 
+Driving and transport
+Education and learning
 Employing people
-
- 
-
- 
-
- 
-Environmen and coun ryside
-
- 
-
- 
-
- 
+Environment and countryside
 Housing and local services
-
- 
-
- 
-
- 
-Money and ax
-
- 
-
- 
-
- 
-Passpor s, ravel and living abroad
-
- 
-
- 
-
- 
-Visas and immigra ion
-
- 
-
- 
-
- 
+Money and tax
+Passports, travel and living abroad
+Visas and immigration
 Working, jobs and pensions
-
- 
-
- 
-
- 
-
- 
-
- 
-Governmen ac ivi y
-
- 
-
- 
-
- 
-Depar men s
-
- 
-
- 
-
- 
+Government activity
+Departments
 News
-
- 
-
- 
-
- 
-Guidance and regula ion
-
- 
-
- 
-
- 
-Research and s a is ics
-
- 
-
- 
-
- 
-Policy papers and consul a ions
-
- 
-
- 
-
- 
+Guidance and regulation
+Research and statistics
+Policy papers and consultations
 Transparency
-
- 
-
- 
-
- 
-How governmen works
-
- 
-
- 
-
- 
-Ge involved
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-Suppor links
-
- 
-
- 
-
- 
+How government works
+Get involved
+Support links
 Help
-
- 
-
- 
-
- 
 Privacy
-
- 
-
- 
-
- 
 Cookies
-
- 
-
- 
-
- 
-Accessibili y s a emen 
-
- 
-
- 
-
- 
-Con ac 
-
- 
-
- 
-
- 
-Terms and condi ions
-
- 
-
- 
-
- 
-Rhes r o Wasanae hau Cymraeg
-
- 
-
- 
-
- 
-Governmen Digi al Service
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- All con en is available under he 
-Open Governmen Licence v3.0
-, excep where o herwise s a ed
- 
-
- 
-
- 
-
- 
-© Crown copyrigh
+Accessibility statement
+Contact
+Terms and conditions
+Rhestr o Wasanaethau Cymraeg
+Government Digital Service
+All content is available under the
+Open Government Licence v3.0
+, except where otherwise stated
+© Crown copyright

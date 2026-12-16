@@ -1,0 +1,76 @@
+\chapter{The first ninety days}
+\label{ch:06}
+\recipelead{A working order for the first ninety days: choose the form, set the four settings, win one job, deliver it once, and be able to prove all of it from a ledger.}
+
+\begin{recipe}{The situation}
+This recipe is for the operator who has decided to run a firm of one with agents and has not yet registered anything or sold anything. It gives the order: the legal form\idx{legal form} and the settings in the first fortnight, the job scoped by the sixth week, the delivery, check, invoice and receipt by day ninety. It is not the recipe for choosing what the firm sells (Part III) or for the form in detail (Chapter~\ref{ch:28}).
+
+The reason for a deadline rather than a plan is that the question the firm will be asked is whether it is still there. In the European Union, 78.9 per cent of a cohort of enterprises with no employees was still active after one year and 64.44 per cent after two; the one-year survival rate of the 2022 cohort was 79.96 per cent for the zero-employee class against 86.61 per cent for one to four \sref{Business demography by size class and NACE Rev. 2 activity (dataset bd size)}{Eurostat, 2026}. Those firms are mostly without agents. A year spent preparing is a year of not trading, at odds that do not improve.
+
+It is wrong for a reader still comparing providers: nothing in week one needs a decision about which model is best.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item A calendar with three phases: days 1 to 14, 15 to 45, 46 to 90.
+\item The money for the form, before anything else is bought. The cheapest routes cost what the filings say: GBP 100 to incorporate a UK company and GBP 50 a year for the confirmation statement; USD 100 and USD 60 a year for a Wyoming LLC; EUR 2,500 of minimum capital for an Estonian private limited company, reachable through e-Residency. A UK sole trader can start trading with no registration at all.
+\item A working copy of the repository (Chapter~\ref{ch:01}): Python 3.11 or later, the clone, and the twelve tests passing against the local stand-in. No key is needed for the stand-in.
+\item The ledger, opened on day one. Its default is \texttt{\textasciitilde/opc-ledger.jsonl} and it can be pointed anywhere.
+\item One named prospective client: a person or a firm you can send a scope to in week three.
+\item A price for one job, written as a project and not as an hourly rate.
+\end{itemize}
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Days 1 to 7: choose the form.} Pick the jurisdiction where the clients pay and the bank will open an account, then stop. In the United Kingdom one or more persons may form a company by subscribing their names and complying with the registration requirements \sref{Companies Act 2006, section 7 (Method of forming company)}{Companies Act, 2006}; the fees are GBP 100 online and GBP 50 for the confirmation statement, on a schedule updated 25 September 2026 \sref{Companies House fees}{Companies House, 2026}. In the United States a Wyoming LLC is a legal person distinct from its members \sref{Wyoming Limited Liability Company Act, W.S. 17-29-104}{Wyoming, 2021}, at USD 100 to file and USD 60 a year \sref{Wyoming Secretary of State Business Division Filing Fee Schedule}{Wyoming Secretary of State, 2026}, and federal tax disregards it by default unless the owner elects otherwise \sref{26 CFR 301.7701-3, Classification of certain business entities}{IRS, 2024}. Estonia's private limited company has a minimum capital of EUR 2,500 and is reachable from outside through e-Residency, which reports 144,000+ e-residents and 44,000+ companies formed \sref{Commercial Code (AS), sections 135 and 136 (Part VI, Private Limited Company)}{Estonia, 2016}; dividends are taxed at company level at 22/78 since 2025. Germany's GmbH needs EUR 25,000 and a notarial deed, with the UG as the paid-in, reserve-building alternative \sref{Gesetz betreffend die Gesellschaften mit beschrankter Haftung (GmbHG), consolidated text}{GmbHG, 2026}; France names the sole owner \emph{associé unique} in the SASU and the SARL/EURL \sref{Code de commerce, Article L227-1 and Article L223-1}{Code de commerce, 2025}. A UK sole trader is the free option: no registration to start, records kept, and Self Assessment once turnover passes GBP 1,000 \sref{Become a sole trader: What a sole trader is}{HMRC, 2026}. Then file.
+
+\item \textbf{Days 8 to 10: set the four settings.} The four settings\idx{four settings} are the address, the model, the credential and the prices. They are read from the environment and never written into a file: \texttt{OPC\_BASE\_URL}, \texttt{OPC\_MODEL}, \texttt{OPC\_API\_KEY}, and the price table in \texttt{config.py}. Against the stand-in the model is \texttt{stub-model}; against a provider the credential is a bill that runs while it is exported. What the provider sees is the prompt and the material put in it: the privacy question the first client will ask.
+
+\item \textbf{Days 11 to 14: open the ledger and write the beginning.} Append the decision to begin, the tasks the firm will do, and the act it will never hand over. Then prove the chain works: the tests run green, the stand-in answers, the ledger reads back as one valid JSON line. What not to do here: a brand, a domain, a logo, a platform.
+
+\item \textbf{Days 15 to 30: find one job you can win alone.} One buyer, one deliverable, one price. Chapter~\ref{ch:07} is the recipe; there is exactly one, named, before any further building.
+
+\item \textbf{Days 31 to 45: scope it so the scope is yours (Chapter~\ref{ch:08}).} Write four things: the deliverable, the acceptance check\idx{check} that will decide whether it is right, the price as a project, and the date. The price goes on the project because that is where the market pays: fixed-price budgets for AI-related work ran about 52 per cent higher than comparable postings, while posted hourly rates ran about 1.5 per cent higher \sref{The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)}{Chin et al., 2026}. The check is written before the work and is external to the model: a program's test, a source a second reader can open. Run the three tests of Chapter~\ref{ch:05} before the proposal goes out; if one fires, change the shape or decline. What not to do here: quote the hour, or propose before the check exists.
+
+\item \textbf{Days 46 to 60: deliver the scope\idx{scope} in the order of Part II.} Research (Chapter~\ref{ch:10}), production (Chapter~\ref{ch:11}), review (Chapter~\ref{ch:12}), provenance (Chapter~\ref{ch:13}), delivery (Chapter~\ref{ch:14}).
+
+\item \textbf{Days 61 to 75: run the check and record the verdict.} Run the check you wrote, not the model's opinion of its own work: self-critique without external feedback does not work, and an executable test beat the model on the benchmark (91 per cent against 80 per cent pass@1) \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}. More attempts is not more reliability: a failed check sends the task back, not round the loop. Write the verdict in the ledger beside the cost.
+
+\item \textbf{Days 76 to 90: invoice, receipt, retention.} The invoice names the scope, the check and the file; the payment is a ledger line, and that line is the receipt. Then retention\idx{retention} (Chapter~\ref{ch:16}), on the finding that among firms adopting AI recorded billable time did not fall and solo and small firms gained most \sref{2026 Legal Trends Report}{Clio, 2026}. What not to do here: start the second job before the first is paid.
+\end{steps}
+
+\begin{judgement}
+The judgement the sequence turns on is what to refuse in the first ninety days: the second client who arrives before the first delivery, the job that needs a signature you do not hold, the platform that offers work at its price and its scope. Each refusal costs less at day 45 than at day 200.
+\end{judgement}
+
+\begin{reason}
+The order is the argument. Review is a fixed cost of the arrangement: every professional body places responsibility for the output on the licensed human, who must verify it and supervise the agents \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024} \sref{Resolution 246 (A-24)}{AMA, 2024} \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. In a firm of one the only supervisor is the owner, so the review does not shrink, and a job scoped without its check has priced the review at zero. And confidence is not evidence: in a randomised trial of sixteen experienced developers, early-2025 AI made them 19 per cent slower per task while they believed it had made them 20 per cent faster \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{Becker et al., 2025}. The sequence therefore puts a written check and a paid receipt before any conclusion about the arrangement. The limit: the review duty binds professions that have one, and the developer result is small-sample.
+\end{reason}
+
+\handover{one job brief, the standard the firm publishes and the ledger}{the scope with its check, the verdict of that check, and the ledger lines for the work and the payment}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+One test, and it is deliberately harsh: by day ninety the firm has one paid delivery, and for that delivery it has four artefacts.
+
+\begin{itemize}
+\item A ledger record: lines for the scope, the delivery, the check and the payment, each valid JSON, each appended while the event happened.
+\item A scope: the deliverable, the check, the price as a project, the date, in a document the client has agreed.
+\item A check: written before the work, external to the model, with its verdict recorded.
+\item A receipt: an invoice that names the scope and the check, and a payment recorded as a ledger line.
+\end{itemize}
+
+Four artefacts, one job. If the ledger is empty, the firm has been paid for a claim it cannot prove; if the scope is missing, the price was negotiated twice; if the check is missing, nobody can say the work was right. Ten jobs without the four artefacts is a habit. One job with them is a business. The other number to record is the review share from Chapter~\ref{ch:01}; it will be larger than the plan.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{Day sixty and no job.} The tools are ready, the ledger is full of setup lines, and the forms took the whole first month. What it costs: the ninety days, against a population where a fifth of the comparable firms are gone within a year. The correction: stop at the form, and go to Chapter~\ref{ch:07} with a named buyer and a scope.
+
+\textbf{The first job had no check.} The work is delivered and nobody can say whether it was right, because the check was the model's own. What it costs: the second job depends on the first, and outside the frontier the model is 19 per cent less likely to be correct. The correction: write the check for the next job before the work, and for this one, re-check what was delivered before the invoice goes out.
+
+\textbf{The scope grew at the same price.} The client asks for a little more and a little more, and the first project absorbs three of them. What it costs: the margin, and the finding that clients buy about 41 per cent more hours of AI-related work --- as more contracts, not a discount on one. The correction: open a second scope with its own price and date; the relationship is held by the scope, not by the favour.
+
+\textbf{The invoice is unpaid at day ninety.} The work is done, the check passed, and no payment is recorded. What it costs: the test, and the cash the second job needs. The correction: the recipe in Chapter~\ref{ch:15}, and no second job started on the promise of the first.
+
+\end{recipe}

@@ -1,2 +1,31 @@
+# LaTeX intermediates
+source/*.aux
+source/*.idx
+source/*.ind
+source/*.ilg
+source/*.log
+source/*.out
+source/*.toc
+source/*.fls
+source/*.fdb_latexmk
+source/main.pdf
+source/cover_front.pdf
+source/cover_back.pdf
+source/test*.pdf
+source/test*.tex
+
+# generated at build time
+source/generated.tex
+source/.wordcount
+output/
+preview/
+__pycache__/
+*.pyc
+.DS_Store
+
+# raw downloads and logs
 research/raw/
-!research/raw/README.md
+research/*.log
+
+# build outputs copied by build.sh
+figures/

@@ -1,0 +1,71 @@
+def run_task(client, task, ledger=None, context=None, tools=None,
+             schema=None, prompt=None):
+    """Run a task: ask, check, and if the check fails, ask again.
+
+    The loop is deliberately small. It is a draft, a check and a second
+    draft with the check's complaints attached, and then it stops. An
+    agent loop that keeps going until it likes the answer is the loop
+    that spends the budget.
+    """
+    run = uuid.uuid4().hex[:8]
+    ledger = ledger if ledger is not None else Ledger("ledger.jsonl")
+    ledger.append("task.start", run=run, name=task.name,
+                  max_steps=task.max_steps, max_dollars=task.max_dollars)
+
+    context = context or {}
+    history = []
+    result = None
+    verdict = None
+
+    instruction = prompt if prompt else task.spec
+    # The material is given once and kept. A second attempt that has
+    # forgotten the sources it was given is not a second attempt, it is
+    # a different task, and it will not be checked against the same
+    # things.
+    messages = [
+        {"role": "system",
+         "content": "You are a careful worker. Answer with the result "
+                    "only."},
+        {"role": "user",
+         "content": instruction + "\n\n" + context_note(context)},
+    ]
+
+    for step in range(1, task.max_steps + 1):
+        task.before_step(client.meter.dollars)
+
+        if schema:
+            result = client.json(messages, response_format=schema)
+        else:
+            result = client.text(messages)
+        history.append(result if isinstance(result, str)
+                       else json.dumps(result, ensure_ascii=False))
+        messages.append({"role": "assistant", "content": history[-1]})
+        ledger.append("task.step", run=run, step=step, name=task.name,
+                      output_chars=len(history[-1]))
+
+        ok, verdict = task.check(result)
+        ledger.append("task.check", run=run, step=step, name=task.name,
+                      passed=bool(ok), verdict=str(verdict)[:300])
+        # The budget is checked again after the call, because a task that
+        # has just gone over its cap must stop rather than spend again.
+        task.before_step(client.meter.dollars)
+        if ok:
+            break
+        messages.append({"role": "user", "content":
+                         "That result failed the check. The check said:\n"
+                         + str(verdict)})
+    else:
+        ok = False
+
+    receipt = client.meter.receipt()
+    ledger.append("task.end", run=run, name=task.name, passed=bool(ok),
+                  steps=step, verdict=str(verdict)[:300], **receipt)
+    return {
+        "task": task.name,
+        "run": run,
+        "passed": bool(ok),
+        "verdict": verdict,
+        "result": result,
+        "cost": receipt,
+        "steps": step,
+    }

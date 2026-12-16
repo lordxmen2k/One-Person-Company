@@ -1,0 +1,277 @@
+Regulatory Notice 23-16 | FINRA.org
+Skip to main content
+FINRA Utility Menu
+About Us
+Careers
+BrokerCheck
+Data
+Media Center
+For Firms
+For the Public
+FINRA DATA
+FINRA Data provides non-commercial use of data, specifically the ability to save data views and create and manage a Bond Watchlist.
+Login
+For Industry Professionals
+FINPRO GATEWAY
+Registered representatives can fulfill Continuing Education requirements, view their industry CRD record and perform other compliance tasks.
+Login
+For Member Firms
+FINRA GATEWAY
+Firm compliance professionals can access filings and requests, run reports and submit support tickets.
+Login
+For Case Participants
+DR PORTAL
+Arbitration and mediation case participants and FINRA neutrals can view case information and submit documents through this Dispute Resolution Portal.
+Login
+Need Help?
+Check System Status
+Log In to other FINRA systems
+Rules & Guidance
+R&G Section 1
+FINRA Manual
+Updates
+Interpreting the Rules
+Notices
+Guidance
+Frequently Asked Questions
+Key Topics
+Interpretive Questions
+R&G Section 2
+The Rulemaking Process
+Rule Filings
+Rule Filing Status Report
+Requests for Comments
+Regulatory Policy Agenda
+Rulebook Consolidation
+R&G Section 3
+Adjudications & Decisions
+National Adjudicatory Council (NAC)
+Office of Hearing Officers (OHO)
+R&G Section 4
+Enforcement
+Disciplinary Actions Online
+Monthly Disciplinary Actions
+Sanction Guidelines
+Individuals Barred by FINRA
+Registration, Exams & CE
+Registration section 1
+Registration
+Broker Dealers
+Capital Acquisition Brokers
+Funding Portals
+Individuals
+Registration Section 2
+Qualification Exams
+Securities Industry Essentials Exam (SIE)
+Series 7
+Continuing Education (CE)
+View a Regulatory Element Learning Plan
+Registration Section 3
+Registration Systems
+Classic CRD
+Financial Professional Gateway (FinPro)
+Financial Industry Networking Directory (FIND)
+Events & Training
+Events & Training Section 1
+Upcoming Events
+On-Demand Education
+FINRA Crypto and Blockchain Education Program
+FINRA Certified Regulatory and Compliance Professional (CRCP)® Program
+Financial Learning Experience (FLEX)
+Technical & Navigational Webinars
+Filing & Reporting
+Filing & Reporting Section 1
+FINRA Gateway
+Systems Status
+Entitlement Program
+Financial Intelligence Fusion Center (FIFC)
+Market Transparency Reporting Tools
+Regulatory Filing Systems
+Data Transfer Tools
+E-Bill
+Compliance Tools
+Compliance Tools Section 1
+Anti-Money Laundering Template
+Cybersecurity Checklist
+Compliance Calendar
+Weekly Update Email Archive
+Membership Application Program (MAP) Tools
+Report Center
+For Investors
+For Investors Section 1
+Investor Insights
+Tools & Calculators
+Investing
+Investing Basics
+Investment Accounts
+Investment Products
+Investment Strategies
+Working With an Investment Professional
+For Investors Section 2
+Protect Your Money
+Check Registration
+Avoid Fraud
+Watch for Red Flags
+Safeguard Your Identity
+Financial Industry Investor Resources
+For Investors Section 3
+For the Military
+Need Help?
+File a Complaint
+FINRA Securities Helpline for Seniors
+Dispute Resolution Services
+SIPC Protection
+Avenues for Recovery of Losses
+FINRA Utility Menu
+About Us
+Careers
+BrokerCheck
+Data
+Media Center
+For Firms
+For the Public
+FINRA DATA
+FINRA Data provides non-commercial use of data, specifically the ability to save data views and create and manage a Bond Watchlist.
+Login
+For Industry Professionals
+FINPRO GATEWAY
+Registered representatives can fulfill Continuing Education requirements, view their industry CRD record and perform other compliance tasks.
+Login
+For Member Firms
+FINRA GATEWAY
+Firm compliance professionals can access filings and requests, run reports and submit support tickets.
+Login
+For Case Participants
+DR PORTAL
+Arbitration and mediation case participants and FINRA neutrals can view case information and submit documents through this Dispute Resolution Portal.
+Login
+Need Help?
+Check System Status
+Log In to other FINRA systems
+Font Awesome fontawesome.com -->
+Rules & Guidance
+Notices
+EXPLORE THIS SECTION
+FINRA Main Navigation
+FINRA Manual
+Updates
+Interpreting the Rules
+Notices
+Guidance
+Frequently Asked Questions
+Key Topics
+Interpretive Questions
+The Rulemaking Process
+Rule Filings
+Rule Filing Status Report
+Requests for Comments
+Regulatory Policy Agenda
+Rulebook Consolidation
+Retrospective Rule Review
+Enforcement
+Disciplinary Actions Online
+Monthly Disciplinary Actions
+Sanction Guidelines
+Individuals Barred by FINRA
+Adjudication & Decisions
+National Adjudicatory Council (NAC)
+Office of Hearing Officers (OHO)
+Regulatory Notice 23-16
+FINRA Adopts TAF Exemption for Proprietary Trading Firms
+Published Date:
+October 18, 2023
+Effective Date: November 6, 2023
+Notice
+Comments
+Summary
+FINRA has amended its By-Laws to exempt from the Trading Activity Fee (TAF) any transaction by a proprietary trading firm that occurs on an exchange of which the proprietary trading firm is a member.
+The amendment to FINRA’s TAF will take effect on November 6, 2023.
+The amended text of the FINRA By-Laws is set forth in
+Attachment A
+Questions regarding this
+Notice
+should be directed to:
+for payment questions, FINRA Finance, at (240) 386-5910 or by
+email
+; or
+for legal or interpretive questions, Faisal Sheikh, Assistant General Counsel, Office of General Counsel, at (202) 728-8370 or by
+email
+Background and Discussion
+Section 15(b)(8) of the Securities Exchange Act of 1934 (SEA) generally requires that a registered broker-dealer that effects transactions in securities must be a member of a national securities association unless the broker-dealer effects transactions in securities solely on a national securities exchange of which it is a member, unless an exemption is available under SEA Rule 15b9-1.
+On August 23, 2023, the SEC adopted amendments to Rule 15b9-1 that will significantly narrow the exemption from FINRA membership (“Rule 15b9-1 Amendments”).
+Under the Rule 15b9-1 Amendments, a proprietary trading firm will be required to become a FINRA member if the firm effects transactions other than on an exchange of which it is a member, unless: (i) such transactions result solely from orders that are routed by a national securities exchange of which the firm is a member to comply with Rule 611 of Regulation NMS or the Options Order Protection and Locked/Crossed Market Plan; or (ii) are solely for the purpose of executing the stock leg of a stock-option order.
+The Rule 15b9-1 Amendments will be effective on November 6, 2023, and the compliance date will be September 6, 2024.
+Proprietary trading firms that become FINRA members as a result of the Rule 15b9-1 Amendments will become subject to FINRA’s existing rules, as applicable, including the TAF. FINRA has amended the TAF to provide an exemption for transactions by a proprietary trading firm effected on a national securities exchange of which the proprietary trading firm is a member.
+For purposes of the TAF exemption, a “proprietary trading firm” is a member that:
+(i) trades exclusively its own capital;
+(ii) does not have “customers,” which shall include any person, other than a broker or dealer, with whom the member engages, or within the past six months has engaged, in securities activities; and
+(iii) conducts all trading through the firm’s accounts by traders that are owners of, employees of, or contractors to the firm, or employees of an affiliate of the firm.
+Transactions by a proprietary trading firm otherwise than on an exchange of which the firm is a member—whether on another exchange of which the firm is not a member, or off-exchange—will remain subject to the TAF, unless another exemption applies. Both proprietary trading firms newly joining FINRA as a result of the 15b9-1 Amendments and existing member proprietary trading firms that satisfy the conditions described above will be eligible for the TAF exemption.
+The TAF exemption for proprietary trading firms will be effective November 6, 2023.
+Endnotes
+FINRA is currently the only registered national securities association.
+See
+SEA Release No. 98202 (August 23, 2023), 88 FR 61850 (September 7, 2023) (Exemption for Certain Exchange Members; Final Rule).
+See
+Rule 15b9-1 Amendments at 61893.
+See
+Rule 15b9-1 Amendments at 61850.
+See
+SEA Release No. 97798 (June 26, 2023), 88 FR 42404 (June 30, 2023) (Notice of Filing and Immediate Effectiveness of File No. SR-FINRA-2023-009).
+DOWNLOAD AS pdf
+Notice Attachment
+Regulatory Notice 23-16 Attachment A
+Notice Type
+Rule Amendment
+Notice Suggested Routing
+Senior Management
+Operations
+Institutional
+Legal
+Trading
+Compliance
+Notice Key Topics
+Market Making
+Proprietary Trading Firms
+Trading Activity Fee
+Referenced Rules & Notices
+Rule 611 of SEC Regulation NMS
+FINRA By-Laws, Schedule A, Section 1
+SEA Rule 15b9-1
+Section 15(b)(8) of the Exchange Act
+FINRA Utility Menu
+About Us
+Careers
+BrokerCheck
+Data
+Media Center
+For Firms
+FINRA Main Navigation
+Rules & Guidance
+Registration, Exams & CE
+Events & Training
+Filing & Reporting
+Compliance Tools
+For Investors
+General Inquiries
+301-590-6500
+Securities Helpline for Seniors
+844-574-3577 (Mon-Fri 9am-5pm ET)
+File a Regulatory Tip
+To report on abuse or fraud in the industry
+Arbitration & Mediation
+FINRA operates the largest securities dispute resolution forum in the United States
+File an Investor Complaint
+File a complaint about fraud or unfair practices.
+Small Firm Help Line
+833-26-FINRA (Mon-Fri 9am-6pm ET)
+Office of the Ombuds
+Report a concern about FINRA at 888-700-0028
+Footer Legal Links
+Site Map
+Privacy Policy
+Terms of Use
+Translate
+Contact Us
+© 2026 FINRA. All Rights Reserved.
+FINRA is a Registered Trademark of the Financial Industry Regulatory Authority, Inc.

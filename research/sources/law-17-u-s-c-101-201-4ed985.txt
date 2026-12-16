@@ -1,991 +1,307 @@
-U.S.C. Ti le 17 - COPYRIGHTS
-
-
-
-
-17 U.S.C. 
-
-
-
-Uni ed S a es Code, 2023 Edi ion
-
-
-
-Ti le 17 - COPYRIGHTS
-
-
-
+U.S.C. Title 17 - COPYRIGHTS
+17 U.S.C.
+United States Code, 2023 Edition
+Title 17 - COPYRIGHTS
 CHAPTER 1 - SUBJECT MATTER AND SCOPE OF COPYRIGHT
-
-
-
-Sec. 101 - Defini ions
-
-
-
-From he U.S. Governmen Publishing Office, 
+Sec. 101 - Definitions
+From the U.S. Government Publishing Office,
 www.gpo.gov
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-§101. Defini ions
-
-
-
-
-
-
-Excep as o herwise provided in his i le, as used in his i le, he following erms and heir varian forms mean he following:
-
-
-An "anonymous work" is a work on he copies or phonorecords of which no na ural person is iden ified as au hor.
-
-
-An "archi ec ural work" is he design of a building as embodied in any angible medium of expression, including a building, archi ec ural plans, or drawings. The work includes he overall form as well as he arrangemen and composi ion of spaces and elemen s in he design, bu does no include individual s andard fea ures.
-
-
-"Audiovisual works" are works ha consis of a series of rela ed images which are in rinsically in ended o be shown by he use of machines, or devices such as projec ors, viewers, or elec ronic equipmen , oge her wi h accompanying sounds, if any, regardless of he na ure of he ma erial objec s, such as films or apes, in which he works are embodied.
-
-
-The "Berne Conven ion" is he Conven ion for he Pro ec ion of Li erary and Ar is ic Works, signed a Berne, Swi zerland, on Sep ember 9, 1886, and all ac s, pro ocols, and revisions here o.
-
-
-The "bes edi ion" of a work is he edi ion, published in he Uni ed S a es a any ime before he da e of deposi , ha he Library of Congress de ermines o be mos sui able for i s purposes.
-
-
-A person's "children" are ha person's immedia e offspring, whe her legi ima e or no , and any children legally adop ed by ha person.
-
-
-A "collec ive work" is a work, such as a periodical issue, an hology, or encyclopedia, in which a number of con ribu ions, cons i u ing separa e and independen works in hemselves, are assembled in o a collec ive whole.
-
-
-A "compila ion" is a work formed by he collec ion and assembling of preexis ing ma erials or of da a ha are selec ed, coordina ed, or arranged in such a way ha he resul ing work as a whole cons i u es an original work of au horship. The erm "compila ion" includes collec ive works.
-
-
-A "compu er program" is a se of s a emen s or ins ruc ions o be used direc ly or indirec ly in a compu er in order o bring abou a cer ain resul .
-
-
-"Copies" are ma erial objec s, o her han phonorecords, in which a work is fixed by any me hod now known or la er developed, and from which he work can be perceived, reproduced, or o herwise communica ed, ei her direc ly or wi h he aid of a machine or device. The erm "copies" includes he ma erial objec , o her han a phonorecord, in which he work is firs fixed.
-
-
-"Copyrigh owner", wi h respec o any one of he exclusive righ s comprised in a copyrigh , refers o he owner of ha par icular righ .
-
-
-A "Copyrigh Royal y Judge" is a Copyrigh Royal y Judge appoin ed under sec ion 802 of his i le, and includes any individual serving as an in erim Copyrigh Royal y Judge under such sec ion.
-
-
-A work is "crea ed" when i is fixed in a copy or phonorecord for he firs ime; where a work is prepared over a period of ime, he por ion of i ha has been fixed a any par icular ime cons i u es he work as of ha ime, and where he work has been prepared in differen versions, each version cons i u es a separa e work.
-
-
-A "deriva ive work" is a work based upon one or more preexis ing works, such as a ransla ion, musical arrangemen , drama iza ion, fic ionaliza ion, mo ion pic ure version, sound recording, ar reproduc ion, abridgmen , condensa ion, or any o her form in which a work may be recas , ransformed, or adap ed. A work consis ing of edi orial revisions, anno a ions, elabora ions, or o her 
-modifica ions which, as a whole, represen an original work of au horship, is a "deriva ive work".
-
-
-A "device", "machine", or "process" is one now known or la er developed.
-
-
-A "digi al ransmission" is a ransmission in whole or in par in a digi al or o her non-analog forma .
-
-
-To "display" a work means o show a copy of i , ei her direc ly or by means of a film, slide, elevision image, or any o her device or process or, in he case of a mo ion pic ure or o her audiovisual work, o show individual images nonsequen ially.
-
-
-An "es ablishmen " is a s ore, shop, or any similar place of business open o he general public for he primary purpose of selling goods or services in which he majori y of he gross square fee of space ha is nonresiden ial is used for ha purpose, and in which nondrama ic musical works are performed publicly.
-
-
-The erm "financial gain" includes receip , or expec a ion of receip , of any hing of value, including he receip of o her copyrigh ed works.
-
-
-A work is "fixed" in a angible medium of expression when i s embodimen in a copy or phonorecord, by or under he au hori y of he au hor, is sufficien ly permanen or s able o permi i o be perceived, reproduced, or o herwise communica ed for a period of more han ransi ory dura ion. A work consis ing of sounds, images, or bo h, ha are being ransmi ed, is "fixed" for purposes of his i le if a fixa ion of he work is being made simul aneously wi h i s ransmission.
-
-
-A "food service or drinking es ablishmen " is a res auran , inn, bar, avern, or any o her similar place of business in which he public or pa rons assemble for he primary purpose of being served food or drink, in which he majori y of he gross square fee of space ha is nonresiden ial is used for ha purpose, and in which nondrama ic musical works are performed publicly.
-
-
-The "Geneva Phonograms Conven ion" is he Conven ion for he Pro ec ion of Producers of Phonograms Agains Unau horized Duplica ion of Their Phonograms, concluded a Geneva, Swi zerland, on Oc ober 29, 1971.
-
-
-The "gross square fee of space" of an es ablishmen means he en ire in erior space of ha es ablishmen , and any adjoining ou door space used o serve pa rons, whe her on a seasonal basis or o herwise.
-
-
-The erms "including" and "such as" are illus ra ive and no limi a ive.
-
-
-An "in erna ional agreemen " is—
-
-
-(1) he Universal Copyrigh Conven ion;
-
-
-(2) he Geneva Phonograms Conven ion;
-
-
-(3) he Berne Conven ion;
-
-
-(4) he WTO Agreemen ;
-
-
-(5) he WIPO Copyrigh Trea y;
-
-
-(6) he WIPO Performances and Phonograms Trea y; and
-
-
-(7) any o her copyrigh rea y o which he Uni ed S a es is a par y.
-
-
-
-
-A "join work" is a work prepared by wo or more au hors wi h he in en ion ha heir con ribu ions be merged in o inseparable or in erdependen par s of a uni ary whole.
-
-
-"Li erary works" are works, o her han audiovisual works, expressed in words, numbers, or o her verbal or numerical symbols or indicia, regardless of he na ure of he ma erial objec s, such as books, periodicals, manuscrip s, phonorecords, film, apes, disks, or cards, in which hey are embodied.
-
-
-The erm "mo ion pic ure exhibi ion facili y" means a movie hea er, screening room, or o her venue ha is being used primarily for he exhibi ion of a copyrigh ed mo ion pic ure, if such exhibi ion is open o he public or is made o an assembled group of viewers ou side of a normal circle of a family and i s social acquain ances.
-
-
-"Mo ion pic ures" are audiovisual works consis ing of a series of rela ed images which, when shown in succession, impar an impression of mo ion, oge her wi h accompanying sounds, if any.
-
-
-To "perform" a work means o reci e, render, play, dance, or ac i , ei her direc ly or by means of any device or process or, in he case of a mo ion pic ure or o her audiovisual work, o show i s images in any sequence or o make he sounds accompanying i audible.
-
-
-A "performing righ s socie y" is an associa ion, corpora ion, or o her en i y ha licenses he public performance of nondrama ic musical works on behalf of copyrigh owners of such works, such as he American Socie y of Composers, Au hors and Publishers (ASCAP), Broadcas Music, Inc. (BMI), and SESAC, Inc.
-
-
-"Phonorecords" are ma erial objec s in which sounds, o her han hose accompanying a mo ion pic ure or o her audiovisual work, are fixed by any me hod now known or la er developed, and from which he sounds can be perceived, reproduced, or o herwise communica ed, ei her direc ly or wi h he aid of a machine or device. The erm "phonorecords" includes he ma erial objec in which he sounds are firs fixed.
-
-
-"Pic orial, graphic, and sculp ural works" include wo-dimensional and hree-dimensional works of fine, graphic, and applied ar , pho ographs, prin s and ar reproduc ions, maps, globes, char s, diagrams, models, and echnical drawings, including archi ec ural plans. Such works shall include works of ar is ic craf smanship insofar as heir form bu no heir mechanical or u ili arian aspec s are concerned; he design of a useful ar icle, as defined in his sec ion, shall be considered a pic orial, graphic, or sculp ural work only if, and only o he ex en ha , such design incorpora es pic orial, graphic, or sculp ural fea ures ha can be iden ified separa ely from, and are capable of exis ing independen ly of, he u ili arian aspec s of he ar icle.
-
-
-For purposes of sec ion 513, a "proprie or" is an individual, corpora ion, par nership, or o her en i y, as he case may be, ha owns an es ablishmen or a food service or drinking es ablishmen , excep ha no owner or opera or of a radio or elevision s a ion licensed by he Federal Communica ions Commission, cable sys em or sa elli e carrier, cable or sa elli e carrier service or programmer, provider of online services or ne work access or he opera or of facili ies herefor, elecommunica ions 
-company, or any o her such audio or audiovisual service or programmer now known or as may be developed in he fu ure, commercial subscrip ion music service, or owner or opera or of any o her ransmission service, shall under any circums ances be deemed o be a proprie or.
-
-
-A "pseudonymous work" is a work on he copies or phonorecords of which he au hor is iden ified under a fic i ious name.
-
-
-"Publica ion" is he dis ribu ion of copies or phonorecords of a work o he public by sale or o her ransfer of ownership, or by ren al, lease, or lending. The offering o dis ribu e copies or phonorecords o a group of persons for purposes of fur her dis ribu ion, public performance, or public display, cons i u es publica ion. A public performance or display of a work does no of i self cons i u e publica ion.
-
-
+§101. Definitions
+Except as otherwise provided in this title, as used in this title, the following terms and their variant forms mean the following:
+An "anonymous work" is a work on the copies or phonorecords of which no natural person is identified as author.
+An "architectural work" is the design of a building as embodied in any tangible medium of expression, including a building, architectural plans, or drawings. The work includes the overall form as well as the arrangement and composition of spaces and elements in the design, but does not include individual standard features.
+"Audiovisual works" are works that consist of a series of related images which are intrinsically intended to be shown by the use of machines, or devices such as projectors, viewers, or electronic equipment, together with accompanying sounds, if any, regardless of the nature of the material objects, such as films or tapes, in which the works are embodied.
+The "Berne Convention" is the Convention for the Protection of Literary and Artistic Works, signed at Berne, Switzerland, on September 9, 1886, and all acts, protocols, and revisions thereto.
+The "best edition" of a work is the edition, published in the United States at any time before the date of deposit, that the Library of Congress determines to be most suitable for its purposes.
+A person's "children" are that person's immediate offspring, whether legitimate or not, and any children legally adopted by that person.
+A "collective work" is a work, such as a periodical issue, anthology, or encyclopedia, in which a number of contributions, constituting separate and independent works in themselves, are assembled into a collective whole.
+A "compilation" is a work formed by the collection and assembling of preexisting materials or of data that are selected, coordinated, or arranged in such a way that the resulting work as a whole constitutes an original work of authorship. The term "compilation" includes collective works.
+A "computer program" is a set of statements or instructions to be used directly or indirectly in a computer in order to bring about a certain result.
+"Copies" are material objects, other than phonorecords, in which a work is fixed by any method now known or later developed, and from which the work can be perceived, reproduced, or otherwise communicated, either directly or with the aid of a machine or device. The term "copies" includes the material object, other than a phonorecord, in which the work is first fixed.
+"Copyright owner", with respect to any one of the exclusive rights comprised in a copyright, refers to the owner of that particular right.
+A "Copyright Royalty Judge" is a Copyright Royalty Judge appointed under section 802 of this title, and includes any individual serving as an interim Copyright Royalty Judge under such section.
+A work is "created" when it is fixed in a copy or phonorecord for the first time; where a work is prepared over a period of time, the portion of it that has been fixed at any particular time constitutes the work as of that time, and where the work has been prepared in different versions, each version constitutes a separate work.
+A "derivative work" is a work based upon one or more preexisting works, such as a translation, musical arrangement, dramatization, fictionalization, motion picture version, sound recording, art reproduction, abridgment, condensation, or any other form in which a work may be recast, transformed, or adapted. A work consisting of editorial revisions, annotations, elaborations, or other
+modifications which, as a whole, represent an original work of authorship, is a "derivative work".
+A "device", "machine", or "process" is one now known or later developed.
+A "digital transmission" is a transmission in whole or in part in a digital or other non-analog format.
+To "display" a work means to show a copy of it, either directly or by means of a film, slide, television image, or any other device or process or, in the case of a motion picture or other audiovisual work, to show individual images nonsequentially.
+An "establishment" is a store, shop, or any similar place of business open to the general public for the primary purpose of selling goods or services in which the majority of the gross square feet of space that is nonresidential is used for that purpose, and in which nondramatic musical works are performed publicly.
+The term "financial gain" includes receipt, or expectation of receipt, of anything of value, including the receipt of other copyrighted works.
+A work is "fixed" in a tangible medium of expression when its embodiment in a copy or phonorecord, by or under the authority of the author, is sufficiently permanent or stable to permit it to be perceived, reproduced, or otherwise communicated for a period of more than transitory duration. A work consisting of sounds, images, or both, that are being transmitted, is "fixed" for purposes of this title if a fixation of the work is being made simultaneously with its transmission.
+A "food service or drinking establishment" is a restaurant, inn, bar, tavern, or any other similar place of business in which the public or patrons assemble for the primary purpose of being served food or drink, in which the majority of the gross square feet of space that is nonresidential is used for that purpose, and in which nondramatic musical works are performed publicly.
+The "Geneva Phonograms Convention" is the Convention for the Protection of Producers of Phonograms Against Unauthorized Duplication of Their Phonograms, concluded at Geneva, Switzerland, on October 29, 1971.
+The "gross square feet of space" of an establishment means the entire interior space of that establishment, and any adjoining outdoor space used to serve patrons, whether on a seasonal basis or otherwise.
+The terms "including" and "such as" are illustrative and not limitative.
+An "international agreement" is—
+(1) the Universal Copyright Convention;
+(2) the Geneva Phonograms Convention;
+(3) the Berne Convention;
+(4) the WTO Agreement;
+(5) the WIPO Copyright Treaty;
+(6) the WIPO Performances and Phonograms Treaty; and
+(7) any other copyright treaty to which the United States is a party.
+A "joint work" is a work prepared by two or more authors with the intention that their contributions be merged into inseparable or interdependent parts of a unitary whole.
+"Literary works" are works, other than audiovisual works, expressed in words, numbers, or other verbal or numerical symbols or indicia, regardless of the nature of the material objects, such as books, periodicals, manuscripts, phonorecords, film, tapes, disks, or cards, in which they are embodied.
+The term "motion picture exhibition facility" means a movie theater, screening room, or other venue that is being used primarily for the exhibition of a copyrighted motion picture, if such exhibition is open to the public or is made to an assembled group of viewers outside of a normal circle of a family and its social acquaintances.
+"Motion pictures" are audiovisual works consisting of a series of related images which, when shown in succession, impart an impression of motion, together with accompanying sounds, if any.
+To "perform" a work means to recite, render, play, dance, or act it, either directly or by means of any device or process or, in the case of a motion picture or other audiovisual work, to show its images in any sequence or to make the sounds accompanying it audible.
+A "performing rights society" is an association, corporation, or other entity that licenses the public performance of nondramatic musical works on behalf of copyright owners of such works, such as the American Society of Composers, Authors and Publishers (ASCAP), Broadcast Music, Inc. (BMI), and SESAC, Inc.
+"Phonorecords" are material objects in which sounds, other than those accompanying a motion picture or other audiovisual work, are fixed by any method now known or later developed, and from which the sounds can be perceived, reproduced, or otherwise communicated, either directly or with the aid of a machine or device. The term "phonorecords" includes the material object in which the sounds are first fixed.
+"Pictorial, graphic, and sculptural works" include two-dimensional and three-dimensional works of fine, graphic, and applied art, photographs, prints and art reproductions, maps, globes, charts, diagrams, models, and technical drawings, including architectural plans. Such works shall include works of artistic craftsmanship insofar as their form but not their mechanical or utilitarian aspects are concerned; the design of a useful article, as defined in this section, shall be considered a pictorial, graphic, or sculptural work only if, and only to the extent that, such design incorporates pictorial, graphic, or sculptural features that can be identified separately from, and are capable of existing independently of, the utilitarian aspects of the article.
+For purposes of section 513, a "proprietor" is an individual, corporation, partnership, or other entity, as the case may be, that owns an establishment or a food service or drinking establishment, except that no owner or operator of a radio or television station licensed by the Federal Communications Commission, cable system or satellite carrier, cable or satellite carrier service or programmer, provider of online services or network access or the operator of facilities therefor, telecommunications
+company, or any other such audio or audiovisual service or programmer now known or as may be developed in the future, commercial subscription music service, or owner or operator of any other transmission service, shall under any circumstances be deemed to be a proprietor.
+A "pseudonymous work" is a work on the copies or phonorecords of which the author is identified under a fictitious name.
+"Publication" is the distribution of copies or phonorecords of a work to the public by sale or other transfer of ownership, or by rental, lease, or lending. The offering to distribute copies or phonorecords to a group of persons for purposes of further distribution, public performance, or public display, constitutes publication. A public performance or display of a work does not of itself constitute publication.
 To perform or display a work "publicly" means—
-
-
-(1) o perform or display i a a place open o he public or a any place where a subs an ial number of persons ou side of a normal circle of a family and i s social acquain ances is ga hered; or
-
-
-(2) o ransmi or o herwise communica e a performance or display of he work o a place specified by clause (1) or o he public, by means of any device or process, whe her he members of he public capable of receiving he performance or display receive i in he same place or in separa e places and a he same ime or a differen imes.
-
-
-
-
-"Regis ra ion", for purposes of sec ions 205(c)(2), 405, 406, 410(d), 411, 412, and 506(e), means a regis ra ion of a claim in he original or he renewed and ex ended erm of copyrigh .
-
-
-"Sound recordings" are works ha resul from he fixa ion of a series of musical, spoken, or o her sounds, bu no including he sounds accompanying a mo ion pic ure or o her audiovisual work, regardless of he na ure of he ma erial objec s, such as disks, apes, or o her phonorecords, in which hey are embodied.
-
-
-"S a e" includes he Dis ric of Columbia and he Commonweal h of Puer o Rico, and any erri ories o which his i le is made applicable by an Ac of Congress.
-
-
-A " ransfer of copyrigh ownership" is an assignmen , mor gage, exclusive license, or any o her conveyance, aliena ion, or hypo heca ion of a copyrigh or of any of he exclusive righ s comprised in a copyrigh , whe her or no i is limi ed in ime or place of effec , bu no including a nonexclusive license.
-
-
-A " ransmission program" is a body of ma erial ha , as an aggrega e, has been produced for he sole purpose of ransmission o he public in sequence and as a uni .
-
-
-To " ransmi " a performance or display is o communica e i by any device or process whereby images or sounds are received beyond he place from which hey are sen .
-
-
-A " rea y par y" is a coun ry or in ergovernmen al organiza ion o her han he Uni ed S a es ha is a par y o an in erna ional agreemen .
-
-
-The "Uni ed S a es", when used in a geographical sense, comprises he several S a es, he Dis ric of Columbia and he Commonweal h of Puer o Rico, and he organized erri ories under he jurisdic ion of he Uni ed S a es Governmen .
-
-
-For purposes of sec ion 411, a work is a "Uni ed S a es work" only if—
-
-
-(1) in he case of a published work, he work is firs published—
-
-
-(A) in he Uni ed S a es;
-
-
-(B) simul aneously in he Uni ed S a es and ano her rea y par y or par ies, whose law gran s a erm of copyrigh pro ec ion ha is he same as or longer han he erm provided in he Uni ed S a es;
-
-
-(C) simul aneously in he Uni ed S a es and a foreign na ion ha is no a rea y par y; or
-
-
-(D) in a foreign na ion ha is no a rea y par y, and all of he au hors of he work are na ionals, domiciliaries, or habi ual residen s of, or in he case of an audiovisual work legal en i ies wi h headquar ers in, he Uni ed S a es;
-
-
-
-
-(2) in he case of an unpublished work, all he au hors of he work are na ionals, domiciliaries, or habi ual residen s of he Uni ed S a es, or, in he case of an unpublished audiovisual work, all he au hors are legal en i ies wi h headquar ers in he Uni ed S a es; or
-
-
-(3) in he case of a pic orial, graphic, or sculp ural work incorpora ed in a building or s ruc ure, he building or s ruc ure is loca ed in he Uni ed S a es.
-
-
-
-
-A "useful ar icle" is an ar icle having an in rinsic u ili arian func ion ha is no merely o por ray he appearance of he ar icle or o convey informa ion. An ar icle ha is normally a par of a useful ar icle is considered a "useful ar icle".
-
-
-The au hor's "widow" or "widower" is he au hor's surviving spouse under he law of he au hor's domicile a he ime of his or her dea h, whe her or no he spouse has la er remarried.
-
-
-The "WIPO Copyrigh Trea y" is he WIPO Copyrigh Trea y concluded a Geneva, Swi zerland, on December 20, 1996.
-
-
-The "WIPO Performances and Phonograms Trea y" is he WIPO Performances and Phonograms Trea y concluded a Geneva, Swi zerland, on December 20, 1996.
-
-
-A "work of visual ar " is—
-
-
-(1) a pain ing, drawing, prin , or sculp ure, exis ing in a single copy, in a limi ed edi ion of 200 copies or fewer ha are signed and consecu ively numbered by he au hor, or, in he case of a sculp ure, in mul iple cas , carved, or fabrica ed sculp ures of 200 or fewer ha are consecu ively numbered by he au hor and bear he signa ure or o her iden ifying mark of he au hor; or
-
-
-(2) a s ill pho ographic image produced for exhibi ion purposes only, exis ing in a single copy ha is signed by he au hor, or in a limi ed edi ion of 200 copies or fewer ha are signed and consecu ively numbered by he au hor.
-
-
-
-
-
-A work of visual ar does no include—
-
-
-(A)(i) any pos er, map, globe, char , echnical drawing, diagram, model, applied ar , mo ion pic ure or o her audiovisual work, book, magazine, newspaper, periodical, da a base, elec ronic informa ion service, elec ronic publica ion, or similar publica ion;
-
-
-(ii) any merchandising i em or adver ising, promo ional, descrip ive, covering, or packaging ma erial or con ainer;
-
-
-(iii) any por ion or par of any i em described in clause (i) or (ii);
-
-
+(1) to perform or display it at a place open to the public or at any place where a substantial number of persons outside of a normal circle of a family and its social acquaintances is gathered; or
+(2) to transmit or otherwise communicate a performance or display of the work to a place specified by clause (1) or to the public, by means of any device or process, whether the members of the public capable of receiving the performance or display receive it in the same place or in separate places and at the same time or at different times.
+"Registration", for purposes of sections 205(c)(2), 405, 406, 410(d), 411, 412, and 506(e), means a registration of a claim in the original or the renewed and extended term of copyright.
+"Sound recordings" are works that result from the fixation of a series of musical, spoken, or other sounds, but not including the sounds accompanying a motion picture or other audiovisual work, regardless of the nature of the material objects, such as disks, tapes, or other phonorecords, in which they are embodied.
+"State" includes the District of Columbia and the Commonwealth of Puerto Rico, and any territories to which this title is made applicable by an Act of Congress.
+A "transfer of copyright ownership" is an assignment, mortgage, exclusive license, or any other conveyance, alienation, or hypothecation of a copyright or of any of the exclusive rights comprised in a copyright, whether or not it is limited in time or place of effect, but not including a nonexclusive license.
+A "transmission program" is a body of material that, as an aggregate, has been produced for the sole purpose of transmission to the public in sequence and as a unit.
+To "transmit" a performance or display is to communicate it by any device or process whereby images or sounds are received beyond the place from which they are sent.
+A "treaty party" is a country or intergovernmental organization other than the United States that is a party to an international agreement.
+The "United States", when used in a geographical sense, comprises the several States, the District of Columbia and the Commonwealth of Puerto Rico, and the organized territories under the jurisdiction of the United States Government.
+For purposes of section 411, a work is a "United States work" only if—
+(1) in the case of a published work, the work is first published—
+(A) in the United States;
+(B) simultaneously in the United States and another treaty party or parties, whose law grants a term of copyright protection that is the same as or longer than the term provided in the United States;
+(C) simultaneously in the United States and a foreign nation that is not a treaty party; or
+(D) in a foreign nation that is not a treaty party, and all of the authors of the work are nationals, domiciliaries, or habitual residents of, or in the case of an audiovisual work legal entities with headquarters in, the United States;
+(2) in the case of an unpublished work, all the authors of the work are nationals, domiciliaries, or habitual residents of the United States, or, in the case of an unpublished audiovisual work, all the authors are legal entities with headquarters in the United States; or
+(3) in the case of a pictorial, graphic, or sculptural work incorporated in a building or structure, the building or structure is located in the United States.
+A "useful article" is an article having an intrinsic utilitarian function that is not merely to portray the appearance of the article or to convey information. An article that is normally a part of a useful article is considered a "useful article".
+The author's "widow" or "widower" is the author's surviving spouse under the law of the author's domicile at the time of his or her death, whether or not the spouse has later remarried.
+The "WIPO Copyright Treaty" is the WIPO Copyright Treaty concluded at Geneva, Switzerland, on December 20, 1996.
+The "WIPO Performances and Phonograms Treaty" is the WIPO Performances and Phonograms Treaty concluded at Geneva, Switzerland, on December 20, 1996.
+A "work of visual art" is—
+(1) a painting, drawing, print, or sculpture, existing in a single copy, in a limited edition of 200 copies or fewer that are signed and consecutively numbered by the author, or, in the case of a sculpture, in multiple cast, carved, or fabricated sculptures of 200 or fewer that are consecutively numbered by the author and bear the signature or other identifying mark of the author; or
+(2) a still photographic image produced for exhibition purposes only, existing in a single copy that is signed by the author, or in a limited edition of 200 copies or fewer that are signed and consecutively numbered by the author.
+A work of visual art does not include—
+(A)(i) any poster, map, globe, chart, technical drawing, diagram, model, applied art, motion picture or other audiovisual work, book, magazine, newspaper, periodical, data base, electronic information service, electronic publication, or similar publication;
+(ii) any merchandising item or advertising, promotional, descriptive, covering, or packaging material or container;
+(iii) any portion or part of any item described in clause (i) or (ii);
 (B) any work made for hire; or
-
-
-(C) any work no subjec o copyrigh pro ec ion under his i le.
-
-
-
-
-A "work of he Uni ed S a es Governmen " is a work prepared by an officer or employee of he Uni ed S a es Governmen as par of ha person's official du ies.
-
-
+(C) any work not subject to copyright protection under this title.
+A "work of the United States Government" is a work prepared by an officer or employee of the United States Government as part of that person's official duties.
 A "work made for hire" is—
-
-
-(1) a work prepared by an employee wi hin he scope of his or her employmen ; or
-
-
-(2) a work specially ordered or commissioned for use as a con ribu ion o a collec ive work, as a par of a mo ion pic ure or o her audiovisual work, as a ransla ion, as a supplemen ary work, as a compila ion, as an ins ruc ional ex , as a es , as answer ma erial for a es , or as an a las, if he par ies expressly agree in a wri en ins rumen signed by hem ha he work shall be considered a work made for hire. For he purpose of he foregoing sen ence, a "supplemen ary work" is a work prepared for publica ion as a secondary adjunc o a work by ano her au hor for he purpose of in roducing, concluding, illus ra ing, explaining, revising, commen ing upon, or assis ing in he use of he o her work, such as forewords, af erwords, pic orial illus ra ions, maps, char s, ables, edi orial no es, musical arrangemen s, answer ma erial for es s, bibliographies, appendixes, and indexes, and an "ins ruc ional ex " is a li erary, pic orial, or graphic work prepared for publica ion and wi h he purpose of use in sys ema ic ins ruc ional ac ivi ies.
-
-
-
-
-In de ermining whe her any work is eligible o be considered a work made for hire under paragraph (2), nei her he amendmen con ained in sec ion 1011(d) of he In ellec ual Proper y and Communica ions Omnibus Reform Ac of 1999, as enac ed by sec ion 1000(a)(9) of Public Law 106–113, nor he dele ion of he words added by ha amendmen —
-
-
-(A) shall be considered or o herwise given any legal significance, or
-
-
-(B) shall be in erpre ed o indica e congressional approval or disapproval of, or acquiescence in, any judicial de ermina ion,
-
-
-
-
-by he cour s or he Copyrigh Office. Paragraph (2) shall be in erpre ed as if bo h sec ion 2(a)(1) of he Work Made For Hire and Copyrigh Correc ions Ac of 2000 and sec ion 1011(d) of he In ellec ual Proper y and Communica ions Omnibus Reform Ac of 1999, as enac ed by sec ion 1000(a)(9) of Public Law 106–113, were never enac ed, and wi hou regard o any inac ion or awareness by he Congress a any ime of any judicial de ermina ions.
-
-
-The erms "WTO Agreemen " and "WTO member coun ry" have he meanings given hose erms in paragraphs (9) and (10), respec ively, of sec ion 2 of he Uruguay Round Agreemen s Ac .
-
-
-
-
-
-
-(Pub. L. 94–553, i le I, §101, Oc . 19, 1976, 90 S a . 2541; Pub. L. 96–517, §10(a), Dec. 12, 1980, 94 S a . 3028; Pub. L. 100–568, §4(a)(1), Oc . 31, 1988, 102 S a . 2854; Pub. L. 101–650, i le VI, §602, i le VII, §702, Dec. 1, 1990, 104 S a . 5128, 5133; Pub. L. 102–307, i le I, §102(b)(2), June 26, 1992, 106 S a . 266; Pub. L. 102–563, §3(b), Oc . 28, 1992, 106 S a . 4248; Pub. L. 104–39, §5(a), Nov. 1, 1995, 109 S a . 348; Pub. L. 105–80, §12(a)(3), Nov. 13, 1997, 111 S a . 1534; Pub. L. 105–147, §2(a), Dec. 16, 1997, 111 S a . 2678; Pub. L. 105–298, i le II, §205, Oc . 27, 1998, 112 S a . 2833; Pub. L. 105–304, i le I, §102(a), Oc . 28, 1998, 112 S a . 2861; Pub. L. 106–44, §1(g)(1), Aug. 5, 1999, 113 S a . 222; Pub. L. 106–113, div. B, §1000(a)(9) [ i le I, §1011(d)], Nov. 29, 1999, 113 S a . 1536, 1501A–544; Pub. L. 106–379, §2(a), Oc . 27, 2000, 114 S a . 1444; Pub. L. 107–273, div. C, i le III, §13210(5), Nov. 2, 2002, 116 S a . 1909; Pub. L. 108–419, §4, Nov. 30, 2004, 118 S a . 2361; Pub. L. 109–9, i le I, §102(c), Apr. 27, 2005, 119 S a . 220; Pub. L. 111–295, §6(a), Dec. 9, 2010, 124 S a . 3181.)
-
-
-
-
-
-
-
-
-His orical and Revision No es
-
-
-house repor no. 94–1476
-
-
-The significan defini ions in his sec ion will be men ioned or summarized in connec ion wi h he provisions o which hey are mos relevan .
-
-
-
-
-
-
-
-
-
-Edi orial No es
-
-
-
-
-
-
-
-References in Tex 
-
-
-Sec ion 1011(d) of he In ellec ual Proper y and Communica ions Omnibus Reform Ac of 1999, referred o in defini ion of "work made for hire", is sec ion 1000(a)(9) [ i le I, §1011(d)] of Pub. L. 106–113, which amended par. (2) of ha defini ion. See 1999 Amendmen no e below.
-
-
-Sec ion 2(a)(1) of he Work Made For Hire and Copyrigh Correc ions Ac of 2000, referred o in defini ion of "work made for hire", is sec ion 2(a)(1) of Pub. L. 106—379, which amended par. (2) of ha defini ion. See 2000 Amendmen no e below.
-
-
-Sec ion 2 of he Uruguay Round Agreemen s Ac , referred o in defini ions of "WTO Agreemen " and "WTO member coun ry", is classified o sec ion 3501 of Ti le 19, Cus oms Du ies.
-
-
-
-
-
-
-Amendmen s
-
-
-
+(1) a work prepared by an employee within the scope of his or her employment; or
+(2) a work specially ordered or commissioned for use as a contribution to a collective work, as a part of a motion picture or other audiovisual work, as a translation, as a supplementary work, as a compilation, as an instructional text, as a test, as answer material for a test, or as an atlas, if the parties expressly agree in a written instrument signed by them that the work shall be considered a work made for hire. For the purpose of the foregoing sentence, a "supplementary work" is a work prepared for publication as a secondary adjunct to a work by another author for the purpose of introducing, concluding, illustrating, explaining, revising, commenting upon, or assisting in the use of the other work, such as forewords, afterwords, pictorial illustrations, maps, charts, tables, editorial notes, musical arrangements, answer material for tests, bibliographies, appendixes, and indexes, and an "instructional text" is a literary, pictorial, or graphic work prepared for publication and with the purpose of use in systematic instructional activities.
+In determining whether any work is eligible to be considered a work made for hire under paragraph (2), neither the amendment contained in section 1011(d) of the Intellectual Property and Communications Omnibus Reform Act of 1999, as enacted by section 1000(a)(9) of Public Law 106–113, nor the deletion of the words added by that amendment—
+(A) shall be considered or otherwise given any legal significance, or
+(B) shall be interpreted to indicate congressional approval or disapproval of, or acquiescence in, any judicial determination,
+by the courts or the Copyright Office. Paragraph (2) shall be interpreted as if both section 2(a)(1) of the Work Made For Hire and Copyright Corrections Act of 2000 and section 1011(d) of the Intellectual Property and Communications Omnibus Reform Act of 1999, as enacted by section 1000(a)(9) of Public Law 106–113, were never enacted, and without regard to any inaction or awareness by the Congress at any time of any judicial determinations.
+The terms "WTO Agreement" and "WTO member country" have the meanings given those terms in paragraphs (9) and (10), respectively, of section 2 of the Uruguay Round Agreements Act.
+(Pub. L. 94–553, title I, §101, Oct. 19, 1976, 90 Stat. 2541; Pub. L. 96–517, §10(a), Dec. 12, 1980, 94 Stat. 3028; Pub. L. 100–568, §4(a)(1), Oct. 31, 1988, 102 Stat. 2854; Pub. L. 101–650, title VI, §602, title VII, §702, Dec. 1, 1990, 104 Stat. 5128, 5133; Pub. L. 102–307, title I, §102(b)(2), June 26, 1992, 106 Stat. 266; Pub. L. 102–563, §3(b), Oct. 28, 1992, 106 Stat. 4248; Pub. L. 104–39, §5(a), Nov. 1, 1995, 109 Stat. 348; Pub. L. 105–80, §12(a)(3), Nov. 13, 1997, 111 Stat. 1534; Pub. L. 105–147, §2(a), Dec. 16, 1997, 111 Stat. 2678; Pub. L. 105–298, title II, §205, Oct. 27, 1998, 112 Stat. 2833; Pub. L. 105–304, title I, §102(a), Oct. 28, 1998, 112 Stat. 2861; Pub. L. 106–44, §1(g)(1), Aug. 5, 1999, 113 Stat. 222; Pub. L. 106–113, div. B, §1000(a)(9) [title I, §1011(d)], Nov. 29, 1999, 113 Stat. 1536, 1501A–544; Pub. L. 106–379, §2(a), Oct. 27, 2000, 114 Stat. 1444; Pub. L. 107–273, div. C, title III, §13210(5), Nov. 2, 2002, 116 Stat. 1909; Pub. L. 108–419, §4, Nov. 30, 2004, 118 Stat. 2361; Pub. L. 109–9, title I, §102(c), Apr. 27, 2005, 119 Stat. 220; Pub. L. 111–295, §6(a), Dec. 9, 2010, 124 Stat. 3181.)
+Historical and Revision Notes
+house report no. 94–1476
+The significant definitions in this section will be mentioned or summarized in connection with the provisions to which they are most relevant.
+Editorial Notes
+References in Text
+Section 1011(d) of the Intellectual Property and Communications Omnibus Reform Act of 1999, referred to in definition of "work made for hire", is section 1000(a)(9) [title I, §1011(d)] of Pub. L. 106–113, which amended par. (2) of that definition. See 1999 Amendment note below.
+Section 2(a)(1) of the Work Made For Hire and Copyright Corrections Act of 2000, referred to in definition of "work made for hire", is section 2(a)(1) of Pub. L. 106—379, which amended par. (2) of that definition. See 2000 Amendment note below.
+Section 2 of the Uruguay Round Agreements Act, referred to in definitions of "WTO Agreement" and "WTO member country", is classified to section 3501 of Title 19, Customs Duties.
+Amendments
 2010
-—Pub. L. 111–295, §6(a)(3), ransferred he defini ion of "food service or drinking es ablishmen " o appear af er he defini ion of "fixed".
-
-
-Pub. L. 111–295, §6(a)(2), ransferred he defini ion of "mo ion pic ure exhibi ion facili y" o appear af er he defini ion of "Li erary works".
-
-
-Pub. L. 111–295, §6(a)(1), which direc ed ransfer of he defini ion of "Copyrigh Royal y Judges" o appear af er he defini ion of "Copyrigh owner", was execu ed by so ransferring he defini ion of "Copyrigh Royal y Judge", o reflec he probable in en of Congress.
-
-
-
+—Pub. L. 111–295, §6(a)(3), transferred the definition of "food service or drinking establishment" to appear after the definition of "fixed".
+Pub. L. 111–295, §6(a)(2), transferred the definition of "motion picture exhibition facility" to appear after the definition of "Literary works".
+Pub. L. 111–295, §6(a)(1), which directed transfer of the definition of "Copyright Royalty Judges" to appear after the definition of "Copyright owner", was executed by so transferring the definition of "Copyright Royalty Judge", to reflect the probable intent of Congress.
 2005
-—Pub. L. 109–9 inser ed defini ion of "mo ion pic ure exhibi ion facili y" af er defini ion of "Mo ion pic ures".
-
-
-
+—Pub. L. 109–9 inserted definition of "motion picture exhibition facility" after definition of "Motion pictures".
 2004
-—Pub. L. 108–419 inser ed defini ion of "Copyrigh Royal y Judge" af er defini ion of "Copies".
-
-
-
+—Pub. L. 108–419 inserted definition of "Copyright Royalty Judge" after definition of "Copies".
 2002
-—Pub. L. 107–273, §13210(5)(B), ransferred defini ion of "Regis ra ion" o appear af er defini ion of "publicly".
-
-
-Pub. L. 107–273, §13210(5)(A), ransferred defini ion of "compu er program" o appear af er defini ion of "compila ion".
-
-
-
-
+—Pub. L. 107–273, §13210(5)(B), transferred definition of "Registration" to appear after definition of "publicly".
+Pub. L. 107–273, §13210(5)(A), transferred definition of "computer program" to appear after definition of "compilation".
 2000
-—Pub. L. 106–379, §2(a)(2), in defini ion of "work made for hire", inser ed af er par. (2) provisions rela ing o considera ions and in erpre a ions o be used in de ermining whe her any work is eligible o be considered a work made for hire under par. (2).
-
-
-Pub. L. 106–379, §2(a)(1), in defini ion of "work made for hire", s ruck ou "as a sound recording," af er "mo ion pic ure or o her audiovisual work," in par. (2).
-
-
-
+—Pub. L. 106–379, §2(a)(2), in definition of "work made for hire", inserted after par. (2) provisions relating to considerations and interpretations to be used in determining whether any work is eligible to be considered a work made for hire under par. (2).
+Pub. L. 106–379, §2(a)(1), in definition of "work made for hire", struck out "as a sound recording," after "motion picture or other audiovisual work," in par. (2).
 1999
-—Pub. L. 106–113, which direc ed he inser ion of "as a sound recording," af er "audiovisual work" in par. (2) of defini ion rela ing o work made for hire, was execu ed by making he inser ion af er "audiovisual work," o reflec he probable in en of Congress.
-
-
-Pub. L. 106–44, §1(g)(1)(B), in defini ion of "proprie or", subs i u ed "For purposes of sec ion 513, a 'proprie or' " for "A 'proprie or' ".
-
-
-Pub. L. 106–44, §1(g)(1)(A), ransferred defini ion of "Uni ed S a es work" o appear af er defini ion of "Uni ed S a es".
-
-
-
+—Pub. L. 106–113, which directed the insertion of "as a sound recording," after "audiovisual work" in par. (2) of definition relating to work made for hire, was executed by making the insertion after "audiovisual work," to reflect the probable intent of Congress.
+Pub. L. 106–44, §1(g)(1)(B), in definition of "proprietor", substituted "For purposes of section 513, a 'proprietor' " for "A 'proprietor' ".
+Pub. L. 106–44, §1(g)(1)(A), transferred definition of "United States work" to appear after definition of "United States".
 1998
-—Pub. L. 105–304, §102(a)(1), s ruck ou defini ion of "Berne Conven ion work".
-
-
-Pub. L. 105–304, §102(a)(2), in defini ion of "coun ry of origin", subs i u ed "For purposes of sec ion 411, a work is a 'Uni ed S a es work' only if" for "The 'coun ry of origin' of a Berne Conven ion work, for purposes of sec ion 411, is he Uni ed S a es if" in in roduc ory provisions, subs i u ed " rea y par y or par ies" for "na ion or na ions adhering o he Berne Conven ion" in par. (1)(B) and "is no a rea y par y" for "does no adhere o he Berne Conven ion" in par. (1)(C), (D), and s ruck ou a end "For he purposes of sec ion 411, he 'coun ry of origin' of any o her Berne Conven ion work is no he Uni ed S a es."
-
-
-Pub. L. 105–298, §205(1), inser ed defini ions of "es ablishmen " and "food service or drinking es ablishmen ".
-
-
-Pub. L. 105–304, §102(a)(3), inser ed defini ion of "Geneva Phonograms Conven ion".
-
-
-Pub. L. 105–298, §205(2), inser ed defini ion of "gross square fee of space".
-
-
-Pub. L. 105–304, §102(a)(4), inser ed defini ion of "in erna ional agreemen ".
-
-
-Pub. L. 105–298, §205(3), (4), inser ed defini ions of "performing righ s socie y" and "proprie or".
-
-
-Pub. L. 105–304, §102(a)(5), inser ed defini ion of erm " rea y par y".
-
-
-Pub. L. 105–304, §102(a)(6), inser ed defini ion of erm "WIPO Copyrigh Trea y".
-
-
-Pub. L. 105–304, §102(a)(7), inser ed defini ion of erm "WIPO Performances and Phonograms Trea y".
-
-
-Pub. L. 105–304, §102(a)(8), inser ed defini ions of erms "WTO Agreemen " and "WTO member coun ry".
-
-
-
+—Pub. L. 105–304, §102(a)(1), struck out definition of "Berne Convention work".
+Pub. L. 105–304, §102(a)(2), in definition of "country of origin", substituted "For purposes of section 411, a work is a 'United States work' only if" for "The 'country of origin' of a Berne Convention work, for purposes of section 411, is the United States if" in introductory provisions, substituted "treaty party or parties" for "nation or nations adhering to the Berne Convention" in par. (1)(B) and "is not a treaty party" for "does not adhere to the Berne Convention" in par. (1)(C), (D), and struck out at end "For the purposes of section 411, the 'country of origin' of any other Berne Convention work is not the United States."
+Pub. L. 105–298, §205(1), inserted definitions of "establishment" and "food service or drinking establishment".
+Pub. L. 105–304, §102(a)(3), inserted definition of "Geneva Phonograms Convention".
+Pub. L. 105–298, §205(2), inserted definition of "gross square feet of space".
+Pub. L. 105–304, §102(a)(4), inserted definition of "international agreement".
+Pub. L. 105–298, §205(3), (4), inserted definitions of "performing rights society" and "proprietor".
+Pub. L. 105–304, §102(a)(5), inserted definition of term "treaty party".
+Pub. L. 105–304, §102(a)(6), inserted definition of term "WIPO Copyright Treaty".
+Pub. L. 105–304, §102(a)(7), inserted definition of term "WIPO Performances and Phonograms Treaty".
+Pub. L. 105–304, §102(a)(8), inserted definitions of terms "WTO Agreement" and "WTO member country".
 1997
-—Pub. L. 105–147 inser ed defini ion of "financial gain".
-
-
-Pub. L. 105–80, in defini ion of o perform or o display a work "publicly", subs i u ed "process" for "processs" in par. (2).
-
-
-
+—Pub. L. 105–147 inserted definition of "financial gain".
+Pub. L. 105–80, in definition of to perform or to display a work "publicly", substituted "process" for "processs" in par. (2).
 1995
-—Pub. L. 104–39 inser ed defini ion of "digi al ransmission".
-
-
-
+—Pub. L. 104–39 inserted definition of "digital transmission".
 1992
-—Pub. L. 102–563 subs i u ed "Excep as o herwise provided in his i le, as used" for "As used" in in roduc ory provisions.
-
-
-Pub. L. 102–307 inser ed defini ion of "regis ra ion".
-
-
-
+—Pub. L. 102–563 substituted "Except as otherwise provided in this title, as used" for "As used" in introductory provisions.
+Pub. L. 102–307 inserted definition of "registration".
 1990
-—Pub. L. 101–650, §702(a), inser ed defini ion of "archi ec ural work".
-
-
-Pub. L. 101–650, §702(b), in defini ion of "Berne Conven ion work" added par. (5).
-
-
-Pub. L. 101–650, §602, inser ed defini ion of "work of visual ar ".
-
-
-
+—Pub. L. 101–650, §702(a), inserted definition of "architectural work".
+Pub. L. 101–650, §702(b), in definition of "Berne Convention work" added par. (5).
+Pub. L. 101–650, §602, inserted definition of "work of visual art".
 1988
-—Pub. L. 100–568, §4(a)(1)(B), inser ed defini ions of "The Berne Conven ion" and "Berne Conven ion work".
-
-
-Pub. L. 100–568, §4(a)(1)(C), inser ed defini ion of "coun ry of origin".
-
-
-Pub. L. 100–568, §4(a)(1)(A), in defini ion of "Pic orial, graphic, and sculp ural works" subs i u ed "diagrams, models, and echnical drawings, including archi ec ural plans" for " echnical drawings, diagrams, and models".
-
-
-
+—Pub. L. 100–568, §4(a)(1)(B), inserted definitions of "The Berne Convention" and "Berne Convention work".
+Pub. L. 100–568, §4(a)(1)(C), inserted definition of "country of origin".
+Pub. L. 100–568, §4(a)(1)(A), in definition of "Pictorial, graphic, and sculptural works" substituted "diagrams, models, and technical drawings, including architectural plans" for "technical drawings, diagrams, and models".
 1980
-—Pub. L. 96–517 inser ed defini ion of "compu er program".
-
-
-
-
-
-
-
-
-
-S a u ory No es and Rela ed Subsidiaries
-
-
-
-
-
-
-
-Effec ive Da e of 2004 Amendmen 
-
-
-Amendmen by Pub. L. 108–419 effec ive 6 mon hs af er Nov. 30, 2004, subjec o ransi ion provisions, see sec ion 6 of Pub. L. 108–419, se ou as an Effec ive Da e; Transi ion Provisions no e under sec ion 801 of his i le.
-
-
-Effec ive Da e of 2000 Amendmen 
-
-
-Pub. L. 106–379, §2(b)(1), Oc . 27, 2000, 114 S a . 1444, provided ha : "The amendmen s made by his sec ion [amending his sec ion] shall be effec ive as of November 29, 1999."
-
-
-Effec ive Da e of 1999 Amendmen 
-
-
-Pub. L. 106–113, div. B, §1000(a)(9) [ i le I, §1012], Nov. 29, 1999, 113 S a . 1536, 1501A–544, provided ha : "Sec ions 1001, 1003, 1005, 1007, 1008, 1009, 1010, and 1011 [enac ing sec ions 338 and 339 of Ti le 47, Telecommunica ions, amending his sec ion, sec ions 111, 119, 501, and 510 of his i le, and sec ion 325 of Ti le 47, enac ing provisions se ou as a no e under his sec ion and sec ion 325 of Ti le 47, and amending provisions se ou as a no e under sec ion 119 of his i le] (and he amendmen s made by such sec ions) shall ake effec on he da e of he enac men of his Ac [Nov. 29, 1999]. The amendmen s made by sec ions 1002, 1004, and 1006 [enac ing sec ion 122 of his i le and amending sec ions 119 and 501 of his i le] shall be effec ive as of July 1, 1999."
-
-
-Effec ive Da e of 1998 Amendmen 
-
-
-Pub. L. 105–304, i le I, §105, Oc . 28, 1998, 112 S a . 2877, provided ha :
-
-
-"(a) 
+—Pub. L. 96–517 inserted definition of "computer program".
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment
+Amendment by Pub. L. 108–419 effective 6 months after Nov. 30, 2004, subject to transition provisions, see section 6 of Pub. L. 108–419, set out as an Effective Date; Transition Provisions note under section 801 of this title.
+Effective Date of 2000 Amendment
+Pub. L. 106–379, §2(b)(1), Oct. 27, 2000, 114 Stat. 1444, provided that: "The amendments made by this section [amending this section] shall be effective as of November 29, 1999."
+Effective Date of 1999 Amendment
+Pub. L. 106–113, div. B, §1000(a)(9) [title I, §1012], Nov. 29, 1999, 113 Stat. 1536, 1501A–544, provided that: "Sections 1001, 1003, 1005, 1007, 1008, 1009, 1010, and 1011 [enacting sections 338 and 339 of Title 47, Telecommunications, amending this section, sections 111, 119, 501, and 510 of this title, and section 325 of Title 47, enacting provisions set out as a note under this section and section 325 of Title 47, and amending provisions set out as a note under section 119 of this title] (and the amendments made by such sections) shall take effect on the date of the enactment of this Act [Nov. 29, 1999]. The amendments made by sections 1002, 1004, and 1006 [enacting section 122 of this title and amending sections 119 and 501 of this title] shall be effective as of July 1, 1999."
+Effective Date of 1998 Amendment
+Pub. L. 105–304, title I, §105, Oct. 28, 1998, 112 Stat. 2877, provided that:
+"(a)
 In General
-.—Excep as o herwise provided in his i le [see sec ion 101 of Pub. L. 105–304, se ou as a Shor Ti le of 1998 Amendmen no e below], his i le and he amendmen s made by his i le shall ake effec on he da e of he enac men of his Ac [Oc . 28, 1998].
-
-
-"(b) 
-Amendmen s Rela ing o Cer ain In erna ional Agreemen s
-.—(1) The following shall ake effec upon he en ry in o force of he WIPO Copyrigh Trea y wi h respec o he Uni ed S a es [Mar. 6, 2002]:
-
-
-"(A) Paragraph (5) of he defini ion of 'in erna ional agreemen ' con ained in sec ion 101 of i le 17, Uni ed S a es Code, as amended by sec ion 102(a)(4) of his Ac .
-
-
-"(B) The amendmen made by sec ion 102(a)(6) of his Ac [amending his sec ion].
-
-
-"(C) Subparagraph (C) of sec ion 104A(h)(1) of i le 17, Uni ed S a es Code, as amended by sec ion 102(c)(1) of his Ac .
-
-
-"(D) Subparagraph (C) of sec ion 104A(h)(3) of i le 17, Uni ed S a es Code, as amended by sec ion 102(c)(2) of his Ac .
-
-
-"(2) The following shall ake effec upon he en ry in o force of he WIPO Performances and Phonograms Trea y wi h respec o he Uni ed S a es [May 20, 2002]:
-
-
-"(A) Paragraph (6) of he defini ion of 'in erna ional agreemen ' con ained in sec ion 101 of i le 17, Uni ed S a es Code, as amended by sec ion 102(a)(4) of his Ac .
-
-
-"(B) The amendmen made by sec ion 102(a)(7) of his Ac [amending his sec ion].
-
-
-"(C) The amendmen made by sec ion 102(b)(2) of his Ac [amending sec ion 104 of his i le].
-
-
-"(D) Subparagraph (D) of sec ion 104A(h)(1) of i le 17, Uni ed S a es Code, as amended by sec ion 102(c)(1) of his Ac .
-
-
-"(E) Subparagraph (D) of sec ion 104A(h)(3) of i le 17, Uni ed S a es Code, as amended by sec ion 102(c)(2) of his Ac .
-
-
-"(F) The amendmen s made by sec ion 102(c)(3) of his Ac [amending sec ion 104A of his i le]."
-
-
-
-Pub. L. 105–298, i le II, §207, Oc . 27, 1998, 112 S a . 2834, provided ha : "This i le [enac ing sec ion 512 of his i le, amending his sec ion and sec ions 110 and 504 of his i le, and enac ing provisions se ou as no es under his sec ion] and he amendmen s made by his i le shall ake effec 90 days af er he da e of he enac men of his Ac [Oc . 27, 1998]."
-
-
-Effec ive Da e of 1995 Amendmen 
-
-
-Pub. L. 104–39, §6, Nov. 1, 1995, 109 S a . 349, provided ha : "This Ac [see Shor Ti le of 1995 Amendmen no e below] and he amendmen s made by his Ac shall ake effec 3 mon hs af er he da e of enac men of his Ac [Nov. 1, 1995], excep ha he provisions of sec ions 114(e) and 114(f) of i le 17, Uni ed S a es Code (as added by sec ion 3 of his Ac ) shall ake effec immedia ely upon he da e of enac men of his Ac ."
-
-
-Effec ive Da e of 1992 Amendmen 
-
-
-Pub. L. 102–307, i le I, §102(g), June 26, 1992, 106 S a . 266, as amended by Pub. L. 105–298, i le I, §102(d)(2)(B), Oc . 27, 1998, 112 S a . 2828, provided ha :
-
-
-"(1) Subjec o paragraphs (2) and (3), his sec ion [amending his sec ion and sec ions 304, 408, 409, and 708 of his i le and enac ing provisions se ou as a no e under sec ion 304 of his i le] and he amendmen s made by his sec ion shall ake effec on he da e of he enac men of his Ac [June 26, 1992].
-
-
-"(2) The amendmen s made by his sec ion shall apply only o hose copyrigh s secured be ween January 1, 1964, and December 31, 1977. Copyrigh s secured before January 1, 1964, shall be governed by he provisions of sec ion 304(a) of i le 17, Uni ed S a es Code, as in effec on he day before he effec ive da e of his sec ion [June 26, 1992], excep each reference o for y-seven years in such provisions shall be deemed o be 67 years.
-
-
-"(3) This sec ion and he amendmen s made by his sec ion shall no affec any cour proceedings pending on he effec ive da e of his sec ion."
-
-
-Effec ive Da e of 1990 Amendmen 
-
-
-Amendmen by sec ion 602 of Pub. L. 101–650 effec ive 6 mon hs af er Dec. 1, 1990, see sec ion 610 of Pub. L. 101–650, se ou as an Effec ive Da e no e under sec ion 106A of his i le.
-
-
-Pub. L. 101–650, i le VII, §706, Dec. 1, 1990, 104 S a . 5134, provided ha : "The amendmen s made by his i le [enac ing sec ion 120 of his i le and amending his sec ion and sec ions 102, 106, and 301 of his i le], apply o—
-
-
-"(1) any archi ec ural work crea ed on or af er he da e of he enac men of his Ac [Dec. 1, 1990]; and
-
-
-"(2) any archi ec ural work ha , on he da e of he enac men of his Ac , is uncons ruc ed and embodied in unpublished plans or drawings, excep ha pro ec ion for such archi ec ural work under i le 17, Uni ed S a es Code, by vir ue of he amendmen s made by his i le, shall ermina e on December 31, 2002, unless he work is cons ruc ed by ha da e."
-
-
-Effec ive Da e of 1988 Amendmen 
-
-
-Pub. L. 100–568, §13, Oc . 31, 1988, 102 S a . 2861, provided ha :
-
-
-"(a) 
-Effec ive Da e
-.—This Ac and he amendmen s made by his Ac [enac ing sec ion 116A of his i le, amending his sec ion and sec ions 104, 116, 205, 301, 401 o 408, 411, 501, 504, 801, and 804 of his i le, and enac ing provisions se ou as no es under his sec ion] ake effec on he da e on which he Berne Conven ion (as defined in sec ion 101 of i le 17, Uni ed S a es Code) en ers in o force wi h respec o he Uni ed S a es [Mar. 1, 1989]. [The Berne Conven ion en ered in o force wi h respec o he Uni ed S a es on Mar. 1, 1989.]
-
-
-"(b) 
-Effec on Pending Cases
-.—Any cause of ac ion arising under i le 17, Uni ed S a es Code, before he effec ive da e of his Ac shall be governed by he provisions of such i le as in effec when he cause of ac ion arose."
-
-
-
-
-
-
-Shor Ti le of 2022 Amendmen 
-
-
-Pub. L. 117–201, §1, Oc . 17, 2022, 136 S a . 2222, provided ha : "This Ac [amending sec ion 708 of his i le] may be ci ed as he 'Ar is ic Recogni ion for Talen ed S uden s Ac ' or he 'ARTS Ac '."
-
-
-Shor Ti le of 2020 Amendmen 
-
-
-Pub. L. 116–260, div. Q, i le II, §212(a), Dec. 27, 2020, 134 S a . 2176, provided ha : "This sec ion [enac ing chap er 15 of his i le and enac ing provisions se ou as no es under sec ions 1501 and 1502 of his i le] may be ci ed as he 'Copyrigh Al erna ive in Small-Claims Enforcemen Ac of 2020' or he 'CASE Ac of 2020'."
-
-
-Shor Ti le of 2019 Amendmen 
-
-
-Pub. L. 116–94, div. P, i le XI, §1101, Dec. 20, 2019, 133 S a . 3201, provided ha : "This i le [amending sec ions 119 and 501 of his i le and enac ing provisions se ou as a no e under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Television Communi y Pro ec ion and Promo ion Ac of 2019'."
-
-
-Shor Ti le of 2018 Amendmen 
-
-
-Pub. L. 115–264, §1(a), Oc . 11, 2018, 132 S a . 3676, provided ha : "This Ac [enac ing chap er 14 of his i le, amending sec ions 114, 115, 301, 801, 803, and 804 of his i le, sec ion 58c of Ti le 19, Cus oms Du ies, and sec ion 137 of Ti le 28, Judiciary and Judicial Procedure, and enac ing provisions se ou as no es under his sec ion and sec ions 106, 114, and 115 of his i le] may be ci ed as he 'Orrin G. Ha ch–Bob Goodla e Music Moderniza ion Ac '."
-
-
-Pub. L. 115–264, i le I, §101, Oc . 11, 2018, 132 S a . 3676, provided ha : "This i le [amending sec ions 114, 115, 801, 803, and 804 of his i le and sec ion 137 of Ti le 28, Judiciary and Judicial Procedure, and enac ing provisions se ou as no es under sec ions 106, 114, and 115 of his i le] may be ci ed as he 'Musical Works Moderniza ion Ac '."
-
-
-Pub. L. 115–264, i le II, §201, Oc . 11, 2018, 132 S a . 3728, provided ha : "This i le [enac ing chap er 14 of his i le and amending sec ion 301 of his i le] may be ci ed as he 'Classics Pro ec ion and Access Ac '."
-
-
-Pub. L. 115–264, i le III, §301, Oc . 11, 2018, 132 S a . 3737, provided ha : "This i le [amending sec ion 114 of his i le and enac ing provisions se ou as a no e under sec ion 114 of his i le] may be ci ed as he 'Alloca ion for Music Producers Ac ' or he 'AMP Ac '."
-
-
-Pub. L. 115–261, §1, Oc . 9, 2018, 132 S a . 3667, provided ha : "This Ac [enac ing sec ion 121A of his i le and amending sec ion 121 of his i le] may be ci ed as he 'Marrakesh Trea y Implemen a ion Ac '."
-
-
-Shor Ti le of 2010 Amendmen 
-
-
-Pub. L. 111–295, §1, Dec. 9, 2010, 124 S a . 3180, provided ha : "This Ac [amending his sec ion and sec ions 114, 115, 119, 205, 303, 409, 503, 504, 512, 602, 704, 803, 1203, and 1204 of his i le and sec ion 2318 of Ti le 18, Crimes and Criminal Procedure, and repealing sec ion 601 of his i le] may be ci ed as he 'Copyrigh Cleanup, Clarifica ion, and Correc ions Ac of 2010'."
-
-
-Pub. L. 111–175, §1(a), May 27, 2010, 124 S a . 1218, provided ha : "This Ac [enac ing sec ion 342 of Ti le 47, Telecommunica ions, amending sec ions 111, 119, 122, 708, and 804 of his i le and sec ions 325, 335, and 338 o 340 of Ti le 47, enac ing provisions se ou as no es under sec ions 111 and 119 of his i le and sec ions 325, 338, and 340 of Ti le 47, and repealing provisions se ou as a no e under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Television Ex ension and Localism Ac of 2010'."
-
-
-Pub. L. 111–151, §1, Mar. 26, 2010, 124 S a . 1027, provided ha : "This Ac [amending sec ion 119 of his i le and sec ion 325 of Ti le 47, Telecommunica ions, and amending provisions se ou as a no e under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Televison [sic] Ex ension Ac of 2010'."
-
-
-Shor Ti le of 2009 Amendmen 
-
-
-Pub. L. 111–36, §1, June 30, 2009, 123 S a . 1926, provided ha : "This Ac [amending sec ion 114 of his 
- i le] may be ci ed as he 'Webcas er Se lemen Ac of 2009'."
-
-
-Shor Ti le of 2008 Amendmen 
-
-
-Pub. L. 110–435, §1, Oc . 16, 2008, 122 S a . 4974, provided ha : "This Ac [amending sec ion 114 of his i le] may be ci ed as he 'Webcas er Se lemen Ac of 2008'."
-
-
-Pub. L. 110–434, §1(a), Oc . 16, 2008, 122 S a . 4972, provided ha : "This Ac [amending sec ion 1301 of his i le] may be ci ed as he 'Vessel Hull Design Pro ec ion Amendmen s of 2008'."
-
-
-Shor Ti le of 2006 Amendmen 
-
-
-Pub. L. 109–303, §1, Oc . 6, 2006, 120 S a . 1478, provided ha : "This Ac [amending sec ions 111, 114, 115, 118, 119, 801 o 804, and 1007 of his i le, enac ing provisions se ou as no es under sec ions 111 and 119 of his i le, and amending provisions se ou as a no e under sec ion 801 of his i le] may be ci ed as he 'Copyrigh Royal y Judges Program Technical Correc ions Ac '."
-
-
-Shor Ti le of 2005 Amendmen 
-
-
-Pub. L. 109–9, §1, Apr. 27, 2005, 119 S a . 218, provided ha : "This Ac [enac ing sec ion 2319B of Ti le 18, Crimes and Criminal Procedure, amending his sec ion and sec ions 108, 110, 408, 411, 412, and 506 of his i le, sec ions 179m, 179n, 179p, 179q, and 179w of Ti le 2, The Congress, sec ion 1114 of Ti le 15, Commerce and Trade, sec ion 2319 of Ti le 18, and sec ions 151703, 151705, 151706, and 151711 of Ti le 36, Pa rio ic and Na ional Observances, Ceremonies, and Organiza ions, enac ing provisions se ou as no es under his sec ion, sec ion 179l of Ti le 2, and sec ion 101 of Ti le 36, and provisions lis ed in a able rela ing o sen encing guidelines se ou as a no e under sec ion 994 of Ti le 28, Judiciary and Judicial Procedure] may be ci ed as he 'Family En er ainmen and Copyrigh Ac of 2005'."
-
-
-Pub. L. 109–9, i le I, §101, Apr. 27, 2005, 119 S a . 218, provided ha : "This i le [enac ing sec ion 2319B of Ti le 18, Crimes and Criminal Procedure, amending his sec ion, sec ions 408, 411, 412, and 506 of his i le, and sec ion 2319 of Ti le 18, and enac ing provisions lis ed in a able rela ing o sen encing guidelines se ou as a no e under sec ion 994 of Ti le 28, Judiciary and Judicial Procedure] may be ci ed as he 'Ar is s' Righ s and Thef Preven ion Ac of 2005' or he 'ART Ac '."
-
-
-Pub. L. 109–9, i le II, §201, Apr. 27, 2005, 119 S a . 223, provided ha : "This i le [amending sec ion 110 of his i le and sec ion 1114 of Ti le 15, Commerce and Trade] may be ci ed as he 'Family Movie Ac of 2005'."
-
-
-Pub. L. 109–9, i le IV, §401, Apr. 27, 2005, 119 S a . 226, provided ha : "This i le [amending sec ion 108 of his i le] may be ci ed as he 'Preserva ion of Orphan Works Ac '."
-
-
-Shor Ti le of 2004 Amendmen 
-
-
-Pub. L. 108–447, div. J, i le IX, §1(a), Dec. 8, 2004, 118 S a . 3393, provided ha : "This i le [enac ing sec ions 340 and 341 of Ti le 47, Telecommunica ions, amending sec ions 111, 119, 122, and 803 of his i le and sec ions 307, 312, 325, 338, and 339 of Ti le 47, enac ing provisions se ou as no es under sec ion 119 of his i le and sec ions 325 and 338 of Ti le 47, and amending provisions se ou as a no e under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Home Viewer Ex ension and Reau horiza ion Ac of 2004' or he 'W. J. (Billy) Tauzin Sa elli e Television Ac of 2004'."
-
-
-Pub. L. 108–419, §1, Nov. 30, 2004, 118 S a . 2341, provided ha : "This Ac [enac ing chap er 8 of his i le, amending his sec ion and sec ions 111, 112, 114 o 116, 118, 119, 1004, 1006, 1007, and 1010 of his i le, and enac ing provisions se ou as a no e under sec ion 801 of his i le] may be ci ed as he 'Copyrigh Royal y and Dis ribu ion Reform Ac of 2004'."
-
-
-Shor Ti le of 2002 Amendmen 
-
-
-Pub. L. 107–321, §1, Dec. 4, 2002, 116 S a . 2780, provided ha : "This Ac [amending sec ion 114 of his i le and enac ing provisions se ou as no es under sec ion 114 of his i le] may be ci ed as he 'Small Webcas er Se lemen Ac of 2002'."
-
-
-Pub. L. 107–273, div. C, i le III, §13301(a), Nov. 2, 2002, 116 S a . 1910, provided ha : "This sub i le [sub i le C (§13301) of i le III of div. C of Pub. L. 107–273, amending sec ions 110, 112, and 802 of his i le] may be ci ed as he 'Technology, Educa ion, and Copyrigh Harmoniza ion Ac of 2002'."
-
-
-Shor Ti le of 2000 Amendmen 
-
-
-Pub. L. 106–379, §1, Oc . 27, 2000, 114 S a . 1444, provided ha : "This Ac [amending his sec ion and sec ions 121, 705, and 708 of his i le, repealing sec ion 710 of his i le, and enac ing provisions se ou as no es under his sec ion and sec ion 708 of his i le] may be ci ed as he 'Work Made For Hire and Copyrigh Correc ions Ac of 2000'."
-
-
-Shor Ti le of 1999 Amendmen 
-
-
-Pub. L. 106–160, §1, Dec. 9, 1999, 113 S a . 1774, provided ha : "This Ac [amending sec ion 504 of his i le and enac ing provisions se ou as no es under sec ion 504 of his i le and sec ion 994 of Ti le 28, Judiciary and Judicial Procedure] may be ci ed as he 'Digi al Thef De errence and Copyrigh Damages Improvemen Ac of 1999'."
-
-
-Pub. L. 106–113, div. B, §1000(a)(9) [ i le I, §1001], Nov. 29, 1999, 113 S a . 1536, 1501A–523, provided ha : "This i le [enac ing sec ion 122 of his i le and sec ions 338 and 339 of Ti le 47, Telecommunica ions, amending his sec ion, sec ions 111, 119, 501, and 510 of his i le, and sec ion 325 of Ti le 47, enac ing provisions se ou as no es under his sec ion and sec ion 325 of Ti le 47, and amending provisions se ou as a no e under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Home Viewer Improvemen Ac of 1999'."
-
-
-Shor Ti le of 1998 Amendmen 
-
-
-Pub. L. 105–304, §1, Oc . 28, 1998, 112 S a . 2860, provided ha : "This Ac [enac ing sec ion 512 and chap ers 12 and 13 of his i le and sec ion 4001 of Ti le 28, Judiciary and Judicial Procedure, amending his sec ion, sec ions 104, 104A, 108, 112, 114, 117, 411, 507, 701, and 801 o 803 of his i le, sec ion 5314 of Ti le 5, Governmen Organiza ion and Employees, sec ions 1338, 1400, and 1498 of Ti le 28, and sec ion 3 of Ti le 35, Pa en s, and enac ing provisions se ou as no es under his sec ion and sec ions 108, 109, 112, 114, 512, and 1301 of his i le] may be ci ed as he 'Digi al Millennium Copyrigh Ac '."
-
-
-Pub. L. 105–304, i le I, §101, Oc . 28, 1998, 112 S a . 2861, provided ha : "This i le [enac ing chap er 12 of his i le, amending his sec ion and sec ions 104, 104A, 411, and 507 of his i le, and enac ing provisions se ou as no es under his sec ion and sec ion 109 of his i le] may be ci ed as he 'WIPO Copyrigh and Performances and Phonograms Trea ies Implemen a ion Ac of 1998'."
-
-
-Pub. L. 105–304, i le II, §201, Oc . 28, 1998, 112 S a . 2877, provided ha : "This i le [enac ing sec ion 512 of his i le and provisions se ou as a no e under sec ion 512 of his i le] may be ci ed as he 'Online Copyrigh Infringemen Liabili y Limi a ion Ac '."
-
-
-Pub. L. 105–304, i le III, §301, Oc . 28, 1998, 112 S a . 2886, provided ha : "This i le [amending sec ion 117 of his i le] may be ci ed as he 'Compu er Main enance Compe i ion Assurance Ac '."
-
-
-Pub. L. 105–304, i le V, §501, Oc . 28, 1998, 112 S a . 2905, provided ha : "This Ac [probably means " his i le", enac ing chap er 13 of his i le and amending sec ions 1338, 1400, and 1498 of Ti le 28, Judiciary and Judicial Procedure] may be referred o as he 'Vessel Hull Design Pro ec ion Ac '."
-
-
-Pub. L. 105–298, i le I, §101, Oc . 27, 1998, 112 S a . 2827, provided ha : "This i le [amending sec ions 108, 203, and 301 o 304 of his i le, enac ing provisions se ou as a no e under sec ion 108 of his i le, and amending provisions se ou as no es under his sec ion and 
-sec ion 304 of his i le] may be referred o as he 'Sonny Bono Copyrigh Term Ex ension Ac '."
-
-
-Pub. L. 105–298, i le II, §201, Oc . 27, 1998, 112 S a . 2830, provided ha : "This i le [enac ing sec ion 512 of his i le, amending his sec ion and sec ions 110 and 504 of his i le, and enac ing provisions se ou as no es under his sec ion] may be ci ed as he 'Fairness In Music Licensing Ac of 1998'."
-
-
-Shor Ti le of 1995 Amendmen 
-
-
-Pub. L. 104–39, §1, Nov. 1, 1995, 109 S a . 336, provided ha : "This Ac [amending his sec ion and sec ions 106, 111, 114, 115, 119, and 801 o 803 of his i le and enac ing provisions se ou as a no e above] may be ci ed as he 'Digi al Performance Righ in Sound Recordings Ac of 1995'."
-
-
-Shor Ti le of 1994 Amendmen 
-
-
-Pub. L. 103–369, §1, Oc . 18, 1994, 108 S a . 3477, provided ha : "This Ac [amending sec ions 111 and 119 of his i le and enac ing and repealing provisions se ou as no es under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Home Viewer Ac of 1994'."
-
-
-Shor Ti le of 1993 Amendmen 
-
-
-Pub. L. 103–198, §1, Dec. 17, 1993, 107 S a . 2304, provided ha : "This Ac [amending sec ions 111, 116, 118, 119, 801 o 803, 1004 o 1007, and 1010 of his i le and sec ion 1288 of Ti le 8, Aliens and Na ionali y, renumbering sec ions 116A and 804 of his i le as sec ions 116 and 803, respec ively, of his i le, repealing sec ions 116, 803, and 805 o 810 of his i le, and enac ing provisions se ou as no es under sec ion 801 of his i le and sec ion 1288 of Ti le 8] may be ci ed as he 'Copyrigh Royal y Tribunal Reform Ac of 1993'."
-
-
-Shor Ti le of 1992 Amendmen 
-
-
-Pub. L. 102–563, §1, Oc . 28, 1992, 106 S a . 4237, provided ha : "This Ac [enac ing chap er 10 of his i le, amending his sec ion, sec ions 801, 804, and 912 of his i le, and sec ion 1337 of Ti le 19, Cus oms Du ies, and enac ing provisions se ou as a no e under sec ion 1001 of his i le] may be ci ed as he 'Audio Home Recording Ac of 1992'."
-
-
-Pub. L. 102–307, §1, June 26, 1992, 106 S a . 264, provided ha : "This Ac [enac ing sec ions 179 o 179k of Ti le 2, The Congress, amending his sec ion and sec ions 108, 304, 408, 409, and 708 of his i le, repealing sec ions 178 o 178l of Ti le 2, enac ing provisions se ou as no es under his sec ion, sec ion 304 of his i le, and sec ion 179 of Ti le 2, and repealing provisions se ou as a no e under sec ion 178 of Ti le 2] may be ci ed as he 'Copyrigh Amendmen s Ac of 1992'."
-
-
-Pub. L. 102–307, i le I, §101, June 26, 1992, 106 S a . 264, provided ha : "This i le [amending his sec ion and sec ions 304, 408, 409, and 708 of his i le and enac ing provisions se ou as no es under his sec ion and sec ion 304 of his i le] may be referred o as he 'Copyrigh Renewal Ac of 1992'."
-
-
-Shor Ti le of 1991 Amendmen 
-
-
-Pub. L. 102–64, §1, June 28, 1991, 105 S a . 320, provided ha : "This Ac [amending sec ion 914 of his i le and enac ing provisions se ou as a no e under sec ion 914 of his i le] may be ci ed as he 'Semiconduc or In erna ional Pro ec ion Ex ension Ac of 1991'."
-
-
-Shor Ti le of 1990 Amendmen 
-
-
-Pub. L. 101–650, i le VI, §601, Dec. 1, 1990, 104 S a . 5128, provided ha : "This i le [enac ing sec ion 106A of his i le, amending his sec ion and sec ions 107, 113, 301, 411, 412, 501, and 506 of his i le, and enac ing provisions se ou as no es under his sec ion and sec ion 106A of his i le] may be ci ed as he 'Visual Ar is s Righ s Ac of 1990'."
-
-
-Pub. L. 101–650, i le VII, §701, Dec. 1, 1990, 104 S a . 5133, provided ha : "This i le [enac ing sec ion 120 of his i le, amending his sec ion and sec ions 102, 106, and 301 of his i le, and enac ing provisions se ou as a no e above] may be ci ed as he 'Archi ec ural Works Copyrigh Pro ec ion Ac '."
-
-
-Pub. L. 101–650, i le VIII, §801, Dec. 1, 1990, 104 S a . 5134, provided ha : "This i le [amending sec ion 109 of his i le and enac ing provisions se ou as no es under sec ions 109 and 205 of his i le] may be ci ed as he 'Compu er Sof ware Ren al Amendmen s Ac of 1990'."
-
-
-Pub. L. 101–553, §1, Nov. 15, 1990, 104 S a . 2749, provided ha : "This Ac [enac ing sec ion 511 of his i le, amending sec ions 501, 910, and 911 of his i le, and enac ing provisions se ou as a no e under sec ion 501 of his i le] may be ci ed as he 'Copyrigh Remedy Clarifica ion Ac '."
-
-
-Pub. L. 101–319, §1, July 3, 1990, 104 S a . 290, provided ha : "This Ac [amending sec ions 701 and 802 of his i le and sec ions 5315 and 5316 of Ti le 5, Governmen Organiza ion and Employees, and enac ing provisions se ou as a no e under sec ion 701 of his i le] may be ci ed as he 'Copyrigh Royal y Tribunal Reform and Miscellaneous Pay Ac of 1989'."
-
-
-Pub. L. 101–318, §1, July 3, 1990, 104 S a . 287, provided ha : "This Ac [amending sec ions 106, 111, 704, 708, 801, and 804 of his i le and enac ing provisions se ou as no es under sec ions 106, 111, 708, and 804 of his i le] may be ci ed as he 'Copyrigh Fees and Technical Amendmen s Ac of 1989'."
-
-
-Shor Ti le of 1988 Amendmen 
-
-
-Pub. L. 100–667, i le II, §201, Nov. 16, 1988, 102 S a . 3949, provided ha : "This i le [enac ing sec ion 119 of his i le and sec ions 612 and 613 of Ti le 47, Telecommunica ions, amending sec ions 111, 501, 801, and 804 of his i le and sec ion 605 of Ti le 47, and enac ing provisions se ou as no es under sec ion 119 of his i le] may be ci ed as he 'Sa elli e Home Viewer Ac of 1988'." [Sec ion ceases o be effec ive Dec. 31, 1994, see sec ion 207 of Pub. L. 100–667, se ou as an Effec ive and Termina ion Da es no e under sec ion 119 of his i le.]
-
-
-Pub. L. 100–568, §1(a), Oc . 31, 1988, 102 S a . 2853, provided ha : "This Ac [enac ing sec ion 116A of his i le, amending his sec ion and sec ions 104, 116, 205, 301, 401 o 408, 411, 501, 504, 801, and 804 of his i le, and enac ing provisions se ou as no es under his sec ion] may be ci ed as he 'Berne Conven ion Implemen a ion Ac of 1988'."
-
-
-Shor Ti le of 1984 Amendmen 
-
-
-Pub. L. 98–620, i le III, §301, Nov. 8, 1984, 98 S a . 3347, provided ha : "This i le [enac ing chap er 9 of his i le] may be ci ed as he 'Semiconduc or Chip Pro ec ion Ac of 1984'."
-
-
-Pub. L. 98–450, §1, Oc . 4, 1984, 98 S a . 1727, provided ha : "This Ac [amending sec ions 109 and 115 of his i le and enac ing provisions se ou as a no e under sec ion 109 of his i le] may be ci ed as he 'Record Ren al Amendmen of 1984'."
-
-
-
-
-
-
-Shor Ti le of 1976 Ac 
-
-
-Pub. L. 94–553, Oc . 19, 1976, 90 S a . 2541, which enac ed his i le and sec ion 170 of Ti le 2, The Congress, amended sec ion 131 of Ti le 2, sec ion 290e of Ti le 15, Commerce and Trade, sec ion 2318 of Ti le 18, Crimes and Criminal Procedure, sec ion 543 of Ti le 26, In ernal Revenue Code, sec ion 1498 of Ti le 28, Judiciary and Judicial Procedure, sec ions 3202 and 3206 of Ti le 39, Pos al Service, and sec ions 505 and 2117 of Ti le 44, Public Prin ing and Documen s, and enac ed provisions se ou as no es preceding his sec ion and under sec ions 104, 115, 304, 401, 407, 410, and 501 of his i le, is popularly known as he "Copyrigh Ac of 1976".
-
-
-
-
-
-
-Severabili y
-
-
-Pub. L. 106–379, §2(b)(2), Oc . 27, 2000, 114 S a . 1444, provided ha : "If he provisions of paragraph (1) [see Effec ive Da e of 2000 Amendmen no e above], or any applica ion of such provisions o any person or cir
-cums ance, is held o be invalid, he remainder of his sec ion [amending his sec ion and enac ing provisions se ou as a no e above], he amendmen s made by his sec ion, and he applica ion of his sec ion o any o her person or circums ance shall no be affec ed by such invalida ion."
-
-
-
-
-
-
-Cons ruc ion of 1998 Amendmen 
-
-
-Pub. L. 105–298, i le II, §206, Oc . 27, 1998, 112 S a . 2834, provided ha : "Excep as o herwise provided in his i le [enac ing sec ion 512 of his i le, amending his sec ion and sec ions 110 and 504 of his i le, and enac ing provisions se ou as no es under his sec ion], no hing in his i le shall be cons rued o relieve any performing righ s socie y of any obliga ion under any S a e or local s a u e, ordinance, or law, or consen decree or o her cour order governing i s opera ion, as such s a u e, ordinance, law, decree, or order is in effec on he da e of he enac men of his Ac [Oc . 27, 1998], as i may be amended af er such da e, or as i may be issued or agreed o af er such da e."
-
-
-
-
-
-
-Firs Amendmen Applica ion
-
-
-Pub. L. 101–650, i le VI, §609, Dec. 1, 1990, 104 S a . 5132, provided ha : "This i le [see Shor Ti le of 1990 Amendmen no e above] does no au horize any governmen al en i y o ake any ac ion or enforce res ric ions prohibi ed by he Firs Amendmen o he Uni ed S a es Cons i u ion."
-
-
-
-
-
-
-Berne Conven ion; Congressional Declara ions
-
-
-Pub. L. 100–568, §2, Oc . 31, 1988, 102 S a . 2853, provided ha : "The Congress makes he following declara ions:
-
-
-"(1) The Conven ion for he Pro ec ion of Li erary and Ar is ic Works, signed a Berne, Swi zerland, on Sep ember 9, 1886, and all ac s, pro ocols, and revisions here o (hereaf er in his Ac [see Shor Ti le of 1988 Amendmen no e above] referred o as he 'Berne Conven ion') are no self-execu ing under he Cons i u ion and laws of he Uni ed S a es.
-
-
-"(2) The obliga ions of he Uni ed S a es under he Berne Conven ion may be performed only pursuan o appropria e domes ic law.
-
-
-"(3) The amendmen s made by his Ac , oge her wi h he law as i exis s on he da e of he enac men of his Ac [Oc . 31, 1988], sa isfy he obliga ions of he Uni ed S a es in adhering o he Berne Conven ion and no fur her righ s or in eres s shall be recognized or crea ed for ha purpose."
-
-
-
-
-
-
-Berne Conven ion; Cons ruc ion
-
-
-Pub. L. 100–568, §3, Oc . 31, 1988, 102 S a . 2853, provided ha :
-
-
-"(a) 
-Rela ionship Wi h Domes ic Law
-.—The provisions of he Berne Conven ion—
-
-
-"(1) shall be given effec under i le 17, as amended by his Ac [see Shor Ti le of 1988 Amendmen no e above], and any o her relevan provision of Federal or S a e law, including he common law; and
-
-
-"(2) shall no be enforceable in any ac ion brough pursuan o he provisions of he Berne Conven ion i self.
-
-
-"(b) 
-Cer ain Righ s No Affec ed
-.—The provisions of he Berne Conven ion, he adherence of he Uni ed S a es here o, and sa isfac ion of Uni ed S a es obliga ions hereunder, do no expand or reduce any righ of an au hor of a work, whe her claimed under Federal, S a e, or he common law—
-
-
-"(1) o claim au horship of he work; or
-
-
-"(2) o objec o any dis or ion, mu ila ion, or o her modifica ion of, or o her deroga ory ac ion in rela ion o, he work, ha would prejudice he au hor's honor or repu a ion."
-
-
-
-
-
-
-Works in Public Domain Wi hou Copyrigh Pro ec ion
-
-
-Pub. L. 100–568, §12, Oc . 31, 1988, 102 S a . 2860, provided ha : "Ti le 17, Uni ed S a es Code, as amended by his Ac [see Shor Ti le of 1988 Amendmen no e above], does no provide copyrigh pro ec ion for any work ha is in he public domain in he Uni ed S a es."
-
-
-
-
-
-
-
-
-
-
-Defini ions
-
-
-Pub. L. 103–465, i le V, §501, Dec. 8, 1994, 108 S a . 4973, provided ha : "For purposes of his i le [enac ing sec ion 1101 of his i le and sec ion 2319A of Ti le 18, Crimes and Criminal Procedure, amending sec ions 104A and 109 of his i le, sec ions 1052 and 1127 of Ti le 15, Commerce and Trade, and sec ions 41, 104, 111, 119, 154, 156, 172, 173, 252, 262, 271, 272, 287, 292, 295, 307, 365, and 373 of Ti le 35, Pa en s, enac ing provisions se ou as no es under sec ion 1052 of Ti le 15 and sec ions 104 and 154 of Ti le 35, and amending provisions se ou as a no e under sec ion 109 of his i le]—
-
-
-"(1) he erm 'WTO Agreemen ' has he meaning given ha erm in sec ion 2(9) of he Uruguay Round Agreemen s Ac [19 U.S.C. 3501(9)]; and
-
-
-"(2) he erm 'WTO member coun ry' has he meaning given ha erm in sec ion 2(10) of he Uruguay Round Agreemen s Ac ."
+.—Except as otherwise provided in this title [see section 101 of Pub. L. 105–304, set out as a Short Title of 1998 Amendment note below], this title and the amendments made by this title shall take effect on the date of the enactment of this Act [Oct. 28, 1998].
+"(b)
+Amendments Relating to Certain International Agreements
+.—(1) The following shall take effect upon the entry into force of the WIPO Copyright Treaty with respect to the United States [Mar. 6, 2002]:
+"(A) Paragraph (5) of the definition of 'international agreement' contained in section 101 of title 17, United States Code, as amended by section 102(a)(4) of this Act.
+"(B) The amendment made by section 102(a)(6) of this Act [amending this section].
+"(C) Subparagraph (C) of section 104A(h)(1) of title 17, United States Code, as amended by section 102(c)(1) of this Act.
+"(D) Subparagraph (C) of section 104A(h)(3) of title 17, United States Code, as amended by section 102(c)(2) of this Act.
+"(2) The following shall take effect upon the entry into force of the WIPO Performances and Phonograms Treaty with respect to the United States [May 20, 2002]:
+"(A) Paragraph (6) of the definition of 'international agreement' contained in section 101 of title 17, United States Code, as amended by section 102(a)(4) of this Act.
+"(B) The amendment made by section 102(a)(7) of this Act [amending this section].
+"(C) The amendment made by section 102(b)(2) of this Act [amending section 104 of this title].
+"(D) Subparagraph (D) of section 104A(h)(1) of title 17, United States Code, as amended by section 102(c)(1) of this Act.
+"(E) Subparagraph (D) of section 104A(h)(3) of title 17, United States Code, as amended by section 102(c)(2) of this Act.
+"(F) The amendments made by section 102(c)(3) of this Act [amending section 104A of this title]."
+Pub. L. 105–298, title II, §207, Oct. 27, 1998, 112 Stat. 2834, provided that: "This title [enacting section 512 of this title, amending this section and sections 110 and 504 of this title, and enacting provisions set out as notes under this section] and the amendments made by this title shall take effect 90 days after the date of the enactment of this Act [Oct. 27, 1998]."
+Effective Date of 1995 Amendment
+Pub. L. 104–39, §6, Nov. 1, 1995, 109 Stat. 349, provided that: "This Act [see Short Title of 1995 Amendment note below] and the amendments made by this Act shall take effect 3 months after the date of enactment of this Act [Nov. 1, 1995], except that the provisions of sections 114(e) and 114(f) of title 17, United States Code (as added by section 3 of this Act) shall take effect immediately upon the date of enactment of this Act."
+Effective Date of 1992 Amendment
+Pub. L. 102–307, title I, §102(g), June 26, 1992, 106 Stat. 266, as amended by Pub. L. 105–298, title I, §102(d)(2)(B), Oct. 27, 1998, 112 Stat. 2828, provided that:
+"(1) Subject to paragraphs (2) and (3), this section [amending this section and sections 304, 408, 409, and 708 of this title and enacting provisions set out as a note under section 304 of this title] and the amendments made by this section shall take effect on the date of the enactment of this Act [June 26, 1992].
+"(2) The amendments made by this section shall apply only to those copyrights secured between January 1, 1964, and December 31, 1977. Copyrights secured before January 1, 1964, shall be governed by the provisions of section 304(a) of title 17, United States Code, as in effect on the day before the effective date of this section [June 26, 1992], except each reference to forty-seven years in such provisions shall be deemed to be 67 years.
+"(3) This section and the amendments made by this section shall not affect any court proceedings pending on the effective date of this section."
+Effective Date of 1990 Amendment
+Amendment by section 602 of Pub. L. 101–650 effective 6 months after Dec. 1, 1990, see section 610 of Pub. L. 101–650, set out as an Effective Date note under section 106A of this title.
+Pub. L. 101–650, title VII, §706, Dec. 1, 1990, 104 Stat. 5134, provided that: "The amendments made by this title [enacting section 120 of this title and amending this section and sections 102, 106, and 301 of this title], apply to—
+"(1) any architectural work created on or after the date of the enactment of this Act [Dec. 1, 1990]; and
+"(2) any architectural work that, on the date of the enactment of this Act, is unconstructed and embodied in unpublished plans or drawings, except that protection for such architectural work under title 17, United States Code, by virtue of the amendments made by this title, shall terminate on December 31, 2002, unless the work is constructed by that date."
+Effective Date of 1988 Amendment
+Pub. L. 100–568, §13, Oct. 31, 1988, 102 Stat. 2861, provided that:
+"(a)
+Effective Date
+.—This Act and the amendments made by this Act [enacting section 116A of this title, amending this section and sections 104, 116, 205, 301, 401 to 408, 411, 501, 504, 801, and 804 of this title, and enacting provisions set out as notes under this section] take effect on the date on which the Berne Convention (as defined in section 101 of title 17, United States Code) enters into force with respect to the United States [Mar. 1, 1989]. [The Berne Convention entered into force with respect to the United States on Mar. 1, 1989.]
+"(b)
+Effect on Pending Cases
+.—Any cause of action arising under title 17, United States Code, before the effective date of this Act shall be governed by the provisions of such title as in effect when the cause of action arose."
+Short Title of 2022 Amendment
+Pub. L. 117–201, §1, Oct. 17, 2022, 136 Stat. 2222, provided that: "This Act [amending section 708 of this title] may be cited as the 'Artistic Recognition for Talented Students Act' or the 'ARTS Act'."
+Short Title of 2020 Amendment
+Pub. L. 116–260, div. Q, title II, §212(a), Dec. 27, 2020, 134 Stat. 2176, provided that: "This section [enacting chapter 15 of this title and enacting provisions set out as notes under sections 1501 and 1502 of this title] may be cited as the 'Copyright Alternative in Small-Claims Enforcement Act of 2020' or the 'CASE Act of 2020'."
+Short Title of 2019 Amendment
+Pub. L. 116–94, div. P, title XI, §1101, Dec. 20, 2019, 133 Stat. 3201, provided that: "This title [amending sections 119 and 501 of this title and enacting provisions set out as a note under section 119 of this title] may be cited as the 'Satellite Television Community Protection and Promotion Act of 2019'."
+Short Title of 2018 Amendment
+Pub. L. 115–264, §1(a), Oct. 11, 2018, 132 Stat. 3676, provided that: "This Act [enacting chapter 14 of this title, amending sections 114, 115, 301, 801, 803, and 804 of this title, section 58c of Title 19, Customs Duties, and section 137 of Title 28, Judiciary and Judicial Procedure, and enacting provisions set out as notes under this section and sections 106, 114, and 115 of this title] may be cited as the 'Orrin G. Hatch–Bob Goodlatte Music Modernization Act'."
+Pub. L. 115–264, title I, §101, Oct. 11, 2018, 132 Stat. 3676, provided that: "This title [amending sections 114, 115, 801, 803, and 804 of this title and section 137 of Title 28, Judiciary and Judicial Procedure, and enacting provisions set out as notes under sections 106, 114, and 115 of this title] may be cited as the 'Musical Works Modernization Act'."
+Pub. L. 115–264, title II, §201, Oct. 11, 2018, 132 Stat. 3728, provided that: "This title [enacting chapter 14 of this title and amending section 301 of this title] may be cited as the 'Classics Protection and Access Act'."
+Pub. L. 115–264, title III, §301, Oct. 11, 2018, 132 Stat. 3737, provided that: "This title [amending section 114 of this title and enacting provisions set out as a note under section 114 of this title] may be cited as the 'Allocation for Music Producers Act' or the 'AMP Act'."
+Pub. L. 115–261, §1, Oct. 9, 2018, 132 Stat. 3667, provided that: "This Act [enacting section 121A of this title and amending section 121 of this title] may be cited as the 'Marrakesh Treaty Implementation Act'."
+Short Title of 2010 Amendment
+Pub. L. 111–295, §1, Dec. 9, 2010, 124 Stat. 3180, provided that: "This Act [amending this section and sections 114, 115, 119, 205, 303, 409, 503, 504, 512, 602, 704, 803, 1203, and 1204 of this title and section 2318 of Title 18, Crimes and Criminal Procedure, and repealing section 601 of this title] may be cited as the 'Copyright Cleanup, Clarification, and Corrections Act of 2010'."
+Pub. L. 111–175, §1(a), May 27, 2010, 124 Stat. 1218, provided that: "This Act [enacting section 342 of Title 47, Telecommunications, amending sections 111, 119, 122, 708, and 804 of this title and sections 325, 335, and 338 to 340 of Title 47, enacting provisions set out as notes under sections 111 and 119 of this title and sections 325, 338, and 340 of Title 47, and repealing provisions set out as a note under section 119 of this title] may be cited as the 'Satellite Television Extension and Localism Act of 2010'."
+Pub. L. 111–151, §1, Mar. 26, 2010, 124 Stat. 1027, provided that: "This Act [amending section 119 of this title and section 325 of Title 47, Telecommunications, and amending provisions set out as a note under section 119 of this title] may be cited as the 'Satellite Televison [sic] Extension Act of 2010'."
+Short Title of 2009 Amendment
+Pub. L. 111–36, §1, June 30, 2009, 123 Stat. 1926, provided that: "This Act [amending section 114 of this
+title] may be cited as the 'Webcaster Settlement Act of 2009'."
+Short Title of 2008 Amendment
+Pub. L. 110–435, §1, Oct. 16, 2008, 122 Stat. 4974, provided that: "This Act [amending section 114 of this title] may be cited as the 'Webcaster Settlement Act of 2008'."
+Pub. L. 110–434, §1(a), Oct. 16, 2008, 122 Stat. 4972, provided that: "This Act [amending section 1301 of this title] may be cited as the 'Vessel Hull Design Protection Amendments of 2008'."
+Short Title of 2006 Amendment
+Pub. L. 109–303, §1, Oct. 6, 2006, 120 Stat. 1478, provided that: "This Act [amending sections 111, 114, 115, 118, 119, 801 to 804, and 1007 of this title, enacting provisions set out as notes under sections 111 and 119 of this title, and amending provisions set out as a note under section 801 of this title] may be cited as the 'Copyright Royalty Judges Program Technical Corrections Act'."
+Short Title of 2005 Amendment
+Pub. L. 109–9, §1, Apr. 27, 2005, 119 Stat. 218, provided that: "This Act [enacting section 2319B of Title 18, Crimes and Criminal Procedure, amending this section and sections 108, 110, 408, 411, 412, and 506 of this title, sections 179m, 179n, 179p, 179q, and 179w of Title 2, The Congress, section 1114 of Title 15, Commerce and Trade, section 2319 of Title 18, and sections 151703, 151705, 151706, and 151711 of Title 36, Patriotic and National Observances, Ceremonies, and Organizations, enacting provisions set out as notes under this section, section 179l of Title 2, and section 101 of Title 36, and provisions listed in a table relating to sentencing guidelines set out as a note under section 994 of Title 28, Judiciary and Judicial Procedure] may be cited as the 'Family Entertainment and Copyright Act of 2005'."
+Pub. L. 109–9, title I, §101, Apr. 27, 2005, 119 Stat. 218, provided that: "This title [enacting section 2319B of Title 18, Crimes and Criminal Procedure, amending this section, sections 408, 411, 412, and 506 of this title, and section 2319 of Title 18, and enacting provisions listed in a table relating to sentencing guidelines set out as a note under section 994 of Title 28, Judiciary and Judicial Procedure] may be cited as the 'Artists' Rights and Theft Prevention Act of 2005' or the 'ART Act'."
+Pub. L. 109–9, title II, §201, Apr. 27, 2005, 119 Stat. 223, provided that: "This title [amending section 110 of this title and section 1114 of Title 15, Commerce and Trade] may be cited as the 'Family Movie Act of 2005'."
+Pub. L. 109–9, title IV, §401, Apr. 27, 2005, 119 Stat. 226, provided that: "This title [amending section 108 of this title] may be cited as the 'Preservation of Orphan Works Act'."
+Short Title of 2004 Amendment
+Pub. L. 108–447, div. J, title IX, §1(a), Dec. 8, 2004, 118 Stat. 3393, provided that: "This title [enacting sections 340 and 341 of Title 47, Telecommunications, amending sections 111, 119, 122, and 803 of this title and sections 307, 312, 325, 338, and 339 of Title 47, enacting provisions set out as notes under section 119 of this title and sections 325 and 338 of Title 47, and amending provisions set out as a note under section 119 of this title] may be cited as the 'Satellite Home Viewer Extension and Reauthorization Act of 2004' or the 'W. J. (Billy) Tauzin Satellite Television Act of 2004'."
+Pub. L. 108–419, §1, Nov. 30, 2004, 118 Stat. 2341, provided that: "This Act [enacting chapter 8 of this title, amending this section and sections 111, 112, 114 to 116, 118, 119, 1004, 1006, 1007, and 1010 of this title, and enacting provisions set out as a note under section 801 of this title] may be cited as the 'Copyright Royalty and Distribution Reform Act of 2004'."
+Short Title of 2002 Amendment
+Pub. L. 107–321, §1, Dec. 4, 2002, 116 Stat. 2780, provided that: "This Act [amending section 114 of this title and enacting provisions set out as notes under section 114 of this title] may be cited as the 'Small Webcaster Settlement Act of 2002'."
+Pub. L. 107–273, div. C, title III, §13301(a), Nov. 2, 2002, 116 Stat. 1910, provided that: "This subtitle [subtitle C (§13301) of title III of div. C of Pub. L. 107–273, amending sections 110, 112, and 802 of this title] may be cited as the 'Technology, Education, and Copyright Harmonization Act of 2002'."
+Short Title of 2000 Amendment
+Pub. L. 106–379, §1, Oct. 27, 2000, 114 Stat. 1444, provided that: "This Act [amending this section and sections 121, 705, and 708 of this title, repealing section 710 of this title, and enacting provisions set out as notes under this section and section 708 of this title] may be cited as the 'Work Made For Hire and Copyright Corrections Act of 2000'."
+Short Title of 1999 Amendment
+Pub. L. 106–160, §1, Dec. 9, 1999, 113 Stat. 1774, provided that: "This Act [amending section 504 of this title and enacting provisions set out as notes under section 504 of this title and section 994 of Title 28, Judiciary and Judicial Procedure] may be cited as the 'Digital Theft Deterrence and Copyright Damages Improvement Act of 1999'."
+Pub. L. 106–113, div. B, §1000(a)(9) [title I, §1001], Nov. 29, 1999, 113 Stat. 1536, 1501A–523, provided that: "This title [enacting section 122 of this title and sections 338 and 339 of Title 47, Telecommunications, amending this section, sections 111, 119, 501, and 510 of this title, and section 325 of Title 47, enacting provisions set out as notes under this section and section 325 of Title 47, and amending provisions set out as a note under section 119 of this title] may be cited as the 'Satellite Home Viewer Improvement Act of 1999'."
+Short Title of 1998 Amendment
+Pub. L. 105–304, §1, Oct. 28, 1998, 112 Stat. 2860, provided that: "This Act [enacting section 512 and chapters 12 and 13 of this title and section 4001 of Title 28, Judiciary and Judicial Procedure, amending this section, sections 104, 104A, 108, 112, 114, 117, 411, 507, 701, and 801 to 803 of this title, section 5314 of Title 5, Government Organization and Employees, sections 1338, 1400, and 1498 of Title 28, and section 3 of Title 35, Patents, and enacting provisions set out as notes under this section and sections 108, 109, 112, 114, 512, and 1301 of this title] may be cited as the 'Digital Millennium Copyright Act'."
+Pub. L. 105–304, title I, §101, Oct. 28, 1998, 112 Stat. 2861, provided that: "This title [enacting chapter 12 of this title, amending this section and sections 104, 104A, 411, and 507 of this title, and enacting provisions set out as notes under this section and section 109 of this title] may be cited as the 'WIPO Copyright and Performances and Phonograms Treaties Implementation Act of 1998'."
+Pub. L. 105–304, title II, §201, Oct. 28, 1998, 112 Stat. 2877, provided that: "This title [enacting section 512 of this title and provisions set out as a note under section 512 of this title] may be cited as the 'Online Copyright Infringement Liability Limitation Act'."
+Pub. L. 105–304, title III, §301, Oct. 28, 1998, 112 Stat. 2886, provided that: "This title [amending section 117 of this title] may be cited as the 'Computer Maintenance Competition Assurance Act'."
+Pub. L. 105–304, title V, §501, Oct. 28, 1998, 112 Stat. 2905, provided that: "This Act [probably means "this title", enacting chapter 13 of this title and amending sections 1338, 1400, and 1498 of Title 28, Judiciary and Judicial Procedure] may be referred to as the 'Vessel Hull Design Protection Act'."
+Pub. L. 105–298, title I, §101, Oct. 27, 1998, 112 Stat. 2827, provided that: "This title [amending sections 108, 203, and 301 to 304 of this title, enacting provisions set out as a note under section 108 of this title, and amending provisions set out as notes under this section and
+section 304 of this title] may be referred to as the 'Sonny Bono Copyright Term Extension Act'."
+Pub. L. 105–298, title II, §201, Oct. 27, 1998, 112 Stat. 2830, provided that: "This title [enacting section 512 of this title, amending this section and sections 110 and 504 of this title, and enacting provisions set out as notes under this section] may be cited as the 'Fairness In Music Licensing Act of 1998'."
+Short Title of 1995 Amendment
+Pub. L. 104–39, §1, Nov. 1, 1995, 109 Stat. 336, provided that: "This Act [amending this section and sections 106, 111, 114, 115, 119, and 801 to 803 of this title and enacting provisions set out as a note above] may be cited as the 'Digital Performance Right in Sound Recordings Act of 1995'."
+Short Title of 1994 Amendment
+Pub. L. 103–369, §1, Oct. 18, 1994, 108 Stat. 3477, provided that: "This Act [amending sections 111 and 119 of this title and enacting and repealing provisions set out as notes under section 119 of this title] may be cited as the 'Satellite Home Viewer Act of 1994'."
+Short Title of 1993 Amendment
+Pub. L. 103–198, §1, Dec. 17, 1993, 107 Stat. 2304, provided that: "This Act [amending sections 111, 116, 118, 119, 801 to 803, 1004 to 1007, and 1010 of this title and section 1288 of Title 8, Aliens and Nationality, renumbering sections 116A and 804 of this title as sections 116 and 803, respectively, of this title, repealing sections 116, 803, and 805 to 810 of this title, and enacting provisions set out as notes under section 801 of this title and section 1288 of Title 8] may be cited as the 'Copyright Royalty Tribunal Reform Act of 1993'."
+Short Title of 1992 Amendment
+Pub. L. 102–563, §1, Oct. 28, 1992, 106 Stat. 4237, provided that: "This Act [enacting chapter 10 of this title, amending this section, sections 801, 804, and 912 of this title, and section 1337 of Title 19, Customs Duties, and enacting provisions set out as a note under section 1001 of this title] may be cited as the 'Audio Home Recording Act of 1992'."
+Pub. L. 102–307, §1, June 26, 1992, 106 Stat. 264, provided that: "This Act [enacting sections 179 to 179k of Title 2, The Congress, amending this section and sections 108, 304, 408, 409, and 708 of this title, repealing sections 178 to 178l of Title 2, enacting provisions set out as notes under this section, section 304 of this title, and section 179 of Title 2, and repealing provisions set out as a note under section 178 of Title 2] may be cited as the 'Copyright Amendments Act of 1992'."
+Pub. L. 102–307, title I, §101, June 26, 1992, 106 Stat. 264, provided that: "This title [amending this section and sections 304, 408, 409, and 708 of this title and enacting provisions set out as notes under this section and section 304 of this title] may be referred to as the 'Copyright Renewal Act of 1992'."
+Short Title of 1991 Amendment
+Pub. L. 102–64, §1, June 28, 1991, 105 Stat. 320, provided that: "This Act [amending section 914 of this title and enacting provisions set out as a note under section 914 of this title] may be cited as the 'Semiconductor International Protection Extension Act of 1991'."
+Short Title of 1990 Amendment
+Pub. L. 101–650, title VI, §601, Dec. 1, 1990, 104 Stat. 5128, provided that: "This title [enacting section 106A of this title, amending this section and sections 107, 113, 301, 411, 412, 501, and 506 of this title, and enacting provisions set out as notes under this section and section 106A of this title] may be cited as the 'Visual Artists Rights Act of 1990'."
+Pub. L. 101–650, title VII, §701, Dec. 1, 1990, 104 Stat. 5133, provided that: "This title [enacting section 120 of this title, amending this section and sections 102, 106, and 301 of this title, and enacting provisions set out as a note above] may be cited as the 'Architectural Works Copyright Protection Act'."
+Pub. L. 101–650, title VIII, §801, Dec. 1, 1990, 104 Stat. 5134, provided that: "This title [amending section 109 of this title and enacting provisions set out as notes under sections 109 and 205 of this title] may be cited as the 'Computer Software Rental Amendments Act of 1990'."
+Pub. L. 101–553, §1, Nov. 15, 1990, 104 Stat. 2749, provided that: "This Act [enacting section 511 of this title, amending sections 501, 910, and 911 of this title, and enacting provisions set out as a note under section 501 of this title] may be cited as the 'Copyright Remedy Clarification Act'."
+Pub. L. 101–319, §1, July 3, 1990, 104 Stat. 290, provided that: "This Act [amending sections 701 and 802 of this title and sections 5315 and 5316 of Title 5, Government Organization and Employees, and enacting provisions set out as a note under section 701 of this title] may be cited as the 'Copyright Royalty Tribunal Reform and Miscellaneous Pay Act of 1989'."
+Pub. L. 101–318, §1, July 3, 1990, 104 Stat. 287, provided that: "This Act [amending sections 106, 111, 704, 708, 801, and 804 of this title and enacting provisions set out as notes under sections 106, 111, 708, and 804 of this title] may be cited as the 'Copyright Fees and Technical Amendments Act of 1989'."
+Short Title of 1988 Amendment
+Pub. L. 100–667, title II, §201, Nov. 16, 1988, 102 Stat. 3949, provided that: "This title [enacting section 119 of this title and sections 612 and 613 of Title 47, Telecommunications, amending sections 111, 501, 801, and 804 of this title and section 605 of Title 47, and enacting provisions set out as notes under section 119 of this title] may be cited as the 'Satellite Home Viewer Act of 1988'." [Section ceases to be effective Dec. 31, 1994, see section 207 of Pub. L. 100–667, set out as an Effective and Termination Dates note under section 119 of this title.]
+Pub. L. 100–568, §1(a), Oct. 31, 1988, 102 Stat. 2853, provided that: "This Act [enacting section 116A of this title, amending this section and sections 104, 116, 205, 301, 401 to 408, 411, 501, 504, 801, and 804 of this title, and enacting provisions set out as notes under this section] may be cited as the 'Berne Convention Implementation Act of 1988'."
+Short Title of 1984 Amendment
+Pub. L. 98–620, title III, §301, Nov. 8, 1984, 98 Stat. 3347, provided that: "This title [enacting chapter 9 of this title] may be cited as the 'Semiconductor Chip Protection Act of 1984'."
+Pub. L. 98–450, §1, Oct. 4, 1984, 98 Stat. 1727, provided that: "This Act [amending sections 109 and 115 of this title and enacting provisions set out as a note under section 109 of this title] may be cited as the 'Record Rental Amendment of 1984'."
+Short Title of 1976 Act
+Pub. L. 94–553, Oct. 19, 1976, 90 Stat. 2541, which enacted this title and section 170 of Title 2, The Congress, amended section 131 of Title 2, section 290e of Title 15, Commerce and Trade, section 2318 of Title 18, Crimes and Criminal Procedure, section 543 of Title 26, Internal Revenue Code, section 1498 of Title 28, Judiciary and Judicial Procedure, sections 3202 and 3206 of Title 39, Postal Service, and sections 505 and 2117 of Title 44, Public Printing and Documents, and enacted provisions set out as notes preceding this section and under sections 104, 115, 304, 401, 407, 410, and 501 of this title, is popularly known as the "Copyright Act of 1976".
+Severability
+Pub. L. 106–379, §2(b)(2), Oct. 27, 2000, 114 Stat. 1444, provided that: "If the provisions of paragraph (1) [see Effective Date of 2000 Amendment note above], or any application of such provisions to any person or cir
+cumstance, is held to be invalid, the remainder of this section [amending this section and enacting provisions set out as a note above], the amendments made by this section, and the application of this section to any other person or circumstance shall not be affected by such invalidation."
+Construction of 1998 Amendment
+Pub. L. 105–298, title II, §206, Oct. 27, 1998, 112 Stat. 2834, provided that: "Except as otherwise provided in this title [enacting section 512 of this title, amending this section and sections 110 and 504 of this title, and enacting provisions set out as notes under this section], nothing in this title shall be construed to relieve any performing rights society of any obligation under any State or local statute, ordinance, or law, or consent decree or other court order governing its operation, as such statute, ordinance, law, decree, or order is in effect on the date of the enactment of this Act [Oct. 27, 1998], as it may be amended after such date, or as it may be issued or agreed to after such date."
+First Amendment Application
+Pub. L. 101–650, title VI, §609, Dec. 1, 1990, 104 Stat. 5132, provided that: "This title [see Short Title of 1990 Amendment note above] does not authorize any governmental entity to take any action or enforce restrictions prohibited by the First Amendment to the United States Constitution."
+Berne Convention; Congressional Declarations
+Pub. L. 100–568, §2, Oct. 31, 1988, 102 Stat. 2853, provided that: "The Congress makes the following declarations:
+"(1) The Convention for the Protection of Literary and Artistic Works, signed at Berne, Switzerland, on September 9, 1886, and all acts, protocols, and revisions thereto (hereafter in this Act [see Short Title of 1988 Amendment note above] referred to as the 'Berne Convention') are not self-executing under the Constitution and laws of the United States.
+"(2) The obligations of the United States under the Berne Convention may be performed only pursuant to appropriate domestic law.
+"(3) The amendments made by this Act, together with the law as it exists on the date of the enactment of this Act [Oct. 31, 1988], satisfy the obligations of the United States in adhering to the Berne Convention and no further rights or interests shall be recognized or created for that purpose."
+Berne Convention; Construction
+Pub. L. 100–568, §3, Oct. 31, 1988, 102 Stat. 2853, provided that:
+"(a)
+Relationship With Domestic Law
+.—The provisions of the Berne Convention—
+"(1) shall be given effect under title 17, as amended by this Act [see Short Title of 1988 Amendment note above], and any other relevant provision of Federal or State law, including the common law; and
+"(2) shall not be enforceable in any action brought pursuant to the provisions of the Berne Convention itself.
+"(b)
+Certain Rights Not Affected
+.—The provisions of the Berne Convention, the adherence of the United States thereto, and satisfaction of United States obligations thereunder, do not expand or reduce any right of an author of a work, whether claimed under Federal, State, or the common law—
+"(1) to claim authorship of the work; or
+"(2) to object to any distortion, mutilation, or other modification of, or other derogatory action in relation to, the work, that would prejudice the author's honor or reputation."
+Works in Public Domain Without Copyright Protection
+Pub. L. 100–568, §12, Oct. 31, 1988, 102 Stat. 2860, provided that: "Title 17, United States Code, as amended by this Act [see Short Title of 1988 Amendment note above], does not provide copyright protection for any work that is in the public domain in the United States."
+Definitions
+Pub. L. 103–465, title V, §501, Dec. 8, 1994, 108 Stat. 4973, provided that: "For purposes of this title [enacting section 1101 of this title and section 2319A of Title 18, Crimes and Criminal Procedure, amending sections 104A and 109 of this title, sections 1052 and 1127 of Title 15, Commerce and Trade, and sections 41, 104, 111, 119, 154, 156, 172, 173, 252, 262, 271, 272, 287, 292, 295, 307, 365, and 373 of Title 35, Patents, enacting provisions set out as notes under section 1052 of Title 15 and sections 104 and 154 of Title 35, and amending provisions set out as a note under section 109 of this title]—
+"(1) the term 'WTO Agreement' has the meaning given that term in section 2(9) of the Uruguay Round Agreements Act [19 U.S.C. 3501(9)]; and
+"(2) the term 'WTO member country' has the meaning given that term in section 2(10) of the Uruguay Round Agreements Act."

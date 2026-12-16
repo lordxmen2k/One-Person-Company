@@ -1,0 +1,30 @@
+class Ledger:
+    """An append-only record of what the agent fleet did.
+
+    The operator can read it. That is the point: the ledger is how a
+    one-person firm answers the question a client or a regulator will
+    eventually ask, which is what was done and on whose instruction.
+    """
+
+    def __init__(self, path):
+        self.path = pathlib.Path(path)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+
+    def append(self, kind, **fields):
+        record = {"at": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                  "kind": kind,
+                  "run": fields.pop("run", uuid.uuid4().hex[:8])}
+        record.update(fields)
+        with self.path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(record, ensure_ascii=False) + "\n")
+        return record
+
+    def read(self):
+        if not self.path.exists():
+            return []
+        out = []
+        for line in self.path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line:
+                out.append(json.loads(line))
+        return out

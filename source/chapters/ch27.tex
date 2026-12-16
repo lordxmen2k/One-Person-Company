@@ -1,0 +1,85 @@
+\chapter{The skilled trades and field services}
+\label{ch:27}
+\recipelead{A trades business sells work done by hand and a licence held by a named person; the recipe takes the office recipes into the trade and stops at the site.}
+
+\begin{recipe}{The situation}
+A skilled trades business --- construction, electrical, plumbing, repair, inspection --- is one operator, a van, tools, a licence and a back office. The recipes of Part II hold in the back office: scope, estimate, schedule, invoice and record are documents, and an agent may draft them. What breaks them is that the work is physical, the licence is held by a person, the software sits in the back office, the customer is on site, and the qualifying-party rule ties the firm's right to trade to a named licensed human.
+
+The measured use is in the office: among 601 US construction and design businesses surveyed in 2026, 41 per cent reported using AI for everyday business tasks; 52 per cent of those users reported saving three or more hours a week, and 37 per cent named reliability and accuracy as a concern \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}. Houzz's respondents are its own users, skewed to design firms and self-reporting the hours.
+
+In the Census Bureau's business survey, 1.7 per cent of businesses reported AI in the production of goods, a function the survey defines to include construction and assembly, against 91.0 per cent who said no and 7.4 per cent who did not know \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The agent is in the office, not on the job.
+
+The constraint is in the licensing rule: the qualifying party in a licensed contracting business is a licensed human responsible for the work, and safety-critical work --- electrical, gas, structural --- requires licensed people on site \sref{State contractor licensing. The qualifying party in a licensed contracting business is a licensed human who is responsible for the work}{Licensing dossier, 2026}. The research for this book located the licensing statutes and did not read them to clause level, so the rule is recorded as identified, not quoted; read the board's own text. What follows does not depend on the clause: a licence attaches to a person \idx{qualifying party}, and the firm trades on that person's accountability. A job that needs a licence the operator does not hold is a scope problem, not a delegation problem.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The licence in a person's name: the number, the name of the qualifying party, the board that records it, and the classes of work it covers.
+\item The trade's own system of record\idx{system of record}: the job file --- estimate, signed acceptance, drawings and the operator's measurements, permit and inspection record, site photographs, variation log, invoice. This is the file a customer, an insurer or a court reads. The repository's ledger records what the agent did; it sits beside this file and does not replace it.
+\item A working copy of the repository: Python 3.11 or later, the standard library only, and nothing else to install.
+\item The four settings of Chapter~\ref{ch:02} --- address, model, credential in the environment, price and its date --- and a ledger file with a written dollar cap.
+\item The client's written agreement that drawings, photographs and site notes may be sent to a provider: plans are the client's property and often a third party's copyright, and what goes into a prompt leaves the office.
+\item A rate book and a price per job. No primary evidence was found on what buyers pay for agent-assisted quotes, so the price is the operator's.
+\end{itemize}
+
+What else the findings support installing: nothing. The evidence names no trades product with a measured return, and no primary price evidence for agent-assisted estimating exists in the record, so the recipe installs the repository and nothing else.
+
+The commands are:
+
+\begin{quote}\small\ttfamily
+git clone https://github.com/lordxmen2k/One-Person-Company.git\\
+cd One-Person-Company/code\\
+python3 -m unittest discover -s tests
+\end{quote}
+
+The test run should end \texttt{OK} with twelve tests; the stand-in runs with no account and no key.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Draw the line at the site fence.} The agent's list: extract line items from drawings the operator has marked, draft the estimate from the operator's quantities and rate book, build the schedule, draft invoices and the variation log, draft replies. The operator's list: survey, measurement, the defect call, the signature, the price, and anything said about a permit or safety. Whether a task needs a licensed person is the board's rule, not the model's judgement; look it up rather than asking.
+
+\item \textbf{Put the qualifying party on the paper.} The name and licence number of the licensed human go on the quote, the contract, the permit application and the invoice. If the operator is the qualifying party, the calendar is the capacity constraint: the jobs the agent wins cannot exceed the site visits the licence holder can make.
+
+\item \textbf{Give the agent the measurements, never the measurement.} The operator measures; the agent takes the marked-up drawings, the rate book, the specification and the acceptance check, and returns estimate lines with the source of each quantity, an exception list of what it could not price, the verdict of the check and the cost. An estimate whose quantities came from a model reading a drawing is a guess the client is asked to sign.
+
+\begin{judgement}
+The exception list is the product. A takeoff returning only lines looks complete and hides its assumptions; one returning the lines, the sources and the exceptions lets the operator price the risk in ten minutes. If the check cannot be written --- a second independent takeoff, or a comparison against the last job of the same type --- the estimate stays with the operator.
+\end{judgement}
+
+\item \textbf{Keep the customer-facing sentence in your own hand.} The agent may draft a reply; the operator sends it. A tribunal considering a company's chatbot held the company responsible for the information on its website and rejected the argument that the chatbot was a separate entity answerable for its own actions \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. A sentence about a pipe, a permit or a price is the firm's promise whether it was typed or generated.
+
+\item \textbf{Record the variation before the work.} One ledger line\idx{provenance} per agent run, filed against the job number; one photograph before the work and one after; the variation in writing, dated and signed, before the extra work starts.
+
+\item \textbf{Price the job, not the drafting.} The office hours the agent returns are measurable; the money is not automatic. Price on the job and the liability\idx{liability}, and use the hours for capacity; a discount given because a machine drafted the quote is one the buyer did not ask for.
+\end{steps}
+
+\handover{the operator's measured quantities, the marked-up drawings, the rate book, the job schema and the acceptance check}{the estimate lines with a source for each quantity, the exception list of what could not be priced, the verdict of the check, the steps taken, the tokens and the cost in dollars}
+
+\begin{reason}
+The trade's measurement is of the office, not the job. In the survey of 601 firms, 41 per cent used AI for everyday business tasks and 52 per cent of users saved three or more hours a week \sref{2026 U.S. Houzz State of AI in Construction \& Design}{Houzz, 2026}; in the Census business survey, 1.7 per cent reported AI in the production of goods \sref{Large Firms With at Least 20 Employees Biggest AI Users}{US Census Bureau, 2026}. The first is self-reported; the second is by business function and honest about its don't-know column.
+\end{reason}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Four tests, two of them counts:
+
+\begin{itemize}
+\item \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
+\item \textbf{Hours back, timed.} The ledger's timestamps for one named office task --- estimate, invoicing, chasing --- before and after. The survey's three hours a week is a self-report; yours is a number with a date on it.
+\item \textbf{Source coverage.} Ten lines from the last estimate: each has a measurement or a document the operator made. Ten of ten, or the estimate was priced on a guess.
+\item \textbf{Licence and promise coverage.} Every outgoing document carries the licence number and the qualifying party; zero customer messages sent by the agent; zero unrecorded variations.
+\end{itemize}
+
+The number that decides whether the recipe is worth keeping is the operator's back-office hours per week, from the ledger, against the previous quarter.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The estimate arrives in an hour and the missing line is the one on site.} The takeoff is fluent, the quantities are plausible, and the item only the site would show has been priced at zero. What it costs: the margin on the job, and a variation the customer disputes. The correction: quantities and measurements stay with the operator; the agent's check is a comparison against the operator's own takeoff.
+
+\textbf{A customer asks a question at six and the agent answers it.} The reply promises something about a permit, a leak or a price that the firm would not have promised. What it costs: the promise, the safety, the licence --- and the company answers for the words, not the tool that produced them \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. The correction: drafts only; the operator sends; nothing on permits, safety or price handled by the agent.
+
+\textbf{The qualifying party is a name on the letterhead and not a person on the site.} The licence belongs to someone the firm cannot produce at the job when the inspector calls. What it costs: the licence and the right to trade. The correction: read the board's rule for the jurisdiction, write the qualifying party's supervisory role into the contract, and refuse the jobs the licence holder cannot attend.
+
+\textbf{The office is faster and the week fills with estimates.} The three hours came back, the owner typed more quotes and billed the same amount; the price was set on a vendor case study of a named firm's 80 per cent faster takeoff. What it costs: the capacity the tool bought, and a fixed price set on someone else's arithmetic. The correction: the hours are capacity --- put them into the site work the licence holder is paid for, and price from the ledger's hours and the job's margin.
+\end{recipe}

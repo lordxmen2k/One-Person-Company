@@ -1,623 +1,70 @@
 Download Ollama on Linux
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- {
- "@con ex ": "h ps://schema.org",
- "@graph": [
- {
- "@ ype": "Organiza ion",
- "@id": "h ps://ollama.com/#organiza ion",
- "name": "Ollama",
- "legalName": "Ollama Inc.",
- "url": "h ps://ollama.com",
- "logo": "h ps://ollama.com/public/ollama.png",
- "sameAs": ["h ps://gi hub.com/ollama/ollama", "h ps:// wi er.com/ollama"]
- },
- {
- "@ ype": "WebSi e",
- "@id": "h ps://ollama.com/#websi e",
- "name": "Ollama",
- "url": "h ps://ollama.com",
- "publisher": { "@id": "h ps://ollama.com/#organiza ion" }
- }
- ]
- }
- 
-
-
- 
-
- func ion copyToClipboard(elemen ) {
- le commandElemen = null;
- cons preElemen = elemen .closes ('pre');
- cons languageNoneElemen = elemen .closes ('.language-none');
-
- if (preElemen ) {
- commandElemen = preElemen .querySelec or('code');
- } else if (languageNoneElemen ) {
- commandElemen = languageNoneElemen .querySelec or('.command');
- } else {
- cons paren = elemen .paren Elemen ;
- if (paren ) {
- commandElemen = paren .querySelec or('.command');
- }
- }
-
- if (!commandElemen ) {
- console.error('No code or command elemen found');
- re urn;
- }
-
- cons code = commandElemen . ex Con en ? commandElemen . ex Con en . rim() : commandElemen .value;
-
- naviga or.clipboard
- .wri eTex (code)
- . hen(() => {
- cons copyIcon = elemen .querySelec or('.copy-icon')
- cons checkIcon = elemen .querySelec or('.check-icon')
-
- copyIcon.classLis .add('hidden')
- checkIcon.classLis .remove('hidden')
-
- se Timeou (() => {
- copyIcon.classLis .remove('hidden')
- checkIcon.classLis .add('hidden')
- }, 2000)
- })
- }
- 
-
- 
- 
-
- 
- func ion ge Icon(url) {
- url = url. oLowerCase();
- if (url.includes('x.com') || url.includes(' wi er.com')) re urn 'x';
- if (url.includes('gi hub.com')) re urn 'gi hub';
- if (url.includes('linkedin.com')) re urn 'linkedin';
- if (url.includes('you ube.com')) re urn 'you ube';
- if (url.includes('hf.co') || url.includes('huggingface.co') || url.includes('huggingface.com')) re urn 'hugging-face';
- re urn 'defaul ';
- }
-
- func ion se Inpu Icon(inpu ) {
- cons icon = ge Icon(inpu .value);
- cons img = inpu .previousElemen Sibling.querySelec or('img');
- img.src = `/public/social/${icon}.svg`;
- img.al = `${icon} icon`;
- }
-
- func ion se DisplayIcon(imgElemen , url) {
- cons icon = ge Icon(url);
- imgElemen .src = `/public/social/${icon}.svg`;
- imgElemen .al = `${icon} icon`;
- }
- 
-
- 
- 
-
-
- 
-
-
- 
-
- 
- 
-
-
- 
-
- 
-
- 
-
-
-
- 
- 
-
- 
-
- 
-
- 
-
-
-
- 
-Gi Hub
-
- 
+GitHub
 190.3K
-
- 
-
- 
 Download
-
- 
 Models
-
- 
 Docs
-
- 
 Pricing
-
- 
-Talk o us
-
- 
- 
+Talk to us
 Sign in
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
- 
 Download
-
- 
 Models
-
- 
 Docs
-
- 
 Pricing
-
- 
-Talk o us
-
- 
- 
+Talk to us
 Sign in
-
- 
- 
-
- 
-
- 
-
- 
-
-
-
-
-
- (func ion (header) {
- func ion upda e() { header. oggleA ribu e('da a-scrolled', window.scrollY > 0); }
- upda e();
- window.addEven Lis ener('scroll', upda e, { passive: rue });
- })(documen .curren Scrip .previousElemen Sibling);
-
-
-
- 
-
- 
-
-
- 
 Download Ollama
-
- 
-Ge s ar ed by ins alling Ollama, or have your agen ins all i for you.
-
-
- 
-
- 
-
- 
-
- 
-Ins all
-
- 
-
-
- 
+Get started by installing Ollama, or have your agent install it for you.
+Install
 macOS
-
- 
 Linux
-
- 
 Windows
-
-
-
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-curl -fsSL h ps://ollama.com/ins all.sh | sh
-
- 
-
- 
-
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-curl -fsSL h ps://ollama.com/ins all.sh | sh
-
- 
-
- 
-
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-irm h ps://ollama.com/ins all.ps1 | iex
-
- 
-
- 
-
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
- 
+curl -fsSL https://ollama.com/install.sh | sh
+curl -fsSL https://ollama.com/install.sh | sh
+irm https://ollama.com/install.ps1 | iex
 Download manually
-
-
-
-
-
-
-
-
- 
 Download manually
-
-
-
-
- 
-
-
- 
-
- 
-Building wi h an agen ?
-
- 
-
- 
-Se up Ollama so I can build wi h open models.
-
-Ollama runs open models in wo ways:
-- Locally, on his compu er. Speed depends on he hardware. Large models are slow on a compu er wi hou a s rong GPU.
-- In Ollama's cloud. Cloud models run on Ollama's servers, so hey are fas on any compu er and need no download. In he CLI, a cloud model name ends in :cloud, for example gemma4:cloud. From code, apps call he API a h ps://ollama.com.
-
-Before you do any hing, learn Ollama from i s docs:
-- Read he docs index a h ps://docs.ollama.com/llms. x .
-- Read h ps://docs.ollama.com/quicks ar .md, h ps://docs.ollama.com/cloud.md, and h ps://docs.ollama.com/gpu.md.
-- If I wan o call Ollama from code, read h ps://docs.ollama.com/api/in roduc ion.md. If his projec already uses he OpenAI or An hropic SDK, also read h ps://docs.ollama.com/api/openai-compa ibili y.md or h ps://docs.ollama.com/api/an hropic-compa ibili y.md.
-- For any o her ques ion, search he full docs a h ps://docs.ollama.com/llms-full. x .
-
+Building with an agent?
+Set up Ollama so I can build with open models.
+Ollama runs open models in two ways:
+- Locally, on this computer. Speed depends on the hardware. Large models are slow on a computer without a strong GPU.
+- In Ollama's cloud. Cloud models run on Ollama's servers, so they are fast on any computer and need no download. In the CLI, a cloud model name ends in :cloud, for example gemma4:cloud. From code, apps call the API at https://ollama.com.
+Before you do anything, learn Ollama from its docs:
+- Read the docs index at https://docs.ollama.com/llms.txt.
+- Read https://docs.ollama.com/quickstart.md, https://docs.ollama.com/cloud.md, and https://docs.ollama.com/gpu.md.
+- If I want to call Ollama from code, read https://docs.ollama.com/api/introduction.md. If this project already uses the OpenAI or Anthropic SDK, also read https://docs.ollama.com/api/openai-compatibility.md or https://docs.ollama.com/api/anthropic-compatibility.md.
+- For any other question, search the full docs at https://docs.ollama.com/llms-full.txt.
 Then:
-1. If he ollama command is no ins alled, ins all he Ollama CLI. On macOS or Linux, run: curl -fsSL h ps://ollama.com/ins all.sh | sh. On Windows, run in PowerShell: irm h ps://ollama.com/ins all.ps1 | iex.
-2. Check his compu er's GPU and memory agains h ps://docs.ollama.com/gpu.md.
-3. Ask me wha I wan o build.
-4. Recommend local models, cloud models, or bo h for ha , and ell me why. If local models would be slow on his compu er, recommend cloud models. Cloud models need usage credi s or a paid plan.
-
-Do no sign in, crea e an API key, or use an API key for me. If I choose cloud models, ell me o run ollama signin, or o crea e a key a h ps://ollama.com/se ings/keys.
-
- 
-
- 
-
-
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-Show full promp 
-
- 
-
-Se up Ollama so I can build wi h open models.
-
-Ollama runs open models in wo ways:
-- Locally, on his compu er. Speed depends on he hardware. Large models are slow on a compu er wi hou a s rong GPU.
-- In Ollama's cloud. Cloud models run on Ollama's servers, so hey are fas on any compu er and need no download. In he CLI, a cloud model name ends in :cloud, for example gemma4:cloud. From code, apps call he API a h ps://ollama.com.
-
-Before you do any hing, learn Ollama from i s docs:
-- Read he docs index a h ps://docs.ollama.com/llms. x .
-- Read h ps://docs.ollama.com/quicks ar .md, h ps://docs.ollama.com/cloud.md, and h ps://docs.ollama.com/gpu.md.
-- If I wan o call Ollama from code, read h ps://docs.ollama.com/api/in roduc ion.md. If his projec already uses he OpenAI or An hropic SDK, also read h ps://docs.ollama.com/api/openai-compa ibili y.md or h ps://docs.ollama.com/api/an hropic-compa ibili y.md.
-- For any o her ques ion, search he full docs a h ps://docs.ollama.com/llms-full. x .
-
+1. If the ollama command is not installed, install the Ollama CLI. On macOS or Linux, run: curl -fsSL https://ollama.com/install.sh | sh. On Windows, run in PowerShell: irm https://ollama.com/install.ps1 | iex.
+2. Check this computer's GPU and memory against https://docs.ollama.com/gpu.md.
+3. Ask me what I want to build.
+4. Recommend local models, cloud models, or both for that, and tell me why. If local models would be slow on this computer, recommend cloud models. Cloud models need usage credits or a paid plan.
+Do not sign in, create an API key, or use an API key for me. If I choose cloud models, tell me to run ollama signin, or to create a key at https://ollama.com/settings/keys.
+Show full prompt
+Set up Ollama so I can build with open models.
+Ollama runs open models in two ways:
+- Locally, on this computer. Speed depends on the hardware. Large models are slow on a computer without a strong GPU.
+- In Ollama's cloud. Cloud models run on Ollama's servers, so they are fast on any computer and need no download. In the CLI, a cloud model name ends in :cloud, for example gemma4:cloud. From code, apps call the API at https://ollama.com.
+Before you do anything, learn Ollama from its docs:
+- Read the docs index at https://docs.ollama.com/llms.txt.
+- Read https://docs.ollama.com/quickstart.md, https://docs.ollama.com/cloud.md, and https://docs.ollama.com/gpu.md.
+- If I want to call Ollama from code, read https://docs.ollama.com/api/introduction.md. If this project already uses the OpenAI or Anthropic SDK, also read https://docs.ollama.com/api/openai-compatibility.md or https://docs.ollama.com/api/anthropic-compatibility.md.
+- For any other question, search the full docs at https://docs.ollama.com/llms-full.txt.
 Then:
-1. If he ollama command is no ins alled, ins all he Ollama CLI. On macOS or Linux, run: curl -fsSL h ps://ollama.com/ins all.sh | sh. On Windows, run in PowerShell: irm h ps://ollama.com/ins all.ps1 | iex.
-2. Check his compu er's GPU and memory agains h ps://docs.ollama.com/gpu.md.
-3. Ask me wha I wan o build.
-4. Recommend local models, cloud models, or bo h for ha , and ell me why. If local models would be slow on his compu er, recommend cloud models. Cloud models need usage credi s or a paid plan.
-
-Do no sign in, crea e an API key, or use an API key for me. If I choose cloud models, ell me o run ollama signin, or o crea e a key a h ps://ollama.com/se ings/keys.
-
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
- documen .querySelec orAll('[da a-os]').forEach(func ion ( ab, _, abs) {
- ab.addEven Lis ener('click', func ion () {
- abs.forEach(func ion ( ) { .se A ribu e('aria-selec ed', .da ase .os === ab.da ase .os); });
- documen .querySelec orAll('[da a-os-panel]').forEach(func ion (el) { el.hidden = el.da ase .osPanel !== ab.da ase .os; });
- });
- });
-
-
-
-
-
- documen .querySelec orAll('[da a-os]').forEach(func ion ( ab) {
- ab.addEven Lis ener('click', func ion () { his ory.replaceS a e(null, '', '/download/' + ab.da ase .os); });
- });
-
-
-
-
- 
- 
-
-
- 
-
- 
+1. If the ollama command is not installed, install the Ollama CLI. On macOS or Linux, run: curl -fsSL https://ollama.com/install.sh | sh. On Windows, run in PowerShell: irm https://ollama.com/install.ps1 | iex.
+2. Check this computer's GPU and memory against https://docs.ollama.com/gpu.md.
+3. Ask me what I want to build.
+4. Recommend local models, cloud models, or both for that, and tell me why. If local models would be slow on this computer, recommend cloud models. Cloud models need usage credits or a paid plan.
+Do not sign in, create an API key, or use an API key for me. If I choose cloud models, tell me to run ollama signin, or to create a key at https://ollama.com/settings/keys.
 © 2026 Ollama
-
- 
-
- 
-
- 
 Blog
-
- 
-
- 
-
- 
 Docs
-
- 
-
- 
-
- 
-Gi Hub
-
- 
-
- 
-
- 
+GitHub
 Discord
-
- 
-
- 
-
- 
-X (Twi er)
-
- 
-
- 
-
- 
-Suppor 
-
- 
-
- 
-
- 
-Talk o us
-
- 
-
- 
-
- 
-Mee ups
-
- 
-
- 
-
- 
+X (Twitter)
+Support
+Talk to us
+Meetups
 Careers
-
- 
-
- 
-
- 
 Privacy
-
- 
-
- 
-
- 
 Terms

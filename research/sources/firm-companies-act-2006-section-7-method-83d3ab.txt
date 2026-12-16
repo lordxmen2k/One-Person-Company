@@ -1,1400 +1,301 @@
-Companies Ac 2006
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-					
-
-
-
-
-
-
-
-
-
-					
-					
-
-					
-					
-					
-					
-					
-					
-					
-										
-					
-					
-					
-					
-
-
-
-
-
-
-					
-
-
-					
-					
-
-					
-					
-					
-					
-
-
-
-					
-					
-
- 
-									 
-					
-					
-					
-				
-
-/* Legisla ion s yleshee s - load depending on con en ype */
-@impor "/s yles/legisla ion.css";
-@impor "/s yles/primarylegisla ion.css";
-@impor "/s yles/legisla ionOverwri es.css";
-/* End of Legisla ion s yleshee s */
-
-
-
-	
-
-		@impor "/s yles/IE/ie6LegAddi ions.css";
-	
-
-
-
-
-	
-
-		@impor "/s yles/IE/ie7LegAddi ions.css";
-	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-			func ion addG m(w, d, s, l, i) {
-				// Legisla ion.gov.uk: Check cookie preferences before running he Google analy ics code.
-				if (window.legGlobals.cookiePolicy.userSe && window.legGlobals.cookiePolicy.analy ics) {
-					w[l] = w[l] || [];
-					w[l].push({'g m.s ar ': new Da e().ge Time(), even : 'g m.js'});
-					var and = '&';
-					and = and.charA (0);
-					var f = d.ge Elemen sByTagName(s)[0], j = d.crea eElemen (s),
-							dl = l != 'da aLayer' ? (and + 'l=' + l) : '';
-					j.async = rue;
-					j.src = 'h ps://www.google agmanager.com/g m.js?id=' + i + dl;
-					f.paren Node.inser Before(j, f);
-				} else {
-					$.removeCookie('_ga', {pa h: '/'});
-					$.removeCookie('_gid', {pa h: '/'});
-					$.removeCookie('_ga _UA-2827241-23', {pa h: '/'});
-					$.removeCookie('_ga', {pa h: '/', domain: '.legisla ion.gov.uk'});
-					$.removeCookie('_gid', {pa h: '/', domain: '.legisla ion.gov.uk'});
-					$.removeCookie('_ga _UA-2827241-23', {pa h: '/', domain: '.legisla ion.gov.uk'});
-				}
-			}
-			addG m(window, documen , 'scrip ', 'da aLayer', 'GTM-TWB7339');
-
-			$('body').on('cookie.preferences.saved.banner', func ion () {
-				addG m(window, documen , 'scrip ', 'da aLayer', 'GTM-TWB7339');
-			});
-		
-
-
-
-
-
-
-						$("body").addClass("js");
-					
-
-
-
-
-Skip o main con en 
-
-
-
-Skip o naviga ion
-
-
-
-
-
-
-legisla ion.gov.uk
-
-
-
-
-
-
-
-
-h ps://www.na ionalarchives.gov.uk
-
-
-
-
-
+Companies Act 2006
+Skip to main content
+Skip to navigation
+legislation.gov.uk
+https://www.nationalarchives.gov.uk
 Cymraeg
-
-
-
-
-
-
-
-
-
 Home
-
-
-
-
-
-Explore our collec ions
-
-
-
-
-
-Research ools
-
-
-
-
-
+Explore our collections
+Research tools
 Help and guidance
-
-
-
-
-
-Wha 's new
-
-
-
-
-
-Abou us
-
-
-
-
-
-Search Legisla ion
-
-
-
-
-
-
-
-
-
-
-Search Legisla ion
-
-
-Ti le: 
-(or keywords in he i le)
-
-
-
-
-
+What's new
+About us
+Search Legislation
+Search Legislation
+Title:
+(or keywords in the title)
 Year:
-
-
-
-
 Number:
-
-
-
-
 Type:
-
-
-All UK Legisla ion (excluding origina ing from he EU)
-
+All UK Legislation (excluding originating from the EU)
 --------------------------------------------
-
-All Legisla ion (including origina ing from EU)
-
+All Legislation (including originating from EU)
 --------------------------------------------
-
-All Legisla ion origina ing from he EU ha is amended by he UK
-
+All Legislation originating from the EU that is amended by the UK
 --------------------------------------------
-
-All Primary Legisla ion
-
-    UK Public General Ac s
-
-    UK Local Ac s
-
-    UK Priva e and Personal Ac s
-
-    Ac s of he Sco ish Parliamen 
-
-    Ac s of Senedd Cymru
-
-    Ac s of he Na ional Assembly for Wales
-
-    Measures of he Na ional Assembly for Wales
-
-    Church Measures
-
-    Ac s of he Nor hern Ireland Assembly
-
-    Ac s of he Old Sco ish Parliamen 
-
-    Ac s of he English Parliamen 
-
-    Ac s of he Old Irish Parliamen 
-
-    Ac s of he Parliamen of Grea Bri ain
-
-    Local Ac s of he Parliamen of Grea Bri ain
-
-    Priva e and Personal Ac s of he Parliamen of Grea Bri ain
-
-    Nor hern Ireland Orders in Council
-
-    Measures of he Nor hern Ireland Assembly
-
-    Ac s of he Nor hern Ireland Parliamen 
-
+All Primary Legislation
+UK Public General Acts
+UK Local Acts
+UK Private and Personal Acts
+Acts of the Scottish Parliament
+Acts of Senedd Cymru
+Acts of the National Assembly for Wales
+Measures of the National Assembly for Wales
+Church Measures
+Acts of the Northern Ireland Assembly
+Acts of the Old Scottish Parliament
+Acts of the English Parliament
+Acts of the Old Irish Parliament
+Acts of the Parliament of Great Britain
+Local Acts of the Parliament of Great Britain
+Private and Personal Acts of the Parliament of Great Britain
+Northern Ireland Orders in Council
+Measures of the Northern Ireland Assembly
+Acts of the Northern Ireland Parliament
 --------------------------------------------
-
-All Secondary Legisla ion
-
-    UK S a u ory Ins rumen s
-
-    Welsh S a u ory Ins rumen s
-
-    Sco ish S a u ory Ins rumen s
-
-    Nor hern Ireland S a u ory Rules
-
-    Church Ins rumen s
-
-    UK Minis erial Direc ions
-
-    UK Minis erial Orders
-
-    UK S a u ory Rules and Orders
-
-    Nor hern Ireland S a u ory Rules and Orders
-
+All Secondary Legislation
+UK Statutory Instruments
+Welsh Statutory Instruments
+Scottish Statutory Instruments
+Northern Ireland Statutory Rules
+Church Instruments
+UK Ministerial Directions
+UK Ministerial Orders
+UK Statutory Rules and Orders
+Northern Ireland Statutory Rules and Orders
 --------------------------------------------
-
-All Legisla ion origina ing from he EU
-
-    Regula ions origina ing from he EU
-
-    Regula ions origina ing from he EU ha are amended by he UK
-
-    Decisions origina ing from he EU
-
-    Decisions origina ing from he EU ha are amended by he UK
-
-    Direc ives origina ing from he EU
-
-    European Union Trea ies
-
+All Legislation originating from the EU
+Regulations originating from the EU
+Regulations originating from the EU that are amended by the UK
+Decisions originating from the EU
+Decisions originating from the EU that are amended by the UK
+Directives originating from the EU
+European Union Treaties
 --------------------------------------------
-
-All Draf Legisla ion
-
-    UK Draf S a u ory Ins rumen s
-
-    Sco ish Draf S a u ory Ins rumen s
-
-    Nor hern Ireland Draf S a u ory Rules
-
+All Draft Legislation
+UK Draft Statutory Instruments
+Scottish Draft Statutory Instruments
+Northern Ireland Draft Statutory Rules
 --------------------------------------------
-
-All Impac Assessmen s
-
-    UK Impac Assessmen s
-
-
-
-
-
-
-
-
+All Impact Assessments
+UK Impact Assessments
 Search
-
-
-
-
-
-
-
 Advanced Search
-
-
-
-Companies Ac 2006
-
-
+Companies Act 2006
 You are here:
-
-
-
-UK Public General Ac s
-
-
-
+UK Public General Acts
 2006 c. 46
-
-
-
-Par 2
-
-
-
+Part 2
 General
-
-
-Sec ion 7
-
-
-
-
-
-
-
-Table of Con en s
-
-
-
-
-
-Con en 
-
-
-
-
-
-Explana ory No es
-
-
-
-
-
-
-
-
+Section 7
+Table of Contents
+Content
+Explanatory Notes
 More Resources
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Previous:
-										Provision
-
-
-
-
-
-
-
-
-
-
-
-
-
-Nex :
-										Provision
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Provision
+Next:
+Provision
 Plain View
-
-
-
-
-
-
-
-
-
-
-
-Prin Op ions
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Wha Version
-
-
-
-
-
-
-
-
-
-
-La es available (Revised)
-
-
-
-
-
-
-
-
-
-
-
-
-
-Original (As enac ed)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Advanced Fea ures
-
-
-
-
-
-Show Geographical Ex en 
-
-(e.g. 
-E
-ngland, 
-W
-ales, 
-S
-co land and 
-N
-or hern 
-I
+Print Options
+What Version
+Latest available (Revised)
+Original (As enacted)
+Advanced Features
+Show Geographical Extent
+(e.g.
+ngland,
+ales,
+cotland and
+orthern
 reland)
-
-
-
 Show Timeline of Changes
-
-
-
-
-
-
-
-
-
-
-Opening Op ions
-
-
-
-
-
-Open whole Ac 
-
-
-
-Open Ac wi hou Schedules
-
-
-
+Opening Options
+Open whole Act
+Open Act without Schedules
 Open Schedules only
-
-
-
-
-
-
-
 More Resources
-
-
-
-
-
-
-Original: King's Prin er Version
-
-
-
-Original: King's Prin er Version
-
-
-
-Original: King's Prin er Version
-
-
-
-Original: King's Prin er Version
-
-
-
-Correc ion Slip - 15/10/2010
-
-
-
-
-
+Original: King's Printer Version
+Original: King's Printer Version
+Original: King's Printer Version
+Original: King's Printer Version
+Correction Slip - 15/10/2010
 View more
-
-
-
-
-
-
-
-
-
-Changes over ime for: Sec ion 7
-
-
-
-
-
-
-
-
-Al erna ive versions:
-
-
-
-
-
-
+Changes over time for: Section 7
+Alternative versions:
 01/10/2009
-- Amendmen 
-
-
-
-
-
-
-
-
-
-
-
-
-Changes o legisla ion:
-
-There are curren ly no known ou s anding effec s for he Companies Ac 2006, Sec ion 7.
-
-
-
-
-
-
-
-
-
-
-
-Changes o Legisla ion
-
-Revised legisla ion carried on his si e may no be fully up o da e. A he curren ime any known changes or effec s made by subsequen legisla ion have been applied o he ex of he legisla ion you are viewing by he edi orial eam. Please see ‘Frequen ly Asked Ques ions’ for de ails regarding he imescales for which new effec s are iden ified and recorded on his si e.
-
-
-
-
-
-
-
-
-
-
-7
-
-Me hod of forming company
-
-
+- Amendment
+Changes to legislation:
+There are currently no known outstanding effects for the Companies Act 2006, Section 7.
+Changes to Legislation
+Revised legislation carried on this site may not be fully up to date. At the current time any known changes or effects made by subsequent legislation have been applied to the text of the legislation you are viewing by the editorial team. Please see ‘Frequently Asked Questions’ for details regarding the timescales for which new effects are identified and recorded on this site.
+Method of forming company
 U.K.
-
-
-
-
-
-
-
-
-This sec ion has no associa ed Explana ory No es
-
-
-
+This section has no associated Explanatory Notes
 (1)
-
-A company is formed under his Ac by one or more persons—
-
-
-
+A company is formed under this Act by one or more persons—
 (a)
-
-subscribing heir names o a memorandum of associa ion (see sec ion 8), and
-
-
-
+subscribing their names to a memorandum of association (see section 8), and
 (b)
-
-complying wi h he requiremen s of his Ac as o regis ra ion (see sec ions 9 o 13).
-
-
-
+complying with the requirements of this Act as to registration (see sections 9 to 13).
 (2)
-
-A company may no be so formed for an unlawful purpose.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+A company may not be so formed for an unlawful purpose.
 Previous:
-										Provision
-
-
-
-
-
-
-
-
-
-
-
-
-
-Nex :
-										Provision
-
-
-
-
-
-
-
-
-
-
-
-
-Back o op
-
-
-
-
-Op ions/Help
-
-
-Prin Op ions
-
-
-
-
-Prin 
+Provision
+Next:
+Provision
+Back to top
+Options/Help
+Print Options
+Print
 The Whole
-						Ac 
-
-
-
+Act
 PDF
- The Whole
-						Ac 
-
-
-
-
-Web page
- The Whole
-						Ac 
-
-
-
-
-
-
-
-Prin 
 The Whole
-						Par 
-	
-
-
-
-PDF
- The Whole
-						Par 
-	
-
-
-
-
+Act
 Web page
- The Whole
-						Par 
-	
-
-
-
-
-
-
-
-Prin 
 The Whole
-						Cross Heading
-
-
-
+Act
+Print
+The Whole
+Part
 PDF
- The Whole
-						Cross Heading
-
-
-
-
+The Whole
+Part
 Web page
- The Whole
-						Cross Heading
-
-
-
-
-
-
-
-Prin 
+The Whole
+Part
+Print
+The Whole
+Cross Heading
+PDF
+The Whole
+Cross Heading
+Web page
+The Whole
+Cross Heading
+Print
 This
-						Sec ion
-	
-						only
-					
-
-
-
+Section
+only
 PDF
- This
-						Sec ion
-	
-						only
-					
-
-
-
-
+This
+Section
+only
 Web page
- This
-						Sec ion
-	
-						only
-					
-
-
-
-
-
-
-
-
-
-You have chosen o open
-					The Whole
-						Ac 
-
-
-
+This
+Section
+only
+You have chosen to open
 The Whole
-						Ac you have selec ed con ains over
-					200 provisions and migh ake some ime o download. You
-					may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a
-					long ime o run.
-				
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-You have chosen o open
-					The Whole
-						Ac as a PDF
-				
-
-
-
+Act
 The Whole
-						Ac you have selec ed con ains over
-					200 provisions and migh ake some ime o download.
-				
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-You have chosen o open
-					The Whole
-						Ac 
-		wi hou 
-		Schedules
-
-
-
+Act you have selected contains over
+200 provisions and might take some time to download. You
+may also experience some issues with your browser, such as an alert box that a script is taking a
+long time to run.
+Would you like to continue?
+Continue to open
+You have chosen to open
 The Whole
-						Ac 
-		wi hou 
-		Schedules you have selec ed con ains over
-					200 provisions and migh ake some ime o download. You
-					may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a
-					long ime o run.
-				
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-You have chosen o open
-					The Whole
-						Ac 
-		wi hou 
-		Schedules as a PDF
-				
-
-
-
+Act as a PDF
 The Whole
-						Ac 
-		wi hou 
-		Schedules you have selec ed con ains over
-					200 provisions and migh ake some ime o download.
-				
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-You have chosen o open he Whole Ac 
-
-
-
-The Whole Ac you have selec ed con ains over 200 provisions and migh ake some ime o download. You may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a long ime o run.
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-You have chosen o open he Whole Ac wi hou Schedules
-
-
-
-The Whole Ac wi hou Schedules you have selec ed con ains over 200 provisions and migh ake some ime o download. You may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a long ime o run.
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-You have chosen o open Schedules only
-
-
-
-The Schedules you have selec ed con ains over 200 provisions and migh ake some ime o download. You may also experience some issues wi h your browser, such as an aler box ha a scrip is aking a long ime o run.
-
-Would you like o con inue?
-
-
-
-
-
-
-
-
-
-Con inue o open
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Legisla ion is available in differen versions:
-
-
-La es Available (revised):
-The la es available upda ed version of he legisla ion incorpora ing changes made by subsequen legisla ion and applied by our edi orial eam. Changes we have no ye applied o he ex , can be found in he ‘Changes o Legisla ion’ area.
-
-
-Original (As Enac ed or Made): 
-The original version of he legisla ion as i s ood when i was enac ed or made. No changes have been applied o he ex .
-
-
-
-
-
-
-
-
-
-
-See addi ional informa ion alongside he con en 
-
-
-Geographical Ex en :
-								
-Indica es he geographical area ha his provision applies o. For fur her informa ion see ‘Frequen ly Asked Ques ions’.
-
-
+Act you have selected contains over
+200 provisions and might take some time to download.
+Would you like to continue?
+Continue to open
+You have chosen to open
+The Whole
+Act
+without
+Schedules
+The Whole
+Act
+without
+Schedules you have selected contains over
+200 provisions and might take some time to download. You
+may also experience some issues with your browser, such as an alert box that a script is taking a
+long time to run.
+Would you like to continue?
+Continue to open
+You have chosen to open
+The Whole
+Act
+without
+Schedules as a PDF
+The Whole
+Act
+without
+Schedules you have selected contains over
+200 provisions and might take some time to download.
+Would you like to continue?
+Continue to open
+You have chosen to open the Whole Act
+The Whole Act you have selected contains over 200 provisions and might take some time to download. You may also experience some issues with your browser, such as an alert box that a script is taking a long time to run.
+Would you like to continue?
+Continue to open
+You have chosen to open the Whole Act without Schedules
+The Whole Act without Schedules you have selected contains over 200 provisions and might take some time to download. You may also experience some issues with your browser, such as an alert box that a script is taking a long time to run.
+Would you like to continue?
+Continue to open
+You have chosen to open Schedules only
+The Schedules you have selected contains over 200 provisions and might take some time to download. You may also experience some issues with your browser, such as an alert box that a script is taking a long time to run.
+Would you like to continue?
+Continue to open
+Legislation is available in different versions:
+Latest Available (revised):
+The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
+Original (As Enacted or Made):
+The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
+See additional information alongside the content
+Geographical Extent:
+Indicates the geographical area that this provision applies to. For further information see ‘Frequently Asked Questions’.
 Show Timeline of Changes:
-								
-See how his legisla ion has or could change over ime. Turning his fea ure on will show ex ra naviga ion op ions o go o hese specific poin s in ime. Re urn o he la es available version by using he con rols above in he Wha Version box.
-
-
-
-
-
-
-
-
-
-
-Opening Op ions
-
-Differen op ions o open legisla ion in order o view more con en on screen a once
-
-
-
-
-
-
-
-
-
-
-Explana ory No es
-
-Tex crea ed by he governmen depar men responsible for he subjec ma er of he Ac o explain wha he Ac se s ou o achieve and o make he Ac accessible o readers who are no legally qualified. Explana ory No es were in roduced in 1999 and accompany all Public Ac s excep Appropria ion, Consolida ed Fund, Finance and Consolida ion Ac s.
-
-
-
-
-
-
-
-
-
-
+See how this legislation has or could change over time. Turning this feature on will show extra navigation options to go to these specific points in time. Return to the latest available version by using the controls above in the What Version box.
+Opening Options
+Different options to open legislation in order to view more content on screen at once
+Explanatory Notes
+Text created by the government department responsible for the subject matter of the Act to explain what the Act sets out to achieve and to make the Act accessible to readers who are not legally qualified. Explanatory Notes were introduced in 1999 and accompany all Public Acts except Appropriation, Consolidated Fund, Finance and Consolidation Acts.
 More Resources
-
-Access essen ial accompanying documen s and informa ion for his legisla ion i em from his ab. Dependen on he legisla ion i em being viewed his may include:
-
-
- he original prin PDF of he as enac ed version ha was used for he prin copy
-
-lis s of changes made by and/or affec ing his legisla ion i em
-
-confers power and blanke amendmen de ails
-
-all forma s of all associa ed documen s
-
-correc ion slips
-
-links o rela ed legisla ion and fur her informa ion resources
-
-
-
-
-
-
-
-
-
-
-
+Access essential accompanying documents and information for this legislation item from this tab. Dependent on the legislation item being viewed this may include:
+the original print PDF of the as enacted version that was used for the print copy
+lists of changes made by and/or affecting this legislation item
+confers power and blanket amendment details
+all formats of all associated documents
+correction slips
+links to related legislation and further information resources
 Timeline of Changes
-
-This imeline shows he differen poin s in ime where a change occurred. The da es will coincide wi h he earlies da e on which he change (e.g an inser ion, a repeal or a subs i u ion) ha was applied came in o force. The firs da e in he imeline will usually be he earlies da e when he provision came in o force. In some cases he firs da e is 01/02/1991 (or for Nor hern Ireland legisla ion 01/01/2006). This da e is our baseda e. No versions before his da e are available. For fur her informa ion see he Edi orial Prac ice Guide and Glossary under Help.
-
-
-
-
-
-
-
-
-
-
+This timeline shows the different points in time where a change occurred. The dates will coincide with the earliest date on which the change (e.g an insertion, a repeal or a substitution) that was applied came into force. The first date in the timeline will usually be the earliest date when the provision came into force. In some cases the first date is 01/02/1991 (or for Northern Ireland legislation 01/01/2006). This date is our basedate. No versions before this date are available. For further information see the Editorial Practice Guide and Glossary under Help.
 More Resources
-
-Use his menu o access essen ial accompanying documen s and informa ion for his legisla ion i em. Dependen on he legisla ion i em being viewed his may include:
-
-
- he original prin PDF of he as enac ed version ha was used for he prin copy
-
-correc ion slips
-
-
-
-
-Click 'View More' or selec 'More Resources' ab for addi ional informa ion including:
-
-
-lis s of changes made by and/or affec ing his legisla ion i em
-
-confers power and blanke amendmen de ails
-
-all forma s of all associa ed documen s
-
-links o rela ed legisla ion and fur her informa ion resources
-
-
-
-
-
-
-The da a on his page is available in he 
-al erna ive da a forma s
- lis ed:
-
-
+Use this menu to access essential accompanying documents and information for this legislation item. Dependent on the legislation item being viewed this may include:
+the original print PDF of the as enacted version that was used for the print copy
+correction slips
+Click 'View More' or select 'More Resources' tab for additional information including:
+lists of changes made by and/or affecting this legislation item
+confers power and blanket amendment details
+all formats of all associated documents
+links to related legislation and further information resources
+The data on this page is available in the
+alternative data formats
+listed:
 HTML5
- al erna ive version
-
-
-
-
-HTML snippe 
- al erna ive version
-
-
-
-
+alternative version
+HTML snippet
+alternative version
 PDF
- al erna ive version
-
-
-
-
+alternative version
 XML
- al erna ive version
-
-
-
-
-Akoma N oso
- al erna ive version
-
-
-
-
+alternative version
+Akoma Ntoso
+alternative version
 HTML RDFa
- al erna ive version
-
-
-
-
+alternative version
 RDF/XML
- al erna ive version
-
-
-
-
-
-
-
-
-
-
+alternative version
 Help
-
-
-
-Abou us
-
-
-
-Si e map
-
-
-
-Accessibili y
-
-
-
-Con ac us
-
-
-
-Privacy no ice
-
-
-
+About us
+Site map
+Accessibility
+Contact us
+Privacy notice
 Cookies
-
-
-
 Fair use policy
-
-
-
-
-
-
-
-
-All con en is available under he 
-Open Governmen Licence v3.0
- excep where 
-o herwise s a ed
-. This si e addi ionally con ains con en derived from EUR-Lex, reused under he erms of he 
+All content is available under the
+Open Government Licence v3.0
+except where
+otherwise stated
+. This site additionally contains content derived from EUR-Lex, reused under the terms of the
 Commission Decision 2011/833/EU
- on he reuse of documen s from he EU ins i u ions. For more informa ion see he 
-EUR-Lex public s a emen on re-use
-.
-
-
-© 
-Crown and da abase righ 
-
-
-
-
-
-
-
-				if (window.legGlobals.cookiePolicy.userSe && window.legGlobals.cookiePolicy.analy ics) {
-					var oRemove = documen .ge Elemen ById('google- ag-manager');
-					documen .ge Elemen ById('google- ag-manager').paren Node.removeChild( oRemove);
-				}
-			
-
-
-
-
-
-
-
-
-
-
-
-					$("#s a usWarningSubSec ions").css("display", "none");
-					$(".help").css("display", "none");
-					$("#searchChanges", "#exis ingSearch").css({"display": "none"});
+on the reuse of documents from the EU institutions. For more information see the
+EUR-Lex public statement on re-use
+Crown and database right

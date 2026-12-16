@@ -1,0 +1,11 @@
+{
+  "requests": [
+    {
+      "prompt": "Full-bleed vertical 2:3 book cover illustration in the style of a mid-century screenprinted cookbook poster: flat spot colours, bold simple shapes, visible risograph grain, subtle ink misregistration, printed on warm cream paper. Palette limited to warm cream, tomato red, cobalt blue, mustard yellow and warm black ink. In the lower two-thirds, a single cook stands facing us at the centre, wearing a tall white chef's hat, a cream jacket and a tomato-red apron, with several pairs of arms fanned out symmetrically like a folk-art deity or a 1950s matchbox-label figure; each hand holds a different tool of office work — a pencil, a small open ledger, a magnifying glass, a rubber stamp, a sealed envelope, a whisk. Behind the cook, a huge flat cobalt-blue disc with a ring of mustard rays radiates like a sunburst against the warm cream ground. The top fifth and the bottom sixth of the canvas are calm, empty cream paper left clear for lettering. Joyful, graphic, iconic, ambitious, editorial. No text, no letters, no numerals, no logos, no signatures.",
+      "aspect_ratio": "2:3",
+      "area": "4K",
+      "output_format": "jpeg",
+      "output_file": "opc-cover-front-art"
+    }
+  ]
+}

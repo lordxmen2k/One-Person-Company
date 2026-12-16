@@ -1,0 +1,80 @@
+\chapter{Legal services}
+\label{ch:18}
+\recipelead{Law is the trade where the agent buys hours and never buys supervision; the recipe keeps the licence, the consent and the fee with the one person who can answer for them.}
+
+\begin{recipe}{The situation}
+Legal work divides into the part that is read and the part that is answered for. An agent can read a file, find the authority and draft the paragraph; it cannot sign the advice or hold the licence. This recipe is for a licensed practitioner working alone who wants the reading back without moving the responsibility. It is not the recipe for selling legal help without a licence: the Federal Trade Commission required \$193,000 from a service marketed as a robot lawyer and prohibited it from claiming the product operates like a human lawyer \sref{FTC Finalizes Order with DoNotPay}{FTC, 2025}.
+
+The measured case is a time-release, not a quality-release. In a randomised controlled trial on four legal-analysis tasks, assistance cut the time taken by 24.1, 32.1, 21.1 and 11.8 per cent, while quality moved by +0.17, +0.24, +0.07 and -0.07 on a 4.0 grading scale, with the largest gains for the least-skilled participants \sref{Lawyering in the Age of Artificial Intelligence}{Choi, Monahan and Schwarcz, 2024}. The authors’ own caution is that the subjects were law students on simulated tasks with GPT-4-class tools in 2023, and that the study is a lower bound.
+
+The saving does not arrive on the invoice. Among legal professionals surveyed for the 2026 Legal Trends Report, 85 per cent report some AI adoption at their firm, up from 79 per cent in 2025, and the report’s own sentence about adopters is that recorded billable time did not fall. Adopting firms show utilisation 1.3 percentage points above comparable non-adopters; solo and small firms gained most, more than 4 per cent; billable activity was recorded across about 6 per cent more of the hourly matters already on the books \sref{2026 Legal Trends Report}{Clio, 2026}. The design is difference-in-differences on one vendor’s platform data from two surveys of 2,542 United States professionals, and the report labels it observational.
+
+The break-point is a code, not a price. A lawyer must be competent in the technology, protect client information, obtain informed consent\idx{informed consent} before putting information relating to the representation into a tool, supervise\idx{supervision} what the firm sets to work and charge a reasonable fee \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024}. The opinion is also explicit that a lawyer may not leave it to the tool alone to advise a client. In a firm of one the supervision duty cannot be spread: the owner is the only supervisor. Nor does buying the tool buy the skill --- among 644 Dutch lawyers in small and solo practice, willingness to use AI turned on attitudes, access and perceived skill \sref{AI adoption in solo and small law firms}{Olthuis, Jansen and Rietveld, 2026}.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item A licence to practise in the jurisdiction, and a client told, before the first prompt, which parts of the matter an agent drafts and which the operator does.
+\item The client’s informed consent in writing to the tool and to what the provider sees; without it the recipe stops at the first confidential fact.
+\item The firm’s practice-management and document system as the record of the matter, and the repository’s ledger as the record of what the agent did: one is the client’s file, the other is the evidence.
+\item A working copy of the repository: Python and the standard library only, Python 3.11 or later. Nothing else is installed, because the evidence names no drafting product.
+\item A model endpoint or the local stand-in, the four settings of Chapter~\ref{ch:02}, a written dollar cap and a ledger file.
+\end{itemize}
+
+The commands, in order, are:
+
+\begin{quote}\small\ttfamily
+git clone https://github.com/lordxmen2k/One-Person-Company.git\\
+cd One-Person-Company/code\\
+python3 -m unittest discover -s tests\\
+python3 stub\_server.py --port 8099
+\end{quote}
+
+The tests should end \texttt{OK} with twelve tests. What the provider sees is the prompt and the material in it, which is why consent is taken before the connection.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Put the boundary in the file.} Name the question, the jurisdiction, the deliverable, and the four things reserved to the operator: the advice, the signature, the call to the client and the fee.
+
+\item \textbf{Take the consent and date it.} Record that the client has been told the tool is used, that the provider receives the material, and that a named person reviews the result.
+
+\item \textbf{Sort the work.} The chronology, the summary of the record, the first draft of a section and the list of authorities may go to an agent. The opinion, the strategy, the settlement figure and anything the operator would research first stay with the operator.
+
+\begin{judgement}
+The sort turns on one question: can the operator write a check that verifies the returned work without redoing it? A chronology ties to page numbers and dates; an opinion cannot, because the answer is the judgement.
+\end{judgement}
+
+\item \textbf{Hand over research with a source required per finding.} The repository’s research recipe takes the question and the known sources and returns findings that each carry a source; a finding without one is rejected by the repository’s check.
+
+\item \textbf{Resolve every authority yourself.} Open each citation in the operator’s own database and read it. The sanctions opinion says a reliable tool is not inherently improper to use, and that existing rules impose a gatekeeping\idx{gatekeeping} role on attorneys to ensure the accuracy of their filings \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443}{S.D.N.Y., 2023}. An authority the operator cannot find does not leave the building.
+
+\item \textbf{Reserve the judgement and the signature.} Read the returned draft against the matter file, not against itself; the review recipe returns a verdict and the name of the checker, which here is always the operator.
+
+\item \textbf{Price the deliverable, not the saving.} On an hourly matter the hours stay as they are, because recorded time did not fall; on a fixed fee, price the work and the review.
+
+\item \textbf{Keep the authorship trail.} In the United States the author must be a human, and the candidate is the person who created, operated or used the intelligence, not the machine \sref{Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)}{D.C. Cir., 2025}. Record the operator’s selection and revision in the ledger as provenance\idx{provenance}.
+\end{steps}
+
+\handover{the question, the source list, the output schema, the check that every proposition carries a source, and the budget}{the findings, each with its source, the points it could not source, the verdict of the check, the tokens and the cost in dollars}
+
+\begin{reason}
+The trade’s numbers point one way: the agent compresses the reading and leaves supervision where it was, and the recorded hour does not shrink \sref{Lawyering in the Age of Artificial Intelligence}{Choi, Monahan and Schwarcz, 2024} \sref{2026 Legal Trends Report}{Clio, 2026}. The recipe therefore cannot be sold as a cheaper fee; it can only be sold as more matters carried to the same standard by one person. The limit: the first result is law students on simulated tasks, the second observational data from one vendor’s customers.
+\end{reason}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Four tests, all countable: every authority in the deliverable was opened by the operator and exists, counted against the citations in the draft; every proposition traces to a source the agent returned or the operator supplied; the consent is dated before the first prompt and names the tool; and \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing.
+
+The number is your own. The measured saving is 24.1 to 32.1 per cent on two of the four tasks --- law students, simulated tasks, 2023 tools --- so it is a prior, not a result. Compare the ledger’s minutes per deliverable on the first three matters with the last three done unaided. If review has eaten the saving, that is the number the fee must be built on.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{A citation cannot be found.} It reads like a case, it is formatted like a case, and it does not exist. What it costs: a \$5,000 sanction owed jointly and severally by the firm and two attorneys, imposed under the rule the firm was already subject to for fake citations created by artificial intelligence \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443}{S.D.N.Y., 2023}; in a firm of one the whole sanction lands on the owner. The correction: the source-required schema, the check that rejects a finding without a source, and the operator resolving every authority before filing.
+
+\textbf{Client material went into a tool nobody consented to.} The symptom is the facts of the matter in a chat window, because it was quick. What it costs: a confidentiality exposure the firm caused, against an opinion that requires informed consent prior to the input. The correction: consent is taken per client and recorded, and a matter whose confidentiality the tool cannot meet is done without it.
+
+\textbf{The firm says the tool told it.} A client complains of an answer nobody checked and the operator explains that the agent produced it. The tribunal has heard that argument and rejected it: the company is responsible for all the information on its website, a bot is part of the website, and a small-claims tribunal found the airline had not taken reasonable care to ensure its chatbot was accurate, ordering \$812.02 in total, of which \$650.88 was damages \sref{Moffatt v. Air Canada, 2024 BCCRT 149}{BCCRT, 2024}. The correction: the firm publishes nothing an operator has not read. A tool that answers clients is the firm answering clients.
+
+\textbf{The quote was built on a saving that did not arrive.} The work was priced as though the hours had fallen, the matter took the time it always took, and the margin is gone. What it costs: the fee on this matter and the position on the next. The correction: price on the deliverable and the review, and use the ledger’s actual minutes rather than the trial’s percentages.
+\end{recipe}

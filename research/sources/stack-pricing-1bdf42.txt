@@ -1,357 +1,269 @@
 ---
- i le: Pricing
-descrip ion: Hobby is free wi h 50k uni s a mon h. Core is $29 a mon h and Pro is $199 a mon h wi h 3 years of da a access. No credi card o s ar .
+title: Pricing
+description: Hobby is free with 50k units a month. Core is $29 a month and Pro is $199 a month with 3 years of data access. No credit card to start.
 ---
-
 # Pricing
-
-Ge s ar ed on he Hobby plan for free. No credi card required. See also: [Self-hos ed pricing](/pricing-self-hos ).
-
+Get started on the Hobby plan for free. No credit card required. See also: [Self-hosted pricing](/pricing-self-host).
 ## Cloud Plans
-
 ### Hobby (Free)
-
-Ge s ar ed, no credi card required. Grea for hobby projec s and POCs.
-
-- All pla form fea ures (wi h limi s)
-- 50k uni s / mon h included
-- 30 days [da a access](/faq/all/da a-access-vs-da a-re en ion)
+Get started, no credit card required. Great for hobby projects and POCs.
+- All platform features (with limits)
+- 50k units / month included
+- 30 days [data access](/faq/all/data-access-vs-data-retention)
 - 2 users
-- Communi y suppor via Gi Hub
-
-Trus ed by: [Hugging Face](/users/hugging-face)
-
+- Community support via GitHub
+Trusted by: [Hugging Face](/users/hugging-face)
 [Sign up](/cloud)
-
-### Core ($29/mon h)
-
-For produc ion projec s. Longer da a access and unlimi ed users.
-
-- Every hing in Hobby
-- 100k uni s / mon h included, addi ional: $8/100k uni s (lower wi h volume)
-- 90 days [da a access](/faq/all/da a-access-vs-da a-re en ion)
-- Unlimi ed users
-- In-app suppor 
-
-Discoun s available for [s ar ups](/s ar ups) and [research/s uden s](/research).
-
-Trus ed by: [Magic Pa erns](/users/magic-pa erns-ai-design- ools), Draf bi 
-
+### Core ($29/month)
+For production projects. Longer data access and unlimited users.
+- Everything in Hobby
+- 100k units / month included, additional: $8/100k units (lower with volume)
+- 90 days [data access](/faq/all/data-access-vs-data-retention)
+- Unlimited users
+- In-app support
+Discounts available for [startups](/startups) and [research/students](/research).
+Trusted by: [Magic Patterns](/users/magic-patterns-ai-design-tools), Draftbit
 [Sign up](/cloud)
-
-### Pro ($199/mon h)
-
-For scaling projec s. Unlimi ed his ory, high ra e limi s, all fea ures.
-
-- Every hing in Core
-- 100k uni s / mon h included, addi ional: $8/100k uni s (lower wi h volume)
-- 3 years [da a access](/faq/all/da a-access-vs-da a-re en ion)
-- Da a re en ion managemen 
-- Unlimi ed anno a ion queues
-- High ra e limi s
-- SOC2 & ISO27001 repor s, BAA available (HIPAA)
-- Priori ized in-app suppor 
-
-Op ional **Teams Add-on** ($300/mon h):
-
-- En erprise SSO (e.g. Ok a)
-- SSO enforcemen 
+### Pro ($199/month)
+For scaling projects. Unlimited history, high rate limits, all features.
+- Everything in Core
+- 100k units / month included, additional: $8/100k units (lower with volume)
+- 3 years [data access](/faq/all/data-access-vs-data-retention)
+- Data retention management
+- Unlimited annotation queues
+- High rate limits
+- SOC2 & ISO27001 reports, BAA available (HIPAA)
+- Prioritized in-app support
+Optional **Teams Add-on** ($300/month):
+- Enterprise SSO (e.g. Okta)
+- SSO enforcement
 - Fine-grained RBAC
-- Suppor via dedica ed Slack channel
-
-Trus ed by: [Canva](/users/canva), Twilio, [SumUp](/users/sumup), Brevo
-
+- Support via dedicated Slack channel
+Trusted by: [Canva](/users/canva), Twilio, [SumUp](/users/sumup), Brevo
 [Sign up](/cloud)
-
-### En erprise ($2,499/mon h)
-
-For large-scale eams. En erprise-grade suppor and securi y.
-
-- Every hing in Pro + Teams
-- 100k uni s / mon h included, addi ional: $8/100k uni s (lower wi h volume)
-- Audi logs
+### Enterprise ($2,499/month)
+For large-scale teams. Enterprise-grade support and security.
+- Everything in Pro + Teams
+- 100k units / month included, additional: $8/100k units (lower with volume)
+- Audit logs
 - SCIM API
-- Cus om ra e limi s
-- Up ime SLA
-- Suppor SLA
-- Named lead suppor engineer
-
-Trus ed by: Ramp, GoDaddy, [Khan Academy](/users/khan-academy), [Merck Group](/users/merckgroup)
-
-[Con ac sales](/ alk- o-us?deploymen =cloud) | [En erprise FAQ](/en erprise)
-
-### Yearly Commi men (Op ional)
-
-Available on any paid plan (Core, Pro, or En erprise) s ar ing from a minimum con rac value:
-
-- Cus om volume pricing
-- Billing via AWS Marke place
+- Custom rate limits
+- Uptime SLA
+- Support SLA
+- Named lead support engineer
+Trusted by: Ramp, GoDaddy, [Khan Academy](/users/khan-academy), [Merck Group](/users/merckgroup)
+[Contact sales](/talk-to-us?deployment=cloud) | [Enterprise FAQ](/enterprise)
+### Yearly Commitment (Optional)
+Available on any paid plan (Core, Pro, or Enterprise) starting from a minimum contract value:
+- Custom volume pricing
+- Billing via AWS Marketplace
 - Billing via invoice
 - Vendor onboarding
-
-[Talk o sales](/ alk- o-us?deploymen =cloud)
-
-## Fea ure Comparison (Cloud)
-
-| Fea ure | Hobby | Core | Pro | En erprise |
+[Talk to sales](/talk-to-us?deployment=cloud)
+## Feature Comparison (Cloud)
+| Feature | Hobby | Core | Pro | Enterprise |
 | ------------------------------------------------------------------------------------------------------------------ | ------------------- | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- |
-| **LLM Applica ion & Agen Tracing** | | | | |
-| [Traces and graphs (agen s)](/docs/observabili y/overview) | Yes | Yes | Yes | Yes |
-| [Session racking (cha s/ hreads)](/docs/observabili y/fea ures/sessions) | Yes | Yes | Yes | Yes |
-| [User racking](/docs/observabili y/fea ures/users) | Yes | Yes | Yes | Yes |
-| [Token and cos racking](/docs/observabili y/fea ures/ oken-and-cos - racking) | Yes | Yes | Yes | Yes |
-| [Na ive framework in egra ions](/in egra ions) | Yes | Yes | Yes | Yes |
-| [SDKs (Py hon, JavaScrip )](/docs/observabili y/sdk/overview) | Yes | Yes | Yes | Yes |
-| [OpenTeleme ry (Java, Go, cus om)](/in egra ions/na ive/open eleme ry) | Yes | Yes | Yes | Yes |
-| [Proxy-based logging (via Langfuse AI Ga eway, Li eLLM, e c.)](/in egra ions/ga eways/li ellm) | Yes | Yes | Yes | Yes |
-| [Cus om via API](/docs/api-and-da a-pla form/fea ures/public-api) | Yes | Yes | Yes | Yes |
-| [Included usage](/docs/adminis ra ion/billable-uni s) | 50k uni s | 100k uni s | 100k uni s | 100k uni s |
-| [Addi ional usage](/docs/adminis ra ion/billable-uni s) | -- | $8/100k uni s | $8/100k uni s | $8/100k uni s |
-| Cus om volume pricing | -- | Yearly Commi men | Yearly Commi men | Yearly Commi men |
-| [Mul i-modal](/docs/observabili y/fea ures/mul i-modali y) | Free while in be a | Free while in be a | Free while in be a | Free while in be a |
-| [Ex ernal media s orage (S3)](/docs/observabili y/fea ures/mul i-modali y#ex ernal-s3-media) | -- | -- | -- | Yes |
-| [Access o his orical da a](/faq/all/da a-access-vs-da a-re en ion) | 30 days | 90 days | 3 years | 3 years |
-| [Inges ion hroughpu ](/faq/all/api-limi s) | 1,000 req/min | 4,000 req/min | 20,000 req/min | Cus om |
+| **LLM Application & Agent Tracing** | | | | |
+| [Traces and graphs (agents)](/docs/observability/overview) | Yes | Yes | Yes | Yes |
+| [Session tracking (chats/threads)](/docs/observability/features/sessions) | Yes | Yes | Yes | Yes |
+| [User tracking](/docs/observability/features/users) | Yes | Yes | Yes | Yes |
+| [Token and cost tracking](/docs/observability/features/token-and-cost-tracking) | Yes | Yes | Yes | Yes |
+| [Native framework integrations](/integrations) | Yes | Yes | Yes | Yes |
+| [SDKs (Python, JavaScript)](/docs/observability/sdk/overview) | Yes | Yes | Yes | Yes |
+| [OpenTelemetry (Java, Go, custom)](/integrations/native/opentelemetry) | Yes | Yes | Yes | Yes |
+| [Proxy-based logging (via Langfuse AI Gateway, LiteLLM, etc.)](/integrations/gateways/litellm) | Yes | Yes | Yes | Yes |
+| [Custom via API](/docs/api-and-data-platform/features/public-api) | Yes | Yes | Yes | Yes |
+| [Included usage](/docs/administration/billable-units) | 50k units | 100k units | 100k units | 100k units |
+| [Additional usage](/docs/administration/billable-units) | -- | $8/100k units | $8/100k units | $8/100k units |
+| Custom volume pricing | -- | Yearly Commitment | Yearly Commitment | Yearly Commitment |
+| [Multi-modal](/docs/observability/features/multi-modality) | Free while in beta | Free while in beta | Free while in beta | Free while in beta |
+| [External media storage (S3)](/docs/observability/features/multi-modality#external-s3-media) | -- | -- | -- | Yes |
+| [Access to historical data](/faq/all/data-access-vs-data-retention) | 30 days | 90 days | 3 years | 3 years |
+| [Ingestion throughput](/faq/all/api-limits) | 1,000 req/min | 4,000 req/min | 20,000 req/min | Custom |
 | **Langfuse AI** | | | | |
-| [Halo (in-app agen )](/docs/api-and-da a-pla form/fea ures/halo) | Yes | Yes | Yes | Yes |
-| [Halo usage limi s](/docs/api-and-da a-pla form/fea ures/halo) | Low | Medium | High | High |
-| [MCP](/docs/api-and-da a-pla form/fea ures/mcp-server) | Yes | Yes | Yes | Yes |
-| [CLI](/docs/api-and-da a-pla form/fea ures/cli) | Yes | Yes | Yes | Yes |
-| **Promp Managemen ** | | | | |
-| [Promp versioning](/docs/promp -managemen /ge -s ar ed) | Yes | Yes | Yes | Yes |
-| Promp fe ching | Unlimi ed | Unlimi ed | Unlimi ed | Unlimi ed |
-| [Promp release managemen ](/docs/promp -managemen /fea ures/promp -version-con rol) | Yes | Yes | Yes | Yes |
-| [Promp composabili y](/docs/promp -managemen /fea ures/composabili y) | Yes | Yes | Yes | Yes |
-| [Promp caching (server and clien )](/docs/promp -managemen /fea ures/caching) | Yes | Yes | Yes | Yes |
-| [Playground](/docs/promp -managemen /fea ures/playground) | Yes | Yes | Yes | Yes |
-| [Promp experimen s](/docs/evalua ion/experimen s/experimen s-via-ui) | Yes | Yes | Yes | Yes |
-| [Webhooks & Slack](/docs/promp -managemen /fea ures/webhooks-slack-in egra ions) | Yes | Yes | Yes | Yes |
-| [Pro ec ed deploymen labels](/docs/promp -managemen /ge -s ar ed#pro ec ed-promp -labels) | -- | -- | Teams add-on | Yes |
-| **Evalua ion (online and offline)** | | | | |
-| [Da ase s](/docs/evalua ion/experimen s/da ase s) | Yes | Yes | Yes | Yes |
-| [Experimen s via SDK](/docs/evalua ion/experimen s/experimen s-via-sdk) | Yes | Yes | Yes | Yes |
-| [Experimen s via UI](/docs/evalua ion/experimen s/experimen s-via-ui) | Yes | Yes | Yes | Yes |
-| [Evalua ion scores (cus om)](/docs/evalua ion/evalua ion-me hods/scores-via-sdk) | Yes | Yes | Yes | Yes |
-| [User feedback racking](/docs/observabili y/fea ures/user-feedback) | Yes | Yes | Yes | Yes |
-| [Ex ernal evalua ion pipelines](/guides/cookbook/example_ex ernal_evalua ion_pipelines) | Yes | Yes | Yes | Yes |
-| [LLM-as-judge evalua ors](/docs/evalua ion/evalua ion-me hods/llm-as-a-judge) | Yes | Yes | Yes | Yes |
-| [Human anno a ion](/docs/evalua ion/evalua ion-me hods/scores-via-ui) | Yes | Yes | Yes | Yes |
-| [Human anno a ion queues](/docs/evalua ion/evalua ion-me hods/anno a ion-queues) | 1 queue | 3 queues | Yes | Yes |
-| **Me rics** | | | | |
-| [Cus om dashboards](/docs/me rics/fea ures/cus om-dashboards) | Yes | Yes | Yes | Yes |
-| [Aler s](/docs/observabili y/fea ures/aler s) | 2 aler s | 20 aler s | 50 aler s | 100 aler s |
-| **Collabora ion** | | | | |
-| Projec s | Unlimi ed | Unlimi ed | Unlimi ed | Unlimi ed |
-| Users | 2 | Unlimi ed | Unlimi ed | Unlimi ed |
-| **AI Ga eway** | | | | |
-| AI Ga eway | Yes | Yes | Yes | Yes |
-| [Group budge s, group policies, and group guardrail arge s](/docs/ga eway/fea ures/budge s#group-budge s) | -- | -- | Teams add-on | Yes |
+| [Halo (in-app agent)](/docs/api-and-data-platform/features/halo) | Yes | Yes | Yes | Yes |
+| [Halo usage limits](/docs/api-and-data-platform/features/halo) | Low | Medium | High | High |
+| [MCP](/docs/api-and-data-platform/features/mcp-server) | Yes | Yes | Yes | Yes |
+| [CLI](/docs/api-and-data-platform/features/cli) | Yes | Yes | Yes | Yes |
+| **Prompt Management** | | | | |
+| [Prompt versioning](/docs/prompt-management/get-started) | Yes | Yes | Yes | Yes |
+| Prompt fetching | Unlimited | Unlimited | Unlimited | Unlimited |
+| [Prompt release management](/docs/prompt-management/features/prompt-version-control) | Yes | Yes | Yes | Yes |
+| [Prompt composability](/docs/prompt-management/features/composability) | Yes | Yes | Yes | Yes |
+| [Prompt caching (server and client)](/docs/prompt-management/features/caching) | Yes | Yes | Yes | Yes |
+| [Playground](/docs/prompt-management/features/playground) | Yes | Yes | Yes | Yes |
+| [Prompt experiments](/docs/evaluation/experiments/experiments-via-ui) | Yes | Yes | Yes | Yes |
+| [Webhooks & Slack](/docs/prompt-management/features/webhooks-slack-integrations) | Yes | Yes | Yes | Yes |
+| [Protected deployment labels](/docs/prompt-management/get-started#protected-prompt-labels) | -- | -- | Teams add-on | Yes |
+| **Evaluation (online and offline)** | | | | |
+| [Datasets](/docs/evaluation/experiments/datasets) | Yes | Yes | Yes | Yes |
+| [Experiments via SDK](/docs/evaluation/experiments/experiments-via-sdk) | Yes | Yes | Yes | Yes |
+| [Experiments via UI](/docs/evaluation/experiments/experiments-via-ui) | Yes | Yes | Yes | Yes |
+| [Evaluation scores (custom)](/docs/evaluation/evaluation-methods/scores-via-sdk) | Yes | Yes | Yes | Yes |
+| [User feedback tracking](/docs/observability/features/user-feedback) | Yes | Yes | Yes | Yes |
+| [External evaluation pipelines](/guides/cookbook/example_external_evaluation_pipelines) | Yes | Yes | Yes | Yes |
+| [LLM-as-judge evaluators](/docs/evaluation/evaluation-methods/llm-as-a-judge) | Yes | Yes | Yes | Yes |
+| [Human annotation](/docs/evaluation/evaluation-methods/scores-via-ui) | Yes | Yes | Yes | Yes |
+| [Human annotation queues](/docs/evaluation/evaluation-methods/annotation-queues) | 1 queue | 3 queues | Yes | Yes |
+| **Metrics** | | | | |
+| [Custom dashboards](/docs/metrics/features/custom-dashboards) | Yes | Yes | Yes | Yes |
+| [Alerts](/docs/observability/features/alerts) | 2 alerts | 20 alerts | 50 alerts | 100 alerts |
+| **Collaboration** | | | | |
+| Projects | Unlimited | Unlimited | Unlimited | Unlimited |
+| Users | 2 | Unlimited | Unlimited | Unlimited |
+| **AI Gateway** | | | | |
+| AI Gateway | Yes | Yes | Yes | Yes |
+| [Group budgets, group policies, and group guardrail targets](/docs/gateway/features/budgets#group-budgets) | -- | -- | Teams add-on | Yes |
 | **API** | | | | |
-| [Ex ensive public API](/docs/api-and-da a-pla form/fea ures/public-api) | Yes | Yes | Yes | Yes |
-| [Ra e limi (General API)](/faq/all/api-limi s) | 30 req/min | 100 req/min | 1,000 req/min | Cus om |
-| [Ra e limi (Da ase s API)](/faq/all/api-limi s) | 100 req/min | 200 req/min | 1,000 req/min | Cus om |
-| [Ra e limi (Me rics API v2)](/faq/all/api-limi s) | 100 req/day | 100 req/hour | 500 req/hour | Cus om |
-| [Ra e limi (Observa ions API v2)](/faq/all/api-limi s) | 30 req/min | 100 req/min | 1,000 req/min | Cus om |
-| [Ra e limi (Legacy Me rics API)](/faq/all/api-limi s) | 100 req/day | 2,000 req/day | 2,000 req/day | Cus om |
-| [SLA](/en erprise#faq) | -- | -- | -- | Yes |
-| **Expor s** | | | | |
-| [Ba ch expor via UI](/docs/api-and-da a-pla form/fea ures/expor -from-ui) | Yes | Yes | Yes | Yes |
-| [Pos Hog in egra ion](/in egra ions/analy ics/pos hog) | Yes | Yes | Yes | Yes |
-| [Mixpanel in egra ion](/in egra ions/analy ics/mixpanel) | Yes | Yes | Yes | Yes |
-| [Scheduled expor o blob s orage](/docs/api-and-da a-pla form/fea ures/expor - o-blob-s orage) | -- | -- | Teams add-on | Yes |
-| **Suppor ** | | | | |
+| [Extensive public API](/docs/api-and-data-platform/features/public-api) | Yes | Yes | Yes | Yes |
+| [Rate limit (General API)](/faq/all/api-limits) | 30 req/min | 100 req/min | 1,000 req/min | Custom |
+| [Rate limit (Datasets API)](/faq/all/api-limits) | 100 req/min | 200 req/min | 1,000 req/min | Custom |
+| [Rate limit (Metrics API v2)](/faq/all/api-limits) | 100 req/day | 100 req/hour | 500 req/hour | Custom |
+| [Rate limit (Observations API v2)](/faq/all/api-limits) | 30 req/min | 100 req/min | 1,000 req/min | Custom |
+| [Rate limit (Legacy Metrics API)](/faq/all/api-limits) | 100 req/day | 2,000 req/day | 2,000 req/day | Custom |
+| [SLA](/enterprise#faq) | -- | -- | -- | Yes |
+| **Exports** | | | | |
+| [Batch export via UI](/docs/api-and-data-platform/features/export-from-ui) | Yes | Yes | Yes | Yes |
+| [PostHog integration](/integrations/analytics/posthog) | Yes | Yes | Yes | Yes |
+| [Mixpanel integration](/integrations/analytics/mixpanel) | Yes | Yes | Yes | Yes |
+| [Scheduled export to blob storage](/docs/api-and-data-platform/features/export-to-blob-storage) | -- | -- | Teams add-on | Yes |
+| **Support** | | | | |
 | [Ask AI](/docs/ask-ai) | Yes | Yes | Yes | Yes |
-| [Communi y (Gi Hub)](/suppor #communi y) | Yes | Yes | Yes | Yes |
-| [In-app suppor ](/suppor #in-app) | -- | Yes | Yes | Yes |
-| [Priva e Slack channel](/suppor #slack) | -- | -- | Teams add-on | Yes |
-| [Named lead suppor engineer](/suppor #onboarding) | -- | -- | -- | Yes |
-| [Onboarding suppor ](/suppor #onboarding) | -- | -- | -- | Yes |
-| [Archi ec ure reviews](/suppor #onboarding) | -- | -- | -- | Yearly Commi men |
-| [Response ime SLO (Severi y 1)](h ps://clickhouse.com/legal/suppor -services-policy) | Bes effor | Bes effor | Bes effor | Commi ed: 1h (24/7); pay-as-you-go: Bes effor |
-| [Suppor SLA](/en erprise#faq) | -- | -- | -- | Yes |
-| **Securi y** | | | | |
-| [Da a region](/securi y/da a-regions) | US, EU, or Japan | US, EU, or Japan | US, EU, or Japan | US, EU, Japan, or HIPAA |
-| [AWS Priva eLink](/securi y/ne working) | -- | -- | -- | Yes * |
-| Sign in wi h Google, AzureAD, Gi Hub | Yes | Yes | Yes | Yes |
-| [Organiza ion-level RBAC](/docs/adminis ra ion/rbac) | Yes | Yes | Yes | Yes |
-| En erprise SSO (e.g. Ok a, En raID) | -- | -- | Teams add-on | Yes |
-| SSO enforcemen | -- | -- | Teams add-on | Yes |
-| [Clien -side da a masking](/docs/observabili y/fea ures/masking) | Yes | Yes | Yes | Yes |
-| [Projec -level RBAC](/docs/adminis ra ion/rbac#projec -level-roles) | -- | -- | Teams add-on | Yes |
-| [Da a re en ion managemen ](/docs/adminis ra ion/da a-re en ion) | -- | -- | Yes | Yes |
-| [SCIM API (au oma ed user provisioning)](/docs/adminis ra ion/scim-and-org-api) | -- | -- | -- | Yes |
-| [Audi logs](/docs/adminis ra ion/audi -logs) | -- | -- | -- | Yes |
-| [IAM role au hen ica ion for Amazon S3](/docs/api-and-da a-pla form/fea ures/expor - o-blob-s orage#iam-role-au h) | -- | -- | -- | Yes |
-| [IAM role au hen ica ion for Amazon Bedrock](/docs/adminis ra ion/llm-connec ion#bedrock-iam-role) | -- | -- | -- | Yes |
+| [Community (GitHub)](/support#community) | Yes | Yes | Yes | Yes |
+| [In-app support](/support#in-app) | -- | Yes | Yes | Yes |
+| [Private Slack channel](/support#slack) | -- | -- | Teams add-on | Yes |
+| [Named lead support engineer](/support#onboarding) | -- | -- | -- | Yes |
+| [Onboarding support](/support#onboarding) | -- | -- | -- | Yes |
+| [Architecture reviews](/support#onboarding) | -- | -- | -- | Yearly Commitment |
+| [Response time SLO (Severity 1)](https://clickhouse.com/legal/support-services-policy) | Best effort | Best effort | Best effort | Committed: 1h (24/7); pay-as-you-go: Best effort |
+| [Support SLA](/enterprise#faq) | -- | -- | -- | Yes |
+| **Security** | | | | |
+| [Data region](/security/data-regions) | US, EU, or Japan | US, EU, or Japan | US, EU, or Japan | US, EU, Japan, or HIPAA |
+| [AWS PrivateLink](/security/networking) | -- | -- | -- | Yes\* |
+| Sign in with Google, AzureAD, GitHub | Yes | Yes | Yes | Yes |
+| [Organization-level RBAC](/docs/administration/rbac) | Yes | Yes | Yes | Yes |
+| Enterprise SSO (e.g. Okta, EntraID) | -- | -- | Teams add-on | Yes |
+| SSO enforcement | -- | -- | Teams add-on | Yes |
+| [Client-side data masking](/docs/observability/features/masking) | Yes | Yes | Yes | Yes |
+| [Project-level RBAC](/docs/administration/rbac#project-level-roles) | -- | -- | Teams add-on | Yes |
+| [Data retention management](/docs/administration/data-retention) | -- | -- | Yes | Yes |
+| [SCIM API (automated user provisioning)](/docs/administration/scim-and-org-api) | -- | -- | -- | Yes |
+| [Audit logs](/docs/administration/audit-logs) | -- | -- | -- | Yes |
+| [IAM role authentication for Amazon S3](/docs/api-and-data-platform/features/export-to-blob-storage#iam-role-auth) | -- | -- | -- | Yes |
+| [IAM role authentication for Amazon Bedrock](/docs/administration/llm-connection#bedrock-iam-role) | -- | -- | -- | Yes |
 | **Billing** | | | | |
-| Subscrip ion managemen | -- | Self-serve, or con ac sales for Yearly Commi men | Self-serve, or con ac sales for Yearly Commi men | Self-serve, or con ac sales for Yearly Commi men |
-| Paymen me hods | -- | Credi card, Invoice (Yearly Commi men ) | Credi card, Invoice (Yearly Commi men ) | Credi card, Invoice (Yearly Commi men ) |
-| Con rac dura ion | -- | Mon hly or Yearly Commi men | Mon hly or Yearly Commi men | Mon hly or Yearly Commi men |
-| Billing via AWS Marke place | -- | Yearly Commi men | Yearly Commi men | Yearly Commi men |
-| Vendor onboarding | -- | Yearly Commi men | Yearly Commi men | Yearly Commi men |
+| Subscription management | -- | Self-serve, or contact sales for Yearly Commitment | Self-serve, or contact sales for Yearly Commitment | Self-serve, or contact sales for Yearly Commitment |
+| Payment methods | -- | Credit card, Invoice (Yearly Commitment) | Credit card, Invoice (Yearly Commitment) | Credit card, Invoice (Yearly Commitment) |
+| Contract duration | -- | Monthly or Yearly Commitment | Monthly or Yearly Commitment | Monthly or Yearly Commitment |
+| Billing via AWS Marketplace | -- | Yearly Commitment | Yearly Commitment | Yearly Commitment |
+| Vendor onboarding | -- | Yearly Commitment | Yearly Commitment | Yearly Commitment |
 | **Compliance** | | | | |
-| Con rac s | S andard T&Cs & DPA | S andard T&Cs & DPA | S andard T&Cs & DPA | Talk o sales |
-| [Da a processing agreemen (GDPR)](/securi y/dpa) | Yes | Yes | Yes | Yes |
-| [SOC2 Type II & ISO27001 repor s](/securi y) | -- | -- | Yes | Yes |
-| [ClickHouse ISO/IEC 27701:2025 cer ifica ion coverage](/securi y/iso27701) | Yes | Yes | Yes | Yes |
-| [HIPAA compliance](/securi y/hipaa) | -- | -- | Yes | Yes |
-| InfoSec/legal reviews | -- | -- | -- | Yearly Commi men |
-
- * Available for En erprise cus omers wi h a commi ed con rac and subjec o regional availabili y. See [ne working documen a ion](/securi y/ne working) for de ails.
-
-The Severi y 1 SLO is a arge for he ini ial response o cri ical produc ion issues. The 1-hour arge applies 24/7 o commi ed En erprise cus omers. See he [ClickHouse Suppor Services Policy](h ps://clickhouse.com/legal/suppor -services-policy) for full defini ions and applicable erms.
-
-## Gradua ed Usage Pricing
-
-Addi ional usage beyond he included uni s is billed a gradua ed ra es. Higher volumes au oma ically ge lower ra es:
-
-| Tier | Ra e |
+| Contracts | Standard T&Cs & DPA | Standard T&Cs & DPA | Standard T&Cs & DPA | Talk to sales |
+| [Data processing agreement (GDPR)](/security/dpa) | Yes | Yes | Yes | Yes |
+| [SOC2 Type II & ISO27001 reports](/security) | -- | -- | Yes | Yes |
+| [ClickHouse ISO/IEC 27701:2025 certification coverage](/security/iso27701) | Yes | Yes | Yes | Yes |
+| [HIPAA compliance](/security/hipaa) | -- | -- | Yes | Yes |
+| InfoSec/legal reviews | -- | -- | -- | Yearly Commitment |
+\* Available for Enterprise customers with a committed contract and subject to regional availability. See [networking documentation](/security/networking) for details.
+The Severity 1 SLO is a target for the initial response to critical production issues. The 1-hour target applies 24/7 to committed Enterprise customers. See the [ClickHouse Support Services Policy](https://clickhouse.com/legal/support-services-policy) for full definitions and applicable terms.
+## Graduated Usage Pricing
+Additional usage beyond the included units is billed at graduated rates. Higher volumes automatically get lower rates:
+| Tier | Rate |
 | ---------------- | ------------------ |
-| 0 -- 100k uni s | Included in plan |
-| 100k -- 1M uni s | $8.00 / 100k uni s |
-| 1M -- 10M uni s | $7.00 / 100k uni s |
-| 10M -- 50M uni s | $6.50 / 100k uni s |
-| 50M+ uni s | $6.00 / 100k uni s |
-
+| 0 -- 100k units | Included in plan |
+| 100k -- 1M units | $8.00 / 100k units |
+| 1M -- 10M units | $7.00 / 100k units |
+| 10M -- 50M units | $6.50 / 100k units |
+| 50M+ units | $6.00 / 100k units |
 ### Pricing Examples
-
-**Example 1: Small projec (200k uni s/mon h on Core)**
-
+**Example 1: Small project (200k units/month on Core)**
 - Core base fee: $29.00
-- Firs 100k uni s: included
-- Nex 100k uni s a $8.00/100k: $8.00
-- **To al: $37.00/mon h**
-
-**Example 2: Growing projec (1M uni s/mon h on Core)**
-
+- First 100k units: included
+- Next 100k units at $8.00/100k: $8.00
+- **Total: $37.00/month**
+**Example 2: Growing project (1M units/month on Core)**
 - Core base fee: $29.00
-- Firs 100k uni s: included
-- Nex 900k uni s a $8.00/100k: $72.00
-- **To al: $101.00/mon h**
-
-**Example 3: Scaling projec (5M uni s/mon h on Pro)**
-
+- First 100k units: included
+- Next 900k units at $8.00/100k: $72.00
+- **Total: $101.00/month**
+**Example 3: Scaling project (5M units/month on Pro)**
 - Pro base fee: $199.00
-- Firs 100k uni s: included
-- Nex 900k uni s a $8.00/100k: $72.00
-- Nex 4M uni s a $7.00/100k: $280.00
-- **To al: $551.00/mon h**
-
-**Example 4: Large projec (25M uni s/mon h on Pro + Teams)**
-
+- First 100k units: included
+- Next 900k units at $8.00/100k: $72.00
+- Next 4M units at $7.00/100k: $280.00
+- **Total: $551.00/month**
+**Example 4: Large project (25M units/month on Pro + Teams)**
 - Pro + Teams base fee: $499.00
-- Firs 100k uni s: included
-- Nex 900k uni s a $8.00/100k: $72.00
-- Nex 9M uni s a $7.00/100k: $630.00
-- Nex 15M uni s a $6.50/100k: $975.00
-- **To al: $2,176.00/mon h**
-
-**Example 5: En erprise scale (100M uni s/mon h on En erprise)**
-
-- En erprise base fee: $2,499.00
-- Firs 100k uni s: included
-- Nex 900k uni s a $8.00/100k: $72.00
-- Nex 9M uni s a $7.00/100k: $630.00
-- Nex 40M uni s a $6.50/100k: $2,600.00
-- Nex 50M uni s a $6.00/100k: $3,000.00
-- **To al: $8,801.00/mon h** (cus om volume pricing available wi h yearly commi men )
-
-### Billable Uni s
-
-En er your mon hly billable uni s ( he o al number of races, observa ions, scores, and face resul s).
-
-## Discoun s
-
-| Program | Discoun | De ails |
+- First 100k units: included
+- Next 900k units at $8.00/100k: $72.00
+- Next 9M units at $7.00/100k: $630.00
+- Next 15M units at $6.50/100k: $975.00
+- **Total: $2,176.00/month**
+**Example 5: Enterprise scale (100M units/month on Enterprise)**
+- Enterprise base fee: $2,499.00
+- First 100k units: included
+- Next 900k units at $8.00/100k: $72.00
+- Next 9M units at $7.00/100k: $630.00
+- Next 40M units at $6.50/100k: $2,600.00
+- Next 50M units at $6.00/100k: $3,000.00
+- **Total: $8,801.00/month** (custom volume pricing available with yearly commitment)
+### Billable Units
+Enter your monthly billable units (the total number of traces, observations, scores, and facet results).
+## Discounts
+| Program | Discount | Details |
 | -------------------- | ------------------------------- | --------------------------------- |
-| Early-s age s ar ups | US$2,000 in credi s, firs year | [Learn more and apply](/s ar ups) |
-| Research / S uden s | US$2,000 in credi s | [Learn more and apply](/research) |
-
-See [how o redeem a discoun code](/faq/all/redeem-coupon-code).
-
-## Frequen ly Asked Ques ions
-
-**Wha is he easies way o ry Langfuse?**
-You can view he [public example projec ](/docs/demo) or sign up for a [free accoun ](/cloud) o ry Langfuse wi h your own da a. The Hobby plan is comple ely free and does no require a credi card.
-
-**Can I self-hos Langfuse for free?**
-Yes, Langfuse is open source and you can self-hos i for free. Use Docker Compose o run Langfuse locally, or use one of he empla es o self-hos in produc ion on Kuberne es. See he [self-hos ing documen a ion](/self-hos ing) o learn more.
-
-**Wha is a billable uni ?**
-Each race, observa ion, score, and face resul coun s as one uni . [See how o rack billable uni s](/docs/adminis ra ion/billable-uni s#moni or-usage).
-
-**How does he gradua ed pricing work?**
-Gradua ed pricing means you pay differen ra es for differen volume iers. The firs 100k uni s are included in paid plans, hen you pay $8/100k for 100k--1M, $7/100k for 1M--10M, $6.50/100k for 10M--50M, and $6/100k for 50M+ uni s. Use he pricing calcula or on [langfuse.com/pricing](h ps://langfuse.com/pricing#pricing-calcula or) o es ima e your bill.
-
-**Wha is he difference be ween da a access and da a re en ion?**
-Da a access is se by your plan and de ermines how many days of his oric da a you can view (Hobby: 30 days, Core: 90 days, Pro and En erprise: 3 years). Older da a is s ill s ored and becomes accessible again when you upgrade. [Da a re en ion](/docs/adminis ra ion/da a-re en ion) is a separa e, op -in fea ure on Pro and En erprise ha permanen ly dele es da a af er a cus om period. See [da a access vs. da a re en ion](/faq/all/da a-access-vs-da a-re en ion).
-
+| Early-stage startups | US$2,000 in credits, first year | [Learn more and apply](/startups) |
+| Research / Students | US$2,000 in credits | [Learn more and apply](/research) |
+See [how to redeem a discount code](/faq/all/redeem-coupon-code).
+## Frequently Asked Questions
+**What is the easiest way to try Langfuse?**
+You can view the [public example project](/docs/demo) or sign up for a [free account](/cloud) to try Langfuse with your own data. The Hobby plan is completely free and does not require a credit card.
+**Can I self-host Langfuse for free?**
+Yes, Langfuse is open source and you can self-host it for free. Use Docker Compose to run Langfuse locally, or use one of the templates to self-host in production on Kubernetes. See the [self-hosting documentation](/self-hosting) to learn more.
+**What is a billable unit?**
+Each trace, observation, score, and facet result counts as one unit. [See how to track billable units](/docs/administration/billable-units#monitor-usage).
+**How does the graduated pricing work?**
+Graduated pricing means you pay different rates for different volume tiers. The first 100k units are included in paid plans, then you pay $8/100k for 100k--1M, $7/100k for 1M--10M, $6.50/100k for 10M--50M, and $6/100k for 50M+ units. Use the pricing calculator on [langfuse.com/pricing](https://langfuse.com/pricing#pricing-calculator) to estimate your bill.
+**What is the difference between data access and data retention?**
+Data access is set by your plan and determines how many days of historic data you can view (Hobby: 30 days, Core: 90 days, Pro and Enterprise: 3 years). Older data is still stored and becomes accessible again when you upgrade. [Data retention](/docs/administration/data-retention) is a separate, opt-in feature on Pro and Enterprise that permanently deletes data after a custom period. See [data access vs. data retention](/faq/all/data-access-vs-data-retention).
 **How can I reduce my Langfuse Cloud bill?**
-You can reduce usage by sampling races, fil ering observa ions, or choosing fewer face s in Topics. See he [cos -cu ing guide](/faq/all/cu ing-cos s) for examples. Gradua ed pricing also lowers he ra e per 100,000 uni s as volume grows.
-
-**How does Langfuse pricing compare o LangSmi h, Brain rus , Arize, and Da adog?**
-On a represen a ive workload, Langfuse Cloud is cheaper han [LangSmi h](/compare/langsmi h), [Brain rus ](/compare/brain rus ), [Arize](/compare/arize-phoenix), and [Da adog Agen Observabili y](/compare/da adog). Open he [edi able pricing comparison shee ](/pricing-comparison-shee ) o fill in your own assump ions and check he numbers for your workload. For produc -by-produc differences, see he [comparison pages](/compare). Langfuse is also [open source](/why), based on [OpenTeleme ry](/in egra ions/na ive/open eleme ry) for in eroperabili y, [self-hos able](/self-hos ing) a he same scale as Langfuse Cloud, and model- and framework-agnos ic.
-
-**When do I ge billed?**
-You ge one bill each mon h. The plan fee is charged a he s ar of he mon h, and usage is charged a he end of he mon h.
-
-**Can I choose a yearly commi men ?**
-Yearly commi men s are always available for En erprise; Core, Pro, and Teams cus omers can also choose a yearly commi men if hey mee he minimum con rac value hreshold.
-
-**Wha are Langfuse Cloud Credi s, and how do hey affec me?**
-A Langfuse Cloud Credi is a prepaid uni of credi , equal o one (1) US dollar, o be applied o a cus omer's use of Langfuse Cloud. Credi s are drawn down according o he hen-curren pricing a [langfuse.com/pricing](/pricing).
-
-Langfuse Cloud Credi s only apply o cus omers wi h a commi ed spend con rac for Langfuse Cloud. If you have ques ions abou your credi balance, drawdown schedule, or commi ed spend con rac , please con ac your accoun eam.
-
-If you use Langfuse Cloud on a Pay-as-you-Go basis, Langfuse Cloud Credi s do no apply o you. Credi s from he [discoun programs](/pricing#discoun s) are separa e and apply o any paid plan.
-
-**Can I se up aler s on usage fees?**
-Yes, you can configure [spend aler s](/docs/adminis ra ion/spend-aler s) o receive email no ifica ions when spending exceeds predefined hresholds.
-
-**How can I manage my subscrip ion?**
-Through he organiza ion se ings in Langfuse Cloud or he [Cus omer Por al](/billing-por al).
-
-**Can I purchase Langfuse hrough AWS Marke place?**
-Yes. Core, Pro, and En erprise cus omers wi h a yearly commi men can bill via AWS Marke place or invoice. [Talk o us](/ alk- o-us?deploymen =cloud) o reques a priva e offer.
-
-**Can I redline he con rac s?**
-Yes, cus omized con rac s are available for En erprise cus omers wi h a yearly commi men . [Con ac sales](/ alk- o-us) o discuss your requiremen s. Defaul plans are self-serve on s andard erms.
-
-**Where is he da a s ored?**
-Langfuse Cloud is hos ed on AWS. Da a is s ored in he US, EU, Japan, or he HIPAA-complian US region depending on your selec ion. See [securi y documen a ion](/securi y) for de ails.
-
-[Ask any hing else](/docs/ask-ai)
-
-
-
-
+You can reduce usage by sampling traces, filtering observations, or choosing fewer facets in Topics. See the [cost-cutting guide](/faq/all/cutting-costs) for examples. Graduated pricing also lowers the rate per 100,000 units as volume grows.
+**How does Langfuse pricing compare to LangSmith, Braintrust, Arize, and Datadog?**
+On a representative workload, Langfuse Cloud is cheaper than [LangSmith](/compare/langsmith), [Braintrust](/compare/braintrust), [Arize](/compare/arize-phoenix), and [Datadog Agent Observability](/compare/datadog). Open the [editable pricing comparison sheet](/pricing-comparison-sheet) to fill in your own assumptions and check the numbers for your workload. For product-by-product differences, see the [comparison pages](/compare). Langfuse is also [open source](/why), based on [OpenTelemetry](/integrations/native/opentelemetry) for interoperability, [self-hostable](/self-hosting) at the same scale as Langfuse Cloud, and model- and framework-agnostic.
+**When do I get billed?**
+You get one bill each month. The plan fee is charged at the start of the month, and usage is charged at the end of the month.
+**Can I choose a yearly commitment?**
+Yearly commitments are always available for Enterprise; Core, Pro, and Teams customers can also choose a yearly commitment if they meet the minimum contract value threshold.
+**What are Langfuse Cloud Credits, and how do they affect me?**
+A Langfuse Cloud Credit is a prepaid unit of credit, equal to one (1) US dollar, to be applied to a customer's use of Langfuse Cloud. Credits are drawn down according to the then-current pricing at [langfuse.com/pricing](/pricing).
+Langfuse Cloud Credits only apply to customers with a committed spend contract for Langfuse Cloud. If you have questions about your credit balance, drawdown schedule, or committed spend contract, please contact your account team.
+If you use Langfuse Cloud on a Pay-as-you-Go basis, Langfuse Cloud Credits do not apply to you. Credits from the [discount programs](/pricing#discounts) are separate and apply to any paid plan.
+**Can I set up alerts on usage fees?**
+Yes, you can configure [spend alerts](/docs/administration/spend-alerts) to receive email notifications when spending exceeds predefined thresholds.
+**How can I manage my subscription?**
+Through the organization settings in Langfuse Cloud or the [Customer Portal](/billing-portal).
+**Can I purchase Langfuse through AWS Marketplace?**
+Yes. Core, Pro, and Enterprise customers with a yearly commitment can bill via AWS Marketplace or invoice. [Talk to us](/talk-to-us?deployment=cloud) to request a private offer.
+**Can I redline the contracts?**
+Yes, customized contracts are available for Enterprise customers with a yearly commitment. [Contact sales](/talk-to-us) to discuss your requirements. Default plans are self-serve on standard terms.
+**Where is the data stored?**
+Langfuse Cloud is hosted on AWS. Data is stored in the US, EU, Japan, or the HIPAA-compliant US region depending on your selection. See [security documentation](/security) for details.
+[Ask anything else](/docs/ask-ai)
 ---
-
-## Agen Ins ruc ions
-
-This page is par of he [Langfuse](h ps://langfuse.com) documen a ion, published as plain Markdown for AI agen s. Every page is available as Markdown by appending `.md` o i s URL, or by sending an `Accep : ex /markdown` header. This page: `h ps://langfuse.com/pricing.md`.
-
-### Querying hese docs
-
-If he answer is no on his page, query he documen a ion ins ead of guessing:
-
-- **Seman ic search** across all Langfuse docs, re urning an answer wi h he relevan pages and excerp s. Ask a specific, self-con ained ques ion:
-
- ```bash
- curl -sG "h ps://langfuse.com/api/search-docs" --da a-urlencode "query=How do I race a LangGraph agen ?"
- ```
-
-- **Index of every page**: 
-, wi h per-sec ion indexes [llms-docs. x ](h ps://langfuse.com/llms-docs. x ), [llms-in egra ions. x ](h ps://langfuse.com/llms-in egra ions. x ), and [llms-self-hos ing. x ](h ps://langfuse.com/llms-self-hos ing. x ).
-
-### Before wri ing Langfuse code
-
-- **Ins all he [Langfuse Agen Skill](h ps://langfuse.com/docs/api-and-da a-pla form/fea ures/agen -skill).** I encodes Langfuse's own bes prac ices for ins rumen a ion, promp managemen , and evalua ion, and ma erially improves resul s.
-- **Read [Wha does a good race look like?](h ps://langfuse.com/docs/observabili y/bes -prac ices.md)** before ins rumen ing an applica ion.
-- **Verify endpoin s, parame ers, and response fields** agains he [OpenAPI spec](h ps://cloud.langfuse.com/genera ed/api/openapi.yml), or read he [API reference as Markdown](h ps://api.reference.langfuse.com/index.md), ins ead of inferring hem from code examples.
-- **Use he [Langfuse CLI](h ps://langfuse.com/docs/api-and-da a-pla form/fea ures/cli)** (`npx @langfuse/cli api 
- 
-`) o read or wri e races, promp s, da ase s, and scores from he erminal.
-
-Found an error in hese docs? Please open an issue a 
-.
+## Agent Instructions
+This page is part of the [Langfuse](https://langfuse.com) documentation, published as plain Markdown for AI agents. Every page is available as Markdown by appending `.md` to its URL, or by sending an `Accept: text/markdown` header. This page: `https://langfuse.com/pricing.md`.
+### Querying these docs
+If the answer is not on this page, query the documentation instead of guessing:
+- **Semantic search** across all Langfuse docs, returning an answer with the relevant pages and excerpts. Ask a specific, self-contained question:
+```bash
+curl -sG "https://langfuse.com/api/search-docs" --data-urlencode "query=How do I trace a LangGraph agent?"
+```
+- **Index of every page**:
+, with per-section indexes [llms-docs.txt](https://langfuse.com/llms-docs.txt), [llms-integrations.txt](https://langfuse.com/llms-integrations.txt), and [llms-self-hosting.txt](https://langfuse.com/llms-self-hosting.txt).
+### Before writing Langfuse code
+- **Install the [Langfuse Agent Skill](https://langfuse.com/docs/api-and-data-platform/features/agent-skill).** It encodes Langfuse's own best practices for instrumentation, prompt management, and evaluation, and materially improves results.
+- **Read [What does a good trace look like?](https://langfuse.com/docs/observability/best-practices.md)** before instrumenting an application.
+- **Verify endpoints, parameters, and response fields** against the [OpenAPI spec](https://cloud.langfuse.com/generated/api/openapi.yml), or read the [API reference as Markdown](https://api.reference.langfuse.com/index.md), instead of inferring them from code examples.
+- **Use the [Langfuse CLI](https://langfuse.com/docs/api-and-data-platform/features/cli)** (`npx @langfuse/cli api
+`) to read or write traces, prompts, datasets, and scores from the terminal.
+Found an error in these docs? Please open an issue at

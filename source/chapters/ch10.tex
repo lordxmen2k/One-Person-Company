@@ -1,0 +1,86 @@
+\chapter{Research: the part that must be read, and the part that may not}
+\label{ch:10}
+\recipelead{A question that has to be settled against documents is the first work an agent does faster than the operator can; this recipe fixes what it may read and what stays the operator's.}
+
+\begin{recipe}{The situation}
+The scope is written and the question is one of fact: some document, inspectable, settles it. This recipe is for that step, between the scope of Chapter~\ref{ch:08} and the draft of Chapter~\ref{ch:11}. It is not for the question of what a client wants, which an interview settles, and not for a search of the open web: a search returns whatever the index holds, and then there is no list against which a finding can be checked.
+
+An agent reads at a speed no person can match and the bill is per token, so the fortieth document costs very little. Anthropic reports that agents typically use about 4x more tokens than chat interactions and multi-agent systems about 15x, with token usage explaining 80 per cent of the variance in its own research evaluation \sref{How we built our multi-agent research system}{Anthropic, 2025}. The limit: this is a vendor's internal evaluation of its own product. It supports the pricing, not the reliability.
+
+\idx{long context} Reading more is not reading better. Accuracy over a long input follows a U-shape, highest for information at the start or the end and significantly degraded in the middle \sref{Lost in the Middle: How Language Models Use Long Contexts}{Liu et al., 2023}. On RULER, which tests thirteen tasks rather than a single needle, almost all models drop as the input lengthens, and of those claiming a context of 32K tokens or more only half hold satisfactory performance at 32K \sref{RULER: What's the Real Context Size of Your Long-Context Language Models?}{Hsieh et al., 2024}. NoLiMa removes the literal match between needle and haystack; with it removed, GPT-4o kept over 50 per cent of its base score at 128K while Gemini 2.0 Flash fell to 16.4 per cent \sref{NoLiMa: Long-Context Evaluation Beyond Literal Matching}{Modarressi et al., 2025}. The limits: 2023 to 2025 models, a smaller effect on later ones, and a comparison of two named models rather than a constant. The mechanism stands: a document in the middle of a packet has not been read because it is in the packet.
+
+\begin{heldquote}{RULER, 2024}
+While these models all claim context sizes of 32K tokens or greater, only half of them can maintain satisfactory performance at the length of 32K.
+\end{heldquote}
+
+So the step is not “put the whole file in”. It is a \idx{research brief} with three fixed fields: the question; the findings, each carrying the claim, the source and the strength of the evidence; and the \idx{gap list} of what the supplied sources do not answer. Two rules come with the shape. A finding with no source is not a finding. An agent that reports no gaps has been asked too softly.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item The question, one sentence, written by the operator, with the quantity in it. “Does AI speed up developers” is not yet a question; “by how much, and in which population” is.
+\item The sources as a list of documents held as text: for each, the file name, the title, the issuer, the date and whether the full text is held.
+\item A working copy of the repository, which is Python and the standard library only. Python 3.11 or later is the whole installation.
+\item The four settings of Chapter~\ref{ch:02}: \texttt{OPC\_BASE\_URL}, \texttt{OPC\_MODEL} and \texttt{OPC\_API\_KEY} in the environment, and the prices in \texttt{config.py}. The local stand-in answers at \texttt{http://127.0.0.1:8099/v1/} without a key.
+\item A dollar cap. The shipped research task stops at three steps and 0.50 dollars, the cap checked before and after each call.
+\item A ledger file, append-only, one line per event: by default \texttt{\textasciitilde/opc-ledger.jsonl}.
+\item A standard for what counts as a source. The book's own \idx{source ledger} is the model: 209 sources, every title confirmed against the record itself, 186 fetched and confirmed directly and 23 read through a search engine's extraction where the host refused a scripted request. Of the 209, 180 are held as full text in the repository and 29 are not held, and for those nothing may be quoted. Nothing is cited from memory.
+\end{itemize}
+
+“Use the web” is a permission, not an ingredient.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the question so that a document can answer it.} Name the quantity and the population, and write in one line what an answer would look like: a number, a date, a rule, a threshold. A question with no shape for its answer comes back as an essay, and an essay can only be checked by reading every word of it.
+
+\item \textbf{Assemble the corpus and list it.} One line per document: file, title, issuer, date, held or not held. Put the paths in the context, not the titles. A document not held as text may be cited and summarised and may not be quoted, because its words could not be checked against the record.
+
+\item \textbf{Set the schema and the cap.} The agent is given the question, the list and the schema, and nothing else. The shipped prompt forbids any source that is not in the material it was given, which is a rule in the prompt rather than a rule the check can enforce.
+
+\item \textbf{Run} \texttt{research\_brief} \textbf{.} It is one function in \texttt{recipes.py}. It wraps the call in a task with three fields: a specification, which is the question and the list; a check; and a budget. It returns through \texttt{run\_task}, so what comes back is a dictionary: the result, the verdict of the check, whether the check passed, the number of steps and the receipt with tokens and dollars. The result is the brief, with three required keys: \texttt{question}, \texttt{findings} and \texttt{gaps}. Each finding has a claim, a source and a strength that the schema constrains to one of three words --- strong, weak or contested. The shipped check fails a brief missing a field and fails any finding whose source is empty; it cannot tell whether the source supports the claim, and it will pass a brief in which every claim cites the same document. The check is a floor.
+
+\item \textbf{Read the gap list first.}
+
+\begin{judgement}
+An empty gap list is a failed run, not a tidy result: the sources were chosen by the operator, so a question they fully answer is either trivial or was asked softly. Where the gaps are real they are written down and carried to the client conversation or to a second pass; they are not deleted because the deliverable looks thinner with them in.
+\end{judgement}
+
+\item \textbf{Mark the contested findings yourself.} Strength is a field, not a measurement. A finding marked contested is one the operator must resolve, or carry with both numbers, and the resolution is not something the agent can be asked for.
+
+\begin{reason}
+The place where the research for this book found the primary record plainly disagreeing with itself is the length of the capability frontier. The January 2026 Terminal-Bench paper reports frontier models and agents resolving less than 65 per cent of its 89 tasks \sref{Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces}{Merrill et al., 2026}, while the 2026 AI Index reports accuracy on Terminal-Bench 2.0 rising from 20 per cent in February 2025 to 77.3 per cent in early 2026 \sref{The 2026 AI Index Report}{Stanford HAI, 2026}. The Index series appears to mix two versions of the benchmark, so the figures neither agree nor contradict, and nobody can say which is right until the setups are compared. The operator can carry both numbers, with their definitions, or leave the claim out.
+\end{reason}
+
+\item \textbf{Pin the authority for every finding the deliverable will use.} For each one, open the record and write down whether the claim is in it. This \idx{contested claim} step is the part that may not be handed over: the agent can name the document a claim came from, and it cannot decide whether a study of sixteen developers is enough to carry a number into a client's memo.
+
+\item \textbf{Append and pass it on.} The call writes \texttt{task.start}, \texttt{task.step}, \texttt{task.check} and \texttt{task.end} to the ledger, the last with the receipt. The brief, not the documents, is what Chapter~\ref{ch:11} is given.
+\end{steps}
+
+\handover{the question, the list of documents held as text, and the schema}{the brief --- question, findings with claim, source and strength, and the gaps --- with the verdict of the check, the steps, the tokens and the dollars}
+
+\vspace{2pt}
+\codeinput{recipes_research}{Research: every finding carries its source, and the gaps are listed. From \texttt{code/recipes.py}.}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+\begin{itemize}
+\item Every finding has a source: findings with an empty source must be zero and the run's \texttt{passed} must be true.
+\item The gap list is non-empty. A brief with no gaps is returned with a harder question or delivered to nobody.
+\item A sample of findings traces to the held text. Take five findings, or one in ten, and locate the sentence in the file. If one cannot be located, the finding is deleted before the deliverable is written. This is the test the code does not run, and it decides whether the brief is evidence.
+\item Every source string in the brief appears in the corpus that was supplied, and the question field matches the question asked. A source you did not supply is a failure even when the citation is real.
+\item The ledger carries the task lines, the passed flag, the number of steps and a cost within the cap.
+\end{itemize}
+
+The number to fix at this stage is the trace rate: of five sampled findings, five must be findable in a document the repository holds.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The source exists and does not say it.} The source field points at a real paper and the sentence is not in it: the number came from a summary, or from another paper that cites it. What it costs: the number reaches a client, and the first thing a careful client does is look. The correction: trace the finding to the held text; if it is not there, delete it; if the question is re-run, hand over the passage rather than the document and ask for the sentence.
+
+\textbf{The gap list comes back empty.} The brief is orderly, every finding is strong and nothing is missing. What it costs: you have been told what you asked, and the question the client will actually ask is in the gap list that was never written. The correction: ask the negative question explicitly --- what do these sources not establish about this --- and split a large question into three. One gap is the minimum, and the operator writes it down even when the agent did not.
+
+\textbf{A source that was never supplied.} The title is one you do not recognise, the number is in no file you gave, or the citation is slightly wrong about an author or a date. What it costs: a citation that does not survive checking makes every other reference in the brief suspect, and in litigation counsel have been sanctioned for exactly this \sref{Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023), No. 1:22-cv-01461-PKC, Document 54 (Opinion and Order on Sanctions)}{S.D.N.Y., 2023}. The correction: the prompt forbids sources outside the material, and the operator checks every source string against the corpus list, which the check does not do.
+
+\textbf{The middle of a long document was never read.} An answer contradicts a passage further in; a finding matches an abstract and not the body. What it costs: a confident brief built on a summary, and a re-run. The correction: hand over the section, not the document, put the question at the front of what is handed over, and repeat it at the end.
+\end{recipe}

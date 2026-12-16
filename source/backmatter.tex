@@ -1,0 +1,83 @@
+% =====================================================================
+%  Back matter
+% =====================================================================
+
+\chapter*{Glossary}
+\addcontentsline{toc}{chapter}{Glossary}
+\markboth{Glossary}{}
+
+The book uses one term per idea, and the same term every time. These are the terms.
+
+\begin{description}[leftmargin=0pt,itemsep=5pt,style=unboxed]
+\item[{\sffamily\bfseries Agent}] A language model given a goal, a context and the ability to call tools, run in a loop until a check says the work is done or the budget stops it. An agent is not a chatbot talking about work; it is the loop that produces the work and checks it.
+\item[{\sffamily\bfseries Agent fleet}] More than one agent run for the same business, in sequence or in parallel. A fleet has a cost multiplier and a supervision bill. It is not a team.
+\item[{\sffamily\bfseries Append-only ledger}] The file each recipe writes to: one line per event, never edited, readable with any text editor.
+\item[{\sffamily\bfseries Assertion}] A claim a source makes about itself or its product without a measurement behind it. The book labels such claims as asserted.
+\item[{\sffamily\bfseries Augmentation}] Use of a model by a person who keeps the judgement. In Anthropic's task-level usage data, 57 per cent of conversations were augmentation and 43 per cent automation.
+\item[{\sffamily\bfseries Automation}] Handing a whole task to a model with no person in the loop. The reliability threshold at which it is worth doing is about 98 per cent success, not 50.
+\item[{\sffamily\bfseries Budget}] The dollar cap on one task, held in the task's \texttt{max\_dollars}. The loop stops when the meter passes it.
+\item[{\sffamily\bfseries Capability frontier}] The edge of what a model can do at the quality a task requires. It is a cliff, not a slope, and its edge is not visible in advance.
+\item[{\sffamily\bfseries Check}] A program that decides whether a result passes. A specification and a check are the unit of delegation.
+\item[{\sffamily\bfseries Cost meter}] The counter in \texttt{agentkit.py} that adds up the tokens and dollars of each call.
+\item[{\sffamily\bfseries Deployer}] Under the EU AI Act, the person who uses an AI system in the course of a professional activity. A one-person firm is a deployer.
+\item[{\sffamily\bfseries Deliverable}] A thing that will exist at the end of a job, named in the scope so that acceptance can be checked against it.
+\item[{\sffamily\bfseries Evidence status}] Measured, asserted, or not found. Each finding in the ledger carries one.
+\item[{\sffamily\bfseries Executable check}] A check that runs, returns pass or fail, and can be repeated by somebody else. It beats the model's judgement of its own work.
+\item[{\sffamily\bfseries Fixed cost}] A cost that does not fall as the fleet grows. Review is the fixed cost of the one-person arrangement.
+\item[{\sffamily\bfseries Guardrail}] A constraint built into the loop --- a budget, a schema, a check, a forbidden action --- rather than a hope about the model.
+\item[{\sffamily\bfseries Handover}] The moment the work passes to the client together with the record the client will need to use it.
+\item[{\sffamily\bfseries Held document}] A source whose full text is in the repository. Only a held document may be quoted.
+\item[{\sffamily\bfseries Human oversight}] The duty in Article 14 of the EU AI Act: a natural person must be able to intervene in a high-risk system during use. The owner of a one-person firm is that person.
+\item[{\sffamily\bfseries Inference}] Running the model. Its price is set per token, by the provider.
+\item[{\sffamily\bfseries Judgement call}] A step that belongs to the operator and cannot be handed over; marked as such in each recipe.
+\item[{\sffamily\bfseries Liability}] Who answers for a wrong output. It does not move to the agent.
+\item[{\sffamily\bfseries Long-horizon task}] A task that takes a person hours or days to finish. The measured frontier is about forty hours at 50 per cent reliability, which is not the same as reliable.
+\item[{\sffamily\bfseries Measured}] A number from an official statistic, a court record, a statute or a controlled experiment, given with its sample.
+\item[{\sffamily\bfseries One-person company}] A business with one owner-operator and no other staff, whose workers are agents. The official counts are of enterprises with no employees, which is not the same thing.
+\item[{\sffamily\bfseries Operator}] The person who owns the business and the judgement.
+\item[{\sffamily\bfseries Provenance}] The record of how a piece of work was made: inputs, model, steps, checker and date.
+\item[{\sffamily\bfseries Receipt}] What a task returns about itself: steps taken, tokens, dollars and the check's verdict.
+\item[{\sffamily\bfseries Reliability threshold}] The success rate at which a task may be delegated: about 98 per cent for automation, not 50.
+\item[{\sffamily\bfseries Run}] One attempt at a task, identified by its run id in the ledger.
+\item[{\sffamily\bfseries Scope}] The written specification of what will exist at the end and what would count as acceptance.
+\item[{\sffamily\bfseries Source ledger}] \texttt{research/source\_ledger.md}, the one place a source may come from, with the way its title was confirmed.
+\item[{\sffamily\bfseries Specification}] What the agent is given: the result that must exist, the material it must be made from, and what must not happen.
+\item[{\sffamily\bfseries Task}] In the code, one object holding the specification, the check and the budget.
+\item[{\sffamily\bfseries Token}] The unit the provider bills, in and out.
+\item[{\sffamily\bfseries Tool call}] A call the model makes to a function or service. It is part of what makes an agent an agent.
+\item[{\sffamily\bfseries Trace}] The ordered record of a run's steps, outputs and checks, appended to the ledger.
+\item[{\sffamily\bfseries Verdict}] The check's message: whether the result passed, and if not, why. It is attached to the next attempt.
+\end{description}
+
+\chapter*{The sources}
+\addcontentsline{toc}{chapter}{The sources}
+\markboth{The sources}{}
+
+The two hundred and nine sources the book rests on, grouped by the research domain they were gathered in, in the order the ledger holds them. For each: the title as the record itself gives it, the address at which it was confirmed, whether it was confirmed from the title element, the first page, the body, the data file or the search index, and whether its full text is held in the repository. A source carried in the ledger without being held may be named but not quoted.
+
+\input{source_entries}
+
+\chapter*{A note on what was not established}
+\addcontentsline{toc}{chapter}{A note on what was not established}
+\markboth{A note on what was not established}{}
+
+An account of the evidence is incomplete if it lists only what was found. This note lists what was looked for and not found, and the claims that therefore left the book.
+
+\textbf{What could not be found.} No published dollar cost exists for one long-horizon agent task. Token prices, the SWE-bench Lite figure of \$0.70 per task, and token multipliers exist; the price of one multi-hour professional task, including its review, does not. No dataset links a firm's headcount to its agent deployment. No solo-firm outcome data and no price data exist in any trade except legal services, creative work and freelance work; accounting has one survey, not outcomes. No reader-response data exist for AI-written journalism; the trial that would produce it has not reported. No cost of bias-audit compliance exists for a one-person firm, no solo-clinician outcome or liability data, and no solo-seller margins. No price experiment exists in legal services, and no price data at all in accounting, education, recruitment, commerce, the trades or journalism. No named solo contractor, solo tutor, solo recruiter or solo accountant with published agent-based numbers was found in any primary source.
+
+\textbf{Claims that left the book.} A widely quoted percentage of solo-founded companies attributed to Sequoia could not be found in any Sequoia primary document and is not used. The claim that Klarna reversed its customer-service automation is press coverage: Klarna's own annual report for 2025 says its assistant handled 80 per cent of customer-service chats in the year to 31 December 2025, with no drop in consumer satisfaction. The much-quoted claim that 95 per cent of enterprise AI pilots fail traces to a six-month preliminary study whose own text hedges its deployment figures, and is not used.
+
+\textbf{Records that are not held.} Twenty-one of the two hundred and nine sources are reported from verification notes and the ledger rather than held as text; they may be named and their findings stated, but no passage of theirs is quoted. The flagging is in the source list at the front of this back matter: a source without the words \emph{text held} is one of the twenty-one.
+
+\chapter*{Colophon}
+\addcontentsline{toc}{chapter}{Colophon}
+\markboth{Colophon}{}
+
+Set in Cochineal for the text, Eczar for the display, Archivo for the labels and Inconsolata for the code. Composed in XeLaTeX from this book's own source, with the index built by makeindex. The cover illustration was drawn for this title, and the cover typography is set in the book's own faces.
+
+The book is \bookPages{} pages and \bookWords{} running words: thirty-seven recipes in five parts, two hundred and nine sources, and thirteen listings of code taken verbatim from the repository and compared with it at every build.
+
+DOI: 10.5281/zenodo.25262987. The complete source, the ledger and the code are at \url{https://github.com/lordxmen2k/One-Person-Company}. First edition, 2026. Tico Internet LLC.
+
+\clearpage
+\printindex

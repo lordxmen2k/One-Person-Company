@@ -3,7 +3,9 @@ Quarter four report
 January 2025
 Now decides next:  
 Generating a new future
-deloitte.com/us/state-of-generative-ai\n\n22
+deloitte.com/us/state-of-generative-ai
+
+22
 Introduction
 Key findings
 Looking back at 2024
@@ -16,7 +18,9 @@ About the Deloitte AI Institute
 About the Deloitte Center for Integrated Research 
 About the Deloitte Center for Technology, Media & Telecommunications
 Methodology
-Table of contents\n\nIntroduction
+Table of contents
+
+Introduction
 Foreword
 It was only about 10 years ago when visionary tech leaders started talking about 
 a future powered by ubiquitous computing and ambient intelligence. Back then it 
@@ -53,7 +57,9 @@ opportunity for you to see where and how organizations across industries are fin
 their way. I hope it serves to spark new ideas and new approaches that help illuminate 
 the path to your organization’s AI-fueled future.    
 –Ranjit Bawa, Principal, US Chief Strategy and Technology Officer
-3\n\nIntroduction
+3
+
+Introduction
 Generating a new future
 For the past year, Deloitte has been conducting quarterly global survey reports and 
 executive interviews focused on Generative AI (GenAI) in the enterprise. We titled 
@@ -68,7 +74,9 @@ those companies and others have learned that creating value with GenAI—and
 deploying it at scale—is hard work. Although the technology at times seems like magic, 
 there is no magic wand when it comes to GenAI adoption, deployment, integration  
 and value creation.
-44\n\nThere is a speed limit. 
+44
+
+There is a speed limit. 
 GenAI technology continues to advance at incredible 
 speed. However, most organizations are moving at the 
 speed of organizations, not at the speed of technology.  
@@ -107,7 +115,9 @@ or no human intervention. They are called “agents” because they have the age
 achieve a specified goal. Related, the vision for agentic AI is that autonomous AI agents will be able to execute assigned tasks consistently and 
 reliably by acquiring and processing multimodal data, using various tools to complete tasks, and coordinating with other AI agents—all while 
 remembering what they’ve done in the past and learning from their experience.
-5\n\nThe focus is on core business value.  
+5
+
+The focus is on core business value.  
 A strategic shift is emerging, from technology catch-up 
 to competitive differentiation with GenAI. Beyond the 
 IT function, organizations tend to focus their deepest 
@@ -131,7 +141,9 @@ involvement. However, agentic AI is not a silver bullet and
 all the broad challenges currently facing GenAI still apply.
 Introduction
 Key findings
-6\n\nOur previous quarterly report said the clock was ticking 
+6
+
+Our previous quarterly report said the clock was ticking 
 to prove value—and this remains true today. Senior 
 decision-makers might not be demanding tangible value 
 and financial results from GenAI yet, but they soon will be. 
@@ -182,7 +194,9 @@ change and adoption. The series is based on Deloitte’s
 State of AI in the Enterprise reports, which have been  
 released annually the past five years. Learn more at  
 deloitte.com/us/state-of-generative-ai.
-7\n\nThe case studies featured in this report are a small subset of the insights from our ongoing 
+7
+
+The case studies featured in this report are a small subset of the insights from our ongoing 
 in-depth interviews with business and AI leaders from a wide range of industries. The goal is 
 to build on the quantitative findings from our quarterly surveys by capturing practical, real-
 world insights directly from leaders and organizations on the front lines of GenAI adoption.
@@ -200,9 +214,13 @@ This focus on mission-critical activities suggests a broad strategic shift in th
 landscape, from technology catch-up  to competitive differentiation.
 Real-world case studies
 Go to case studies
-8\n\n 
+8
+
+ 
 Looking back at 2024
-999\n\nOur first global quarterly survey, conducted in late 2023, revealed great excitement and expectations for GenAI. 
+999
+
+Our first global quarterly survey, conducted in late 2023, revealed great excitement and expectations for GenAI. 
 However, those feelings were tempered by uncertainty and fear about the technology’s potentially negative impacts 
 on workers and society. Our second and third quarterly surveys focused more deeply on how organizations were 
 prioritizing tangible results and value creation from their GenAI investments, and on understanding and tackling 
@@ -250,7 +268,9 @@ from early GenAI pilots were raising expectations and
 driving increased investment in the technology.
 -16 pts
 -15 pts
-1010\n\nOver the past year, as organizations gained experience with GenAI, they began to better 
+1010
+
+Over the past year, as organizations gained experience with GenAI, they began to better 
 understand both the rewards and challenges of deploying the technology at scale—
 and adjusted their plans and expectations accordingly. Budgets have risen, and the 
 need for C-suites and boards to spur their organizations into action has diminished. 
@@ -270,7 +290,9 @@ Now: Looking back at 2024
 “Data emerged as the central  
 factor for [our GenAI] success …”
 — Former software engineering manager for leading technology company
-11\n\nFrom a technology perspective, the capabilities of 
+11
+
+From a technology perspective, the capabilities of 
 foundation models and applications have improved 
 dramatically over the past year. There are smaller, more 
 efficient models; better latency; bigger access windows; 
@@ -307,7 +329,9 @@ Now: Looking back at 2024
 78%
 of respondents expect to increase their overall AI spending  
 in the next fiscal year.
-12\n\nRelative to other respondents, the C-suite leaders (CxOs) in our survey generally demonstrated higher levels 
+12
+
+Relative to other respondents, the C-suite leaders (CxOs) in our survey generally demonstrated higher levels 
 of excitement and optimism about their organizations’ GenAI implementations. For example, 21% of C-suite 
 survey respondents reported they feel GenAI is already transforming their organization, compared to only 8% 
 of non-C-suite respondents. C-suite executives surveyed are comparatively less worried about barriers such 
@@ -328,7 +352,9 @@ ensure responsible spending without stifling innovation. And chief human resourc
 training, reskilling and other human capital investments. 
 View from the C-suite
 Now: Looking back at 2024
-13\n\nThe uneven pace of change
+13
+
+The uneven pace of change
 With transformational technologies, 
 there are always gaps between the pace 
 of technological change and the ability of 
@@ -410,9 +436,13 @@ and/or funding
 14%
 Q1 Q4
 +10 pts. +6 pts. -10 pts.
-14\n\n 
+14
+
+ 
 Now: Where we are
-1515\n\nFor our fourth wave report, we wanted to answer  
+1515
+
+For our fourth wave report, we wanted to answer  
 several questions about scaling and value realization.
   Where do things stand with workforce adoption? 
   How many experiments are organizations pursuing, and what are  
@@ -427,7 +457,9 @@ Now: Where we are
 3
 4
 5
-16\n\nWhere do things stand with workforce adoption?
+16
+
+Where do things stand with workforce adoption?
 Now: Where we are
 1
 Our latest survey results show that access to GenAI is still largely limited to less than 
@@ -464,7 +496,9 @@ by internal demand, with early
 adopters seeking to use the tools to 
 meet their specific needs …”
 —  Head of Generative AI, project management at major technology company
-17\n\nWe found organizations are still heavily experimenting 
+17
+
+We found organizations are still heavily experimenting 
 with GenAI, and scaling tends to be a longer-term goal. 
 Over two-thirds of respondents said that 30% or fewer 
 of their current experiments will be fully scaled in the 
@@ -513,7 +547,9 @@ Scaling progress (next 3-6 months)
 1%
 % of organizations
 70% 60% 50% 40% 30% 20% 10% 0%
-18\n\n“Improved efficiency and productivity” continue to be 
+18
+
+“Improved efficiency and productivity” continue to be 
 the most commonly sought benefits from GenAI, and 
 many organizations (40%) reported they are already 
 achieving their expected benefits in this area to a large 
@@ -561,7 +597,9 @@ Reduce costs
 of respondents (seeking the benefit) 
 reported that they are uncovering  
 new ideas and insights with GenAI.
-19\n\nTo understand where GenAI is having the deepest impact on organizations, we asked respondents to consider one 
+19
+
+To understand where GenAI is having the deepest impact on organizations, we asked respondents to consider one 
 of their most advanced GenAI initiatives—an initiative that is most fully scaled—and then to identify which function or 
 department it targets.
 Since GenAI is a highly advanced technology—and one of its best capabilities is generating 
@@ -604,7 +642,9 @@ Legal, risk, compliance
   2%
   1%
 4
-20\n\nEven more revealing, we found that the 
+20
+
+Even more revealing, we found that the 
 most advanced GenAI applications outside 
 of IT overwhelmingly target critical business 
 areas that are fundamental to success in a 
@@ -665,7 +705,9 @@ applications and
 the percentage of 
 initiatives in each
 Consumer Energy, resources & industrial Financial services Life sciences & health care
-21\n\nAre advanced GenAI initiatives meeting ROI expectations?
+21
+
+Are advanced GenAI initiatives meeting ROI expectations?
 Return on investment for organizations’ most advanced GenAI initiatives has been 
 generally positive. Almost all organizations report measurable ROI, and one-fifth 
 (20%) report ROI in excess of 30%. Similarly, nearly three-quarters (74%) say their 
@@ -720,7 +762,9 @@ of respondents say their most advanced
 Generative AI initiative is meeting or 
 exceeding their ROI expectations.
 5
-22\n\nRelative to other types of advanced GenAI initiatives, those focused on cybersecurity 
+22
+
+Relative to other types of advanced GenAI initiatives, those focused on cybersecurity 
 are far more likely to be exceeding their ROI expectations, with 44% of cybersecurity 
 initiatives delivering an ROI somewhat or significantly above  expectations versus 
 only 17% that are delivering an ROI somewhat or significantly below expectations (a 
@@ -786,9 +830,13 @@ Above expectations
 The numbers with each function indicate  
 the difference between the % above 
 expectations and the % below expectations.
-23\n\n 
+23
+
+ 
 Next: Looking ahead
-2424\n\nIn our final survey of the year, we wanted to explore how organizations expect GenAI adoption and value creation 
+2424
+
+In our final survey of the year, we wanted to explore how organizations expect GenAI adoption and value creation 
 to unfold over the next 12–18 months. What do they think could slow adoption? How long do they expect it will take 
 to overcome their GenAI-related challenges, and are they willing to sustain their commitment long enough for their 
 investments to pay off? Also, what emerging GenAI technologies are they most interested in? 
@@ -842,7 +890,9 @@ issues
 35%
 of organizations we surveyed said their top potential barrier to adopting  
 Generative AI is mistakes / errors with real-world consequences.
-25\n\nAs noted above, “not achieving expected value” is in a virtual tie as the No. 1 potential barrier 
+25
+
+As noted above, “not achieving expected value” is in a virtual tie as the No. 1 potential barrier 
 to overall adoption of GenAI. Yet, the majority of respondents (55%–70%, depending on the 
 challenge) believe their organizations will need at least 12 months to resolve adoption challenges 
 such as governance, training, talent, building trust and addressing data issues (figure 9).
@@ -887,7 +937,9 @@ Next: Looking ahead
 7%
 Managing trust 
 issues
-26\n\nAmong all the emerging GenAI-related technological 
+26
+
+Among all the emerging GenAI-related technological 
 innovations, agentic AI currently appears to be capturing  
 the most interest and attention.  
  
@@ -930,7 +982,9 @@ architectures
 Next: Looking ahead
 Which technology advances could drive the future of GenAI?
 20%
-27\n\nAI agents are software systems that can complete complex tasks and meet objectives 
+27
+
+AI agents are software systems that can complete complex tasks and meet objectives 
 with little or no human intervention. They are called “agents” because they have the  
 agency to act independently, planning and executing actions to achieve a specified goal.3 
 The vision for agentic AI is that autonomous AI agents will be able to execute assigned 
@@ -959,9 +1013,13 @@ Next: Looking ahead
 “ In the next phase of GenAI, we envision the development of specialized AI agents tailored to 
 specific functions, like sales research, to manage the overwhelming volume of data.”
 —  Director of product management for GenAI, cloud and data centers at a leading high-tech manufacturing company
-28\n\n 
+28
+
+ 
 Considerations
-2929\n\nInitially, senior executives acted as catalysts and drivers for GenAI adoption 
+2929
+
+Initially, senior executives acted as catalysts and drivers for GenAI adoption 
 in their organizations. However, with strategies set, funding approved and 
 guidance given, many are now expecting GenAI to deliver significant and timely 
 improvements in efficiency, productivity, innovation and competitive advantage. 
@@ -983,7 +1041,9 @@ multiple business areas.
 Task the C-suite with creating alignment 
 and managing expectations  
 Next: Considerations
-30\n\nGenAI initiatives are already delivering significant enterprise value, including improved 
+30
+
+GenAI initiatives are already delivering significant enterprise value, including improved 
 efficiency, relationships and innovation. However, our survey results show that measurable 
 ROI varies widely for different use cases and functions. Some initiatives are already 
 exceeding expectations, but others are currently falling short. The bridge to sustained ROI 
@@ -1015,7 +1075,9 @@ workforce buy-in and training, even the most powerful GenAI solutions can fail t
 expected outcomes. Also, developing systems for continuous improvement is critical—with 
 users providing ongoing feedback on the quality and accuracy of GenAI solution outputs.
 Next: Considerations
-31\n\nWith agentic AI, the question is not if, but when. Although the technology is still in its early 
+31
+
+With agentic AI, the question is not if, but when. Although the technology is still in its early 
 stages, it is evolving rapidly and will likely become increasingly capable over the next few 
 years. And while there are still many challenges to overcome—and technical complexities 
 to sort out—now is the time to start preparing.4  Organizational knowledge and experience 
@@ -1047,16 +1109,22 @@ over many years and have many phases. Building the right capabilities today will
 organization make more informed strategic choices and position itself to capitalize on future 
 developments and opportunities.
 Next: Considerations
-32\n\n 
+32
+
+ 
 Case studies
-3333\n\nGenAI is boosting software security  
+3333
+
+GenAI is boosting software security  
 in banking     
 In banking, robust cybersecurity and data governance are essential 
 to protect sensitive customer data, comply with complex regulatory 
 frameworks, and maintain public trust. 
 Case study 1:
 Return to page 8
-34\n\nWe met with the global head of GenAI, cloud and data privacy at a leading bank to explore 
+34
+
+We met with the global head of GenAI, cloud and data privacy at a leading bank to explore 
 how GenAI is transforming secure software development in financial services. By analyzing 
 application vulnerability alerts and reducing false positives, GenAI enables engineers to focus 
 on critical issues, limit the number of actionable alerts and enhance operational efficiency.
@@ -1081,7 +1149,9 @@ efficient yet accurate way to identify critical vulnerabilities. To address this
 security operations center implemented a GenAI solution to streamline its vulnerability 
 management processes and systems. 
 Case study 1: GenAI is boosting software security in banking
-35\n\nApproach 
+35
+
+Approach 
 The solution triages millions of incoming cyberthreat alerts, paring them down to thousands 
 of “real threats” that then go to different cyber teams—for example, distributed denial-
 of-service, malware and others. To enable that prioritization, different security control 
@@ -1113,7 +1183,9 @@ engineering team by reducing the time spent on DevSecOps so they can focus more 
 on what they’re economically incentivized to do—develop new software and push critical 
 updates into production.  
 Case study 1: GenAI is boosting software security in banking
-36\n\nGenAI is accelerating sales success  
+36
+
+GenAI is accelerating sales success  
 in tech     
 Tech companies are players on both sides of the Generative AI market, 
 developing GenAI-based products and services they can sell to external 
@@ -1121,7 +1193,9 @@ customers while also harnessing the power of GenAI to help their own
 workers and enhance their own business processes.
 Case study 2:
 Return to page 8
-37\n\nWe spoke with the head of Generative AI product management at a large tech company 
+37
+
+We spoke with the head of Generative AI product management at a large tech company 
 to learn how his group is using GenAI. He described how the company uses a centralized 
 process to collect all internal GenAI use cases from various business units, and then 
 prioritizes them based on importance and feasibility. Use cases are categorized into 
@@ -1161,7 +1235,9 @@ sales rep and tell the chatbot, ‘I want to sell X, Y, Z. What is the playbook?
 responds by giving me some customized bullet points I can rehearse with myself before I 
 have to pitch to the client.”
 Case study 2: GenAI is accelerating sales success in tech
-38\n\nApproach 
+38
+
+Approach 
 The overall strategy originated from the CEO’s dual GenAI agenda of improving internal 
 productivity and identifying external commercialization opportunities. This approach 
 included guidance to develop an internal platform that, if proven, could potentially be offered 
@@ -1191,7 +1267,9 @@ way we can sell it to external customers.”
 What does long-term success look like for its GenAI sales tool? The hope is for increased deal 
 sizes, faster deal closings, and effective deployment of a commercialized external solution.
 Case study 2: GenAI is accelerating sales success in tech
-39\n\nGenAI is powering an always-on, 
+39
+
+GenAI is powering an always-on, 
 multimodal social media presence in 
 the consumer industry      
 Social media is an increasingly important marketing channel for all 
@@ -1199,7 +1277,9 @@ consumer companies, allowing them to convey the voice of their brand
 and reach customers in a highly compelling way.  
 Case study 3:
 Return to page 8
-40\n\nWe spoke with the senior director, head of data and analytics for a leading global consumer 
+40
+
+We spoke with the senior director, head of data and analytics for a leading global consumer 
 company to learn how his team is activating a GenAI strategy to help the company’s brands fully 
 automate and expand the scope of their real-time social media trend analysis and content creation.
 Problem 
@@ -1222,7 +1302,9 @@ that use reinforcement learning from human feedback.” This highlights that—d
 impressive capabilities and performance—human engagement is still considered essential  
 to ensure content aligns with brand standards.
 Case study 3: GenAI is powering an always-on, multimodal social media presence in the consumer industry
-41\n\nApproach 
+41
+
+Approach 
 The company built on its already strong data and AI foundation, which included years of 
 experience working with GenAI-related technologies such as natural language processing, 
 cognitive intelligence and multistep reasoning. Over the past 18 months, it has deeply 
@@ -1259,7 +1341,9 @@ Although many of these benefits have had an immediate impact on the company’s 
 line, some of the productivity gains will take longer to fully realize because they require 
 formal process changes or revisions to existing annual or multiyear contracts.
 Case study 3: GenAI is powering an always-on, multimodal social media presence in the consumer industry
-42\n\nAuthorship and Acknowledgments
+42
+
+Authorship and Acknowledgments
 Acknowledgments 
 The authors would like to thank our project sponsors and leaders Nitin Mittal, Kevin Westcott and Jeff Loucks, as well as the additional Deloitte subject matter specialists who contributed to the 
 development of the survey and report: Bjoern Bringmann, Lou DiLorenzo, Rohan Gupta, Kellie Nuttal, Baris Sarer, Ajay Tripathi and Ashish Verma.
@@ -1293,7 +1377,9 @@ Deloitte Center for Technology,
 Media & Telecommunications 
 Deloitte Services LP 
 davjarvis@deloitte.com
-43\n\nAbout the Deloitte AI Institute 
+43
+
+About the Deloitte AI Institute 
 The Deloitte AI Institute™ helps organizations connect all the different dimensions of the robust, highly dynamic and rapidly evolving AI ecosystem. The AI 
 Institute leads conversations on applied AI innovation across industries, using cutting-edge insights to promote human-machine collaboration in the Age  
 of With™.
@@ -1313,7 +1399,9 @@ compete with confidence. We create original research using a combination of rigo
 Learn more
 Learn more
 Learn more
-44\n\nTo obtain a global view of how Generative AI is being adopted by organizations on the 
+44
+
+To obtain a global view of how Generative AI is being adopted by organizations on the 
 leading edge of AI, Deloitte surveyed 2,773 leaders between July and September 2024.
 Respondents were senior leaders in their organizations and included board and 
 C-suite members, and those at the president, vice president and director levels. The 
@@ -1358,7 +1446,9 @@ in the enterprise: Scenario planning for strategic resilience and adaptability,�
 www2.deloitte.com/us/en/insights/topics/digital-transformation/generative-ai-and-the-future-enterprise.html, 
 accessed November 26, 2024.
 Endnotes
-45\n\nAbout Deloitte
+45
+
+About Deloitte
 Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited (DTTL), its global network of member firms, and their related entities (collectively, the “Deloitte organization”). DTTL ( also referred to as “Deloitte 
 Global”) and each of its member firms and related entities are legally separate and independent entities, which cannot obligate or bind each other in respect of third parties. DTTL and each DTTL member firm and 
 related entity is liable only for its own acts and omissions, and not those of each other. DTTL does not provide services to clients. Please see www.deloitte.com/about to learn more.

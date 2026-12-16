@@ -1,1646 +1,234 @@
-documen .documen Elemen .classLis .add('js');
- 
-[2601.11868] Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-Skip o main con en 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+[2601.11868] Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces
+Skip to main content
 Search
-
- 
-
- 
-
- 
-
- 
-
-
-
- 
-
- 
-
- 
-
- 
-Submi 
-
- 
-Dona e
-
- 
-
-
-
+Submit
+Donate
 Log in
- 
-
-
-
-
-
- 
-
- 
-
- 
 Search arXiv
-
- 
-
- 
-
- 
-
- 
-
- 
-
- Press En er o search · 
+Press Enter to search ·
 Advanced search
-
- 
-
- 
-
-
-
-
- 
-
- 
-
-
-
- 
-
- 
-
 -->
-
-
- 
-
- 
-
- 
-Compu er Science > Sof ware Engineering
-
- 
-
-
- 
-
- 
+Computer Science > Software Engineering
 arXiv:2601.11868
- (cs)
- 
-
-
-
-
-
- 
-
- 
-
- [Submi ed on 17 Jan 2026]
-
- 
-
-Ti le:
-Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces
-
- 
-
-Au hors:
-
+(cs)
+[Submitted on 17 Jan 2026]
+Title:
+Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces
+Authors:
 Mike A. Merrill
-, 
 Alexander G. Shaw
-, 
 Nicholas Carlini
-, 
 Boxuan Li
-, 
 Harsh Raj
-, 
 Ivan Bercovich
-, 
 Lin Shi
-, 
 Jeong Yeon Shin
-, 
 Thomas Walshe
-, 
 E. Kelly Buchanan
-, 
 Junhong Shen
-, 
 Guanghao Ye
-, 
 Haowei Lin
-, 
 Jason Poulos
-, 
 Maoyu Wang
-, 
 Marianna Nezhurina
-, 
-Jenia Ji sev
-, 
+Jenia Jitsev
 Di Lu
-, 
-Orfeas Menis Mas romichalakis
-, 
+Orfeas Menis Mastromichalakis
 Zhiwei Xu
-, 
 Zizhao Chen
-, 
 Yue Liu
-, 
-Rober Zhang
-, 
+Robert Zhang
 Leon Liangyu Chen
-, 
 Anurag Kashyap
-, 
 Jan-Lucas Uslu
-, 
 Jeffrey Li
-, 
 Jianbo Wu
-, 
 Minghao Yan
-, 
 Song Bian
-, 
 Vedang Sharma
-, 
 Ke Sun
-, 
-S even Dillmann
-, 
+Steven Dillmann
 Akshay Anand
-, 
-Andrew Lanpou hakoun
-, 
+Andrew Lanpouthakoun
 Bardia Koopah
-, 
 Changran Hu
-, 
-E ash Guha
-, 
+Etash Guha
 Gabriel H. S. Dreiman
-, 
 Jiacheng Zhu
-, 
-Karl Krau h
-, 
+Karl Krauth
 Li Zhong
-, 
 Niklas Muennighoff
-, 
-Rober Amanfu
-, 
+Robert Amanfu
 Shangyin Tan
-, 
 Shreyas Pimpalgaonkar
-, 
 Tushar Aggarwal
-, 
 Xiangning Lin
-, 
 Xin Lan
-, 
 Xuandong Zhao
-, 
 Yiqing Liang
-, 
 Yuanli Wang
-, 
 Zilong Wang
-, 
 Changzhi Zhou
-, 
 David Heineman
-, 
 Hange Liu
-, 
 Harsh Trivedi
-, 
 John Yang
-, 
 Junhong Lin
-, 
-Manish She y
-, 
+Manish Shetty
 Michael Yang
-, 
 Nabil Omi
-, 
 Negin Raoof
-, 
 Shanda Li
-, 
 Terry Yue Zhuo
-, 
 Wuwei Lin
-, 
 Yiwei Dai
-, 
 Yuxin Wang
-, 
 Wenhao Chai
-, 
 Shang Zhou
-, 
 Dariush Wahdany
-, 
 Ziyu She
-, 
 Jiaming Hu
-, 
 Zhikang Dong
-, 
 Yuxuan Zhu
-, 
 Sasha Cui
-, 
 Ahson Saiyed
-, 
 Arinbjörn Kolbeinsson
-, 
 Jesse Hu
-, 
-Chris opher Michael Ry ing
-, 
-Ryan Mar en
-, 
+Christopher Michael Rytting
+Ryan Marten
 Yixin Wang
-, 
 Alex Dimakis
-, 
 Andy Konwinski
-, 
-Ludwig Schmid 
-
- 
-View a PDF of he paper i led Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces, by Mike A. Merrill and 84 o her au hors
-
- 
+Ludwig Schmidt
+View a PDF of the paper titled Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces, by Mike A. Merrill and 84 other authors
 View PDF
-
- 
-HTML (experimen al)
-
-
-
-
- 
-
- 
-Abs rac :
-AI agen s may soon become capable of au onomously comple ing valuable, long-horizon asks in diverse domains. Curren benchmarks ei her do no measure real-world asks, or are no sufficien ly difficul o meaningfully measure fron ier models. To his end, we presen Terminal-Bench 2.0: a carefully cura ed hard benchmark composed of 89 asks in compu er erminal environmen s inspired by problems from real workflows. Each ask fea ures a unique environmen , human-wri en solu ion, and comprehensive es s for verifica ion. We show ha fron ier models and agen s score less han 65 % on he benchmark and conduc an error analysis o iden ify areas for model and agen improvemen . We publish he da ase and evalua ion harness o assis developers and researchers in fu ure work a 
- his h ps URL
- .
- 
-
-
- 
-
- 
-
- 
-
-
- 
-Subjec s:
-
- 
-
- 
-Sof ware Engineering (cs.SE)
-; Ar ificial In elligence (cs.AI)
-
- 
-
-
- 
-Ci e as:
-
- 
-
-
+HTML (experimental)
+Abstract:
+AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we present Terminal-Bench 2.0: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows. Each task features a unique environment, human-written solution, and comprehensive tests for verification. We show that frontier models and agents score less than 65\% on the benchmark and conduct an error analysis to identify areas for model and agent improvement. We publish the dataset and evaluation harness to assist developers and researchers in future work at
+this https URL
+Subjects:
+Software Engineering (cs.SE)
+; Artificial Intelligence (cs.AI)
+Cite as:
 arXiv:2601.11868
- [cs.SE]
-
-
- 
-
- 
-
- 
- 
-
- 
-(or 
-
- 
+[cs.SE]
+(or
 arXiv:2601.11868v1
- [cs.SE]
- for his version)
- 
-
- 
-
- 
-
- 
- 
-
- 
- 
-h ps://doi.org/10.48550/arXiv.2601.11868
-
-
- 
-
- 
-
-
-
-
- 
-Focus o learn more
-
- 
-
- 
-
- 
-
- 
-
- arXiv-issued DOI via Da aCi e
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
- 
-
- 
-Submission his ory
- From: Mike A. Merrill [
+[cs.SE]
+for this version)
+https://doi.org/10.48550/arXiv.2601.11868
+Focus to learn more
+arXiv-issued DOI via DataCite
+Submission history
+From: Mike A. Merrill [
 view email
-] 
- 
 [v1]
-
- Sa , 17 Jan 2026 01:29:30 UTC (17,342 KB)
-
-
-
- 
-
- 
-
-
- 
-
- 
-
-
- 
-Full- ex links:
-
- 
+Sat, 17 Jan 2026 01:29:30 UTC (17,342 KB)
+Full-text links:
 Access Paper:
-
- 
-
- 
-
-View a PDF of he paper i led Terminal-Bench: Benchmarking Agen s on Hard, Realis ic Tasks in Command Line In erfaces, by Mike A. Merrill and 84 o her au hors
-
-
+View a PDF of the paper titled Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces, by Mike A. Merrill and 84 other authors
 View PDF
-
-
-
-HTML (experimen al)
-
-
-
+HTML (experimental)
 TeX Source
- 
-
-
-
- 
-
-
- 
-
- 
 view license
-
- 
-
-
- 
-
- 
- 
-
- 
-Addi ional Fea ures
-
- 
-
- 
-
+Additional Features
 Audio Summary
-
-
- 
-
- 
-
- 
-
- 
-Curren browse con ex :
-
- 
+Current browse context:
 cs.SE
-
-
- 
-
-
-
- 
 < prev
-
- 
-
- 
-  |  
- 
-
- 
-nex  >
-
- 
-
-
- 
-
-
- 
+next >
 new
-
- 
- | 
-
- 
-recen 
-
- 
- | 
-
+recent
 2026-01
-
- 
-
-
- Change o browse by:
- 
-
- 
+Change to browse by:
 cs
-
-
- 
 cs.AI
-
-
- 
-
- 
-
-
- 
-
- 
-
- 
-References & Ci a ions
-
- 
-
- 
-
+References & Citations
 SciX
-
-
-
 Google Scholar
-
-
- 
-
-Seman ic Scholar
-
-
- 
-
- 
-
-
- 
-
-
-
-
- 
-expor BibTeX ci a ion
-
- 
+Semantic Scholar
+export BibTeX citation
 Loading...
-
-
-
-
-
-
- 
-
- 
-
- 
-BibTeX forma ed ci a ion
-
- 
-×
-
- 
-
- 
-
- 
+BibTeX formatted citation
 loading...
-
- 
-
- 
-
- 
-Da a provided by: 
-
- 
-
-
- 
-
- 
-
-
-
-
- 
-
+Data provided by:
 Bookmark
-
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
- 
-
-
-
-
-
- 
-
-
- 
 Bibliographic Tools
-
- 
-
- 
-Bibliographic and Ci a ion Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Bibliographic and Citation Tools
 Bibliographic Explorer Toggle
-
- 
-
- 
-
- 
-
- 
 Bibliographic Explorer
- 
-(
-Wha is he Explorer?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Connec ed Papers Toggle
-
- 
-
- 
-
- 
-
- 
-Connec ed Papers
- 
-(
-Wha is Connec ed Papers?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Li maps Toggle
-
- 
-
- 
-
- 
-
- 
-Li maps
- 
-(
-Wha is Li maps?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-sci e.ai Toggle
-
- 
-
- 
-
- 
-
- 
-sci e Smar Ci a ions
- 
-(
-Wha are Smar Ci a ions?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
-Code, Da a, Media
-
- 
-
- 
-Code, Da a and Media Associa ed wi h his Ar icle
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is the Explorer?
+Connected Papers Toggle
+Connected Papers
+What is Connected Papers?
+Litmaps Toggle
+Litmaps
+What is Litmaps?
+scite.ai Toggle
+scite Smart Citations
+What are Smart Citations?
+Code, Data, Media
+Code, Data and Media Associated with this Article
 alphaXiv Toggle
-
- 
-
- 
-
- 
-
- 
 alphaXiv
- 
-(
-Wha is alphaXiv?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Links o Code Toggle
-
- 
-
- 
-
- 
-
- 
-Ca alyzeX Code Finder for Papers
- 
-(
-Wha is Ca alyzeX?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is alphaXiv?
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+What is CatalyzeX?
 DagsHub Toggle
-
- 
-
- 
-
- 
-
- 
 DagsHub
- 
-(
-Wha is DagsHub?
-)
-
- 
-
- 
-
- 
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Go i Pub Toggle
-
- 
-
- 
-
- 
-
- 
-Go i .pub
- 
-(
-Wha is Go i Pub?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is DagsHub?
+GotitPub Toggle
+Gotit.pub
+What is GotitPub?
 Huggingface Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face
- 
-(
-Wha is Huggingface?
-)
-
- 
-
- 
-
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-ScienceCas Toggle
-
- 
-
- 
-
- 
-
- 
-ScienceCas 
- 
-(
-Wha is ScienceCas ?
-)
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
- 
-
-
-
- 
-
- 
+What is Huggingface?
+ScienceCast Toggle
+ScienceCast
+What is ScienceCast?
 Demos
-
- 
-
- 
 Demos
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Replica e Toggle
-
- 
-
- 
-
- 
-
- 
-Replica e
- 
-(
-Wha is Replica e?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+Replicate Toggle
+Replicate
+What is Replicate?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 Hugging Face Spaces
- 
-(
-Wha is Spaces?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
+What is Spaces?
 Spaces Toggle
-
- 
-
- 
-
- 
-
- 
 TXYZ.AI
- 
-(
-Wha is TXYZ.AI?
-)
-
- 
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-Rela ed Papers
-
- 
-
- 
+What is TXYZ.AI?
+Related Papers
 Recommenders and Search Tools
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Link o Influence Flower
-
- 
-
- 
-
- 
-
- 
+Link to Influence Flower
 Influence Flower
- 
-(
-Wha are Influence Flowers?
-)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-
- 
-Core recommender oggle
-
- 
-
- 
-
- 
-
- 
+What are Influence Flowers?
+Core recommender toggle
 CORE Recommender
- 
-(
-Wha is CORE?
-)
-
- 
-
- 
-
-
- 
-
-
- 
-
- 
-
- 
-
-Au hor
-
-
- 
-
+What is CORE?
+Author
 Venue
-
-
- 
-
-Ins i u ion
-
-
- 
-
+Institution
 Topic
-
-
- 
-
- 
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
- 
-
-
- 
-
- 
-
- Abou arXivLabs
- 
-
- 
-
- 
-
- 
-
- 
-arXivLabs: experimen al projec s wi h communi y collabora ors
-
- 
-arXivLabs is a framework ha allows collabora ors o develop and share new arXiv fea ures direc ly on our websi e.
-
- 
-Bo h individuals and organiza ions ha work wi h arXivLabs have embraced and accep ed our values of openness, communi y, excellence, and user da a privacy. arXiv is commi ed o hese values and only works wi h par ners ha adhere o hem.
-
- 
-Have an idea for a projec ha will add value for arXiv's communi y? 
-
-Learn more abou arXivLabs
-
-.
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
- 
-
- 
-
-
- 
-
-
-
-
-
- 
-
- 
-Which au hors of his paper are endorsers?
- |
- 
-Disable Ma hJax
- (
-Wha is Ma hJax?
-)
- 
-
-
- 
-
- 
-ma hjaxToggle();
-
-
-
- 
-
- 
-
-
-
-
- 
-
- 
-
- 
-
- We gra efully acknowledge suppor from our 
-
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+Which authors of this paper are endorsers?
+Disable MathJax
+What is MathJax?
+We gratefully acknowledge support from our
 major funders
-
-,
- 
-
-member ins i u ions
-
-
-, 
-
-
-,
- and all con ribu ors.
- 
-
- 
-
- 
-Abou 
- 
-·
-
- 
+member institutions
+and all contributors.
+About
 Help
- 
-·
-
- 
-Con ac 
- 
-·
-
- 
+Contact
 Subscribe
- 
-·
-
- 
-Copyrigh 
- 
-·
-
- 
+Copyright
 Privacy
- 
-·
-
- 
-Accessibili y
- 
-·
-
- 
-Opera ional S a us
- (opens in new ab)
+Accessibility
+Operational Status
+(opens in new tab)

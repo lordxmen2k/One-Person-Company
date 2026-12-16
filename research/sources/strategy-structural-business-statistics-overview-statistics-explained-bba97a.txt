@@ -15,7 +15,9 @@ Source: Eurostat (sbs_ovw_act)
 This article presents structural business statistics (SBS) including details about the structure, economic activity and
 performance of businesses across the European Union (EU) , including the EU countries, EFTA and enlargement
 countries. SBS statistics support the decision-making and monitoring of the policies related to the business sector
-in the EU.\n\nSectoral analysis
+in the EU.
+
+Sectoral analysis
 Services activities accounted for the largest share of the enterprise population within the EU ’s business economy
 when analysed at NACE Rev. 2 section level for 2024: around one-sixth (17.0%; 5.8 million) of the 34 million
 enterprises in the EU’s business economy were classified to distributive trades (motor trade, wholesale trade and
@@ -60,7 +62,9 @@ service activities’ (C 24 020 per employee), for ’Education’ (C 32 410 per
 support service activities’ (C 32 590 per employee), and more than twice those recorded for ’Repair of computers
 and personal and household goods’ (C 33 730 per employee), ’Arts, entertainment and recreation’ (C 35 310 per
 employee) and ’Wholesale and retail trade; repair of motor vehicles and motorcycles’ (C 38 240 per employee).
-Structural business statistics overview 2\n\nThe variation in average personnel costs was even more marked between EU countries: for example, for the
+Structural business statistics overview 2
+
+The variation in average personnel costs was even more marked between EU countries: for example, for the
 ’Financial and insurance activities’ average personnel costs ranged (among those EU countries for which data are
 available) by a factor of more than 10, from a maximum of C 142 550 per employee in Luxembourg to a minimum of
 C 22 720 per employee in Bulgaria; within the ’Manufacturing’ sector average personnel costs ranged by a factor of
@@ -94,7 +98,9 @@ Figure 7
 Perhaps the most striking phenomenon of SMEs is their contribution to employment. Almost two-thirds (63.5%) of
 the EU’s business economy workforce was employed in a SME in 2024. Some 20 million people worked in SMEs in
 the distributive trades sector, 15.2 million in manufacturing and 12 million in construction.
-Structural business statistics overview 3\n\nIn 2024, micro enterprises in the EU employed more people than any other enterprise size class in half of the
+Structural business statistics overview 3
+
+In 2024, micro enterprises in the EU employed more people than any other enterprise size class in half of the
 service sectors. This pattern was particularly pronounced for ’Other personal service activities’, ’Repair of
 computers and personal and household goods’ and ’Real estate activities’ where around two thirds and more of the
 workforce worked in micro enterprises. By contrast, for ’Electricity, gas, steam and air conditioning supply’ as well
@@ -125,7 +131,9 @@ Figure 11
 The gross operating rate fell from 13.15% in 2021 to 11.72% in 2023, before recovering slightly to 12.19% in 2024.
 This suggests that profitability margins came under pressure after 2021, but that there was a modest improvement
 in 2024.
-Structural business statistics overview 4\n\nFigure 12
+Structural business statistics overview 4
+
+Figure 12
 Source data for graphs
 • SBS overview data
 Data sources
@@ -165,7 +173,9 @@ according to the activity under consideration. However, the main groups used in 
 • small enterprises: with 10 to 49 persons employed;
 • medium-sized enterprises: with 50 to 249 persons employed;
 • large enterprises: with 250 or more persons employed.
-Structural business statistics overview 5\n\nStructural business statistics contain a comprehensive set of basic variables describing business demographics
+Structural business statistics overview 5
+
+Structural business statistics contain a comprehensive set of basic variables describing business demographics
 and employment characteristics, as well as monetary variables (mainly concerning operating income and
 expenditure, or investment). In addition, a set of derived indicators has been compiled: for example, ratios of
 monetary characteristics or per head values.
@@ -201,7 +211,9 @@ Publications
 • Key figures on Europe – 2026 edition – see subchapter on Business
 • Eurostat’s Regional Y earbook – see chapter 8. Business
 • Recent Eurostat publications on BD
-Structural business statistics overview 6\n\nMethodology
+Structural business statistics overview 6
+
+Methodology
 • European Business Statistics Methodological Manual for Structural Business Statistics - 2024 edition
 • European business statistics methodological manual for Business Demography (BD) statistics
 • European Business Statistics Manual — 2021 edition

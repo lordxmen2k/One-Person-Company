@@ -1,0 +1,104 @@
+\chapter{A business with one employee}
+\label{ch:01}
+\recipelead{One operator, no staff and a fleet of agents is not a small firm; the first recipe is to write down which parts of it are genuinely different, and which are not.}
+
+\begin{recipe}{The situation}
+A one-person company is a business with one owner-operator, no staff, and a set of agents doing work that employees or contractors would otherwise have done. This recipe is for the point at which the decision to run such a business has been made and almost nothing about it has been written down. It is not the recipe for choosing a trade (that is Part III) or a legal form (Chapter~\ref{ch:28}). It is for the questions that come before both: what is actually different, and what is exactly as it was.
+
+The evidence opens on something uncomfortable. In 2023 the European Union counted 21,479,915 enterprises with no employees: 64.5 per cent of the 33,311,582 in its business economy. Those enterprises recorded 2,916,161 births and 2,235,301 deaths in the same year, a combined rate of 23.98 per cent against 18.57 per cent for all enterprises, and 78.9 per cent of a birth cohort was still active after one year and 64.44 per cent after two \sref{Business demography by size class and other typologies (Eurostat dataset bd_size), EU27 2020, reference year 2023}{Eurostat, 2023}. Eurostat's size-class series says the same in another way: one-year survival for the 2022 cohort was 79.96 per cent for zero-employee enterprises against 86.61 per cent for those with one to four employees, and between 2023 and 2024 the death rate of the zero-employee class rose from 10.41 to 11.73 per cent against 5.05 to 5.98 for one to four \sref{Business demography by size class and NACE Rev. 2 activity (dataset bd size)}{Eurostat, 2026}. The form is ordinary, and the firm with no employees is the one least likely to survive and most likely to die of any size class. Nothing in the research for this book says that agents change those odds. The situation this recipe addresses is therefore not \emph{what can agents do for me}; it is \emph{what makes this firm one of the survivors}. The difference between those two questions is the whole book.
+
+What is different, once the question is put that way, is narrower than the popular account and more useful. A firm with employees buys labour, and with labour it buys supervision, liability and a record. A one-person company buys inference, and must supply supervision, liability and the record itself. In the language the rest of the book uses: the agent buys time, not judgement, and only inside a frontier that the operator has to find \sref{Navigating the Jagged Technological Frontier: Field Experimental Evidence}{Dell'Acqua et al., 2026}.
+
+This recipe is wrong for a reader who has not yet decided what the firm sells, and it is wrong for one who treats a chat window as a worker. It is right when the reader is the person to whom the work and the liability will attach, and wants the arrangement described before the first job is taken.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item One paragraph, written by hand, saying who the operator is, what the firm sells, which parts of the work an agent will do, and which parts will never be handed over.
+\item A working copy of the book's repository, which carries the code the recipes use. The code is Python and the standard library only; there is nothing else to install.
+\item Python 3.11 or later. It comes with most Linux distributions, from \url{https://www.python.org/downloads/} or from the system's package manager (\texttt{apt install python3} on Debian and Ubuntu).
+\item A model endpoint. Either a provider's chat-completions address, a model name, a credential kept in the environment, and the price per million tokens; or the local stand-in, which needs none of them. The four settings are set out in Chapter~\ref{ch:02}.
+\item A ledger file, append-only, one line per event. The repository's default is \texttt{\textasciitilde/opc-ledger.jsonl} and it can be pointed anywhere.
+\item Half a day. No money if the stand-in is used; if a provider is used, a stated dollar cap for the first week, written down before the first call.
+\end{itemize}
+
+The commands, in order, are:
+
+\begin{quote}\small\ttfamily
+git clone https://github.com/lordxmen2k/One-Person-Company.git\\
+cd One-Person-Company/code\\
+python3 -m unittest discover -s tests\\
+python3 stub\_server.py --port 8099
+\end{quote}
+
+The test run should end \texttt{OK} with twelve tests. The stand-in answers in the same wire format as a provider, so everything in this recipe can be run with no account, no key and no network. To connect a provider instead, set the four settings in the environment and never in a file: \texttt{OPC\_BASE\_URL}, \texttt{OPC\_MODEL}, \texttt{OPC\_API\_KEY} and the prices in \texttt{config.py}. What the provider sees is the prompt and the material put in it. That has a consequence for privacy: a client's confidential material goes only to a provider whose terms the client has accepted, and for many trades that consent must be in writing. What the provider charges is per million tokens, in and out; the credential is a bill that runs while it is in the environment.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Write the arrangement in one paragraph.} Name the operator; name what the firm sells; name the agent work; name the work that is reserved to the operator. Keep it to five sentences. If it cannot be said in five, the business is not one business yet.
+
+\item \textbf{Name the four things an agent cannot hold.} They are the client relationship, the judgement, the provenance\idx{provenance} and the liability\idx{liability}. For each, write the name of the person who holds it and the place it is recorded. If the holder of any of the four is \emph{the agent}, the arrangement has a hole in it: an agent cannot hold a relationship, cannot sign a judgement, and is not the party a client can sue.
+
+\item \textbf{Sort three tasks into the frontier.} Take three pieces of work you would hand to an agent this month. For each, write the check by which you would know the result was right without reading every word of it, and write the failure you expect. Then decide, for each, whether it is inside or outside what the model can do at the quality the task needs. This is a judgement call, and it is the operator's; no model can make it for you. If you cannot write a check for a task, it is not ready to delegate: keep it until you can.
+
+\begin{judgement}
+Inside or outside the frontier is decided per task, not per model and not per mood. The boundary is invisible in advance and cuts across a single job. The sort is worth writing down because the same sort will be revised, with the result, after the first attempt.
+\end{judgement}
+
+\begin{reason}
+The claim is measured, not asserted. In a randomised field experiment with 758 consultants, work inside the model's capability frontier gained 12.2 per cent more tasks completed and 25.1 per cent faster completion, with better quality; on tasks selected to sit outside the frontier, consultants using the model were 19 per cent less likely to be correct \sref{Navigating the Jagged Technological Frontier: Field Experimental Evidence}{Dell'Acqua et al., 2026}. And in a randomised trial of sixteen experienced open-source developers, early-2025 AI made them 19 per cent slower per task while they believed it had made them 20 per cent faster \sref{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}{Becker et al., 2025}. The limit: the first experiment was run with consulting tasks at one firm, so the percentages are not a general productivity multiplier; the second is a small sample. Both point the same way. The gain is real inside the frontier, the frontier is not visible from inside, and the feeling of speed is not evidence of it.
+\end{reason}
+
+\item \textbf{Run the repository's tests.} \texttt{python3 -m unittest discover -s tests} runs the recipe suite against the stand-in and must pass before you rely on any of it. A recipe whose code does not run on your machine is a recipe you cannot yet use.
+
+\item \textbf{Write the first ledger line.} Append one line that records the decision to begin, the three tasks and their checks. The ledger\idx{ledger} is the record that a client, an insurer or a court will ask for later, and it is cheap now and impossible to reconstruct then.
+
+\begin{quote}\small
+\begin{verbatim}
+python3 -c "from agentkit import Ledger; \
+from config import LEDGER; \
+print(Ledger(LEDGER).append('setup', \
+  operator='me', \
+  tasks=['scope', 'research', 'review'], \
+  reserved=['signature', 'client call']))"
+\end{verbatim}
+\end{quote}
+
+\item \textbf{Set the boundary.} Write the one sentence that names what will never be handed to an agent: the signature, the call to the client, the final acceptance. It is the sentence you will say to a client who asks who did the work.
+
+\item \textbf{Agree the handover contract for the first task.} Whatever the task is, the agent is given a specification, the material and the check, and it returns a result, the check's verdict and its cost. A step handed over without those three things is not a step; it is a hope.
+\end{steps}
+
+\handover{the task specification, the material it must be made from, the output schema and the acceptance check}{the result, the verdict of the check, the steps taken, the tokens and the cost in dollars}
+
+\begin{reason}
+Review is the fixed cost of the arrangement. Every professional body says the licensed human remains responsible for the output, must verify it and must supervise the agents set to work \sref{Formal Opinion 512, Generative Artificial Intelligence Tools}{ABA, 2024} \sref{Resolution 246 (A-24)}{AMA, 2024} \sref{Ethics, accountancy, and AI-powered tools}{AICPA \& CIMA, 2026}. In a firm of one, the only supervisor is the owner, so the checking step cannot be spread across staff and does not shrink when the fleet grows. The limit: these are professional duties, and a trade with no professional body is bound by the general law of contract and negligence rather than by a code; but the structural point holds in every trade, because the person who answers for the work is one person.
+\end{reason}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+Five tests, all of them cheap:
+
+\begin{itemize}
+\item A stranger reads the one paragraph and can say what the firm sells, who the operator is, what the agents do and what they never do. If a stranger cannot, the arrangement is not written yet.
+\item The four assets each have a named holder and a recorded place. The holder is never \emph{the agent}.
+\item \texttt{python3 -m unittest discover -s tests} ends with twelve tests passing. Twelve is the number the repository ships; a different number means the code has changed and the recipe should be re-read.
+\item The ledger has at least one line, the line is valid JSON, and appending a second line leaves the first untouched. Open the file in any text editor and read it.
+\item Each of the three tasks has a written check, and for each you can say which side of the frontier you put it on and what you expect it to cost. After the first attempt, you can say what it actually cost, to the cent, because the receipt records it.
+\end{itemize}
+
+The one number worth fixing at this point is the review share: the fraction of the working week spent checking work rather than producing it. It will be larger than you expect. In a firm of one it cannot be delegated, so it is the number that decides how much the firm can sell; the recipes of Part II are arranged around it.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The work feels faster and rework rises.} This is the signature of work outside the frontier: the model is wrong 19 per cent more often there, the boundary is invisible in advance, and the operator's own sense of speed is not evidence --- sixteen experienced developers were 19 per cent slower while believing themselves 20 per cent faster. What it costs: a wrong deliverable that carries your name, and a client who does not come back. The correction: for that task, stop trusting the feeling and write an external check; if no check can be written, move the task back across the boundary and do it yourself.
+
+\textbf{The firm can name its agents and not its buyer.} The plan is a list of tools and a hoped-for market. What it costs: the months spent choosing models at one dollar an hour while income stays at zero, in a population where the odds of surviving two years are under two in three. The correction: stop at the arrangement paragraph and go to Chapter~\ref{ch:07} for the buyer before buying another tool.
+
+\textbf{The review queue is the whole week.} The operator is producing nothing because everything is waiting to be checked. This is not a scheduling failure; it is the fixed cost arriving. What it costs: the throughput the fleet was supposed to buy. The correction is to narrow the scope of what is delegated to things with a check that a program can run, and to raise the price of the work that still needs an eye (Chapter~\ref{ch:09}), not to remove the review.
+
+\textbf{The asset holder is \emph{the agent}.} The one paragraph says the client is \emph{handled by the agent}, the judgement is \emph{the model's}, the record is \emph{in the chat}, or the liability is \emph{the provider's}. What it costs: the whole difference between a business and a tool. A provider's terms may assign the output to you, but they disclaim it as a source of truth; the company, not its chatbot, answers for what the chatbot says; and the professional duty stays with the licensed human. The correction: rewrite the paragraph with a person's name in each of the four places, and put the record in a file the firm owns.
+
+\textbf{The ledger is empty.} Nobody wrote down what was done. What it costs: the provenance the firm will need when a client asks how the work was made, and cannot be bought later at any price. The correction: one line per event from tomorrow morning; the loop in \texttt{agentkit.py} appends without being asked, and the recipe in Chapter~\ref{ch:03} is the one that turns the file into an account.
+\end{recipe}

@@ -45,7 +45,9 @@ Intelligence, 88 Fed. Reg. 75191 (Oct. 30, 2023).
 4 The Commission has exercised its statutory authority to adopt certain exemptions from this prohibition.  See 47 
 CFR § 64.1200(a)(3), (9). 
 5 See 47 U.S.C. § 227(b)(1).
-6 47 U.S.C. § 227(b)(1)(B).  The TCPA does not define the terms “artificial” or “prerecorded voice.” \n\nFederal Communications Commission FCC 24-17
+6 47 U.S.C. § 227(b)(1)(B).  The TCPA does not define the terms “artificial” or “prerecorded voice.” 
+
+Federal Communications Commission FCC 24-17
 2
 an artificial or prerecorded voice to certain specified categories of telephone numbers including 
 emergency lines and wireless numbers.7  
@@ -92,7 +94,9 @@ https://time.com/6275794/ai-voice-cloning-scams-music.
 16 This accords with court decisions that have described an “artificial voice” under the TCPA as including “a sound 
 resembling a human voice that is originated by artificial intelligence.”  Trim v. Reward Zone USA, 76 F.4th 1157, 
 1163 (9th Cir. 2023).
-17 47 U.S.C. § 227(b)(1)(A), (b)(1)(B) (imposing restrictions on calls “using . . . an artificial . . . voice”).\n\nFederal Communications Commission FCC 24-17
+17 47 U.S.C. § 227(b)(1)(A), (b)(1)(B) (imposing restrictions on calls “using . . . an artificial . . . voice”).
+
+Federal Communications Commission FCC 24-17
 3
 for AI technologies to communicate with consumers using prerecorded voice messages.18  Where this 
 occurs, we conclude that the call is “using” a “prerecorded voice” within the meaning of the TCPA.19  In 
@@ -141,7 +145,9 @@ interchangeably in its rules arising under § 227(b)(1)(A) without drawing any d
 Notice of Apparently Liability for Forfeiture, 29 FCC Rcd 5537, 5542, para 14, n.30 (2014); see also Rules and 
 Regulations Implementing the Telephone Consumer Protection Act of 1991, et al., Declaratory Ruling and Order, 30 
 FCC Rcd 7961, 7979, para. 27 n.95 (2015) ( “the Commission has recently stated that the same logic that applies to 
-the ‘initiation’ of calls under section 227(b)(1)(b) applies to the ‘making’ of calls under section 227(b)(1)(A)”).\n\nFederal Communications Commission FCC 24-17
+the ‘initiation’ of calls under section 227(b)(1)(b) applies to the ‘making’ of calls under section 227(b)(1)(A)”).
+
+Federal Communications Commission FCC 24-17
 4
 prerecorded messages to be played “does not negate the clear statutory prohibition against initiating a call 
 using a prerecorded or artificial voice.”26  We find that this rationale applies to AI technologies, including 
@@ -168,7 +174,9 @@ Secretary
 26 Soundboard Ruling at 14644, para. 12.
 27 See 47 CFR § 64.1200(a)(1), (3).  
 28 See 47 CFR § 64.1200(b)(1), (2).
-29 See 47 CFR § 64.1200(b)(3).\n\nFederal Communications Commission FCC 24-17
+29 See 47 CFR § 64.1200(b)(3).
+
+Federal Communications Commission FCC 24-17
 STATEMENT OF
 CHAIRWOMAN JESSICA ROSENWORCEL
 Re:Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted 
@@ -200,7 +208,9 @@ General across the country can go after the bad actors behind these robocalls an
 law.  In fact, 26 State Attorneys General—from all across the country—wrote to us supporting this 
 approach.  Even better, at the Commission we now have a Memorandum of Understanding with 48 State 
 Attorneys General who have agreed to work with us to combat robocalls.  Now, with this Declaratory 
-Ruling, we will have another tool to go after voice cloning scams and get this junk off the line.\n\nFederal Communications Commission FCC 24-17
+Ruling, we will have another tool to go after voice cloning scams and get this junk off the line.
+
+Federal Communications Commission FCC 24-17
 STATEMENT OF 
 COMMISSIONER GEOFFREY STARKS 
 Re:Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted 
@@ -246,7 +256,9 @@ kidnapping,” CNN (Apr. 29, 2023), https://www.cnn.com/2023/04/29/us/ai-scam-ca
 Pranshu Verma, “They thought loved ones were calling for help.  It was an AI scam.” The Washington Post (Mar. 5, 
 2023), https://www.washingtonpost.com/technology/2023/03/05/ai-voice-scam/. 
 4 Federal Communications Commission (Feb. 1, 2024), ‘Grandparent’ Scams Get More Sophisticated, 
-https://www.fcc.gov/grandparent-scams-get-more-sophisticated. \n\nFederal Communications Commission FCC 24-17
+https://www.fcc.gov/grandparent-scams-get-more-sophisticated. 
+
+Federal Communications Commission FCC 24-17
 7
 advertisements.
 I am proud that the FCC is also stepping in to play its own unique role.  We said it in our 
@@ -265,7 +277,9 @@ Too much is at stake to stand still.
 I want to thank the Chairwoman for her leadership in our robocall efforts and her prompt action 
 on today’s Declaratory Ruling.  My thanks also to the Commission staff who worked on this item.  It has 
 my full support.   
-5 Reply Comments of 26 State Attorneys General, CG Docket No. 23-362 at 1 (Jan. 16, 2024).\n\nFederal Communications Commission FCC 24-17
+5 Reply Comments of 26 State Attorneys General, CG Docket No. 23-362 at 1 (Jan. 16, 2024).
+
+Federal Communications Commission FCC 24-17
 STATEMENT OF
 COMMISSIONER ANNA M. GOMEZ
 Re:Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted 

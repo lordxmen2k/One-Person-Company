@@ -1,0 +1,98 @@
+\chapter{The agent fleet is not a team}
+\label{ch:36}
+\recipelead{When a task looks large enough to split across several agents, this recipe measures whether the split pays before the fleet is built.}
+
+\begin{recipe}{The situation}
+A second agent is the largest discretionary purchase a firm of one can make, because the bill multiplies and the benefit does not. This is the recipe for the point at which one agent and one loop with a check already work, and the next task looks too large for them. It is not the recipe for breaking a task into steps inside one agent; that is prompt chaining, a pattern named in Chapter~\ref{ch:17}. It is wrong for a task with no check, because without a check there is no way to tell a fleet\idx{agent fleet} that improved the answer from one that spent fifteen times the tokens producing the same answer.
+
+The measured result is not a slogan. Across 260 controlled configurations on six agentic benchmarks, adding agents changed single-agent performance by anywhere from +80.8 per cent, on decomposable financial reasoning, to -70.0 per cent, on sequential planning, and the sign was predicted by two measurable features of the task --- how decomposable it is, and how many tools it needs --- not by the number of agents \sref{Towards a Science of Scaling Agent Systems}{Kim et al., 2026}. The same study reports a capability ceiling\idx{capability ceiling}: where the single agent's accuracy already exceeds 45 per cent, the additional agents gave negative returns, a coefficient of -0.236 at p = 0.004. The authors' model has a cross-validated R-squared of 0.373 and picks the best architecture for 87 per cent of held-out configurations: a default to test from, not a prediction. And \emph{multi-agent} in that study means parallel workers on one task, not the sequence of steps one agent takes.
+
+The ways a fleet fails are catalogued. 1,600+ annotated traces across seven multi-agent frameworks yielded 14 failure modes in three groups --- system design, inter-agent misalignment and task verification --- with step repetition at 15.7 per cent and failure to recognise that a task was complete at 12.4 per cent among the systems-design failures \sref{Why Do Multi-Agent LLM Systems Fail?}{Cemri et al., 2025}. The most useful number for an operator is not a failure share: improving the role specifications alone, with the same model and the same prompt, raised success by 9.4 per cent on one framework. The frameworks are 2024--25 research systems, and the percentages are shares of failure annotations, not failure rates.
+
+Two further measurements bound the fleet. More attempts is not more reliability: voting over several model calls first improves and then degrades as the calls rise, and the extra calls help easy questions while hurting hard ones \sref{Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems}{Chen et al., 2024}. And resampling until a verifier passes cannot exceed the verifier's own accuracy, since a verifier with a non-zero false-positive rate hands out passes no compute budget corrects; the optimal number of attempts is often fewer than ten \sref{The Limits of Inference Scaling Through Resampling}{Stroebl et al., 2024}. Both were measured on reasoning tasks with checkable answers, and the ten belongs to two of those benchmarks.
+
+The price is the part that is rarely quoted. A single-agent loop consumes about four times the tokens of a chat and a multi-agent system about fifteen times, and in the one system where this was measured, token usage alone explained 80 per cent of the variance in performance, with tool calls and the choice of model the two other factors \sref{How we built our multi-agent research system}{Anthropic, 2025}. That is a vendor's internal evaluation of its own product, not a third-party result; the direction is the point, because it means the fleet is partly buying itself more tokens.
+
+The evidence that fleets work at scale is thinner than the press it gets. Klarna's release of 27 February 2024 said its assistant had handled two thirds of its customer service chats, the equivalent work of 700 full-time agents \sref{Klarna AI assistant handles two-thirds of customer service chats in its first month}{Klarna, 2024}. The annual report on Form 20-F for the year ended 31 December 2025 reports 80 per cent of chats handled in that year, no drop in consumer satisfaction, over 850 full-time agents' worth of work, and about \$59 million of savings \sref{Annual Report on Form 20-F for the fiscal year ended December 31, 2025}{Klarna Group plc, 2026}. Reports of a reversal are press coverage; the filing asserts the opposite. What the pair supports is narrow: one support queue, self-reported, with a headcount-equivalent that is the company's own estimate.
+\end{recipe}
+
+\begin{recipe}{What you need}
+\begin{itemize}
+\item One class of task and 20 tasks of it, each with a written acceptance criterion and a check that a program can run. The same twenty run in both configurations; a different set would measure the tasks, not the architecture.
+\item One judge for both configurations --- the program check wherever there is one, and the same reader where there is not. A different judge for each run measures the judges.
+\item The four settings of Chapter~\ref{ch:02}, a token meter, and the ledger. The repository's loop records the tokens and the cost on the ledger line of the run, and \texttt{ledger\_entries} and \texttt{cost\_of} in \texttt{recipes.py} read them back.
+\item The decomposition test\idx{decomposition test}, answered in writing before either run. Four questions, in the table.
+\item A budget cap at fifteen times the loop's spend, and one sentence saying what the task is worth: the cap is the denominator of the comparison.
+\item A day. Two configurations of twenty tasks with a check apiece is one day's work.
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}X>{\RaggedRight\arraybackslash}p{1.3in}>{\RaggedRight\arraybackslash}p{1.2in}@{}}
+\toprule
+\textbf{Question} & \textbf{Build the fleet if} & \textbf{Keep the loop if} \\
+\midrule
+Can each subtask be judged by its own check, without the others finishing? & Every subtask has one & Any subtask can be judged only at the end \\
+Does one subtask need another's output first? & Outputs are independent & One feeds another, or order is shared \\
+How many tools does each worker need? & Few & Many; a sixteen-tool workflow \\
+What does one agent score on the task now? & Below 45 per cent & Above 45 per cent \\
+\bottomrule
+\end{tabularx}
+
+The four answers are a judgement call, not a computation: the 45 per cent is a regression on other people's benchmarks, and the tool count has to be counted on your own workflow.
+\end{recipe}
+
+\begin{recipe}{How to execute}
+\begin{steps}
+\item \textbf{Answer the four questions in writing.} Name the subtasks, the check each one must pass, the state they share and the tools each one needs. If a subtask has no check of its own, stop there: it is not a task yet, and the fleet's error will surface only at the end, with nothing in between to catch it.
+
+\begin{judgement}
+Whether a task splits well enough to be worth splitting is the operator's call, on four written answers. It turns on whether each part can be checked on its own and whether the parts need each other. It does not turn on the size of the task, or on a model's account of its own reasoning.
+\end{judgement}
+
+\item \textbf{Run the loop on all twenty.} One agent, the specification, the check, and the retries capped. The cap is a number you can defend: the measured optimum is often below ten attempts, and above it the curve bends down. Record per task the verdict, the attempts, the tokens and the wall clock.
+
+\item \textbf{Run the fleet on the same twenty,} and only if the four answers passed. An orchestrator, one worker per subtask --- the smallest number the subtasks demand, since a third worker earns its place the way the second did --- a written specification for each worker (its subtask, its material, its schema, its check), and the same judge scoring the result. If the test said no, run instead the fixed pipeline with a validation phase of Chapter~\ref{ch:11}: no worker choosing its own next action, so no autonomy to lose.
+
+\item \textbf{Put a check between the workers, not only after them.} A worker that hands on a result nobody validates is the independent-system case in the first study: trace-level errors amplify 17.2 times through unchecked propagation and 4.4 times when one centralised verification bottleneck\idx{verification bottleneck} intercepts them before aggregation. Those two ratios are estimated from token analysis of the traces, not from per-step probabilities. The check at a boundary can be a program, a schema, a diff against a fixture, or a reader who did not write the draft; it cannot be the worker grading its own output.
+
+\begin{reason}
+The claim is that a fleet is a chain with more links, so it is only as reliable as the check on each link. The evidence is the two amplification ratios above and the retry result: voting over more calls first improves and then degrades, and resampling against an imperfect verifier is bounded by the verifier. The limit is that both were measured on benchmarks with checkable answers, and no published figure converts a per-step success rate into a task success rate for a firm's own work.
+\end{reason}
+
+\item \textbf{Bound the retries at the worker and at the orchestrator.} A retry is worth paying for against a check that is objective, and not against a critic that shares the writer's blind spots, which is the lesson of Chapter~\ref{ch:12}. Count attempts per worker and per task; a retry budget\idx{retry budget} belongs in the ledger beside the tokens.
+
+\item \textbf{Read the traces for the three failure groups.} The taxonomy gives the vocabulary: did a worker repeat an execution, did it stop short of the end of its task, did it fail to pass on what the next worker needed? Step repetition and premature stopping made up more than a quarter of the systems-design failures between them, and both are visible in a trace without a model reading it.
+
+\item \textbf{Compare the two configurations and decide from the comparison.} Three numbers each: passes out of twenty, tokens, wall clock. The fleet earns its place if it converts more of the twenty and the value of those passes covers the multiple. If the pass counts differ by no more than the judge disagrees with itself between two runs, they do not differ.
+\end{steps}
+
+\handover{the subtask, its acceptance criterion, the material for it, the output schema, and the check it must pass}{the result, the check's verdict, the number of attempts, the tokens and the cost}
+\end{recipe}
+
+\begin{recipe}{How you know it worked}
+The test is the comparison, read three ways.
+
+\begin{itemize}
+\item \textbf{Passes of twenty.} The same twenty tasks under the same judge, both configurations. The fleet's margin has to be larger than the number of tasks the judge scores inconsistently, or the margin is the judge.
+\item \textbf{Tokens per pass.} The loop's tokens per pass against the fleet's. A fleet at fifteen times the tokens has to convert measurably more tasks, and the value of each converted task has to carry its share of the bill.
+\item \textbf{Wall clock per pass.} The fleet runs workers in parallel, so the wall clock can fall while the token bill rises. Report both; one alone will flatter the fleet.
+\end{itemize}
+
+Beyond the comparison, four checks are mechanical. Every run in both configurations has a ledger line carrying its tokens and its cost, and \texttt{cost\_of} on the day's entries returns the bill. The attempts per task are recorded and lie below the cap. The traces were read for step repetition and premature stopping before the result was accepted. The number to fix for the year is the share of token spend that goes to multi-agent runs, read off the ledger. A firm whose fleet is most of its spend should be able to produce the comparison that bought it.
+\end{recipe}
+
+\begin{recipe}{When it goes wrong}
+\textbf{The fleet talks to itself.} The symptom is a conversation: workers exchanging messages, the step count climbing, the token meter climbing faster, and a final answer that reads like the loop's answer. What it costs: fifteen times the tokens of a chat, an afternoon spent reading a transcript, and a result no better than the one agent. The correction: the test was failed on the second question, the subtasks share state, and the fleet goes back to a loop; if a fleet is kept, the state passes through the orchestrator and the check sits at each boundary.
+
+\textbf{The orchestrator drops the requirement.} The symptom is a deliverable that is competent and misses a line of the brief. What it costs: rework, a late delivery, and a client who now reads every line against the brief. The requirement decayed across the handoffs: what reached the third worker was a paraphrase of what left the orchestrator; role specifications alone were worth 9.4 per cent on success in one framework. The correction: the acceptance criterion is copied, not summarised, into every handover, and the final check is the brief's own, run against the brief rather than against the orchestrator's summary.
+
+\textbf{The bill is fifteen times and the quality is the same.} The symptom is a token line that has outrun the deliverable and a pass rate identical to the loop's. What it costs: the margin on every job that cannot carry the multiple, because the fleet was hired on an impression of the task's size --- the impression the four questions were written to replace. The correction: revert to the smallest configuration, cap the retries below the point where the curve bends, and do not re-hire without a comparison that shows the conversion.
+
+\textbf{The verifier is the same model agreeing with itself.} The symptom is a fleet whose every worker passes its own check, whose final verdict is accept, and whose output still misses the requirement. What it costs: the failure reaches the client carrying a clean bill of health, and the operator has a record saying it was checked. The correction: the check comes from outside the model --- a test, a compiler, a diff against a fixture, a reader who did not write the draft. The strongest measured version of this is an agent that wrote its own test suite, ran it and revised against the result \sref{Reflexion: Language Agents with Verbal Reinforcement Learning}{Shinn et al., 2023}, whose passes were counted on a suite it wrote and ran itself:
+
+\begin{heldquote}{Reflexion, 2023}
+Reflexion achieves a 91\% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80\%.
+\end{heldquote}
+
+Five workers running one model share its blind spots; that is one reader, counted five times.
+\end{recipe}
+

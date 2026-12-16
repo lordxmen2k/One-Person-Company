@@ -1,618 +1,382 @@
 ---
- i le: Pricing
-url: h ps://pla form.claude.com/docs/en/abou -claude/pricing
-descrip ion: Learn abou An hropic's pricing s ruc ure for models and fea ures
+title: Pricing
+url: https://platform.claude.com/docs/en/about-claude/pricing
+description: Learn about Anthropic's pricing structure for models and features
 ---
-
-This page provides de ailed pricing informa ion for An hropic’s models and fea ures. All prices are in USD.
-
-For he mos curren pricing informa ion, see he [Claude pricing](h ps://claude.com/pricing) page.
-
+This page provides detailed pricing information for Anthropic’s models and features. All prices are in USD.
+For the most current pricing information, see the [Claude pricing](https://claude.com/pricing) page.
 ## Model pricing
-
-The following able shows pricing for all Claude models:
-
-| Model | Base inpu okens | 5m cache wri es | 1h cache wri es | Cache hi s and refreshes | Ou pu okens |
+The following table shows pricing for all Claude models:
+| Model | Base input tokens | 5m cache writes | 1h cache writes | Cache hits and refreshes | Output tokens |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | Claude Fable 5.2 | $8 / MTok | $10 / MTok | $16 / MTok | $0.20 / MTok
-1
- | $40 / MTok |
-| Claude My hos 5.2 ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | $8 / MTok | $10 / MTok | $16 / MTok | $0.20 / MTok
-1
- | $40 / MTok |
+| $40 / MTok |
+| Claude Mythos 5.2 ([limited availability](https://support.claude.com/articles/14604842)) | $8 / MTok | $10 / MTok | $16 / MTok | $0.20 / MTok
+| $40 / MTok |
 | Claude Fable 5.1 | $10 / MTok | $12.50 / MTok | $20 / MTok | $0.25 / MTok
-1
- | $50 / MTok |
-| Claude My hos 5.1 ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | $10 / MTok | $12.50 / MTok | $20 / MTok | $0.25 / MTok
-1
- | $50 / MTok |
+| $50 / MTok |
+| Claude Mythos 5.1 ([limited availability](https://support.claude.com/articles/14604842)) | $10 / MTok | $12.50 / MTok | $20 / MTok | $0.25 / MTok
+| $50 / MTok |
 | Claude Fable 5 | $10 / MTok | $12.50 / MTok | $20 / MTok | $1 / MTok | $50 / MTok |
-| Claude My hos 5 ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | $10 / MTok | $12.50 / MTok | $20 / MTok | $1 / MTok | $50 / MTok |
+| Claude Mythos 5 ([limited availability](https://support.claude.com/articles/14604842)) | $10 / MTok | $12.50 / MTok | $20 / MTok | $1 / MTok | $50 / MTok |
 | Claude Opus 5.5 | $4 / MTok | $5 / MTok | $8 / MTok | $0.20 / MTok
-2
- | $20 / MTok |
+| $20 / MTok |
 | Claude Opus 5 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok |
 | Claude Opus 4.8 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok |
 | Claude Opus 4.7 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok |
 | Claude Opus 4.6 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok |
 | Claude Opus 4.5 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok |
-| Claude Opus 4.1 ([re ired, excep on Claude Models on Google Cloud (Google managed) and Bedrock](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok |
-| Claude Opus 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok |
-| Claude Sonne 5.5 | $2 / MTok | $2.50 / MTok | $4 / MTok | $0.10 / MTok
-2
- | $10 / MTok |
-| Claude Sonne 5 | $2 / MTok
-3
- | $2.50 / MTok | $4 / MTok | $0.20 / MTok | $10 / MTok
-3
- |
-| Claude Sonne 4.6 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok |
-| Claude Sonne 4.5 ([re ired, excep on Amazon Bedrock (bedrock-run ime)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok |
-| Claude Sonne 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok |
-| Claude Haiku 5.5 (for promp s up o 100,000 okens) | $0.10 / MTok | $0.125 / MTok | $0.20 / MTok | $0.01 / MTok | $0.50 / MTok |
-| Claude Haiku 5.5 (for promp s over 100,000 okens) | $0.50 / MTok | $0.625 / MTok | $1 / MTok | $0.05 / MTok | $2.50 / MTok |
+| Claude Opus 4.1 ([retired, except on Claude Models on Google Cloud (Google managed) and Bedrock](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok |
+| Claude Opus 4 ([retired, except on Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok |
+| Claude Sonnet 5.5 | $2 / MTok | $2.50 / MTok | $4 / MTok | $0.10 / MTok
+| $10 / MTok |
+| Claude Sonnet 5 | $2 / MTok
+| $2.50 / MTok | $4 / MTok | $0.20 / MTok | $10 / MTok
+| Claude Sonnet 4.6 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok |
+| Claude Sonnet 4.5 ([retired, except on Amazon Bedrock (bedrock-runtime)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok |
+| Claude Sonnet 4 ([retired, except on Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok |
+| Claude Haiku 5.5 (for prompts up to 100,000 tokens) | $0.10 / MTok | $0.125 / MTok | $0.20 / MTok | $0.01 / MTok | $0.50 / MTok |
+| Claude Haiku 5.5 (for prompts over 100,000 tokens) | $0.50 / MTok | $0.625 / MTok | $1 / MTok | $0.05 / MTok | $2.50 / MTok |
 | Claude Haiku 4.5 | $1 / MTok | $1.25 / MTok | $2 / MTok | $0.10 / MTok | $5 / MTok |
-
-*
-1 Cache hi s and refreshes on Claude Fable 5.2, Claude My hos 5.2, Claude Fable 5.1, and Claude My hos 5.1 are priced a 0.025x he base inpu price.
-*
-
-*
-2 Cache hi s and refreshes on Claude Opus 5.5 and Claude Sonne 5.5 are priced a 0.05x he base inpu price.
-*
-
-*
-All o her models use he s andard 0.1x mul iplier.
-*
-
-*
-3 The $2/$10 per million inpu /ou pu oken pricing for Claude Sonne 5, announced a launch as in roduc ory pricing hrough Augus 31, 2026, is now he s andard price. The previously scheduled increase o $3/$15 per million inpu /ou pu okens on Sep ember 1, 2026 will no occur.
-*
-
-* **MTok:** Million okens. $5 / MTok is $5 for every million okens.
-* **5m cache wri es:** Wri ing a promp prefix o he 5-minu e promp cache.
-* **1h cache wri es:** Wri ing a promp prefix o he 1-hour promp cache.
-* **Cache hi s and refreshes:** Reading a promp prefix from he promp cache, which also refreshes i .
-* **Limi ed access:** Available only o organiza ions verified hrough An hropic’s verifica ion programs, such as he [Cyber Verifica ion Program](h ps://suppor .claude.com/ar icles/14604842). To reques access, apply o he program ha covers your use case.
-* **Re ired:** May s ill be available on o her cloud pla forms. See [Model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions) for more.
-
-Claude 4.7 and la er models and Claude My hos Preview use a newer okenizer ha con ribu es o heir improved performance on a wide range of asks. This okenizer produces approxima ely 30% more okens for he same ex . The exac increase depends on he con en and workload shape. Claude Sonne 4.6 and earlier models use he previous okenizer.
-
-## Cloud pla form pricing
-
-This sec ion covers par ner-opera ed cloud pla forms, where he cloud provider invoices you. For An hropic-opera ed cloud pla forms billed hrough a marke place, see [Claude Pla form on AWS pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#claude-pla form-on-aws-pricing), [Claude Models on Google Cloud (An hropic managed) billing](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed#billing), and [Claude in Microsof Foundry pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#claude-in-microsof -foundry-pricing).
-
-For official pricing on [Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/google-managed) and [Amazon Bedrock](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-amazon-bedrock), visi :
-
-* [Claude Models on Google Cloud (Google managed) pricing](h ps://cloud.google.com/ver ex-ai/genera ive-ai/pricing#claude-models)
-* [Amazon Bedrock pricing](h ps://aws.amazon.com/bedrock/pricing/)
-
-
-
- **Regional and mul i-region endpoin pricing for Claude 4.5 models and beyond**
-
- S ar ing wi h Claude Sonne 4.5, Haiku 4.5, and Opus 4.5:
-
- * **Bedrock** offers wo endpoin ypes: global endpoin s (dynamic rou ing for maximum availabili y) and regional endpoin s (guaran eed da a rou ing hrough specific geographic regions).
- * **Claude Models on Google Cloud (Google managed)** offers global endpoin s and mul i-region endpoin s (dynamic rou ing wi hin a geographic area) for hese models, and regional endpoin s for Claude Sonne 4.6 and earlier models.
-
- Regional and mul i-region endpoin s include a 10 percen premium over global endpoin s. The Claude API (firs -par y) is global by defaul ; for firs -par y da a residency op ions and pricing, see [Da a residency pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#da a-residency-pricing).
-
- For implemen a ion de ails and code examples:
-
- * Amazon Bedrock global versus regional endpoin s: [Claude in Amazon Bedrock (`bedrock-man le`)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-amazon-bedrock#regions) or [Claude on Amazon Bedrock (`bedrock-run ime`)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-on-amazon-bedrock-legacy#global-vs-regional-endpoin s), depending on whe her you call `bedrock-man le` or `bedrock-run ime`
- * Google Cloud global, mul i-region, and regional endpoin s: [Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/google-managed#global-mul i-region-and-regional-endpoin s)
-
-
-
-## Claude Pla form on AWS pricing
-
-[Claude Pla form on AWS](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-pla form-on-aws) bills hrough AWS Marke place using Claude Consump ion Uni s (CCUs). An hropic ra es your oken usage in USD a s andard per-model, per-fea ure ra es, applies any nego ia ed discoun , conver s he resul o CCUs a $0.01 USD per CCU, and repor s he CCU quan i y o AWS Marke place hourly. Your AWS bill shows a single CCU line i em.
-
-| Concep | De ails |
+1 Cache hits and refreshes on Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, and Claude Mythos 5.1 are priced at 0.025x the base input price.
+2 Cache hits and refreshes on Claude Opus 5.5 and Claude Sonnet 5.5 are priced at 0.05x the base input price.
+All other models use the standard 0.1x multiplier.
+3 The $2/$10 per million input/output token pricing for Claude Sonnet 5, announced at launch as introductory pricing through August 31, 2026, is now the standard price. The previously scheduled increase to $3/$15 per million input/output tokens on September 1, 2026 will not occur.
+* **MTok:** Million tokens. $5 / MTok is $5 for every million tokens.
+* **5m cache writes:** Writing a prompt prefix to the 5-minute prompt cache.
+* **1h cache writes:** Writing a prompt prefix to the 1-hour prompt cache.
+* **Cache hits and refreshes:** Reading a prompt prefix from the prompt cache, which also refreshes it.
+* **Limited access:** Available only to organizations verified through Anthropic’s verification programs, such as the [Cyber Verification Program](https://support.claude.com/articles/14604842). To request access, apply to the program that covers your use case.
+* **Retired:** May still be available on other cloud platforms. See [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) for more.
+Claude 4.7 and later models and Claude Mythos Preview use a newer tokenizer that contributes to their improved performance on a wide range of tasks. This tokenizer produces approximately 30% more tokens for the same text. The exact increase depends on the content and workload shape. Claude Sonnet 4.6 and earlier models use the previous tokenizer.
+## Cloud platform pricing
+This section covers partner-operated cloud platforms, where the cloud provider invoices you. For Anthropic-operated cloud platforms billed through a marketplace, see [Claude Platform on AWS pricing](https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing), [Claude Models on Google Cloud (Anthropic managed) billing](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed#billing), and [Claude in Microsoft Foundry pricing](https://platform.claude.com/docs/en/about-claude/pricing#claude-in-microsoft-foundry-pricing).
+For official pricing on [Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed) and [Amazon Bedrock](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock), visit:
+* [Claude Models on Google Cloud (Google managed) pricing](https://cloud.google.com/vertex-ai/generative-ai/pricing#claude-models)
+* [Amazon Bedrock pricing](https://aws.amazon.com/bedrock/pricing/)
+**Regional and multi-region endpoint pricing for Claude 4.5 models and beyond**
+Starting with Claude Sonnet 4.5, Haiku 4.5, and Opus 4.5:
+* **Bedrock** offers two endpoint types: global endpoints (dynamic routing for maximum availability) and regional endpoints (guaranteed data routing through specific geographic regions).
+* **Claude Models on Google Cloud (Google managed)** offers global endpoints and multi-region endpoints (dynamic routing within a geographic area) for these models, and regional endpoints for Claude Sonnet 4.6 and earlier models.
+Regional and multi-region endpoints include a 10 percent premium over global endpoints. The Claude API (first-party) is global by default; for first-party data residency options and pricing, see [Data residency pricing](https://platform.claude.com/docs/en/about-claude/pricing#data-residency-pricing).
+For implementation details and code examples:
+* Amazon Bedrock global versus regional endpoints: [Claude in Amazon Bedrock (`bedrock-mantle`)](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#regions) or [Claude on Amazon Bedrock (`bedrock-runtime`)](https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy#global-vs-regional-endpoints), depending on whether you call `bedrock-mantle` or `bedrock-runtime`
+* Google Cloud global, multi-region, and regional endpoints: [Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed#global-multi-region-and-regional-endpoints)
+## Claude Platform on AWS pricing
+[Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws) bills through AWS Marketplace using Claude Consumption Units (CCUs). Anthropic rates your token usage in USD at standard per-model, per-feature rates, applies any negotiated discount, converts the result to CCUs at $0.01 USD per CCU, and reports the CCU quantity to AWS Marketplace hourly. Your AWS bill shows a single CCU line item.
+| Concept | Details |
 | ----- | ----- |
-| **Billing uni ** | Claude Consump ion Uni (CCU) |
-| **CCU price** | $0.01 USD per CCU (fixed; discoun s apply a oken- o-CCU conversion, no o he CCU price) |
-| **Conversion** | Token usage ra ed in USD a s andard per-model, per-fea ure ra es (same as [Model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing)), hen conver ed o CCUs a $0.01 USD per CCU |
-| **Billing cadence** | Hourly me ering o AWS Marke place; mon hly invoices |
-| **Paymen model** | Arrears only (pos paid); no prepaid credi s |
-| **Discoun s** | Applied as fewer CCUs me ered |
-| **Tax** | Pre- ax me ering; AWS Marke place handles ax |
-| **Cos visibili y** | Real- ime breakdown in he Claude Console (access hrough he AWS Console); AWS Cos Explorer shows aggrega ed CCU |
-
-**CCU:** Claude Consump ion Uni . A CCU is a uni of measure used solely for Marke place Pla form invoicing. If Cus omer accesses he Services hrough cer ain Marke place Pla forms (for example, Claude Pla form on AWS), usage is invoiced in Claude Consump ion Uni s (“CCU”) ra her han per MTok. One hundred (100) CCU represen s $1.00 USD of fees owed for he Services, calcula ed a he applicable prices in he [API sec ion of he Claude pricing page](h ps://claude.com/pricing#api), af er applica ion of any discoun s.
-
+| **Billing unit** | Claude Consumption Unit (CCU) |
+| **CCU price** | $0.01 USD per CCU (fixed; discounts apply at token-to-CCU conversion, not to the CCU price) |
+| **Conversion** | Token usage rated in USD at standard per-model, per-feature rates (same as [Model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing)), then converted to CCUs at $0.01 USD per CCU |
+| **Billing cadence** | Hourly metering to AWS Marketplace; monthly invoices |
+| **Payment model** | Arrears only (postpaid); no prepaid credits |
+| **Discounts** | Applied as fewer CCUs metered |
+| **Tax** | Pre-tax metering; AWS Marketplace handles tax |
+| **Cost visibility** | Real-time breakdown in the Claude Console (access through the AWS Console); AWS Cost Explorer shows aggregated CCU |
+**CCU:** Claude Consumption Unit. A CCU is a unit of measure used solely for Marketplace Platform invoicing. If Customer accesses the Services through certain Marketplace Platforms (for example, Claude Platform on AWS), usage is invoiced in Claude Consumption Units (“CCU”) rather than per MTok. One hundred (100) CCU represents $1.00 USD of fees owed for the Services, calculated at the applicable prices in the [API section of the Claude pricing page](https://claude.com/pricing#api), after application of any discounts.
 ### Inference geography
-
-For Claude 4.6 and la er models, using `inference_geo: "us"` applies a 1.1x pricing mul iplier. `inference_geo: "global"` (defaul ) uses s andard pricing. See [Da a residency](h ps://pla form.claude.com/docs/en/manage-claude/da a-residency) for de ails.
-
-### Priva e offers
-
-When you sign up on he AWS Console **Claude Pla form on AWS** service page, he AWS Console looks up any priva e offer associa ed wi h your accoun and promp s you o accep i in AWS Marke place. Con ac your An hropic accoun represen a ive for priva e offer erms.
-
-
-
- If you have an exis ing Amazon Bedrock priva e offer, con ac your An hropic or AWS accoun represen a ive before ge ing s ar ed wi h Claude Pla form on AWS o ensure your discoun s are applied correc ly. Discoun s canno be applied re roac ively o usage incurred before your priva e offer is accep ed.
-
-
-
-## Claude in Microsof Foundry pricing
-
-[Claude in Microsof Foundry](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-microsof -foundry) bills hrough he Azure Marke place using Claude Consump ion Uni s (CCUs). An hropic ra es your oken usage in USD a s andard per-model, per-fea ure ra es, applies any nego ia ed discoun , conver s he resul o CCUs a $0.01 USD per CCU, and repor s he CCU quan i y o he Azure Marke place hourly. Your Azure bill shows a single CCU line i em.
-
-| Concep | De ails |
+For Claude 4.6 and later models, using `inference_geo: "us"` applies a 1.1x pricing multiplier. `inference_geo: "global"` (default) uses standard pricing. See [Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency) for details.
+### Private offers
+When you sign up on the AWS Console **Claude Platform on AWS** service page, the AWS Console looks up any private offer associated with your account and prompts you to accept it in AWS Marketplace. Contact your Anthropic account representative for private offer terms.
+If you have an existing Amazon Bedrock private offer, contact your Anthropic or AWS account representative before getting started with Claude Platform on AWS to ensure your discounts are applied correctly. Discounts cannot be applied retroactively to usage incurred before your private offer is accepted.
+## Claude in Microsoft Foundry pricing
+[Claude in Microsoft Foundry](https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry) bills through the Azure Marketplace using Claude Consumption Units (CCUs). Anthropic rates your token usage in USD at standard per-model, per-feature rates, applies any negotiated discount, converts the result to CCUs at $0.01 USD per CCU, and reports the CCU quantity to the Azure Marketplace hourly. Your Azure bill shows a single CCU line item.
+| Concept | Details |
 | ----- | ----- |
-| **Billing uni ** | Claude Consump ion Uni (CCU) |
-| **CCU price** | $0.01 USD per CCU (fixed; discoun s apply a oken- o-CCU conversion, no o he CCU price) |
-| **Conversion** | Token usage ra ed in USD a s andard per-model, per-fea ure ra es (same as [Model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing)), hen conver ed o CCUs a $0.01 USD per CCU |
-| **Billing cadence** | Hourly me ering o he Azure Marke place; mon hly invoices |
-| **Paymen model** | Arrears only (pos paid); no prepaid credi s |
-| **Discoun s** | Applied as fewer CCUs me ered |
-| **Tax** | Pre- ax me ering; Azure Marke place handles ax |
-| **Cos visibili y** | Azure Cos Managemen shows aggrega ed CCU |
-
-**CCU:** Claude Consump ion Uni . A CCU is a uni of measure used solely for Marke place Pla form invoicing. If Cus omer accesses he Services hrough cer ain Marke place Pla forms (for example, Claude Pla form on AWS, Claude in Microsof Foundry), usage is invoiced in Claude Consump ion Uni s (“CCU”) ra her han per MTok. One hundred (100) CCU represen s $1.00 USD of fees owed for he Services, calcula ed a he applicable prices in he [API sec ion of he Claude pricing page](h ps://claude.com/pricing#api), af er applica ion of any discoun s.
-
+| **Billing unit** | Claude Consumption Unit (CCU) |
+| **CCU price** | $0.01 USD per CCU (fixed; discounts apply at token-to-CCU conversion, not to the CCU price) |
+| **Conversion** | Token usage rated in USD at standard per-model, per-feature rates (same as [Model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing)), then converted to CCUs at $0.01 USD per CCU |
+| **Billing cadence** | Hourly metering to the Azure Marketplace; monthly invoices |
+| **Payment model** | Arrears only (postpaid); no prepaid credits |
+| **Discounts** | Applied as fewer CCUs metered |
+| **Tax** | Pre-tax metering; Azure Marketplace handles tax |
+| **Cost visibility** | Azure Cost Management shows aggregated CCU |
+**CCU:** Claude Consumption Unit. A CCU is a unit of measure used solely for Marketplace Platform invoicing. If Customer accesses the Services through certain Marketplace Platforms (for example, Claude Platform on AWS, Claude in Microsoft Foundry), usage is invoiced in Claude Consumption Units (“CCU”) rather than per MTok. One hundred (100) CCU represents $1.00 USD of fees owed for the Services, calculated at the applicable prices in the [API section of the Claude pricing page](https://claude.com/pricing#api), after application of any discounts.
 ### Inference geography
-
-Deploymen s hos ed on Azure can use he US Da a Zone S andard deploymen ype, which keeps inference wi hin he Uni ed S a es. This is equivalen o `inference_geo: "us"` on he Claude API and applies he same 1.1x pricing mul iplier. See [Da a residency](h ps://pla form.claude.com/docs/en/manage-claude/da a-residency) for de ails.
-
-## Fea ure-specific pricing
-
-### Promp caching
-
-Promp caching reduces cos s and la ency by reusing previously processed por ions of your promp across API calls. Ins ead of reprocessing he same large sys em promp , documen , or conversa ion his ory on every reques , he API reads from cache a a frac ion of he s andard inpu price.
-
-There are wo ways o enable promp caching:
-
-* **Au oma ic caching:** Add a single `cache_con rol` field a he op level of your reques . The sys em au oma ically manages cache breakpoin s as conversa ions grow. This is he recommended s ar ing poin for mos use cases.
-* **Explici cache breakpoin s:** Place `cache_con rol` direc ly on individual con en blocks for fine-grained con rol over exac ly wha ge s cached.
-
-Promp caching uses he following pricing mul ipliers rela ive o base inpu oken ra es:
-
-| Cache opera ion | Mul iplier | Dura ion |
+Deployments hosted on Azure can use the US Data Zone Standard deployment type, which keeps inference within the United States. This is equivalent to `inference_geo: "us"` on the Claude API and applies the same 1.1x pricing multiplier. See [Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency) for details.
+## Feature-specific pricing
+### Prompt caching
+Prompt caching reduces costs and latency by reusing previously processed portions of your prompt across API calls. Instead of reprocessing the same large system prompt, document, or conversation history on every request, the API reads from cache at a fraction of the standard input price.
+There are two ways to enable prompt caching:
+* **Automatic caching:** Add a single `cache_control` field at the top level of your request. The system automatically manages cache breakpoints as conversations grow. This is the recommended starting point for most use cases.
+* **Explicit cache breakpoints:** Place `cache_control` directly on individual content blocks for fine-grained control over exactly what gets cached.
+Prompt caching uses the following pricing multipliers relative to base input token rates:
+| Cache operation | Multiplier | Duration |
 | ----- | ----- | ----- |
-| 5-minu e cache wri e | 1.25x base inpu price | Cache valid for 5 minu es |
-| 1-hour cache wri e | 2x base inpu price | Cache valid for 1 hour |
-| Cache read (hi ) | 0.1x base inpu price on mos models | Same dura ion as he preceding wri e |
-
-Cache wri e okens are charged when con en is firs s ored. Cache read okens are charged when a subsequen reques re rieves he cached con en .
-
-Caching saves money af er a small number of cache reads:
-
-* **5-minu e dura ion (1.25x wri e):** af er one cache read
-* **1-hour dura ion (2x wri e):** af er wo cache reads
-
-Wha a cache hi cos s depends on he model:
-
-| Model | Cache hi mul iplier | Cache hi price per million okens |
+| 5-minute cache write | 1.25x base input price | Cache valid for 5 minutes |
+| 1-hour cache write | 2x base input price | Cache valid for 1 hour |
+| Cache read (hit) | 0.1x base input price on most models | Same duration as the preceding write |
+Cache write tokens are charged when content is first stored. Cache read tokens are charged when a subsequent request retrieves the cached content.
+Caching saves money after a small number of cache reads:
+* **5-minute duration (1.25x write):** after one cache read
+* **1-hour duration (2x write):** after two cache reads
+What a cache hit costs depends on the model:
+| Model | Cache hit multiplier | Cache hit price per million tokens |
 | ----- | ----- | ----- |
-| Claude Fable 5.2 and Claude My hos 5.2 | 0.025x | $0.20 USD |
-| Claude Fable 5.1 and Claude My hos 5.1 | 0.025x | $0.25 USD |
+| Claude Fable 5.2 and Claude Mythos 5.2 | 0.025x | $0.20 USD |
+| Claude Fable 5.1 and Claude Mythos 5.1 | 0.025x | $0.25 USD |
 | Claude Opus 5.5 | 0.05x | $0.20 USD |
-| Claude Sonne 5.5 | 0.05x | $0.10 USD |
-| All o her models | 0.1x | See [Model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing) |
-
-These mul ipliers s ack wi h o her pricing modifiers, including he Ba ch API discoun and da a residency.
-
-For implemen a ion de ails, suppor ed models, and code examples, see [Promp caching](h ps://pla form.claude.com/docs/en/build-wi h-claude/promp -caching).
-
-### Da a residency pricing
-
-For Claude 4.6 and la er models, specifying US-only inference hrough he `inference_geo` parame er incurs a 1.1x mul iplier on all oken pricing ca egories, including inpu okens, ou pu okens, cache wri es, and cache reads. On Claude Haiku 5.5, he mul iplier also applies o he higher prices for promp s over 100,000 okens (see [Long con ex pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#long-con ex -pricing)). Global rou ing ( he defaul ) uses s andard pricing.
-
-Whe her he 1.1x mul iplier applies depends on he pla form:
-
-* **Claude API (firs -par y), Claude Pla form on AWS, and Claude Models on Google Cloud (An hropic managed):** The mul iplier applies.
-* **Claude in Microsof Foundry:** The mul iplier applies o deploymen s ha use he US Da a Zone S andard deploymen ype (see [Inference geography](h ps://pla form.claude.com/docs/en/abou -claude/pricing#foundry-inference-geography)).
-* **Claude Models on Google Cloud (Google managed) and Amazon Bedrock:** These par ner-opera ed pla forms have independen regional pricing. For heir price lis s, see he [Cloud pla form pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#cloud-pla form-pricing) sec ion.
-
-Models earlier han Claude 4.6 don’ suppor he `inference_geo` parame er and always use s andard pricing. On hese models, a reques ha includes he parame er re urns a 400 error.
-
-For more informa ion, see [Da a residency](h ps://pla form.claude.com/docs/en/manage-claude/da a-residency).
-
-### Fas mode pricing
-
-[Fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode) provides up o 2.5x higher ou pu okens per second a premium pricing. I is available for Claude Fable 5.2, Claude My hos 5.2, Claude Opus 5.5, and Claude Opus 5. Fas mode is in research preview for Claude Opus 5.
-
-Fas mode pricing applies across he full con ex window, including reques s over 200k inpu okens.
-
-Fas mode is available on he Claude API (firs -par y). For Claude Opus 5.5, i is also available on [Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed#billing) and on [Claude in Microsof Foundry](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-in-microsof -foundry) for deploymen s hos ed on Azure.
-
-Fas mode for Claude Fable 5.2 is also available on [Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed#billing).
-
-Fas mode for Claude Fable 5.2 is also available on [Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/google-managed). Google Cloud se s i s prices here. See [Cloud pla form pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#cloud-pla form-pricing).
-
-Fas mode for Claude Fable 5.2 is also available on Claude in Microsof Foundry for deploymen s hos ed on An hropic. See [Claude in Microsof Foundry pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#claude-in-microsof -foundry-pricing).
-
-[Availabili y of fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode#fea ure-availabili y) lis s every pla form where Claude My hos 5.2 has fas mode.
-
-| Model | Inpu | Ou pu |
+| Claude Sonnet 5.5 | 0.05x | $0.10 USD |
+| All other models | 0.1x | See [Model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing) |
+These multipliers stack with other pricing modifiers, including the Batch API discount and data residency.
+For implementation details, supported models, and code examples, see [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching).
+### Data residency pricing
+For Claude 4.6 and later models, specifying US-only inference through the `inference_geo` parameter incurs a 1.1x multiplier on all token pricing categories, including input tokens, output tokens, cache writes, and cache reads. On Claude Haiku 5.5, the multiplier also applies to the higher prices for prompts over 100,000 tokens (see [Long context pricing](https://platform.claude.com/docs/en/about-claude/pricing#long-context-pricing)). Global routing (the default) uses standard pricing.
+Whether the 1.1x multiplier applies depends on the platform:
+* **Claude API (first-party), Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed):** The multiplier applies.
+* **Claude in Microsoft Foundry:** The multiplier applies to deployments that use the US Data Zone Standard deployment type (see [Inference geography](https://platform.claude.com/docs/en/about-claude/pricing#foundry-inference-geography)).
+* **Claude Models on Google Cloud (Google managed) and Amazon Bedrock:** These partner-operated platforms have independent regional pricing. For their price lists, see the [Cloud platform pricing](https://platform.claude.com/docs/en/about-claude/pricing#cloud-platform-pricing) section.
+Models earlier than Claude 4.6 don’t support the `inference_geo` parameter and always use standard pricing. On these models, a request that includes the parameter returns a 400 error.
+For more information, see [Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency).
+### Fast mode pricing
+[Fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode) provides up to 2.5x higher output tokens per second at premium pricing. It is available for Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, and Claude Opus 5. Fast mode is in research preview for Claude Opus 5.
+Fast mode pricing applies across the full context window, including requests over 200k input tokens.
+Fast mode is available on the Claude API (first-party). For Claude Opus 5.5, it is also available on [Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed#billing) and on [Claude in Microsoft Foundry](https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry) for deployments hosted on Azure.
+Fast mode for Claude Fable 5.2 is also available on [Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed#billing).
+Fast mode for Claude Fable 5.2 is also available on [Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed). Google Cloud sets its prices there. See [Cloud platform pricing](https://platform.claude.com/docs/en/about-claude/pricing#cloud-platform-pricing).
+Fast mode for Claude Fable 5.2 is also available on Claude in Microsoft Foundry for deployments hosted on Anthropic. See [Claude in Microsoft Foundry pricing](https://platform.claude.com/docs/en/about-claude/pricing#claude-in-microsoft-foundry-pricing).
+[Availability of fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode#feature-availability) lists every platform where Claude Mythos 5.2 has fast mode.
+| Model | Input | Output |
 | ----- | ----- | ----- |
 | Claude Fable 5.2 | $16 USD / MTok | $80 USD / MTok |
-| Claude My hos 5.2 | $16 USD / MTok | $80 USD / MTok |
+| Claude Mythos 5.2 | $16 USD / MTok | $80 USD / MTok |
 | Claude Opus 5.5 | $8 USD / MTok | $40 USD / MTok |
 | Claude Opus 5 | $10 USD / MTok | $50 USD / MTok |
-
-Fas mode pricing s acks wi h o her pricing modifiers:
-
-* [Promp caching mul ipliers](h ps://pla form.claude.com/docs/en/abou -claude/pricing#promp -caching) apply on op of fas mode pricing.
-* [Da a residency](h ps://pla form.claude.com/docs/en/manage-claude/da a-residency) mul ipliers apply on op of fas mode pricing.
-
-Fas mode is no available wi h he [Ba ch API](h ps://pla form.claude.com/docs/en/abou -claude/pricing#ba ch-processing).
-
-For more informa ion, see [Fas mode](h ps://pla form.claude.com/docs/en/build-wi h-claude/fas -mode).
-
-### Ba ch processing
-
-The Ba ch API allows asynchronous processing of large volumes of reques s wi h a 50 percen discoun on bo h inpu and ou pu okens.
-
-| Model | Ba ch inpu | Ba ch ou pu |
+Fast mode pricing stacks with other pricing modifiers:
+* [Prompt caching multipliers](https://platform.claude.com/docs/en/about-claude/pricing#prompt-caching) apply on top of fast mode pricing.
+* [Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency) multipliers apply on top of fast mode pricing.
+Fast mode is not available with the [Batch API](https://platform.claude.com/docs/en/about-claude/pricing#batch-processing).
+For more information, see [Fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode).
+### Batch processing
+The Batch API allows asynchronous processing of large volumes of requests with a 50 percent discount on both input and output tokens.
+| Model | Batch input | Batch output |
 | :---- | :---- | :---- |
 | Claude Fable 5.2 | $4 / MTok | $20 / MTok |
-| Claude My hos 5.2 ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | $4 / MTok | $20 / MTok |
+| Claude Mythos 5.2 ([limited availability](https://support.claude.com/articles/14604842)) | $4 / MTok | $20 / MTok |
 | Claude Fable 5.1 | $5 / MTok | $25 / MTok |
-| Claude My hos 5.1 ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | $5 / MTok | $25 / MTok |
+| Claude Mythos 5.1 ([limited availability](https://support.claude.com/articles/14604842)) | $5 / MTok | $25 / MTok |
 | Claude Fable 5 | $5 / MTok | $25 / MTok |
-| Claude My hos 5 ([limi ed availabili y](h ps://suppor .claude.com/ar icles/14604842)) | $5 / MTok | $25 / MTok |
+| Claude Mythos 5 ([limited availability](https://support.claude.com/articles/14604842)) | $5 / MTok | $25 / MTok |
 | Claude Opus 5.5 | $2 / MTok | $10 / MTok |
 | Claude Opus 5 | $2.50 / MTok | $12.50 / MTok |
 | Claude Opus 4.8 | $2.50 / MTok | $12.50 / MTok |
 | Claude Opus 4.7 | $2.50 / MTok | $12.50 / MTok |
 | Claude Opus 4.6 | $2.50 / MTok | $12.50 / MTok |
 | Claude Opus 4.5 | $2.50 / MTok | $12.50 / MTok |
-| Claude Opus 4.1 ([re ired, excep on Claude Models on Google Cloud (Google managed) and Bedrock](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $7.50 / MTok | $37.50 / MTok |
-| Claude Opus 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $7.50 / MTok | $37.50 / MTok |
-| Claude Sonne 5.5 | $1 / MTok | $5 / MTok |
-| Claude Sonne 5 | $1 / MTok | $5 / MTok |
-| Claude Sonne 4.6 | $1.50 / MTok | $7.50 / MTok |
-| Claude Sonne 4.5 ([re ired, excep on Amazon Bedrock (bedrock-run ime)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $1.50 / MTok | $7.50 / MTok |
-| Claude Sonne 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | $1.50 / MTok | $7.50 / MTok |
-| Claude Haiku 5.5 (for promp s up o 100,000 okens) | $0.05 / MTok | $0.25 / MTok |
-| Claude Haiku 5.5 (for promp s over 100,000 okens) | $0.25 / MTok | $1.25 / MTok |
+| Claude Opus 4.1 ([retired, except on Claude Models on Google Cloud (Google managed) and Bedrock](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $7.50 / MTok | $37.50 / MTok |
+| Claude Opus 4 ([retired, except on Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $7.50 / MTok | $37.50 / MTok |
+| Claude Sonnet 5.5 | $1 / MTok | $5 / MTok |
+| Claude Sonnet 5 | $1 / MTok | $5 / MTok |
+| Claude Sonnet 4.6 | $1.50 / MTok | $7.50 / MTok |
+| Claude Sonnet 4.5 ([retired, except on Amazon Bedrock (bedrock-runtime)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $1.50 / MTok | $7.50 / MTok |
+| Claude Sonnet 4 ([retired, except on Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | $1.50 / MTok | $7.50 / MTok |
+| Claude Haiku 5.5 (for prompts up to 100,000 tokens) | $0.05 / MTok | $0.25 / MTok |
+| Claude Haiku 5.5 (for prompts over 100,000 tokens) | $0.25 / MTok | $1.25 / MTok |
 | Claude Haiku 4.5 | $0.50 / MTok | $2.50 / MTok |
-
-* **MTok:** Million okens. $5 / MTok is $5 for every million okens.
-* **Limi ed access:** Available only o organiza ions verified hrough An hropic’s verifica ion programs, such as he [Cyber Verifica ion Program](h ps://suppor .claude.com/ar icles/14604842). To reques access, apply o he program ha covers your use case.
-* **Re ired:** May s ill be available on o her cloud pla forms. See [Model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions) for more.
-
-For more informa ion abou ba ch processing, see [Ba ch processing](h ps://pla form.claude.com/docs/en/build-wi h-claude/ba ch-processing).
-
-### Long con ex pricing
-
-Claude 4.6 and la er models (excep Claude Haiku 5.5) and [Claude My hos Preview](h ps://an hropic.com/glasswing) include he full [1M oken con ex window](h ps://pla form.claude.com/docs/en/build-wi h-claude/con ex -windows) a s andard pricing. (A 900k- oken reques is billed a he same per- oken ra e as a 9k- oken reques .) Promp caching and ba ch processing discoun s apply a s andard ra es across he full con ex window.
-
-Claude Haiku 5.5 is priced by promp leng h: a reques whose promp is over 100,000 okens pays higher prices. A reques ’s promp leng h coun s all of i s inpu okens, including cache reads and cache wri es. Each reques is priced on i s own: a reques over he hreshold pays he higher prices even when par of i s promp is a cache hi , and earlier reques s keep he prices hey were billed a . The [model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing) and [ba ch processing pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#ba ch-processing) sec ions lis bo h se s of prices.
-
+* **MTok:** Million tokens. $5 / MTok is $5 for every million tokens.
+* **Limited access:** Available only to organizations verified through Anthropic’s verification programs, such as the [Cyber Verification Program](https://support.claude.com/articles/14604842). To request access, apply to the program that covers your use case.
+* **Retired:** May still be available on other cloud platforms. See [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) for more.
+For more information about batch processing, see [Batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing).
+### Long context pricing
+Claude 4.6 and later models (except Claude Haiku 5.5) and [Claude Mythos Preview](https://anthropic.com/glasswing) include the full [1M token context window](https://platform.claude.com/docs/en/build-with-claude/context-windows) at standard pricing. (A 900k-token request is billed at the same per-token rate as a 9k-token request.) Prompt caching and batch processing discounts apply at standard rates across the full context window.
+Claude Haiku 5.5 is priced by prompt length: a request whose prompt is over 100,000 tokens pays higher prices. A request’s prompt length counts all of its input tokens, including cache reads and cache writes. Each request is priced on its own: a request over the threshold pays the higher prices even when part of its prompt is a cache hit, and earlier requests keep the prices they were billed at. The [model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing) and [batch processing pricing](https://platform.claude.com/docs/en/about-claude/pricing#batch-processing) sections list both sets of prices.
 ### Tool use pricing
-
-Tool use reques s are priced based on:
-
-1. The o al number of inpu okens sen o he model (including in he ` ools` parame er).
-2. The number of ou pu okens genera ed.
-3. For server-side ools, addi ional usage-based pricing (for example, web search charges per search performed).
-
-Clien -side ools are priced he same as any o her Claude API reques , al hough server-side ools can incur addi ional charges based on heir specific usage.
-
-The addi ional okens from ool use come from:
-
-* The ` ools` parame er in API reques s ( ool names, descrip ions, and schemas)
-* ` ool_use` con en blocks in API reques s and responses
-* ` ool_resul ` con en blocks in API reques s
-
-When you use ` ools`, he API also au oma ically includes a special sys em promp for he model ha enables ool use. The following able lis s he number of ool use okens ha each model requires (excluding he addi ional okens lis ed earlier). The able assumes ha you provide a leas one ool. If you provide no ` ools`, a ool choice of `none` uses 0 addi ional sys em promp okens.
-
-| Model | Tool use sys em promp okens: au o, none | Tool use sys em promp okens: any, ool |
+Tool use requests are priced based on:
+1. The total number of input tokens sent to the model (including in the `tools` parameter).
+2. The number of output tokens generated.
+3. For server-side tools, additional usage-based pricing (for example, web search charges per search performed).
+Client-side tools are priced the same as any other Claude API request, although server-side tools can incur additional charges based on their specific usage.
+The additional tokens from tool use come from:
+* The `tools` parameter in API requests (tool names, descriptions, and schemas)
+* `tool_use` content blocks in API requests and responses
+* `tool_result` content blocks in API requests
+When you use `tools`, the API also automatically includes a special system prompt for the model that enables tool use. The following table lists the number of tool use tokens that each model requires (excluding the additional tokens listed earlier). The table assumes that you provide at least one tool. If you provide no `tools`, a tool choice of `none` uses 0 additional system prompt tokens.
+| Model | Tool use system prompt tokens: auto, none | Tool use system prompt tokens: any, tool |
 | :---- | :---- | :---- |
-| Claude Opus 5.5 | 286 okens | |
-| Claude Opus 5 | 286 okens | 406 okens |
-| Claude Opus 4.8 | 290 okens | 410 okens |
-| Claude Opus 4.7 | 675 okens | 804 okens |
-| Claude Opus 4.6 | 497 okens | 589 okens |
-| Claude Opus 4.5 | 496 okens | 588 okens |
-| Claude Opus 4.1 ([re ired, excep on Claude Models on Google Cloud (Google managed) and Bedrock](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 313 okens | 315 okens |
-| Claude Opus 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 313 okens | 315 okens |
-| Claude Sonne 5.5 | 286 okens | |
-| Claude Sonne 5 | 354 okens | 474 okens |
-| Claude Sonne 4.6 | 497 okens | 589 okens |
-| Claude Sonne 4.5 ([re ired, excep on Amazon Bedrock (bedrock-run ime)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 496 okens | 588 okens |
-| Claude Sonne 4 ([re ired, excep on Claude Models on Google Cloud (Google managed)](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions)) | 313 okens | 315 okens |
-| Claude Haiku 5.5 | 286 okens | 406 okens |
-| Claude Haiku 4.5 | 496 okens | 588 okens |
-
-* **au o, none:** The coun when ool _choice is au o or none.
-* **any, ool:** The coun when ool _choice is any or ool.
-* **Re ired:** May s ill be available on o her cloud pla forms. See [Model depreca ions](h ps://pla form.claude.com/docs/en/abou -claude/model-depreca ions) for more.
-
-These oken coun s are added o your normal inpu and ou pu okens o calcula e he o al cos of a reques .
-
-For curren per-model prices, refer o he [model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing) sec ion.
-
-For more informa ion abou ool use implemen a ion and bes prac ices, see [Tool use wi h Claude](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/overview).
-
-### Specific ool pricing
-
-#### Bash ool
-
-The bash ool defini ion adds he following inpu okens o your reques . This is in addi ion o he per-model [ ool use sys em promp ](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/overview#pricing) ha applies whenever any ool is presen .
-
-| Model | Addi ional inpu okens |
+| Claude Opus 5.5 | 286 tokens | |
+| Claude Opus 5 | 286 tokens | 406 tokens |
+| Claude Opus 4.8 | 290 tokens | 410 tokens |
+| Claude Opus 4.7 | 675 tokens | 804 tokens |
+| Claude Opus 4.6 | 497 tokens | 589 tokens |
+| Claude Opus 4.5 | 496 tokens | 588 tokens |
+| Claude Opus 4.1 ([retired, except on Claude Models on Google Cloud (Google managed) and Bedrock](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | 313 tokens | 315 tokens |
+| Claude Opus 4 ([retired, except on Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | 313 tokens | 315 tokens |
+| Claude Sonnet 5.5 | 286 tokens | |
+| Claude Sonnet 5 | 354 tokens | 474 tokens |
+| Claude Sonnet 4.6 | 497 tokens | 589 tokens |
+| Claude Sonnet 4.5 ([retired, except on Amazon Bedrock (bedrock-runtime)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | 496 tokens | 588 tokens |
+| Claude Sonnet 4 ([retired, except on Claude Models on Google Cloud (Google managed)](https://platform.claude.com/docs/en/about-claude/model-deprecations)) | 313 tokens | 315 tokens |
+| Claude Haiku 5.5 | 286 tokens | 406 tokens |
+| Claude Haiku 4.5 | 496 tokens | 588 tokens |
+* **auto, none:** The count when tool\_choice is auto or none.
+* **any, tool:** The count when tool\_choice is any or tool.
+* **Retired:** May still be available on other cloud platforms. See [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) for more.
+These token counts are added to your normal input and output tokens to calculate the total cost of a request.
+For current per-model prices, refer to the [model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing) section.
+For more information about tool use implementation and best practices, see [Tool use with Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview).
+### Specific tool pricing
+#### Bash tool
+The bash tool definition adds the following input tokens to your request. This is in addition to the per-model [tool use system prompt](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview#pricing) that applies whenever any tool is present.
+| Model | Additional input tokens |
 | ----- | ----- |
-| Claude 4.7 and la er models and Claude My hos Preview | 325 okens |
-| Claude 4.6 and earlier models | 244 okens |
-
-Addi ional okens are consumed by:
-
-* Command ou pu s (s dou /s derr)
+| Claude 4.7 and later models and Claude Mythos Preview | 325 tokens |
+| Claude 4.6 and earlier models | 244 tokens |
+Additional tokens are consumed by:
+* Command outputs (stdout/stderr)
 * Error messages
-* Large file con en s
-
-See [ ool use pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing# ool-use-pricing) for comple e pricing de ails.
-
-#### Code execu ion ool
-
-**Code execu ion is free when used wi h web search or web fe ch.** When `web_search_20260209` (or la er) or `web_fe ch_20260209` (or la er) is included in your API reques , here are no addi ional charges for code execu ion ool calls beyond he s andard inpu and ou pu oken cos s.
-
-When used wi hou hese ools, code execu ion is billed by execu ion ime, racked separa ely from oken usage:
-
-* Execu ion ime has a minimum of 5 minu es.
-* Each organiza ion receives **1,550 free hours** of usage per mon h.
-* Addi ional usage beyond 1,550 hours is billed a **$0.05 USD per hour, per con ainer**.
-* If files are included in he reques , execu ion ime is billed even if he ool is no called, because files are preloaded on o he con ainer.
-
-Code execu ion usage is racked in he response:
-
+* Large file contents
+See [tool use pricing](https://platform.claude.com/docs/en/about-claude/pricing#tool-use-pricing) for complete pricing details.
+#### Code execution tool
+**Code execution is free when used with web search or web fetch.** When `web_search_20260209` (or later) or `web_fetch_20260209` (or later) is included in your API request, there are no additional charges for code execution tool calls beyond the standard input and output token costs.
+When used without these tools, code execution is billed by execution time, tracked separately from token usage:
+* Execution time has a minimum of 5 minutes.
+* Each organization receives **1,550 free hours** of usage per month.
+* Additional usage beyond 1,550 hours is billed at **$0.05 USD per hour, per container**.
+* If files are included in the request, execution time is billed even if the tool is not called, because files are preloaded onto the container.
+Code execution usage is tracked in the response:
 ```json
-{
- "usage": {
- "inpu _ okens": 105,
- "ou pu _ okens": 239,
- "server_ ool_use": {
- "code_execu ion_reques s": 1
- }
- }
-}
+"usage": {
+"input_tokens": 105,
+"output_tokens": 239,
+"server_tool_use": {
+"code_execution_requests": 1
 ```
-
-#### Tex edi or ool
-
-The ex edi or ool uses he same pricing s ruc ure as o her ools used wi h Claude. I follows he s andard inpu and ou pu oken pricing based on he Claude model you’re using.
-
-In addi ion o he base okens, he following addi ional inpu okens are needed for he ex edi or ool:
-
-| Tool | Addi ional inpu okens |
+#### Text editor tool
+The text editor tool uses the same pricing structure as other tools used with Claude. It follows the standard input and output token pricing based on the Claude model you’re using.
+In addition to the base tokens, the following additional input tokens are needed for the text editor tool:
+| Tool | Additional input tokens |
 | ----- | ----- |
-| ` ex _edi or_20250728` (Claude 4.7 and la er models and Claude My hos Preview) | 974 okens |
-| ` ex _edi or_20250728` (Claude 4.6 and earlier models) | 745 okens |
-
-See [ ool use pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing# ool-use-pricing) for comple e pricing de ails.
-
-#### Web search ool
-
-Web search usage is charged in addi ion o oken usage:
-
+| `text_editor_20250728` (Claude 4.7 and later models and Claude Mythos Preview) | 974 tokens |
+| `text_editor_20250728` (Claude 4.6 and earlier models) | 745 tokens |
+See [tool use pricing](https://platform.claude.com/docs/en/about-claude/pricing#tool-use-pricing) for complete pricing details.
+#### Web search tool
+Web search usage is charged in addition to token usage:
 ```json
-{
- "usage": {
- "inpu _ okens": 105,
- "ou pu _ okens": 6039,
- "cache_read_inpu _ okens": 7123,
- "cache_crea ion_inpu _ okens": 7345,
- "server_ ool_use": {
- "web_search_reques s": 1
- }
- }
-}
+"usage": {
+"input_tokens": 105,
+"output_tokens": 6039,
+"cache_read_input_tokens": 7123,
+"cache_creation_input_tokens": 7345,
+"server_tool_use": {
+"web_search_requests": 1
 ```
-
-On he Claude API, web search cos s **$10 USD per 1,000 searches**, plus s andard oken cos s for search-genera ed con en . Search resul s coun as inpu okens, bo h while Claude keeps searching wi hin a urn and in la er conversa ion urns.
-
-Each web search coun s as one use, regardless of he number of resul s re urned. A web search ha fails wi h an error is no billed.
-
-#### Web fe ch ool
-
-Web fe ch usage has **no addi ional charges** beyond s andard oken cos s:
-
+On the Claude API, web search costs **$10 USD per 1,000 searches**, plus standard token costs for search-generated content. Search results count as input tokens, both while Claude keeps searching within a turn and in later conversation turns.
+Each web search counts as one use, regardless of the number of results returned. A web search that fails with an error is not billed.
+#### Web fetch tool
+Web fetch usage has **no additional charges** beyond standard token costs:
 ```json
-{
- "usage": {
- "inpu _ okens": 25039,
- "ou pu _ okens": 931,
- "cache_read_inpu _ okens": 0,
- "cache_crea ion_inpu _ okens": 0,
- "server_ ool_use": {
- "web_fe ch_reques s": 1
- }
- }
-}
+"usage": {
+"input_tokens": 25039,
+"output_tokens": 931,
+"cache_read_input_tokens": 0,
+"cache_creation_input_tokens": 0,
+"server_tool_use": {
+"web_fetch_requests": 1
 ```
-
-The web fe ch ool is available on he Claude API a **no addi ional cos **. You only pay s andard oken cos s for he fe ched con en ha becomes par of your conversa ion con ex .
-
-To pro ec agains inadver en ly fe ching large con en ha would consume excessive okens, use he `max_con en _ okens` parame er o se appropria e limi s based on your use case and budge considera ions.
-
-Example oken usage for ypical con en :
-
-* Average webpage (10 kB): ~2,500 okens
-* Large documen a ion page (100 kB): ~25,000 okens
-* Research paper PDF (500 kB): ~125,000 okens
-
-#### Compu er use ool
-
-Compu er use follows he s andard [ ool use pricing in he ool use overview](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/overview#pricing). When using he compu er use ool:
-
-**Toolse defini ion overhead:** Declaring `compu er_ oolse _20260801` wi h i s defaul members adds abou 4,500 inpu okens o a reques : abou 4,590 on Claude Sonne 5 and abou 4,520 on he o her suppor ed models. These okens cover he member ool defini ions and he ool use sys em promp . Disabling `zoom` wi h `configs` removes abou 410 of hose okens. The response `usage` repor s he exac coun for a reques , and you can es ima e i in advance wi h he [ oken coun ing endpoin ](h ps://pla form.claude.com/docs/en/build-wi h-claude/ oken-coun ing).
-
-**Earlier ool versions:** The following figures apply o he `compu er_20251124` and `compu er_20250124` ool versions, no o `compu er_ oolse _20260801`:
-
-* Sys em promp overhead: 466–499 okens added o he sys em promp 
-* Tool defini ion: abou 735 inpu okens for each ool defini ion (measured wi h `compu er_20250124`)
-
-**Addi ional oken consump ion:**
-
-* Screensho and zoom images re urned in ool resul s, billed as image inpu (see [Resolu ion and oken cos ](h ps://pla form.claude.com/docs/en/build-wi h-claude/vision#evalua e-image-size))
-* Tool execu ion resul s re urned o Claude
-
-
-
- If you’re also using bash or ex edi or ools alongside compu er use, hose ools have heir own oken cos s as documen ed in heir respec ive pages.
-
-
-
-#### Browser use ool
-
-Browser use follows he s andard [ ool use pricing in he ool use overview](h ps://pla form.claude.com/docs/en/agen s-and- ools/ ool-use/overview#pricing). When using he browser use ool:
-
-**Toolse defini ion overhead:** Declaring `browser_ oolse _20260801` wi h i s defaul members adds abou 6,600 inpu okens o a reques : abou 6,670 on Claude Sonne 5 and abou 6,610 on he o her suppor ed models. These okens cover he member ool defini ions and he ool use sys em promp . Enabling all four op ional members adds abou 880 okens, and disabling members wi h `configs` reduces he coun . The response `usage` repor s he exac coun for a reques , and you can es ima e i in advance wi h he [ oken coun ing endpoin ](h ps://pla form.claude.com/docs/en/build-wi h-claude/ oken-coun ing).
-
-**Addi ional oken consump ion:**
-
-* Screensho and zoom images re urned in ool resul s, billed as image inpu (see [Resolu ion and oken cos ](h ps://pla form.claude.com/docs/en/build-wi h-claude/vision#evalua e-image-size))
-* Tex ool resul s re urned o Claude, such as accessibili y rees, page ex , and console or ne work en ries
-
-
-
- If you also use he compu er use ool, bash ool, ex edi or ool, or your own ools alongside browser use, hose ools have heir own oken cos s as documen ed on heir respec ive pages.
-
-
-
-## Claude Managed Agen s pricing
-
-[Claude Managed Agen s](h ps://pla form.claude.com/docs/en/managed-agen s/overview) is billed on wo dimensions: okens and session run ime.
-
-On Claude Pla form on AWS, session oken and run ime charges conver o Claude Consump ion Uni s a he s andard ra e (see [Claude Pla form on AWS pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#claude-pla form-on-aws-pricing)). [Claude Models on Google Cloud (An hropic managed)](h ps://pla form.claude.com/docs/en/build-wi h-claude/claude-models-on-google-cloud/an hropic-managed#billing) also bills usage in Claude Consump ion Uni s.
-
-For pricing of [self-hos ed Claude Managed Agen s](h ps://pla form.claude.com/docs/en/managed-agen s/self-hos ed), con ac your An hropic accoun eam.
-
-On Amazon Bedrock, AWS bills Claude Managed Agen s usage, and he ra es in his sec ion don’ apply. See [Cloud pla form pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#cloud-pla form-pricing).
-
+The web fetch tool is available on the Claude API at **no additional cost**. You only pay standard token costs for the fetched content that becomes part of your conversation context.
+To protect against inadvertently fetching large content that would consume excessive tokens, use the `max_content_tokens` parameter to set appropriate limits based on your use case and budget considerations.
+Example token usage for typical content:
+* Average webpage (10 kB): \~2,500 tokens
+* Large documentation page (100 kB): \~25,000 tokens
+* Research paper PDF (500 kB): \~125,000 tokens
+#### Computer use tool
+Computer use follows the standard [tool use pricing in the tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview#pricing). When using the computer use tool:
+**Toolset definition overhead:** Declaring `computer_toolset_20260801` with its default members adds about 4,500 input tokens to a request: about 4,590 on Claude Sonnet 5 and about 4,520 on the other supported models. These tokens cover the member tool definitions and the tool use system prompt. Disabling `zoom` with `configs` removes about 410 of those tokens. The response `usage` reports the exact count for a request, and you can estimate it in advance with the [token counting endpoint](https://platform.claude.com/docs/en/build-with-claude/token-counting).
+**Earlier tool versions:** The following figures apply to the `computer_20251124` and `computer_20250124` tool versions, not to `computer_toolset_20260801`:
+* System prompt overhead: 466–499 tokens added to the system prompt
+* Tool definition: about 735 input tokens for each tool definition (measured with `computer_20250124`)
+**Additional token consumption:**
+* Screenshot and zoom images returned in tool results, billed as image input (see [Resolution and token cost](https://platform.claude.com/docs/en/build-with-claude/vision#evaluate-image-size))
+* Tool execution results returned to Claude
+If you’re also using bash or text editor tools alongside computer use, those tools have their own token costs as documented in their respective pages.
+#### Browser use tool
+Browser use follows the standard [tool use pricing in the tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview#pricing). When using the browser use tool:
+**Toolset definition overhead:** Declaring `browser_toolset_20260801` with its default members adds about 6,600 input tokens to a request: about 6,670 on Claude Sonnet 5 and about 6,610 on the other supported models. These tokens cover the member tool definitions and the tool use system prompt. Enabling all four optional members adds about 880 tokens, and disabling members with `configs` reduces the count. The response `usage` reports the exact count for a request, and you can estimate it in advance with the [token counting endpoint](https://platform.claude.com/docs/en/build-with-claude/token-counting).
+**Additional token consumption:**
+* Screenshot and zoom images returned in tool results, billed as image input (see [Resolution and token cost](https://platform.claude.com/docs/en/build-with-claude/vision#evaluate-image-size))
+* Text tool results returned to Claude, such as accessibility trees, page text, and console or network entries
+If you also use the computer use tool, bash tool, text editor tool, or your own tools alongside browser use, those tools have their own token costs as documented on their respective pages.
+## Claude Managed Agents pricing
+[Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) is billed on two dimensions: tokens and session runtime.
+On Claude Platform on AWS, session token and runtime charges convert to Claude Consumption Units at the standard rate (see [Claude Platform on AWS pricing](https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing)). [Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed#billing) also bills usage in Claude Consumption Units.
+For pricing of [self-hosted Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/self-hosted), contact your Anthropic account team.
+On Amazon Bedrock, AWS bills Claude Managed Agents usage, and the rates in this section don’t apply. See [Cloud platform pricing](https://platform.claude.com/docs/en/about-claude/pricing#cloud-platform-pricing).
 ### Tokens
-
-All okens consumed by a Claude Managed Agen s session are billed a he ra es shown in [Model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing). These pricing rules also apply:
-
-* [Promp caching mul ipliers](h ps://pla form.claude.com/docs/en/abou -claude/pricing#promp -caching) apply iden ically.
-* Web search riggered inside a session incurs he s andard $10 USD per 1,000 searches.
-* [Fas mode premium pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#fas -mode-pricing) applies when an agen ’s `model.speed` is se o `"fas "`.
-
-The [da a residency mul iplier](h ps://pla form.claude.com/docs/en/abou -claude/pricing#da a-residency-pricing) also applies: when an agen ’s `model.inference_geo` is pinned o `"us"`, okens consumed by sessions running ha agen are billed a 1.1x he s andard ra es, he same mul iplier ha applies o US-only inference on he Messages API.
-
-The following Messages API modifiers do **no ** apply o Claude Managed Agen s sessions:
-
-| Modifier | Why i doesn’ apply |
+All tokens consumed by a Claude Managed Agents session are billed at the rates shown in [Model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing). These pricing rules also apply:
+* [Prompt caching multipliers](https://platform.claude.com/docs/en/about-claude/pricing#prompt-caching) apply identically.
+* Web search triggered inside a session incurs the standard $10 USD per 1,000 searches.
+* [Fast mode premium pricing](https://platform.claude.com/docs/en/about-claude/pricing#fast-mode-pricing) applies when an agent’s `model.speed` is set to `"fast"`.
+The [data residency multiplier](https://platform.claude.com/docs/en/about-claude/pricing#data-residency-pricing) also applies: when an agent’s `model.inference_geo` is pinned to `"us"`, tokens consumed by sessions running that agent are billed at 1.1x the standard rates, the same multiplier that applies to US-only inference on the Messages API.
+The following Messages API modifiers do **not** apply to Claude Managed Agents sessions:
+| Modifier | Why it doesn’t apply |
 | ----- | ----- |
-| [Ba ch API discoun ](h ps://pla form.claude.com/docs/en/abou -claude/pricing#ba ch-processing) | Sessions are s a eful and in erac ive. There is no ba ch mode. |
-| [Cloud pla form pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#cloud-pla form-pricing) | No available on par ner-opera ed cloud pla forms, excep Amazon Bedrock. There, AWS bills sessions, and he Claude Managed Agen s ra es on his page don’ apply. |
-
-### Session run ime
-
-| SKU | Ra e | Me ering |
+| [Batch API discount](https://platform.claude.com/docs/en/about-claude/pricing#batch-processing) | Sessions are stateful and interactive. There is no batch mode. |
+| [Cloud platform pricing](https://platform.claude.com/docs/en/about-claude/pricing#cloud-platform-pricing) | Not available on partner-operated cloud platforms, except Amazon Bedrock. There, AWS bills sessions, and the Claude Managed Agents rates on this page don’t apply. |
+### Session runtime
+| SKU | Rate | Metering |
 | ----- | ----- | ----- |
-| Session run ime | $0.08 USD per session-hour | `running` s a us dura ion |
-
-Run ime is measured o he millisecond and accrues only while he session’s s a us is `running`. Time spen `idle` (wai ing for your nex message or a ool confirma ion), `rescheduling`, or ` ermina ed` does no coun oward run ime. A session wi h async ools s ays `running` while o her work con inues, even when a ool call wai s for your answer. See he [cos and budge s of async ools](h ps://pla form.claude.com/docs/en/managed-agen s/async- ools-run#cos -and-budge s).
-
-
-
- Session run ime replaces he [code execu ion](h ps://pla form.claude.com/docs/en/abou -claude/pricing#code-execu ion- ool) con ainer-hour billing model when using Claude Managed Agen s. You are no separa ely billed for con ainer hours on op of session run ime.
-
-
-
+| Session runtime | $0.08 USD per session-hour | `running` status duration |
+Runtime is measured to the millisecond and accrues only while the session’s status is `running`. Time spent `idle` (waiting for your next message or a tool confirmation), `rescheduling`, or `terminated` does not count toward runtime. A session with async tools stays `running` while other work continues, even when a tool call waits for your answer. See the [cost and budgets of async tools](https://platform.claude.com/docs/en/managed-agents/async-tools-run#cost-and-budgets).
+Session runtime replaces the [code execution](https://platform.claude.com/docs/en/about-claude/pricing#code-execution-tool) container-hour billing model when using Claude Managed Agents. You are not separately billed for container hours on top of session runtime.
 ### Worked example
-
-A 1-hour coding session using Claude Opus 5.5 ha consumes 50,000 inpu okens and 15,000 ou pu okens:
-
-| Line i em | Calcula ion | Cos |
+A 1-hour coding session using Claude Opus 5.5 that consumes 50,000 input tokens and 15,000 output tokens:
+| Line item | Calculation | Cost |
 | ----- | ----- | ----- |
-| Inpu okens | 50,000 × $4 USD / 1,000,000 | $0.20 USD |
-| Ou pu okens | 15,000 × $20 USD / 1,000,000 | $0.30 USD |
-| Session run ime | 1.0 hour × $0.08 USD | $0.08 USD |
-| **To al** | | **$0.58 USD** |
-
-If promp caching is ac ive and 40,000 of he inpu okens are cache reads:
-
-| Line i em | Calcula ion | Cos |
+| Input tokens | 50,000 × $4 USD / 1,000,000 | $0.20 USD |
+| Output tokens | 15,000 × $20 USD / 1,000,000 | $0.30 USD |
+| Session runtime | 1.0 hour × $0.08 USD | $0.08 USD |
+| **Total** | | **$0.58 USD** |
+If prompt caching is active and 40,000 of the input tokens are cache reads:
+| Line item | Calculation | Cost |
 | ----- | ----- | ----- |
-| Uncached inpu okens | 10,000 × $4 USD / 1,000,000 | $0.04 USD |
-| Cache read okens | 40,000 × $4 USD × 0.05 / 1,000,000 | $0.008 USD |
-| Ou pu okens | 15,000 × $20 USD / 1,000,000 | $0.30 USD |
-| Session run ime | 1.0 hour × $0.08 USD | $0.08 USD |
-| **To al** | | **$0.428 USD** |
-
-## Addi ional pricing considera ions
-
-### Cos op imiza ion s ra egies
-
-When building agen s wi h Claude:
-
-1. **Use appropria e models:** S ar wi h Claude Opus 5.5 for mos workloads. Then, ry a lower [effor ](h ps://pla form.claude.com/docs/en/build-wi h-claude/effor ) level, Claude Sonne 5.5, or Claude Haiku 5.5, and compare cos per comple ed ask. See [Op imizing for cos and in elligence](h ps://pla form.claude.com/docs/en/abou -claude/models/op imizing-for-cos -and-in elligence).
-2. **Implemen promp caching:** Reduce cos s for repea ed con ex .
-3. **Ba ch opera ions:** Use he Ba ch API for non- ime-sensi ive asks.
-4. **Moni or usage pa erns:** Track oken consump ion o iden ify op imiza ion oppor uni ies.
-
-
-
- For high-volume agen applica ions, con ac he [en erprise sales eam](h ps://claude.com/con ac -sales) for cus om pricing arrangemen s.
-
-
-
-### Ra e limi s
-
-Ra e limi s vary by usage ier and affec how many reques s you can make:
-
-* **S ar ier:** En ry-level limi s for ge ing s ar ed
-* **Build ier:** Increased limi s for growing applica ions
-* **Scale ier:** Highes s andard limi s for produc ion workloads
-
-For de ailed ra e limi informa ion, see [Ra e limi s](h ps://pla form.claude.com/docs/en/api/ra e-limi s).
-
-For limi s beyond he Scale ier or cus om pricing arrangemen s, [con ac he sales eam](h ps://claude.com/con ac -sales).
-
-### Volume discoun s
-
-Volume discoun s migh be available for high-volume users. These are nego ia ed on a case-by-case basis.
-
-* S andard usage iers use he pricing shown in [Model pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#model-pricing).
-* En erprise cus omers can [email sales](mail o:sales@an hropic.com) for cus om pricing.
-* Academic and research discoun s migh be available.
-
-### En erprise pricing
-
-For en erprise cus omers wi h specific needs:
-
-* Cus om ra e limi s
-* Volume discoun s
-* Dedica ed suppor 
-* Cus om erms
-
-To discuss en erprise pricing op ions, email [sales@an hropic.com](mail o:sales@an hropic.com) or [con ac sales from he Claude Console](h ps://pla form.claude.com/spending/ra e-limi s).
-
-## Billing and paymen 
-
-* Billing is based on ac ual mon hly usage.
-* All paymen s are in USD.
-* Credi card and invoicing op ions are available.
-* Usage racking is available in he [Claude Console](h ps://pla form.claude.com/).
-
-## Frequen ly asked ques ions
-
-### How is oken usage calcula ed?
-
-Tokens are pieces of ex ha models process. How many okens he same ex produces depends on he model’s okenizer, he language, and he ype of con en . Claude 4.7 and la er models and Claude My hos Preview (`claude-my hos-preview`) use a newer okenizer ha produces approxima ely 30 percen more okens for he same ex han earlier models. To see how many okens a reques uses on a specific model, coun i wi h [Token coun ing](h ps://pla form.claude.com/docs/en/build-wi h-claude/ oken-coun ing) and ha model’s ID.
-
-### Are here free iers or rials?
-
-The Claude API has no free ier or self-serve rial, and new accoun s don’ include free credi s. To ge s ar ed, do one of he following:
-
-* Buy credi s on he [Billing](h ps://pla form.claude.com/spending/billing) page (`pla form.claude.com/spending/billing`) in he Claude Console. The minimum purchase is $5 USD.
-* If you have a Claude Max, Ul ra, or Team plan, claim he mon hly API credi s i includes. See [API credi s for Max, Ul ra, and Team plans](h ps://pla form.claude.com/docs/en/abou -claude/api-credi s-for-subscribers).
-* If you’re evalua ing he Claude API for en erprise use, [con ac sales](h ps://claude.com/con ac -sales) abou a rial.
-
-### How do discoun s s ack?
-
-Ba ch API and promp caching discoun s can be combined. For example, using bo h fea ures oge her provides significan cos savings compared o s andard API calls. See [promp caching pricing](h ps://pla form.claude.com/docs/en/abou -claude/pricing#promp -caching) for how he mul ipliers in erac .
-
-### Wha paymen me hods are accep ed?
-
-Major credi cards are accep ed for s andard accoun s. To buy credi s or manage your paymen me hods, go o he [Billing](h ps://pla form.claude.com/spending/billing) page (`pla form.claude.com/spending/billing`) in he Claude Console. En erprise cus omers can arrange invoicing and o her paymen me hods.
-
-For addi ional ques ions abou pricing, con ac [suppor @an hropic.com](mail o:suppor @an hropic.com).
+| Uncached input tokens | 10,000 × $4 USD / 1,000,000 | $0.04 USD |
+| Cache read tokens | 40,000 × $4 USD × 0.05 / 1,000,000 | $0.008 USD |
+| Output tokens | 15,000 × $20 USD / 1,000,000 | $0.30 USD |
+| Session runtime | 1.0 hour × $0.08 USD | $0.08 USD |
+| **Total** | | **$0.428 USD** |
+## Additional pricing considerations
+### Cost optimization strategies
+When building agents with Claude:
+1. **Use appropriate models:** Start with Claude Opus 5.5 for most workloads. Then, try a lower [effort](https://platform.claude.com/docs/en/build-with-claude/effort) level, Claude Sonnet 5.5, or Claude Haiku 5.5, and compare cost per completed task. See [Optimizing for cost and intelligence](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence).
+2. **Implement prompt caching:** Reduce costs for repeated context.
+3. **Batch operations:** Use the Batch API for non-time-sensitive tasks.
+4. **Monitor usage patterns:** Track token consumption to identify optimization opportunities.
+For high-volume agent applications, contact the [enterprise sales team](https://claude.com/contact-sales) for custom pricing arrangements.
+### Rate limits
+Rate limits vary by usage tier and affect how many requests you can make:
+* **Start tier:** Entry-level limits for getting started
+* **Build tier:** Increased limits for growing applications
+* **Scale tier:** Highest standard limits for production workloads
+For detailed rate limit information, see [Rate limits](https://platform.claude.com/docs/en/api/rate-limits).
+For limits beyond the Scale tier or custom pricing arrangements, [contact the sales team](https://claude.com/contact-sales).
+### Volume discounts
+Volume discounts might be available for high-volume users. These are negotiated on a case-by-case basis.
+* Standard usage tiers use the pricing shown in [Model pricing](https://platform.claude.com/docs/en/about-claude/pricing#model-pricing).
+* Enterprise customers can [email sales](mailto:sales@anthropic.com) for custom pricing.
+* Academic and research discounts might be available.
+### Enterprise pricing
+For enterprise customers with specific needs:
+* Custom rate limits
+* Volume discounts
+* Dedicated support
+* Custom terms
+To discuss enterprise pricing options, email [sales@anthropic.com](mailto:sales@anthropic.com) or [contact sales from the Claude Console](https://platform.claude.com/spending/rate-limits).
+## Billing and payment
+* Billing is based on actual monthly usage.
+* All payments are in USD.
+* Credit card and invoicing options are available.
+* Usage tracking is available in the [Claude Console](https://platform.claude.com/).
+## Frequently asked questions
+### How is token usage calculated?
+Tokens are pieces of text that models process. How many tokens the same text produces depends on the model’s tokenizer, the language, and the type of content. Claude 4.7 and later models and Claude Mythos Preview (`claude-mythos-preview`) use a newer tokenizer that produces approximately 30 percent more tokens for the same text than earlier models. To see how many tokens a request uses on a specific model, count it with [Token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) and that model’s ID.
+### Are there free tiers or trials?
+The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits. To get started, do one of the following:
+* Buy credits on the [Billing](https://platform.claude.com/spending/billing) page (`platform.claude.com/spending/billing`) in the Claude Console. The minimum purchase is $5 USD.
+* If you have a Claude Max, Ultra, or Team plan, claim the monthly API credits it includes. See [API credits for Max, Ultra, and Team plans](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers).
+* If you’re evaluating the Claude API for enterprise use, [contact sales](https://claude.com/contact-sales) about a trial.
+### How do discounts stack?
+Batch API and prompt caching discounts can be combined. For example, using both features together provides significant cost savings compared to standard API calls. See [prompt caching pricing](https://platform.claude.com/docs/en/about-claude/pricing#prompt-caching) for how the multipliers interact.
+### What payment methods are accepted?
+Major credit cards are accepted for standard accounts. To buy credits or manage your payment methods, go to the [Billing](https://platform.claude.com/spending/billing) page (`platform.claude.com/spending/billing`) in the Claude Console. Enterprise customers can arrange invoicing and other payment methods.
+For additional questions about pricing, contact [support@anthropic.com](mailto:support@anthropic.com).

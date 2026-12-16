@@ -1,0 +1,83 @@
+class Client:
+    """A chat-completions client.
+
+    base_url  the root of the provider's API, ending in /
+    model     the model name the provider expects
+    api_key   the credential; read from the environment, never hard-coded
+    """
+
+    def __init__(self, base_url, model, api_key=None, timeout=120,
+                 max_retries=3, meter=None):
+        self.base_url = base_url if base_url.endswith("/") else base_url + "/"
+        self.model = model
+        self.api_key = api_key if api_key is not None else os.environ.get(
+            "OPC_API_KEY", "")
+        self.timeout = timeout
+        self.max_retries = max_retries
+        self.meter = meter if meter is not None else CostMeter()
+
+    def chat(self, messages, tools=None, response_format=None,
+             temperature=0.2, max_tokens=None):
+        """One call. Returns the parsed JSON body, with usage counted."""
+        body = {
+            "model": self.model,
+            "messages": messages,
+            "temperature": temperature,
+        }
+        if tools:
+            body["tools"] = tools
+        if response_format:
+            body["response_format"] = response_format
+        if max_tokens:
+            body["max_tokens"] = max_tokens
+
+        payload = json.dumps(body).encode("utf-8")
+        last = None
+        for attempt in range(self.max_retries):
+            request = urllib.request.Request(
+                self.base_url + "chat/completions",
+                data=payload,
+                headers={
+                    "Content-Type": "application/json",
+                    "Authorization": "Bearer " + self.api_key,
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(request,
+                                            timeout=self.timeout) as reply:
+                    data = json.loads(reply.read().decode("utf-8"))
+                self.meter.add(data.get("usage", {}))
+                return data
+            except urllib.error.HTTPError as exc:
+                detail = exc.read().decode("utf-8", errors="replace")[:300]
+                last = ModelError("%s: %s" % (exc.code, detail))
+                if exc.code not in (408, 409, 429, 500, 502, 503, 504):
+                    break
+            except Exception as exc:
+                last = ModelError(str(exc)[:300])
+            time.sleep(1.5 * (attempt + 1))
+        raise last if last else ModelError("the call failed for no reason")
+
+    def text(self, messages, **kwargs):
+        """The assistant's text, and nothing else."""
+        data = self.chat(messages, **kwargs)
+        return data["choices"][0]["message"]["content"]
+
+    def json(self, messages, **kwargs):
+        """The assistant's text, parsed as JSON.
+
+        This is the workhorse of the book. An agent that returns free text
+        has to be read by a person; an agent that returns JSON can be
+        checked by a program, which is the difference between delegating a
+        step and delegating a decision.
+        """
+        raw = self.text(messages, **kwargs)
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            start = raw.find("{")
+            end = raw.rfind("}")
+            if start >= 0 and end > start:
+                return json.loads(raw[start:end + 1])
+            raise

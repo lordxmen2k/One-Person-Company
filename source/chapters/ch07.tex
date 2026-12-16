@@ -7,7 +7,7 @@ Every recipe in this part ends at the same place: a request to a model and a rec
 
 There are four choices in three kinds. An account at OpenAI, at Anthropic or at Google charges per token at a published list price. A local install of an open-weight model charges nothing per token and everything for the hardware. The repository carries a profile for each, priced from the providers' own pages on 15 December 2026, and moving between them is one environment variable\idx{engine profile}.
 
-The recipe is wrong in two directions: choosing an engine by a leaderboard rather than by a bill, which nothing in this book is priced against; and choosing the local path to save money at one person's volumes, which the last step shows it does not.
+The recipe is wrong in two directions: choosing an engine by a leaderboard rather than by a bill, and choosing the local path to save money at one person's volumes, which the last step shows it does not.
 \end{recipe}
 
 \begin{recipe}{What you need}
@@ -36,7 +36,7 @@ C: one agent, full time & 50M in, 15M out & \$250.00 & \$294.95 to \$607.45 \\
 \bottomrule
 \end{tabularx}
 
-The middle column is the token bill alone. Gemini 4 Hydrogen is three quarters of that rate at every volume --- \$1.50 in and \$7.50 out against \$2.00 and \$10.00 --- so the low end of the last column is the same month on Hydrogen\idx{inference price}. The high end adds the tools the loop needs: tracing at \$29 a month, a sandbox at \$10.89 for a hundred hours and a secret store at \$4.00 for ten secrets, and at the third intensity \$45.00 of tracing overage and \$54.45 of sandbox time. That third range runs from Hydrogen at \$294.95 to Claude Opus 5.5 or Gemini 4 Carbon at \$607.45, each \$500.00 on tokens alone.
+The middle column is the token bill alone. Gemini 4 Hydrogen is three quarters of that rate at every volume --- \$1.50 in and \$7.50 out against \$2.00 and \$10.00 --- so the low end of the last column is the same month on Hydrogen\idx{inference price}. The high end adds the tools the loop needs: tracing at \$29 a month, a sandbox at \$10.89 for a hundred hours and a secret store at \$4.00 for ten secrets, and at the third intensity \$45.00 of tracing overage and \$54.45 of sandbox time. The third range runs from Hydrogen at \$294.95 to \$607.45, \$500.00 on tokens alone.
 
 \item \textbf{Read the floor and the ceiling of each account.} The floor is what the provider asks before the first token, the ceiling what it allows before the account stops.
 
@@ -50,7 +50,7 @@ Google & a free tier on Gemini 4 Hydrogen, 3.8 Flash and 3.5 Flash-Lite; not on 
 \bottomrule
 \end{tabularx}
 
-Read the small print \sref{Rate limits}{OpenAI, 2026} \sref{Claude API pricing}{Anthropic, 2026} \sref{Gemini Developer API pricing}{Google, 2026}. OpenAI puts the \$100 under a column headed usage limits and does not say whether it resets; a ChatGPT Pro or Business subscription can separately claim \$20 to \$500 a month of API credits, which expire at the end of the billing cycle \sref{API credits for ChatGPT subscribers}{OpenAI, 2026}. Anthropic's ceiling is enforced: the account returns HTTP 429 with the error code \texttt{enforced\_spend\_limit\_reached} and no retry-after, so a client's automatic retry will not save a job that reaches it. Google's free tier misses the two dearer models, and on 3.8 Flash and 3.5 Flash-Lite the pricing page marks content as used to improve the provider's products; Gemini 4 Argon was routed to Carbon on 15 December 2026 \sref{What's new in Gemini 4 Argon}{Google, 2026}.
+Read the small print \sref{Rate limits}{OpenAI, 2026} \sref{Claude API pricing}{Anthropic, 2026} \sref{Gemini Developer API pricing}{Google, 2026}. OpenAI puts the \$100 under a column headed usage limits and does not say whether it resets. Anthropic's ceiling is enforced: the account returns HTTP 429 with \texttt{enforced\_spend\_limit\_reached} and no retry-after. Google's free tier misses the two dearer models, and Gemini 4 Argon was routed to Carbon on 15 December 2026 \sref{What's new in Gemini 4 Argon}{Google, 2026}.
 
 \begin{reason}
 Every figure above is a list price the provider published on 15 December 2026, printed in \texttt{code/profiles.py} with that date. The monthly totals are token arithmetic, not a forecast: they exclude tax, support plans and the operator's own hours.
@@ -69,7 +69,7 @@ export OPC\_PROFILE=anthropic-sonnet\\
 export OPC\_API\_KEY=...
 \end{quote}
 
-The client reads the key from the environment when it is built, never from a file in the repository; OpenAI's table puts a project key on development work and a service account on an application or scheduled job with its own lifecycle \sref{API keys and service accounts}{OpenAI, 2026}. The one place a key can still leak is a transcript pasted into a document, which is why every transcript in this book was made against the stand-in.
+The client reads the key from the environment when it is built, never from a file in the repository; OpenAI's table puts a project key on development work and a service account on an application or scheduled job with its own lifecycle \sref{API keys and service accounts}{OpenAI, 2026}. A transcript pasted into a document is the one place it still leaks.
 
 \item \textbf{Point at the engine and read the settings.} Run \texttt{python3 code/opc.py setup}.
 
@@ -81,11 +81,23 @@ Four lines to read: \texttt{profile}, the name to export; \texttt{api key}, whic
 
 \sampleinput{engine-check}{One call, twice: on the stand-in, and the same 180 tokens priced at Anthropic's list rate for 15 December 2026.}
 
-The arithmetic is the whole of it: 120 tokens in at \$2.00 per million is \$0.00024 and 60 tokens out at \$10.00 per million is \$0.00060, so the call costs \$0.00084 and the receipt, printing four places, shows \$0.0008. One call is too small to print a monthly number, but it is the cheapest test that the address, the key, the request shape and the price row agree. Changing \texttt{OPC\_PROFILE} re-runs the same command against the same artifact at another rate: the engine is a setting, not an architecture.
+The arithmetic is the whole of it: 120 tokens in at \$2.00 per million is \$0.00024 and 60 out at \$10.00 is \$0.00060, so the call costs \$0.00084 and the receipt prints \$0.0008. One call is the cheapest test that the address, the key, the request shape and the price row agree. Changing \texttt{OPC\_PROFILE} re-runs the same command at another rate: the engine is a setting, not an architecture.
 
-\item \textbf{Do the two checks that move the bill more than the engine does.} Caching\idx{prompt cache} and batching move the bill further than the engine does. Cached input is a tenth of the uncached rate at OpenAI \sref{GPT-6 Luna}{OpenAI, 2026}. One worked example from Anthropic's page: a 100,000-token prompt sent 50 times in an hour is 5 million input tokens at \$2.00 per million, \$10.00, if nothing is cached; with a one-hour cache the write is 100,000 tokens at \$4.00 per million, \$0.40, and the 50 reads are 5 million at \$0.10 per million, \$0.50, so \$0.90, ninety-one per cent less \sref{Claude API pricing}{Anthropic, 2026}. Batching halves it again --- 50 per cent of standard on OpenAI's batch and flex tiers, a 50 per cent discount on input and output at Anthropic, whose page says the two discounts can be combined --- so the hour that cost \$10.00 uncached costs about \$0.45 cached and batched.
+\item \textbf{Do the two checks that move the bill more than the engine.} Caching\idx{prompt cache} and batching move the bill further than the engine does. Cached input is a tenth of the uncached rate at OpenAI \sref{GPT-6 Luna}{OpenAI, 2026}. One worked example from Anthropic's page: a 100,000-token prompt sent 50 times in an hour is 5 million input tokens at \$2.00 per million, \$10.00, uncached; with a one-hour cache the write is \$0.40 and the 50 reads are \$0.50, so \$0.90, ninety-one per cent less \sref{Claude API pricing}{Anthropic, 2026}. Batching halves input and output again --- 50 per cent of standard on OpenAI's batch and flex tiers, a 50 per cent discount at Anthropic, whose page says the two combine --- so the hour that cost \$10.00 is about \$0.45 cached and batched.
 
-\item \textbf{Install the local path, if the box can hold it.} Ollama's download page installs with a line that pipes a script from the site into a shell, which is a decision about trusting the publisher before it is a command:
+\item \textbf{Read the month's statement with the engine and price the menu on it.} The program runs the OCR engine over the account's usage statement, reads the month and the two token counts, and prices that month on every engine the repository carries and on the rented GPU beside them.
+
+\docinput{../examples/engine/usage.png}{A month's usage statement: one scanned page of two counts, the busy intensity of the table above. Worked; the counts are invented.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch07\_engine.py
+\end{quote}
+
+\sampleinput{engine-run}{The whole pipeline: the month priced on the menu, and the rent beside it.}
+
+The statement is 10,000,000 tokens in and 3,000,000 out: \$50.00 on Sonnet 5.5, the middle row of the table; \$37.50 on Hydrogen, three quarters of it; \$200.00 on Fable 5.2. The last two lines are the rent: an RTX 5090 at 176 hours is \$332.64, 6.7 times the Sonnet month, and an H100 80GB is \$1,036.64, 20.7 times. Its functions are \texttt{parse}, \texttt{check}, \texttt{money} and \texttt{main}: the statement, its counts, the menu and the rent.
+
+\item \textbf{Install the local path, if the box can hold it.} Ollama's download page installs with a line that pipes a script from the site into a shell, a decision about trusting the publisher before it is a command:
 
 \begin{heldquote}{Ollama, 2026}
 curl -fsSL https://ollama.com/install.sh | sh
@@ -97,32 +109,36 @@ Then \texttt{ollama run gpt-oss:120b}, or \texttt{gpt-oss:20b} on a smaller mach
 Local inference at a one-person firm's volumes is not a saving; it is a constraint taken on for a reason. Three reasons hold: the client's data may not leave the building, the work has to run with no network, or the operator is learning the machine before trusting it with a paid job. Where none of the three is true, the API is cheaper by the factor in the next step and somebody else owns the GPU. It turns on the contract and the building's network, not the price list.
 \end{judgement}
 
-\item \textbf{Compare the rent to the API.} What is verified is the rent: an RTX 5090 at \$1.89 an hour and an H100 80GB at \$5.89 an hour \sref{GPU Cloud Pricing}{RunPod, 2026}. At 176 hours a month --- eight hours on each of 22 working days --- that is \$332.64 and \$1,036.64 against \$50.00 for Claude Sonnet 5.5 at the busy intensity: 6.7 times and 20.7 times dearer than the API for the same month. NVIDIA's page gives the DGX Spark 128GB of unified memory, in 64GB or 128GB configurations, and Apple's the Mac Studio from 36GB to 512GB, and neither page carried a price in the text fetched for this book \sref{NVIDIA DGX Spark product page}{NVIDIA, 2026} \sref{Apple Mac Studio product page}{Apple, 2026}; so no purchase price is printed and no break-even claimed. At \$50.00 a month the API spends \$600.00 a year, and the years a machine takes to pay for itself are its price divided by that \$600.00 --- the reader's own quote.
+\item \textbf{Compare the rent to the API.} What is verified is the rent: an RTX 5090 at \$1.89 an hour and an H100 80GB at \$5.89 an hour \sref{GPU Cloud Pricing}{RunPod, 2026}. At 176 hours a month --- eight hours on each of 22 working days --- that is \$332.64 and \$1,036.64 against \$50.00 for Claude Sonnet 5.5 at the busy intensity: 6.7 times and 20.7 times dearer than the API for the same month. NVIDIA's page gives the DGX Spark 128GB of unified memory and Apple's the Mac Studio from 36GB to 512GB, and neither carried a price in the text fetched for this book \sref{NVIDIA DGX Spark product page}{NVIDIA, 2026} \sref{Apple Mac Studio product page}{Apple, 2026}; so no purchase price is printed. At \$50.00 a month the API spends \$600.00 a year, and the years a machine takes to pay for itself are its price divided by that.
 \end{steps}
 
 \handover{the monthly token count for the intensity the firm is at, the account's floor and ceiling, and whether the client's data may leave the building}{one profile exported in the shell, a key in the environment, a receipt that prints on the first call, and the monthly number written down before any work is sent to it}
+
+\vspace{2pt}
+\codeinput{ch07_engine}{One month's usage statement, from the scan to the engine menu. From \texttt{code/chapters/ch07\_engine.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
 \begin{itemize}
 \item \texttt{check} replies \texttt{ready} and prints a receipt whose dollars are the list price on the count: 120 tokens in and 60 out on the Sonnet row is \$0.0008, which is \$0.00024 plus \$0.00060.
 \item \texttt{setup} shows the profile that is actually set, the word \texttt{set} on the key line, and a price line that carries its date. A price line with an old date is a warning, not a setting.
-\item \texttt{git grep} for the first characters of the key finds nothing, and \texttt{git status} shows no file containing it. The key is in exactly one place: the shell that exported it.
+\item \texttt{git grep} for the first characters of the key finds nothing. The key is in exactly one place: the shell that exported it.
 \item A spending limit is set in the provider's console and its amount is written beside the monthly number. An account with no cap has a ceiling set by the provider, not by the owner.
-\item Three records agree and the design checks have numbers: \texttt{python3 code/opc.py cost} sums the ledger's \texttt{cost\_usd}, the receipt prints what one call cost, the provider's console shows the same total to the cent, the repeated prompt is cached at about \$0.90 an hour instead of \$10.00, and the overnight work is batched at half again.
+\item \texttt{python3 code/chapters/ch07\_engine.py} ends with both checks passed on the month's own statement: both counts positive, the account stated, and the rent printed at 6.7 and 20.7 times the Sonnet month.
+\item Three records agree: \texttt{python3 code/opc.py cost} sums the ledger's \texttt{cost\_usd}, the receipt prints what one call cost, and the provider's console shows the same total to the cent; the repeated prompt is cached at about \$0.90 an hour instead of \$10.00, and the overnight work is batched at half again.
 \end{itemize}
 
 The number to watch is the monthly bill against the fee the work earned. At the busy intensity it is \$50.00, or \$81.39 with the tools, which against one fixed-price engagement (Chapter~\ref{ch:10}) is a line in the proposal rather than a risk to the firm. At the full-time intensity it is \$294.95 to \$607.45, which is a salary, and should be read as one.
 \end{recipe}
 
 \begin{recipe}{When it goes wrong}
-\textbf{The first call fails with a 404, or a body the client cannot parse.} The request shape does not match the endpoint: the chat-completions shape sent to the Messages address, or the other way round. What it costs: the time to notice that it is not the key. The correction: read the \texttt{style} column in \texttt{setup} --- \texttt{openai} for OpenAI and Ollama, \texttt{anthropic} for Anthropic; Google's three rows are priced but not wired, and the command says so.
+\textbf{The first call fails with a 404, or a body the client cannot parse.} The request shape does not match the endpoint: the chat-completions shape sent to the Messages address, or the other way round. What it costs: the time to notice that it is not the key. The correction: read the \texttt{style} column in \texttt{setup} --- \texttt{openai} for OpenAI and Ollama, \texttt{anthropic} for Anthropic.
 
-\textbf{The key is in a file that was committed.} The symptom is a warning from the provider, or a bill for calls the owner did not make. What it costs: the account, until the key is rotated. The correction: rotate it in the provider's console, put it in the environment, and keep it out of transcripts.
+\textbf{The key is in a file that was committed.} The symptom is a warning from the provider or a bill for calls nobody made. What it costs: the account, until the key is rotated. The correction: rotate it in the provider's console, put it in the environment, and keep it out of transcripts.
 
-\textbf{The account stops in the middle of a job.} Anthropic's hard cap returns HTTP 429 with no retry-after, so the client's retry loop fails at once and a job that was half done stays half done. What it costs: the run, and the client waiting. The correction: raise the cap in the console before the deadline rather than after the stop, and keep the monthly ceiling beside the price per token, because the ceiling is the number that stops the firm.
+\textbf{The account stops in the middle of a job.} Anthropic's hard cap returns HTTP 429 with no retry-after, so the retry loop fails at once and a job half done stays half done. What it costs: the run and the client waiting. The correction: raise the cap before the deadline, and keep the monthly ceiling beside the price per token.
 
-\textbf{The free tier was not what it looked like.} OpenAI's page does not say whether its \$100 resets; Google's free tier misses the two dearer models and marks content as used to improve products on two of the three. What it costs: a job running on a model the work was not priced on, or a conversation about a client's data before the client starts one. The correction: read the page on the day the account is opened, put a prepaid balance behind the work that matters, and set the cap.
+\textbf{The free tier was not what it looked like.} OpenAI's page does not say whether its \$100 resets; Google's free tier misses the two dearer models and marks content as used to improve products on two of the three. What it costs: a job priced on one model and run on another, or a conversation about a client's data before the client starts one. The correction: read the page on the day the account is opened, and put a prepaid balance behind the work that matters.
 
-\textbf{The local model does not fit.} The symptom is a model that loads and then swaps to disk, or a load that fails outright. What it costs: an evening, and the belief that the local path is unusable. The correction: 20 billion parameters within 16GB, 120 billion on one 80GB GPU; a box below the floor runs the smaller card or rents the GPU by the hour.
+\textbf{The local model does not fit.} The symptom is a model that loads and then swaps to disk. What it costs: an evening. The correction: 20 billion parameters within 16GB, 120 billion on one 80GB GPU; a box below the floor runs the smaller card or rents the hour.
 \end{recipe}

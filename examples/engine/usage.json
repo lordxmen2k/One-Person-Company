@@ -1,0 +1,38 @@
+{
+  "scan": "examples/engine/usage.png",
+  "month": "March 2027",
+  "tokens_in": 10000000,
+  "tokens_out": 3000000,
+  "account": "the busy intensity, five clients",
+  "menu": [
+    {
+      "engine": "Claude Sonnet 5.5",
+      "cost": 50.0
+    },
+    {
+      "engine": "Gemini 4 Hydrogen",
+      "cost": 37.5
+    },
+    {
+      "engine": "Claude Fable 5.2",
+      "cost": 200.0
+    },
+    {
+      "engine": "Claude Haiku 5.5",
+      "cost": 2.5
+    }
+  ],
+  "rented": [
+    {
+      "gpu": "an RTX 5090",
+      "cost": 332.64,
+      "times": 6.6528
+    },
+    {
+      "gpu": "an H100 80GB",
+      "cost": 1036.6399999999999,
+      "times": 20.732799999999997
+    }
+  ],
+  "problems": []
+}

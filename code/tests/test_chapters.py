@@ -16,6 +16,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(
     os.path.abspath(__file__))), "chapters"))
 
+from chapters import ch02_price as price
+from chapters import ch07_engine as engine
 from chapters import ch08_finding as finding
 from chapters import ch09_scoping as scoping
 from chapters import ch10_proposal as proposal
@@ -980,6 +982,92 @@ class TestAgentRegister(unittest.TestCase):
         self.assertEqual(round(m["per_passed"], 2), 0.09)
         self.assertEqual(round(m["month_cost"], 2), 1.86)
         self.assertEqual(round(m["review_cost"], 2), 350.00)
+
+
+
+PRICE_PAGE = """PRICE LIST - taken 15 December 2026
+
+MODEL: Claude Fable 5.2
+IN: 8.00
+OUT: 40.00
+MODEL: Claude Sonnet 5.5
+IN: 2.00
+OUT: 10.00
+MODEL: Claude Haiku 5.5
+IN: 0.10
+OUT: 0.50
+"""
+
+
+class TestPricePage(unittest.TestCase):
+    """One page becomes the menu and the bill for the worked job."""
+
+    def test_the_rates_and_the_date_come_out_of_the_scan(self):
+        d = price.parse(PRICE_PAGE)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["taken"], "15 December 2026")
+        self.assertEqual(len(d["rows"]), 3)
+        self.assertEqual(d["rows"][0], {"model": "Claude Fable 5.2", "in": 8.0, "out": 40.0})
+        self.assertEqual(d["rows"][2]["out"], 0.50)
+
+    def test_the_shipped_page_passes(self):
+        self.assertEqual(price.check(price.parse(PRICE_PAGE)), [])
+
+    def test_a_row_without_an_output_rate_fails(self):
+        d = price.parse(PRICE_PAGE.replace("OUT: 40.00\n", ""))
+        self.assertTrue(any("no an output rate" in p for p in price.check(d)))
+
+    def test_a_page_with_no_date_fails(self):
+        d = price.parse(PRICE_PAGE.replace("taken 15 December 2026", "taken"))
+        self.assertTrue(any("the date the page was taken" in p for p in price.check(d)))
+
+    def test_the_worked_job_on_every_row(self):
+        d = price.parse(PRICE_PAGE)
+        m = price.money(d["rows"], 2346, 1459)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual([r["model"] for r in m["priced"]],
+                         ["Claude Fable 5.2", "Claude Sonnet 5.5", "Claude Haiku 5.5"])
+        self.assertEqual(round(m["priced"][0]["cost"], 4), 0.0771)
+        self.assertEqual(round(m["priced"][1]["cost"], 4), 0.0193)
+        self.assertEqual(round(m["priced"][2]["cost"], 4), 0.0010)
+        self.assertEqual(round(m["spread"], 1), 77.1)
+
+
+USAGE = """USAGE STATEMENT - March 2027
+
+Input: 10,000,000 tokens
+Output: 3,000,000 tokens
+Account: the busy intensity, five clients
+"""
+
+
+class TestUsageStatement(unittest.TestCase):
+    """One month's statement becomes the menu priced on it and the rent beside it."""
+
+    def test_the_month_and_the_counts_come_out_of_the_scan(self):
+        d = engine.parse(USAGE)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["month"], "March 2027")
+        self.assertEqual((d["tokens_in"], d["tokens_out"]), (10000000, 3000000))
+        self.assertEqual(d["account"], "the busy intensity, five clients")
+
+    def test_the_shipped_statement_passes(self):
+        self.assertEqual(engine.check(engine.parse(USAGE)), [])
+
+    def test_a_statement_with_no_usage_fails(self):
+        d = engine.parse(USAGE.replace("Output: 3,000,000 tokens\n", ""))
+        self.assertTrue(any("tokens out" in p for p in engine.check(d)))
+
+    def test_the_month_on_the_menu_and_the_rent_beside_it(self):
+        d = engine.parse(USAGE)
+        m = engine.money(d["tokens_in"], d["tokens_out"], engine.PRICES, engine.RENT, 176)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["sonnet"], 2), 50.00)
+        hydrogen = [r["cost"] for r in m["rows"] if r["engine"] == "Gemini 4 Hydrogen"][0]
+        self.assertEqual(round(hydrogen, 2), 37.50)
+        self.assertEqual(round(m["rented"][0]["cost"], 2), 332.64)
+        self.assertEqual(round(m["rented"][0]["times"], 1), 6.7)
+        self.assertEqual(round(m["rented"][1]["times"], 1), 20.7)
 
 
 if __name__ == "__main__":

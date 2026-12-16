@@ -1,0 +1,14 @@
+$ python3 code/chapters/ch02_price.py
+scan      examples/price/page.png → 3 models priced, tesseract
+page      taken 15 December 2026
+model     Claude Fable 5.2    8.00 in  40.00 out
+model     Claude Sonnet 5.5   2.00 in  10.00 out
+model     Claude Haiku 5.5    0.10 in   0.50 out
+check     page passed — every row carries both rates and the page carries the date it was taken
+money     2,346 tokens in and 1,459 out, the five commands of the worked job
+  Claude Fable 5.2   $0.0771
+  Claude Sonnet 5.5  $0.0193
+  Claude Haiku 5.5   $0.0010
+  the spread          77.1 times between the dearest and the cheapest, on the printed figures
+check     money passed — every row prices the same tokens, and the menu is a factor of eighty deep
+wrote     examples/price/page.json

@@ -1,0 +1,11 @@
+PRICE LIST - taken 15 December 2026
+
+MODEL: Claude Fable 5.2
+IN: 8.00
+OUT: 40.00
+MODEL: Claude Sonnet 5.5
+IN: 2.00
+OUT: 10.00
+MODEL: Claude Haiku 5.5
+IN: 0.10
+OUT: 0.50

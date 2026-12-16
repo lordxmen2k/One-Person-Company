@@ -51,6 +51,20 @@ Which model to buy turns on the task, not the leaderboard: the spread inside one
 
 The same job is \$0.0010 on the two cheapest paid rows and \$0.0771 on the two dearest: a factor of seventy-seven for the same work and the same tokens. Local inference reads \$0.0000 because it is bought as hardware, not as tokens (Chapter~\ref{ch:07}). None of these numbers is the price of the work; each is the price of the engine that did it, and the fee in Chapter~\ref{ch:10} is a different number.
 
+\item \textbf{Read the price page with the engine and price the job on it.} The page is the raw document of this recipe, and it is read on the day it was taken. The program runs the OCR engine over the provider's list, reads each model's input and output rate per million tokens and the date on the page, holds every row to both rates, and prices the five commands of the worked job --- 2,346 tokens in and 1,459 out --- on every row.
+
+\docinput{../examples/price/page.png}{A provider's price page as it stood on 15 December 2026: one scanned page of three models with both rates. It is a worked page; the rates are the list prices the repository carries, dated.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch02\_price.py
+\end{quote}
+
+\sampleinput{price-run}{The whole pipeline on the page: three rows, the check, the worked job on each row and the spread between them.}
+
+Three rows come off the scan and the worked job prices at \$0.0771 on Claude Fable 5.2, \$0.0193 on Claude Sonnet 5.5 and \$0.0010 on Claude Haiku 5.5: seventy-seven times between the dearest and the cheapest for the same tokens and the same work. The check refuses a row that has lost a rate and a page that carries no date, because a price with no date is a rumour and a row with one rate is a rounding error waiting for an invoice. This is the number the proposal carries: the engine is chosen and the count written before the call.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the rows and the date; \texttt{check} is both rates on every row and the date on the page; \texttt{money} prices the tokens on each row and divides the dearest by the cheapest; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Do the arithmetic before you commission a long run.} Suppose the work is a chat moving 500,000 input tokens and 50,000 output: at Claude Sonnet 5.5 prices of 15 December 2026 that is 0.5 multiplied by \$2.00 plus 0.05 multiplied by \$10.00, or \$1.50. In one agent loop, at about four times the tokens of a chat, it is 2,000,000 input and 200,000 output: \$4.00 plus \$2.00, or \$6.00. At fifteen times, for a multi-agent system, 7,500,000 and 750,000: \$15.00 plus \$7.50, or \$22.50. Write the sum beside the job.
 
 \begin{reason}
@@ -71,6 +85,9 @@ The cost of an agent is a token bill that behaves multiplicatively. In the provi
 
 \vspace{2pt}
 \codeinput{recipes_client}{The client the recipes use, built from the four settings. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{ch02_price}{One price page, from the scan to the bill for the worked job. From \texttt{code/chapters/ch02\_price.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -81,6 +98,7 @@ Four checks, and the first is a number.
 \item The price list carries a date, and every figure in it was read on that date. The stand-in with both prices at zero produces a bill of zero and tests only the arithmetic.
 \item A task capped below its cost stops with the budget error and returns no result. Set \texttt{max\_dollars} below the price of one call at your own prices and it must fail that way rather than spend.
 \item The job is priced before it is commissioned: \texttt{python3 code/opc.py price 2346 1459} prints the whole job at twelve rates, and the row chosen is written in the proposal beside the fee (Chapter~\ref{ch:10}).
+\item \texttt{python3 code/chapters/ch02\_price.py} ends with both checks passed on the page as read: every row carries both rates, the page carries the day it was taken, and the same tokens price at \$0.0010 and \$0.0771 at the two ends of the menu.
 \end{itemize}
 
 Write the estimate beside each job and, after the run, the actual bill to six decimals. The gap is the estimate's error, and after three jobs it is the number to trust.

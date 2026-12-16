@@ -1,0 +1,45 @@
+{
+  "scan": "examples/price/page.png",
+  "taken": "15 December 2026",
+  "rows": [
+    {
+      "model": "Claude Fable 5.2",
+      "in": 8.0,
+      "out": 40.0
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "in": 2.0,
+      "out": 10.0
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "in": 0.1,
+      "out": 0.5
+    }
+  ],
+  "job_tokens_in": 2346,
+  "job_tokens_out": 1459,
+  "priced": [
+    {
+      "model": "Claude Fable 5.2",
+      "rate_in": 8.0,
+      "rate_out": 40.0,
+      "cost": 0.077128
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "rate_in": 2.0,
+      "rate_out": 10.0,
+      "cost": 0.019282
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "rate_in": 0.1,
+      "rate_out": 0.5,
+      "cost": 0.0009641000000000001
+    }
+  ],
+  "spread": 77.1,
+  "problems": []
+}

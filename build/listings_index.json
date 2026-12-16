@@ -23,6 +23,18 @@
   "sha256": "0eea9609bac9b7828ef5f3c4b6e5e88bfd842ca7f26ebecb01a93301513c4b01",
   "lines": 23
  },
+ "ch02_price": {
+  "module": "chapters/ch02_price.py",
+  "symbol": null,
+  "sha256": "e6b810bbce79ef47d2ca159af9facc66f9f599b098bddfe7a0092134c693e3ee",
+  "lines": 118
+ },
+ "ch07_engine": {
+  "module": "chapters/ch07_engine.py",
+  "symbol": null,
+  "sha256": "f27fc21b2326c3c8b31eb1ae121c3e6553c186bf5ecc0dafbb1129b14e58f1d4",
+  "lines": 112
+ },
  "ch08_finding": {
   "module": "chapters/ch08_finding.py",
   "symbol": null,

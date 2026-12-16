@@ -34,6 +34,20 @@ So the recipe has three moves in a fixed order: the \idx{external check} first, 
 \item \textbf{Run the external check first.} If there is one, the number is in. If there is none, write one before going further: a test, a build's exit code, a linter, a script that diffs the output against a fixture. A criterion nobody can run is a preference, and a preference is not a test.
 
 
+\item \textbf{Read the review record with the engine and count what was found.} The review record is this trade's own document: the verdict, the person who signed it, the external check that ran and the problems with the fix for each. The program runs the OCR engine over the record, holds it to the rules a negative verdict cannot break --- a permitted verdict, a named checker, an external check, a fix for every problem --- and prices the month the review consumes.
+
+\docinput{../examples/verdict/verdict.png}{A review record as it was written: one scanned page of the verdict, three problems and three fixes, with the checker named. It is a worked record; the verdict and the problems are the ones the Larkspur draft got from the review command below.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch13\_verdict.py
+\end{quote}
+
+\sampleinput{verdict-run}{The whole pipeline on the record: the verdict, the named checker, the external check, the three problems with their fixes, the error rate and the share of the week.}
+
+The record says \texttt{revise}, names the operator as the checker, and carries an external check that ran and returned exit 0 on 980 words and 4 sections. A revise or a reject that names no problem fails the check, and so does a problem without a fix: the failure this chapter warns of is a reviewer that accepts everything, and an accept here is not evidence. The money is the review's own arithmetic. Sixty minutes by hand against 35 with the list --- 15 to read the problems the reviewer returned, 20 to accept or send back, which is the operator's --- and at 12 deliverables in the period the error rate is 3 of 12, 25 per cent, with 7.0 hours of the 30-hour week spent reviewing, 23 per cent. That share is what the firm can sell, and the sample and the error rate say whether the share is doing any work.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the verdict, the checker, the external check and the problems with their fixes; \texttt{check} is the permitted verdict, the named checker, the external check and the fix for every problem; \texttt{money} is the minutes two ways, the error rate and the review share; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Run the review command.} From the repository root:
 
 \begin{quote}\small\ttfamily
@@ -65,6 +79,9 @@ The American Bar Association's opinion says the lawyer is fully responsible for 
 
 \vspace{2pt}
 \codeinput{recipes_review}{Review: a verdict, the problems and the fixes. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{ch13_verdict}{One review record, from the scan to the verdict, the error rate and the review share. From \texttt{code/chapters/ch13\_verdict.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -74,6 +91,7 @@ The American Bar Association's opinion says the lawyer is fully responsible for 
 \item The sample size and the error rate are both written down: how many deliverables a person reviewed in the period, and how many of them the person changed. A sample of zero leaves the error rate unknown, which is not the same as zero.
 \item The judge's verdict and the operator's verdict are kept apart in the ledger, so the two can be compared over a month. If the operator has never overruled the reviewer, the review was not independent of the acceptance.
 \item The \idx{review share} --- the fraction of the week spent checking rather than producing --- is recorded, because it is the number that decides how much the firm can sell.
+\item \texttt{python3 code/chapters/ch13\_verdict.py} ends with both checks passed on the record: a permitted verdict, a named checker, an external check that ran, a fix for every problem, a sample that is not zero and a review share that fits inside the week.
 \end{itemize}
 \end{recipe}
 

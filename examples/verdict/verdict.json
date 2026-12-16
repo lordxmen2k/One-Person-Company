@@ -1,0 +1,28 @@
+{
+  "scan": "examples/verdict/verdict.png",
+  "verdict": "revise",
+  "checker": "the operator",
+  "external": "980 words, 4 sections, exit 0",
+  "problems": [
+    [
+      1,
+      "internal use in email drafts is not stated",
+      "add the sentence to section 2"
+    ],
+    [
+      2,
+      "the documents a disclosure must name are missing",
+      "name the file list in section 3"
+    ],
+    [
+      3,
+      "the date has no named owner",
+      "name the partner and the date"
+    ]
+  ],
+  "minutes_by_hand": 60.0,
+  "minutes_with_list": 35.0,
+  "error_rate": 0.25,
+  "review_share": 0.23333333333333334,
+  "issues": []
+}

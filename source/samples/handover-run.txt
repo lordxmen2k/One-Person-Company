@@ -1,0 +1,9 @@
+$ python3 code/chapters/ch15_handover.py
+scan      examples/handover/acceptance.png → the acceptance line, tesseract
+package   2 deliverables, 5 parts, version 1; accepted by A Partner on 27 March 2027
+check     handover passed — every deliverable in the scope is signed for, the package has its five parts, and the invoice is not dated before the acceptance
+money     1,200.00 invoiced on 27 March 2027, due 10 April 2027: 14 days after the signature
+  from the brief    25 days to the signature, 39 days to the cash
+  at risk            1,200.00 until the line is signed; the invoice is not dated before it
+check     money passed — the fee is invoiced on the signature and due on the terms
+wrote     examples/handover/acceptance.json

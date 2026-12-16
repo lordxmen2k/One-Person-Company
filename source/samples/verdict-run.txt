@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch13_verdict.py
+scan      examples/verdict/verdict.png → a review record, tesseract
+record    verdict revise, 3 problems, 3 fixes, checker the operator
+external  980 words, 4 sections, exit 0
+check     record passed — a permitted verdict, a named checker, an external check that ran, and a fix for every problem
+money     60 minutes by hand and 35 with the list (15 to read it, 20 to decide)
+  error rate       3 of 12 changed, 25 per cent
+  review a week    7.0 hours for 12 deliverables, 23 per cent of the 30-hour week
+check     money passed — the list shortens the reading, the sample is not zero, and the review fits the week
+wrote     examples/verdict/verdict.json

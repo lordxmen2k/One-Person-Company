@@ -1,0 +1,10 @@
+PROVENANCE RECORD - AI use policy
+
+Task: AI use policy for Larkspur & Co
+Input: examples/larkspur/brief.txt
+Input: examples/larkspur/sources.txt
+Model: claude-sonnet, dated 2026-11
+Tool call: tesseract --psm 4
+Tool call: python3 code/chapters/ch12_production.py
+Checked by: the operator
+Date: 26 March 2027

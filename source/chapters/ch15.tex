@@ -42,6 +42,20 @@ How much to disclose turns on whether the human hand is part of what the client 
 
 \item \textbf{Put the acceptance line at the end of the package.} One line per deliverable, quoting the scope's own words, with a date and a place to sign. It is written against the scope, not against the client's satisfaction: \enquote{accepted: [the scope's deliverable], received on [date]}.
 
+\item \textbf{Read the acceptance line with the engine and check the invoice against it.} The acceptance line is this trade's document: one line per deliverable in the scope's words, the parts of the package, the version, the person who signed, the date and the invoice. The program runs the OCR engine over it, holds the signed lines to the scope's list and the package to its five parts, refuses an invoice dated before the signature, and works what the signature gates.
+
+\docinput{../examples/handover/acceptance.png}{An acceptance line as it was signed: one scanned page of two deliverables, five parts, the signature, the dates and the invoice. It is a worked acceptance; the client, the dates and the amounts are invented and are those of the Larkspur job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch15\_handover.py
+\end{quote}
+
+\sampleinput{handover-run}{The whole pipeline on the acceptance line: the two deliverables, the five parts, the signature, the dates and the fee the signature dates.}
+
+Two deliverables are signed for, which is what the scope of Chapter~\ref{ch:09} names, the package has its five parts at version 1, and the signature is dated 27 March 2027 with the invoice on the same day. The check is the scope's own list: a third line would fail, because the scope names two. The money is the point of the chapter. 1,200.00 is at risk until the line is signed and is invoiced the day it is; from the brief's arrival on 2 March the signature is 25 days out and the cash, on 14 days' terms, is 39 days out. The invoice date is not a formality: dated before the acceptance the check fails, because the firm would have become the debtor of a risk it had not yet moved.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the deliverables, the package, the signature, the dates and the invoice; \texttt{day} turns 27 March 2027 into a date; \texttt{check} is the scope's count, the five parts and the invoice date; \texttt{money} is the fee, the day it is due and the days to the signature and to the cash; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Deliver and log the handover.} One ledger line: date, version of the package, recipient, and the five parts. The ledger is what the firm will read when the invoice is queried.
 
 \item \textbf{Send the invoice only after the acceptance is signed.} The invoice date is the acceptance date or later. If the client wants the invoice before the acceptance, the acceptance is what they are paying for; send both together.
@@ -52,6 +66,9 @@ How much to disclose turns on whether the human hand is part of what the client 
 \begin{reason}
 The price evidence is measured, and it runs against the folk wisdom that agents cheapen the work. Buyers paid a 10.0 cent premium for AI-designed games (0.31 standard deviations, p\,<\,0.001) and disclosure did not remove it; on the freelance marketplace the project price moved and the hourly rate barely did \sref{The Rebundling of Freelance Work in the AI Age (arXiv:2611.14708)}{arXiv, 2026}. The limit: the marketplace numbers are posted budgets and hired hours from one platform, the authors are affiliated with the platform and with a model provider, and the experiment is 1,025 participants buying games in a laboratory, not clients commissioning professional services. The claim is that disclosure is not a price penalty where the work holds up, not that clients never care.
 \end{reason}
+
+\vspace{2pt}
+\codeinput{ch15_handover}{One acceptance line, from the scan to the signature that moves the risk and the invoice it dates. From \texttt{code/chapters/ch15\_handover.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -60,6 +77,7 @@ The price evidence is measured, and it runs against the folk wisdom that agents 
 \item The package had its five parts and its index page before the invoice date, and the date of the ledger line is the date of delivery.
 \item The disclosure paragraph is in the package, and the client can say without asking which parts were produced with a model and who checked them.
 \item The invoice is dated on or after the acceptance date. The gap in days between the two is a number to keep: it is the time the firm spent financing the client.
+\item \texttt{python3 code/chapters/ch15\_handover.py} ends with both checks passed on the acceptance line: the signed lines are the scope's own, the package has its five parts, and the invoice is dated on or after the signature.
 \item Nothing was delivered that is not in the scope, and anything that was asked for and not in the scope has a change note with a date and a price.
 \end{itemize}
 \end{recipe}

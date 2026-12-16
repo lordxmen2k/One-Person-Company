@@ -29,6 +29,20 @@ The economics: Anthropic reports that agents typically use about 4x more tokens 
 
 \item \textbf{Decide what is put in front of the agent.} The context is a budget, not a container: the guidance is to find the smallest set of high-signal tokens that makes the wanted outcome likely, and a context is a finite resource with diminishing returns \sref{Effective context engineering for AI agents}{Anthropic, 2025}. Hand over the brief, the passages it cites, the criterion and the schema. The material is given once and kept across attempts. If the job needs tools, treat the tool list as a contract: more tools do not always lead to better outcomes, and a tool that merely wraps an existing endpoint is the common mistake \sref{Writing effective tools for agents - with agents}{Anthropic, 2025}.
 
+\item \textbf{Read the return with the engine and count what it did not do.} The draft comes back as two things, the body and the claims, and the claims list is the one a program can count. The program runs the OCR engine over the return, reads the body's length and sections, the claims with the source of each, the steps and the dollars, and holds all of it to the acceptance criterion written before the draft was asked for.
+
+\docinput{../examples/production/return.png}{A draft return as it came back: one scanned page of the body's count, four claims with their sources, the steps and the spend. It is a worked return; the claims and the sources are those of the Larkspur job.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch12\_production.py
+\end{quote}
+
+\sampleinput{production-run}{The whole pipeline on the return: the body, the four claims with their sources, the two caps and the minute the draft costs.}
+
+The page reads 980 words in 4 sections and 4 claims, each with a source; two steps and 0.41 dollars sit inside a cap of three and one dollar. The check is the criterion and not an opinion: under 700 words, a missing section, a claim with no source, a fourth step or a dollar and a cent spent all fail it, and the line names which. The money is the part to read twice. The body and the claims take 180 minutes by hand; from a return they take 45 --- 30 to read and fix what the model got wrong, 15 to check the claims against the held text, which is 3.8 minutes a claim. At 50.00 an hour that is 150.00 against 37.50 of the operator's time, with 0.41 dollars of tokens beside it. The cheap half of the job got cheaper; the 45 minutes are the review, and they are why the fee does not move.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the body's count, the claims and the sources, the steps and the spend; \texttt{check} is the length, the sections, a source on every claim and the two caps; \texttt{money} is the minutes two ways, the cost at the operator's hour and the minute a claim; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Run the production command.} From the repository root:
 
 \begin{quote}\small\ttfamily
@@ -64,6 +78,9 @@ A claim that the material does not support does not go in the deliverable, even 
 
 \vspace{2pt}
 \codeinput{agentkit_run_task}{The bounded task loop: ask, check, and retry with the check's complaint. From \texttt{code/agentkit.py}.}
+
+\vspace{2pt}
+\codeinput{ch12_production}{One draft return, from the scan to the criterion it has to pass and the minute it costs. From \texttt{code/chapters/ch12\_production.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -73,6 +90,7 @@ A claim that the material does not support does not go in the deliverable, even 
 \item The claims list and the body agree: every claim in the list appears in the body, and nothing in the body asserts what the list does not carry. A list written before the last edit no longer describes the deliverable.
 \item The acceptance criterion returns pass: the check exits zero, and the exit code is in the ledger.
 \item The run used three steps or fewer and cost no more than the cap in the receipt.
+\item \texttt{python3 code/chapters/ch12\_production.py} ends with both checks passed on the return as it came back: the length, the sections, a source on every claim, the steps and the spend inside the caps, and a return that is shorter than the draft by hand.
 \end{itemize}
 
 One ratio is worth watching: claims to sources. Twenty claims resting on two documents means the draft generalised beyond the material; re-run with the passages supplied.

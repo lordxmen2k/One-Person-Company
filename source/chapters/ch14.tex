@@ -43,6 +43,20 @@ python3 code/opc.py -{}-offline provenance "AI use policy for Larkspur \& Co" \\
 
 \sampleinput{provenance-run}{The provenance command for the Larkspur job: the five fields, the verdict of the check that fails when the checker is empty, and the receipt.}
 
+\item \textbf{Read the record with the engine and hold its five fields.} A record written at the time is a document before it is a file, and it is read the same way. The program runs the OCR engine over the provenance record, reads the task, the inputs, the model and its date, the tool calls, the checker and the date, fails a checker that is a role rather than a person, and prices the record against the dispute it prevents.
+
+\docinput{../examples/record/provenance.png}{A provenance record as it was written at the end of the run: one scanned page of the five fields, the two inputs and the two tool calls. It is a worked record; the task and the inputs are the Larkspur job's.}
+
+\begin{quote}\small\ttfamily
+python3 code/chapters/ch14\_record.py
+\end{quote}
+
+\sampleinput{record-run}{The whole pipeline on the record: the five fields, the named checker, the dated model, the minutes the record costs and the dispute it would have paid for.}
+
+The record names the task, two inputs, two tool calls, a model with a date on it and the operator as the checker on 26 March 2027. The check that matters is the one the repository's own recipe runs: a checker field that says the team, the staff or the name of the model fails, because a role cannot answer the question a client's lawyer asks. The money is the asymmetry in the judgement call above. Ten minutes a deliverable is 8.33 at 50.00 an hour, twelve records a month is 2.0 hours, and a single disputed deliverable reworked is five hours and 250.00 --- so one dispute that the record prevented pays for about thirty records. The record is not a compliance cost; it is the cheapest insurance in the book.
+
+The program is printed at the end of this part. Its functions are the pipeline in order: \texttt{parse} reads the five fields, the inputs, the tool calls and the date; \texttt{check} is the five fields filled, a checker who is a person, a dated model and a date that reads as one; \texttt{money} is the minutes, the hours a month and the dispute the records pay for; \texttt{main} prints the lines above and writes the record.
+
 \item \textbf{Name the checker in the record itself.} The check in the repository is the minimum: it looks for the presence of five fields and the non-emptiness of the fifth, and it cannot tell whether the name is a person. That is the operator's judgement, and the record should survive the question of who that person is and what they looked at.
 
 \begin{judgement}
@@ -64,6 +78,9 @@ The commercial case is measured. Fixed-price budgets for AI-related freelance wo
 
 \vspace{2pt}
 \codeinput{recipes_provenance}{The provenance record. From \texttt{code/recipes.py}.}
+
+\vspace{2pt}
+\codeinput{ch14_record}{One provenance record, from the scan to the checker it names and the dispute it prices. From \texttt{code/chapters/ch14\_record.py}.}
 \end{recipe}
 
 \begin{recipe}{How you know it worked}
@@ -72,6 +89,7 @@ The commercial case is measured. Fixed-price budgets for AI-related freelance wo
 \item One record in the sample has been replayed and reproduced, or the difference is written down in the record.
 \item A stranger reads the standard and can say what is checked, by whom, what is recorded and what is disclosed.
 \item Each audience has its answer: the client has the record, the insurer has the standard and the named oversight, the regulator has the article, the duty and the date.
+\item \texttt{python3 code/chapters/ch14\_record.py} ends with both checks passed on the record as it was written: five fields filled, a checker who is a person, a dated model, and the dispute the records would have paid for shown beside their cost.
 \end{itemize}
 The number to keep is the replay failure rate: the share of sampled records that did not reproduce.
 \end{recipe}

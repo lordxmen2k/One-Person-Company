@@ -47,6 +47,30 @@
   "sha256": "33875323a626dca4d36c49ba2abe1a6ddaeffa26ea67e90f08dfd097ef5ae4ac",
   "lines": 121
  },
+ "ch12_production": {
+  "module": "chapters/ch12_production.py",
+  "symbol": null,
+  "sha256": "2a48a9a31cf3d517eb94077458c747906846e110503bfbb9622a45cff7ac1a46",
+  "lines": 124
+ },
+ "ch13_verdict": {
+  "module": "chapters/ch13_verdict.py",
+  "symbol": null,
+  "sha256": "b7c8eacede8255dd956e64d53b25013c74380790c803020ab9c6159f04debfb6",
+  "lines": 118
+ },
+ "ch14_record": {
+  "module": "chapters/ch14_record.py",
+  "symbol": null,
+  "sha256": "667cd17f0c47fe801b29b58291f7c85c7e61fe4ce74d164503560394ab5178e7",
+  "lines": 121
+ },
+ "ch15_handover": {
+  "module": "chapters/ch15_handover.py",
+  "symbol": null,
+  "sha256": "5afee72dbc10da08746c38afb38bec2b3cf0d1513b48c7a39dc6f5a9e956a103",
+  "lines": 132
+ },
  "ch19_legal": {
   "module": "chapters/ch19_legal.py",
   "symbol": null,

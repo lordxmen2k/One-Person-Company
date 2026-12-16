@@ -1,0 +1,15 @@
+{
+  "scan": "examples/handover/acceptance.png",
+  "deliverables": [
+    "AI use policy, one page",
+    "risk record, one page"
+  ],
+  "parts": 5,
+  "version": 1,
+  "accepted_by": "A Partner",
+  "dated": "2027-03-27",
+  "invoiced": "2027-03-27",
+  "fee": 1200.0,
+  "due": "2027-04-10",
+  "problems": []
+}

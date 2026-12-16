@@ -1,0 +1,18 @@
+{
+  "scan": "examples/record/provenance.png",
+  "task": "AI use policy for Larkspur & Co",
+  "inputs": [
+    "examples/larkspur/brief.txt",
+    "examples/larkspur/sources.txt"
+  ],
+  "model": "claude-sonnet, dated 2026-11",
+  "tool_calls": [
+    "tesseract --psm 4",
+    "python3 code/chapters/ch12_ production.py"
+  ],
+  "checked_by": "the operator",
+  "date": "26 March 2027",
+  "cost": 8.333333333333332,
+  "hours_a_month": 2.0,
+  "problems": []
+}

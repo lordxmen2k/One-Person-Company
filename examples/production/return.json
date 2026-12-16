@@ -1,0 +1,32 @@
+{
+  "scan": "examples/production/return.png",
+  "words": 980,
+  "sections": 4,
+  "claims": [
+    [
+      1,
+      "staff use AI in email drafts",
+      "census-2026"
+    ],
+    [
+      2,
+      "41 per cent of construction firms use AI",
+      "houzz-2026"
+    ],
+    [
+      3,
+      "recorded time did not fall",
+      "clio-2026"
+    ],
+    [
+      4,
+      "no client data goes into a prompt",
+      "practice policy"
+    ]
+  ],
+  "steps": 2,
+  "spent": 0.41,
+  "minutes_by_hand": 180.0,
+  "minutes_with_return": 45.0,
+  "problems": []
+}

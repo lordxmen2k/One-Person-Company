@@ -1,0 +1,11 @@
+REVIEW RECORD - AI use policy
+
+Verdict: revise
+Checker: the operator
+External check: 980 words, 4 sections, exit 0
+PROBLEM 1: internal use in email drafts is not stated
+FIX 1: add the sentence to section 2
+PROBLEM 2: the documents a disclosure must name are missing
+FIX 2: name the file list in section 3
+PROBLEM 3: the date has no named owner
+FIX 3: name the partner and the date

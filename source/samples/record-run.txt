@@ -1,0 +1,10 @@
+$ python3 code/chapters/ch14_record.py
+scan      examples/record/provenance.png → a provenance record, tesseract
+record    AI use policy for Larkspur & Co; 2 inputs, 2 tool calls, model claude-sonnet, dated 2026-11
+checker   the operator, on 26 March 2027
+check     record passed — the five fields are filled, the checker is a natural person, and the model is dated
+money     the record is 10 minutes a deliverable, 8.33 at 50.00 an hour
+  12 records a month  2.0 hours of the month
+  one dispute reworked  5.0 hours: 250.00; the records pay for 30 of them
+check     money passed — the record is written at the time and its cost is the operator's minutes
+wrote     examples/record/provenance.json

@@ -5,7 +5,7 @@ $ python3 code/opc.py --offline review examples/larkspur/draft.md \
       --out examples/larkspur/review.json
 engine   stand-in (offline) · model stub-model
 task     review
-run      a85f382d
+run      d5c51194
 
 {
   "verdict": "revise",

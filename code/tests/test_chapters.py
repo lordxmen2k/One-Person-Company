@@ -19,6 +19,10 @@ from chapters import ch08_finding as finding
 from chapters import ch09_scoping as scoping
 from chapters import ch10_proposal as proposal
 from chapters import ch11_sources as sources
+from chapters import ch12_production as production
+from chapters import ch13_verdict as verdict
+from chapters import ch14_record as record
+from chapters import ch15_handover as handover
 from chapters import ch19_legal as legal
 
 OCR = """ASSURED SHORTHOLD TENANCY AGREEMENT
@@ -604,6 +608,228 @@ class TestSources(unittest.TestCase):
     def test_a_brief_that_does_not_shorten_the_memo_fails(self):
         m = sources.money(5, 5, 12, 120, 900.0, 60.0)
         self.assertTrue(any("does not shorten" in p for p in m["problems"]))
+
+
+
+DRAFT_RETURN = """DRAFT RETURN - AI use policy
+
+Body: 980 words, 4 sections
+CLAIM 1: staff use AI in email drafts
+SOURCE 1: census-2026
+CLAIM 2: 41 per cent of construction firms use AI
+SOURCE 2: houzz-2026
+Steps: 2
+Spent: 0.41
+"""
+
+
+class TestDraftReturn(unittest.TestCase):
+    """One return becomes the criterion it has to pass and the minute the draft costs."""
+
+    def test_the_body_and_the_claims_come_out_of_the_scan(self):
+        d = production.parse(DRAFT_RETURN)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual((d["words"], d["sections"]), (980, 4))
+        self.assertEqual((d["steps"], d["spent"]), (2, 0.41))
+        self.assertEqual([c[1] for c in d["claims"]],
+                         ["staff use AI in email drafts", "41 per cent of construction firms use AI"])
+        self.assertEqual([c[2] for c in d["claims"]], ["census-2026", "houzz-2026"])
+
+    def test_the_shipped_return_passes(self):
+        self.assertEqual(production.check(production.parse(DRAFT_RETURN)), [])
+
+    def test_a_short_body_fails(self):
+        d = production.parse(DRAFT_RETURN.replace("980 words", "600 words"))
+        self.assertTrue(any("under the 700" in p for p in production.check(d)))
+
+    def test_a_missing_section_fails(self):
+        d = production.parse(DRAFT_RETURN.replace("4 sections", "3 sections"))
+        self.assertTrue(any("sections" in p for p in production.check(d)))
+
+    def test_a_claim_without_a_source_fails(self):
+        d = production.parse(DRAFT_RETURN.replace("SOURCE 2: houzz-2026", "SOURCE 2:"))
+        self.assertTrue(any("carry no source" in p for p in production.check(d)))
+
+    def test_a_fourth_step_fails(self):
+        d = production.parse(DRAFT_RETURN.replace("Steps: 2", "Steps: 4"))
+        self.assertTrue(any("past the cap" in p for p in production.check(d)))
+
+    def test_a_dollar_and_a_cent_fails(self):
+        d = production.parse(DRAFT_RETURN.replace("Spent: 0.41", "Spent: 1.41"))
+        self.assertTrue(any("past the 1.00 cap" in p for p in production.check(d)))
+
+    def test_the_minutes_and_the_cents_of_a_draft(self):
+        m = production.money(180.0, 30.0, 15.0, 50.0, 0.41, 4)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["with_return"], 45.0)
+        self.assertEqual(round(m["cost_alone"], 2), 150.00)
+        self.assertEqual(round(m["cost_return"], 2), 37.50)
+        self.assertEqual(round(m["minute_a_claim"], 2), 3.75)
+
+    def test_a_return_that_does_not_shorten_the_draft_fails(self):
+        m = production.money(40.0, 30.0, 15.0, 50.0, 0.41, 4)
+        self.assertTrue(any("does not shorten" in p for p in m["problems"]))
+
+
+REVIEW_VERDICT = """REVIEW RECORD - AI use policy
+
+Verdict: revise
+Checker: the operator
+External check: 980 words, 4 sections, exit 0
+PROBLEM 1: internal use in email drafts is not stated
+FIX 1: add the sentence to section 2
+PROBLEM 2: the date has no named owner
+FIX 2: name the partner and the date
+"""
+
+
+class TestReviewRecord(unittest.TestCase):
+    """One record becomes the verdict, the error rate and the share of the week."""
+
+    def test_the_verdict_and_the_problems_come_out_of_the_scan(self):
+        d = verdict.parse(REVIEW_VERDICT)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["verdict"], "revise")
+        self.assertEqual(d["checker"], "the operator")
+        self.assertEqual(len(d["problems"]), 2)
+        self.assertEqual([p[2] for p in d["problems"]], ["add the sentence to section 2",
+                                                         "name the partner and the date"])
+
+    def test_the_shipped_record_passes(self):
+        self.assertEqual(verdict.check(verdict.parse(REVIEW_VERDICT)), [])
+
+    def test_a_verdict_that_is_not_one_of_the_three_fails(self):
+        d = verdict.parse(REVIEW_VERDICT.replace("Verdict: revise", "Verdict: approved"))
+        self.assertTrue(any("not one of the three" in p for p in verdict.check(d)))
+
+    def test_a_negative_verdict_with_no_problem_fails(self):
+        d = verdict.parse("Verdict: reject\nChecker: the operator\nExternal check: exit 0\n")
+        self.assertTrue(any("names no problem" in p for p in verdict.check(d)))
+
+    def test_a_problem_without_a_fix_fails(self):
+        d = verdict.parse(REVIEW_VERDICT.replace("FIX 2: name the partner and the date\n", ""))
+        self.assertTrue(any("problem 2 has no fix" in p for p in verdict.check(d)))
+
+    def test_a_record_with_no_checker_fails(self):
+        d = verdict.parse(REVIEW_VERDICT.replace("Checker: the operator\n", ""))
+        self.assertTrue(any("named checker" in p for p in verdict.check(d)))
+
+    def test_the_minutes_the_error_rate_and_the_review_share(self):
+        m = verdict.money(60.0, 15.0, 20.0, 12, 3, 30.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(m["with_list"], 35.0)
+        self.assertEqual(round(m["error_rate"], 2), 0.25)
+        self.assertEqual(round(m["review_hours"], 1), 7.0)
+        self.assertEqual(round(m["share"], 2), 0.23)
+
+    def test_a_sample_of_zero_leaves_the_error_rate_unknown(self):
+        m = verdict.money(60.0, 15.0, 20.0, 0, 0, 30.0)
+        self.assertTrue(any("sample of zero" in p for p in m["problems"]))
+
+
+RECORD_TEXT = """PROVENANCE RECORD - AI use policy
+
+Task: AI use policy for Larkspur & Co
+Input: examples/larkspur/brief.txt
+Input: examples/larkspur/sources.txt
+Model: claude-sonnet, dated 2026-11
+Tool call: tesseract --psm 4
+Checked by: the operator
+Date: 26 March 2027
+"""
+
+
+class TestProvenanceRecord(unittest.TestCase):
+    """One record becomes the five fields, the named checker and the dispute it pays for."""
+
+    def test_the_five_fields_come_out_of_the_scan(self):
+        d = record.parse(RECORD_TEXT)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["task"], "AI use policy for Larkspur & Co")
+        self.assertEqual(len(d["inputs"]), 2)
+        self.assertEqual(d["tools"], ["tesseract --psm 4"])
+        self.assertEqual(d["checked_by"], "the operator")
+        self.assertEqual(d["date"], "26 March 2027")
+
+    def test_the_shipped_record_passes(self):
+        self.assertEqual(record.check(record.parse(RECORD_TEXT)), [])
+
+    def test_a_checker_that_is_a_role_fails(self):
+        d = record.parse(RECORD_TEXT.replace("Checked by: the operator", "Checked by: the team"))
+        self.assertTrue(any("is a role" in p for p in record.check(d)))
+
+    def test_a_model_without_a_date_fails(self):
+        d = record.parse(RECORD_TEXT.replace("Model: claude-sonnet, dated 2026-11", "Model: claude-sonnet"))
+        self.assertTrue(any("no version or date" in p for p in record.check(d)))
+
+    def test_no_checker_is_named(self):
+        d = record.parse(RECORD_TEXT.replace("Checked by: the operator\n", ""))
+        self.assertIn("checked by", d["missing"])
+        self.assertTrue(any("no checked by" in p for p in record.check(d)))
+
+    def test_a_date_that_does_not_read_fails(self):
+        d = record.parse(RECORD_TEXT.replace("Date: 26 March 2027", "Date: 32 March 2027"))
+        self.assertTrue(any("does not read as a date" in p for p in record.check(d)))
+
+    def test_the_minutes_the_month_and_the_dispute(self):
+        m = record.money(10.0, 50.0, 12, 5.0)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["cost"], 2), 8.33)
+        self.assertEqual(round(m["hours"], 1), 2.0)
+        self.assertEqual(round(m["dispute"], 2), 250.00)
+        self.assertEqual(round(m["paid_for"]), 30)
+
+
+ACCEPTANCE_TEXT = """ACCEPTANCE LINE - Larkspur & Co
+
+Deliverable 1: AI use policy, one page
+Deliverable 2: risk record, one page
+Parts: 5
+Version: 1
+Accepted by: A Partner
+Dated: 27 March 2027
+Invoiced: 27 March 2027
+Invoice: GBP 1,200, 14 days
+"""
+
+
+class TestAcceptanceLine(unittest.TestCase):
+    """One signed line becomes the fee it gates and the days it takes to become cash."""
+
+    def test_the_deliverables_and_the_dates_come_out_of_the_scan(self):
+        d = handover.parse(ACCEPTANCE_TEXT)
+        self.assertEqual(d["missing"], [])
+        self.assertEqual(d["deliverables"], ["AI use policy, one page", "risk record, one page"])
+        self.assertEqual((d["parts"], d["version"]), (5, 1))
+        self.assertEqual(d["accepted_by"], "A Partner")
+        self.assertEqual(handover.day(d["dated"]).isoformat(), "2027-03-27")
+
+    def test_the_shipped_acceptance_passes(self):
+        d = handover.parse(ACCEPTANCE_TEXT)
+        self.assertEqual(handover.check(d), [])
+
+    def test_a_third_line_fails_the_scope(self):
+        d = handover.parse(ACCEPTANCE_TEXT.replace(
+            "Deliverable 2:", "Deliverable 3: summary, one page\nDeliverable 2:"))
+        self.assertTrue(any("the scope names 2" in p for p in handover.check(d)))
+
+    def test_a_package_in_four_parts_fails(self):
+        d = handover.parse(ACCEPTANCE_TEXT.replace("Parts: 5", "Parts: 4"))
+        self.assertTrue(any("takes 5" in p for p in handover.check(d)))
+
+    def test_an_invoice_dated_before_the_signature_fails(self):
+        d = handover.parse(ACCEPTANCE_TEXT.replace("Invoiced: 27 March 2027", "Invoiced: 26 March 2027"))
+        self.assertTrue(any("before the acceptance" in p for p in handover.check(d)))
+
+    def test_the_fee_the_due_date_and_the_days_to_cash(self):
+        d = handover.parse(ACCEPTANCE_TEXT)
+        m = handover.money(d["invoice"], handover.day(d["dated"]), handover.day(d["invoiced"]),
+                           14, handover.START)
+        self.assertEqual(m["problems"], [])
+        self.assertEqual(round(m["fee"], 2), 1200.00)
+        self.assertEqual(m["due"].isoformat(), "2027-04-10")
+        self.assertEqual(m["to_signature"], 25)
+        self.assertEqual(m["to_cash"], 39)
 
 
 if __name__ == "__main__":

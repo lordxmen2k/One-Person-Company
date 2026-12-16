@@ -1,0 +1,13 @@
+DRAFT RETURN - AI use policy
+
+Body: 980 words, 4 sections
+CLAIM 1: staff use AI in email drafts
+SOURCE 1: census-2026
+CLAIM 2: 41 per cent of construction firms use AI
+SOURCE 2: houzz-2026
+CLAIM 3: recorded time did not fall
+SOURCE 3: clio-2026
+CLAIM 4: no client data goes into a prompt
+SOURCE 4: practice policy
+Steps: 2
+Spent: 0.41

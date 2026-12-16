@@ -1,0 +1,9 @@
+$ python3 code/chapters/ch12_production.py
+scan      examples/production/return.png → a draft return, tesseract
+return    980 words, 4 sections, 4 claims, 2 steps, 0.41 dollars
+check     return passed — the body is over 700 words in 4 sections, 4 claims each with a source, 2 steps inside the cap and 0.41 under the 1.00
+money     a draft is 180 minutes by hand and 45 from a return (30 to read and fix, 15 to check 4 claims)
+  cost a draft     150.00 by hand, 37.50 with the return at 50.00 an hour
+  a claim          3.8 minutes to check, 0.41 dollars of tokens for the whole draft
+check     money passed — the return shortens the draft and the claims are checked
+wrote     examples/production/return.json

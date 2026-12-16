@@ -67,7 +67,9 @@ drawn for this title and typography set in the book's own faces.
 
 ## Status
 
-The book is finished and builds. The DOI is 10.5281/zenodo.25262987.
+The book is finished and builds: 37 recipes, 275 pages, two gates passing. The
+printed PDF is attached to the release [v1.0.0](https://github.com/lordxmen2k/One-Person-Company/releases/tag/v1.0.0).
+The DOI is 10.5281/zenodo.25262987.
 
 ## Licence
 
